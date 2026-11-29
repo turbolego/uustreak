@@ -1,47 +1,46 @@
 # WCAG Violations Report for Helfo
 
-**Timestamp:** 2026-11-23T06:18:01.597Z
+**Timestamp:** 2026-11-29T06:41:10.033Z
 **URL:** [https://www.helfo.no/](https://www.helfo.no/)
-**Total Violations:** 2
+**Total Violations:** 3
 
 ## Violation Details
 
-### ARIA attributes must conform to valid values
+### Links must have discernible text
 
-- **Impact:** critical
-- **Description:** Ensure all ARIA attributes have valid values
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=playwright
-- **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
+- **Impact:** serious
+- **Description:** Ensure links have discernible text
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
+- **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `.b-button--search`
-  - **HTML:** `<button class="b-button b-button--small b-button--search b-button--secondary-dark" aria-controls="searchTray">Søk</button>`
-  - **Failure summary:** Fix all of the following: Invalid ARIA attribute value: aria-controls="searchTray"
-
+- `.md\:flex-row > a[href="#"]`
 
 ### All page content should be contained by landmarks
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 3
+- **Count:** 4
 
 #### Affected Elements:
 
-- **Target:** `.cookie-panel-banner__title`
-  - **HTML:** `<h2 class="cookie-panel-banner__title">Informasjonskapsler</h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+- `.cookie-panel-banner__title`
+- `.cookie-panel-banner__description`
+- `#skip-to-article-content`
+- `.text-center`
 
-- **Target:** `.cookie-panel-banner__description`
-  - **HTML:** `<p class="cookie-panel-banner__description">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+### The skip-link target should exist and be focusable
 
-- **Target:** `.scrollToTopWrapper`
-  - **HTML:** `<div class="l-container scrollToTopWrapper">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+- **Impact:** moderate
+- **Description:** Ensure all skip links have a focusable target
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/skip-link?application=playwright
+- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-12.7.1
+- **Count:** 1
 
+#### Affected Elements:
+
+- `#skip-to-article-content`

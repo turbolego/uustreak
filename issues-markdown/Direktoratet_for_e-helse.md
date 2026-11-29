@@ -1,63 +1,61 @@
 # WCAG Violations Report for Direktoratet for e-helse
 
-**Timestamp:** 2026-11-23T06:11:37.416Z
+**Timestamp:** 2026-11-29T06:24:30.327Z
 **URL:** [https://www.helsedirektoratet.no/](https://www.helsedirektoratet.no/)
-**Total Violations:** 3
+**Total Violations:** 4
 
 ## Violation Details
-
-### ARIA attributes must conform to valid values
-
-- **Impact:** critical
-- **Description:** Ensure all ARIA attributes have valid values
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=playwright
-- **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `.b-button--search`
-  - **HTML:** `<button class="b-button b-button--small b-button--search b-button--secondary-dark-filled" aria-controls="searchTray">Søk</button>`
-  - **Failure summary:** Fix all of the following: Invalid ARIA attribute value: aria-controls="searchTray"
-
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
 - **Impact:** moderate
 - **Description:** Ensure landmarks are unique
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `.container > .row[role="navigation"]`
-  - **HTML:** `<div class="row" role="navigation">`
-  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
+- `div[role="navigation"]`
 
+### Links must have discernible text
+
+- **Impact:** serious
+- **Description:** Ensure links have discernible text
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
+- **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
+- **Count:** 4
+
+#### Affected Elements:
+
+- `.md\:flex-row > a[href="#"]`
+- `.content-center.flex-wrap.flex-row > a:nth-child(2)`
+- `a:nth-child(3)`
+- `a:nth-child(4)`
 
 ### All page content should be contained by landmarks
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 3
+- **Count:** 4
 
 #### Affected Elements:
 
-- **Target:** `.cookie-panel-banner__title`
-  - **HTML:** `<h2 class="cookie-panel-banner__title">Informasjonskapsler (cookies)</h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+- `.cookie-panel-banner__title`
+- `.cookie-panel-banner__description`
+- `#skip-to-article-content`
+- `.max-h-0`
 
-- **Target:** `.cookie-panel-banner__description`
-  - **HTML:** `<p class="cookie-panel-banner__description">Vi bruker informasjonskapsler for å gjøre nettsiden bedre og for å samle statistikk. Vi lagrer aldri opplysninger som kan identifisere deg som person.</p>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+### The skip-link target should exist and be focusable
 
-- **Target:** `.scrollToTopWrapper`
-  - **HTML:** `<div class="l-container scrollToTopWrapper">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+- **Impact:** moderate
+- **Description:** Ensure all skip links have a focusable target
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/skip-link?application=playwright
+- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-12.7.1
+- **Count:** 1
 
+#### Affected Elements:
+
+- `#skip-to-article-content`
