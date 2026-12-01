@@ -1,22 +1,10 @@
 # WCAG Violations Report for Jysk AS
 
-**Timestamp:** 2026-11-29T06:51:59.733Z
+**Timestamp:** 2026-12-01T14:58:41.528Z
 **URL:** [https://jysk.no/](https://jysk.no/)
-**Total Violations:** 4
+**Total Violations:** 3
 
 ## Violation Details
-
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- `.prose.max-w-none.marker\:text-black > p > span`
 
 ### Alternative text of images should not be repeated as text
 
@@ -24,10 +12,11 @@
 - **Description:** Ensure image alternative is not repeated as text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright
 - **Tags:** cat.text-alternatives, best-practice
-- **Count:** 6
+- **Count:** 7
 
 #### Affected Elements:
 
+- `img[alt="Åpne dagens luke"]`
 - `img[title="Baderom"]`
 - `img[title="Oppbevaring"]`
 - `img[title="Jul"]`
@@ -41,19 +30,17 @@
 - **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 9
+- **Count:** 7
 
 #### Affected Elements:
 
 - `.snap-start:nth-child(1) > article > .mb-4.w-full.flex-col > .w-full[data-testid="product-pdp-link"]`
 - `.snap-start:nth-child(1) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-- `.snap-start:nth-child(2) > article > .mb-4.w-full.flex-col > .w-full[data-testid="product-pdp-link"]`
 - `.snap-start:nth-child(2) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-- `a[aria-describedby="2347497-_r_4_"]`
-- `.snap-start:nth-child(3) > article > .mb-4.w-full.flex-col > .w-full[data-testid="product-pdp-link"]`
 - `.snap-start:nth-child(3) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-- `.snap-start:nth-child(4) > article > .mb-4.w-full.flex-col > .w-full[data-testid="product-pdp-link"]`
+- `a[aria-describedby="3380932-_r_b_"]`
 - `.snap-start:nth-child(4) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
+- `a[aria-describedby="2525201-_r_c_"]`
 
 ### All page content should be contained by landmarks
 
@@ -61,10 +48,13 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 16
+- **Count:** 19
 
 #### Affected Elements:
 
+- `.w-10\/12.content-center[href$="sleepingdays"] > .text-white.group-hover\:underline`
+- `.w-10\/12.content-center[href$="christmas"] > .text-white.group-hover\:underline`
+- `a[href$="prisgaranti"] > .text-white.group-hover\:underline`
 - `.theme-usp[href$="om-jysk"][data-testid="usp"]:nth-child(1) > .md\:text-2xl.mt-2.text-center`
 - `.theme-usp[href$="om-jysk"][data-testid="usp"]:nth-child(1) > .text-center.md\:text-lg`
 - `.theme-usp[href$="om-jysk"][data-testid="usp"]:nth-child(2) > .md\:text-2xl.mt-2.text-center`
@@ -74,7 +64,7 @@
 - `.theme-usp[href$="fast-lav-pris"][data-testid="usp"] > .md\:text-2xl.mt-2.text-center`
 - `.theme-usp[href$="fast-lav-pris"][data-testid="usp"] > .text-center.md\:text-lg`
 - `.text-xl`
-- `.mb-8.text-center`
+- `.max-w-3xl > .mb-8`
 - `form > p`
 - `.flex-1.group[data-testid="form-group"]`
 - `.group.relative[data-testid="form-group"]:nth-child(2)`

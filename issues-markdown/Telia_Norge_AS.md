@@ -1,8 +1,8 @@
 # WCAG Violations Report for Telia Norge AS
 
-**Timestamp:** 2026-11-29T06:44:17.309Z
+**Timestamp:** 2026-12-01T15:27:33.531Z
 **URL:** [https://www.telia.no/](https://www.telia.no/)
-**Total Violations:** 3
+**Total Violations:** 4
 
 ## Violation Details
 
@@ -16,7 +16,7 @@
 
 #### Affected Elements:
 
-- `._teddy-heading--title-500_lke53_42`
+- `._teddy-heading--title-500_jnz07_84`
 
 ### Images must have alternative text
 
@@ -28,19 +28,19 @@
 
 #### Affected Elements:
 
-- `.slide:nth-child(1) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(2) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(4) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(5) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(6) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(7) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_jxcdf_2`
-- `div:nth-child(1) > .bottom-left.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(9) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(10) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(1) > .null.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(11) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(1) > .null.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(12) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(13) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_jxcdf_2`
-- `.slide:nth-child(14) > .product-card-link > ._teddy-card--border_139sd_58._teddy-card--product_139sd_323.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_jxcdf_2`
+- `.slide:nth-child(1) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(2) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(4) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(5) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(6) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(7) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(8) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(9) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(10) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(11) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(12) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(13) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
+- `.slide:nth-child(14) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
 
 ### Interactive controls must not be nested
 
@@ -52,7 +52,19 @@
 
 #### Affected Elements:
 
-- `._teddy-card--purple-light_139sd_234._teddy-card--navigation-vertical_139sd_102[role="button"]:nth-child(1)`
-- `._teddy-card--purple-light_139sd_234._teddy-card--navigation-vertical_139sd_102[role="button"]:nth-child(2)`
-- `._teddy-card--purple-light_139sd_234._teddy-card--navigation-vertical_139sd_102[role="button"]:nth-child(3)`
-- `._teddy-card--purple-light_139sd_234._teddy-card--navigation-vertical_139sd_102[role="button"]:nth-child(4)`
+- `._teddy-card--navigation-vertical_st0b8_105._teddy-card--purple-light_st0b8_246[role="button"]:nth-child(1)`
+- `._teddy-card--navigation-vertical_st0b8_105._teddy-card--purple-light_st0b8_246[role="button"]:nth-child(2)`
+- `._teddy-card--navigation-vertical_st0b8_105._teddy-card--purple-light_st0b8_246[role="button"]:nth-child(3)`
+- `._teddy-card--navigation-vertical_st0b8_105._teddy-card--purple-light_st0b8_246[role="button"]:nth-child(4)`
+
+### All page content should be contained by landmarks
+
+- **Impact:** moderate
+- **Description:** Ensure all page content is contained by landmarks
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
+- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `#snowfall-container`

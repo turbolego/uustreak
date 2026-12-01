@@ -1,6 +1,6 @@
 # WCAG Violations Report for Telenor ASA
 
-**Timestamp:** 2026-11-29T06:44:03.752Z
+**Timestamp:** 2026-12-01T15:22:53.336Z
 **URL:** [https://www.telenor.no/privat/](https://www.telenor.no/privat/)
 **Total Violations:** 4
 
@@ -38,7 +38,7 @@
 - **Description:** Ensure <li> elements are used semantically
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/listitem?application=playwright
 - **Tags:** cat.structure, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
-- **Count:** 7
+- **Count:** 6
 
 #### Affected Elements:
 
@@ -48,7 +48,6 @@
 - `.swiper-slide.spotlight-slide[data-v-9528d48a=""]:nth-child(4) > .spotlight-product-card.border[ondragstart="return false"] > .main-stock.stock[size="14px"]`
 - `.swiper-slide.spotlight-slide[data-v-9528d48a=""]:nth-child(5) > .spotlight-product-card.border[ondragstart="return false"] > .main-stock.stock[size="14px"]`
 - `.swiper-slide.spotlight-slide[data-v-9528d48a=""]:nth-child(6) > .spotlight-product-card.border[ondragstart="return false"] > .main-stock.stock[size="14px"]`
-- `.swiper-slide.spotlight-slide[data-v-9528d48a=""]:nth-child(7) > .spotlight-product-card.border[ondragstart="return false"] > .main-stock.stock[size="14px"]`
 
 ### All page content should be contained by landmarks
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sykehuset telemark HF
 
-**Timestamp:** 2026-11-29T06:40:31.278Z
+**Timestamp:** 2026-12-01T15:12:01.691Z
 **URL:** [https://www.sthf.no/](https://www.sthf.no/)
 **Total Violations:** 1
 

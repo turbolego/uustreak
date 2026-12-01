@@ -1,10 +1,24 @@
 # WCAG Violations Report for Larvik kulturhus bølgen KF
 
-**Timestamp:** 2026-11-29T07:02:40.866Z
+**Timestamp:** 2026-12-01T15:03:39.251Z
 **URL:** [https://www.bolgenkulturhus.no/](https://www.bolgenkulturhus.no/)
-**Total Violations:** 5
+**Total Violations:** 8
 
 ## Violation Details
+
+### ARIA role should be appropriate for the element
+
+- **Impact:** minor
+- **Description:** Ensure role attribute has an appropriate value for the element
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright
+- **Tags:** cat.aria, best-practice
+- **Count:** 3
+
+#### Affected Elements:
+
+- `.post-865648`
+- `.post-865404`
+- `.post-205998`
 
 ### Heading levels should only increase by one
 
@@ -17,6 +31,20 @@
 #### Affected Elements:
 
 - `h4:nth-child(2)`
+
+### Elements must have their visible text as part of their accessible name
+
+- **Impact:** serious
+- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
+- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
+- **Count:** 3
+
+#### Affected Elements:
+
+- `.post-865648 > .elementor-post__text > .elementor-post__read-more-wrapper > .elementor-post__read-more`
+- `a[aria-label="Read more about De 10 siste"]`
+- `.post-205998 > .elementor-post__text > .elementor-post__read-more-wrapper > .elementor-post__read-more`
 
 ### Contentinfo landmark should not be contained in another landmark
 
@@ -61,7 +89,7 @@
 - **Description:** Ensure links have discernible text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 14
+- **Count:** 15
 
 #### Affected Elements:
 
@@ -70,12 +98,25 @@
 - `.post-850763 > .elementor-element-4824038.elementor-top-section[data-id="4824038"] > .elementor-column-gap-no.elementor-container > .elementor-element-3b12fe9.elementor-col-100[data-id="3b12fe9"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-74e17a0.elementor-inner-section[data-id="74e17a0"] > .elementor-column-gap-default.elementor-container > .elementor-element-22a3bed.elementor-col-50[data-id="22a3bed"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-a713e3c.elementor-widget-theme-post-featured-image[data-id="a713e3c"] > .elementor-widget-container > a`
 - `.post-857151 > .elementor-element-4824038.elementor-top-section[data-id="4824038"] > .elementor-column-gap-no.elementor-container > .elementor-element-3b12fe9.elementor-col-100[data-id="3b12fe9"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-74e17a0.elementor-inner-section[data-id="74e17a0"] > .elementor-column-gap-default.elementor-container > .elementor-element-22a3bed.elementor-col-50[data-id="22a3bed"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-a713e3c.elementor-widget-theme-post-featured-image[data-id="a713e3c"] > .elementor-widget-container > a`
 - `.post-861469 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
-- `.post-860926 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
 - `.post-851316 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
 - `.post-861708 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
 - `.post-863644 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
 - `.post-852924 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
+- `.post-856717 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
+- `.post-865648 > .elementor-post__thumbnail__link`
 - `a[href$="nasta.no/"]`
 - `a[href$="op.no/"]`
 - `.elementor-repeater-item-e3fc30c`
 - `.elementor-repeater-item-f4393ba`
+
+### All page content should be contained by landmarks
+
+- **Impact:** moderate
+- **Description:** Ensure all page content is contained by landmarks
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
+- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `.skip-link`

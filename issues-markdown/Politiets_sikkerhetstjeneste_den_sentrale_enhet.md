@@ -1,6 +1,6 @@
 # WCAG Violations Report for Politiets sikkerhetstjeneste den sentrale enhet
 
-**Timestamp:** 2026-11-29T06:18:41.958Z
+**Timestamp:** 2026-12-01T15:14:03.688Z
 **URL:** [https://www.pst.no/](https://www.pst.no/)
 **Total Violations:** 1
 

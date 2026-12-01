@@ -1,8 +1,8 @@
 # WCAG Violations Report for Fauske kommune
 
-**Timestamp:** 2026-11-29T06:30:36.792Z
+**Timestamp:** 2026-12-01T14:51:54.650Z
 **URL:** [https://www.fauske.kommune.no/](https://www.fauske.kommune.no/)
-**Total Violations:** 2
+**Total Violations:** 1
 
 ## Violation Details
 
@@ -17,15 +17,3 @@
 #### Affected Elements:
 
 - `#h-sv-default-anchor`
-
-### The skip-link target should exist and be focusable
-
-- **Impact:** moderate
-- **Description:** Ensure all skip links have a focusable target
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/skip-link?application=playwright
-- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-12.7.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- `.IxDTxMKJHboytmfKaBdA`

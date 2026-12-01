@@ -1,6 +1,6 @@
 # WCAG Violations Report for Direktoratet for e-helse
 
-**Timestamp:** 2026-11-29T06:24:30.327Z
+**Timestamp:** 2026-12-01T14:43:05.944Z
 **URL:** [https://www.helsedirektoratet.no/](https://www.helsedirektoratet.no/)
 **Total Violations:** 4
 
@@ -39,7 +39,7 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 4
+- **Count:** 6
 
 #### Affected Elements:
 
@@ -47,6 +47,8 @@
 - `.cookie-panel-banner__description`
 - `#skip-to-article-content`
 - `.max-h-0`
+- `label`
+- `#header-search`
 
 ### The skip-link target should exist and be focusable
 

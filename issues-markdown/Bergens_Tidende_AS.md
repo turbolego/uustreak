@@ -1,10 +1,22 @@
 # WCAG Violations Report for Bergens Tidende AS
 
-**Timestamp:** 2026-11-29T06:13:02.529Z
+**Timestamp:** 2026-12-01T14:39:38.712Z
 **URL:** [https://www.bt.no/](https://www.bt.no/)
-**Total Violations:** 2
+**Total Violations:** 3
 
 ## Violation Details
+
+### Elements must meet minimum color contrast ratio thresholds
+
+- **Impact:** serious
+- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
+- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `iframe[title="widget"], span`
 
 ### Elements must have their visible text as part of their accessible name
 

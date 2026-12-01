@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helgeland havn IKS
 
-**Timestamp:** 2026-11-29T06:41:24.081Z
+**Timestamp:** 2026-12-01T14:55:32.080Z
 **URL:** [https://www.helgelandhavn.no/](https://www.helgelandhavn.no/)
 **Total Violations:** 6
 

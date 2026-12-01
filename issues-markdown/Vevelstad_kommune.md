@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vevelstad kommune
 
-**Timestamp:** 2026-11-29T06:56:05.014Z
+**Timestamp:** 2026-12-01T15:26:50.044Z
 **URL:** [https://www.vevelstad.kommune.no/](https://www.vevelstad.kommune.no/)
 **Total Violations:** 4
 
@@ -36,7 +36,7 @@
 - **Description:** Ensure links have discernible text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 4
+- **Count:** 5
 
 #### Affected Elements:
 
@@ -44,6 +44,7 @@
 - `a[data-id="2366"]`
 - `.event:nth-child(1) > .event-image-container > a`
 - `.event:nth-child(2) > .event-image-container > a`
+- `.event:nth-child(3) > .event-image-container > a`
 
 ### All page content should be contained by landmarks
 

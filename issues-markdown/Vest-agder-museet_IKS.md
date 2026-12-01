@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vest-agder-museet IKS
 
-**Timestamp:** 2026-11-29T06:54:39.364Z
+**Timestamp:** 2026-12-01T15:19:47.622Z
 **URL:** [https://www.vestagdermuseet.no/](https://www.vestagdermuseet.no/)
 **Total Violations:** 4
 
@@ -24,14 +24,12 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 8
+- **Count:** 6
 
 #### Affected Elements:
 
 - `.goog-te-gadget`
 - `.VIpgJd-ZVi9od-l4eHX-hSRGPd`
-- `time[datetime="28-11-2026 11:00"] > .event-list-item-day`
-- `time[datetime="28-11-2026 11:00"] > .event-list-item-month`
 - `a[title="D/S Hestmanden"] > p`
 - `a[title="Mandal museum"] > p`
 - `a[title="Setesdalsbanen"] > p`

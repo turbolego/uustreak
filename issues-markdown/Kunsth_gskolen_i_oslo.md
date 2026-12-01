@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kunsthøgskolen i oslo
 
-**Timestamp:** 2026-11-29T07:01:17.756Z
+**Timestamp:** 2026-12-01T14:54:07.143Z
 **URL:** [https://khio.no/](https://khio.no/)
 **Total Violations:** 4
 
@@ -28,27 +28,27 @@
 
 #### Affected Elements:
 
-- `.kunst-og-handverk-page.kunst-og-handverk[data-index="0"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > .loaded[height="682"][width="1024"]`
-- `img[title="Masterstudium i design"]`
-- `img[title="Bachelorstudium i billedkunst"]`
-- `.design-page.design[data-index="3"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > .loaded[height="682"][width="1024"]`
-- `img[title="Masterstudium i teater"]`
-- `.dans-page.dans[data-index="5"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
-- `img[title="Masterstudium i opera"]`
+- `.design-page.design[data-index="0"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > .loaded[height="682"][width="1024"]`
 - `img[title="Bachelorstudium i regi"]`
-- `.kunst-og-handverk-page.kunst-og-handverk[data-index="8"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
 - `img[title="Årsstudium i opera"]`
-- `img[title="Bachelorstudium i jazzdans"]`
-- `img[title="Masterstudium i dans"]`
-- `.teaterhogskolen-page.teaterhogskolen[data-index="12"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
-- `.design-page.design[data-index="13"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
-- `.teaterhogskolen-page.teaterhogskolen[data-index="14"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
-- `img[title="Masterstudium i billedkunst"]`
-- `.kunst-og-handverk-page.kunst-og-handverk[data-index="16"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
-- `img[title="Bachelorstudium i samtidsdans"]`
 - `img[title="Masterstudium i koreografi"]`
-- `.design-page.design[data-index="19"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > .loaded[height="682"][width="1024"]`
-- `.teaterhogskolen.operahogskolen[data-index="20"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- `img[title="Masterstudium i teater"]`
+- `.teaterhogskolen.operahogskolen[data-index="5"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- `.kunst-og-handverk-page.kunst-og-handverk[data-index="6"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- `.design-page.design[data-index="7"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- `img[title="Bachelorstudium i jazzdans"]`
+- `.teaterhogskolen-page.teaterhogskolen[data-index="9"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- `img[title="Masterstudium i billedkunst"]`
+- `.design-page.design[data-index="11"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- `.kunst-og-handverk-page.kunst-og-handverk[data-index="12"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- `.dans-page.dans[data-index="13"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- `img[title="Masterstudium i design"]`
+- `img[title="Bachelorstudium i samtidsdans"]`
+- `img[title="Masterstudium i dans"]`
+- `img[title="Bachelorstudium i billedkunst"]`
+- `.teaterhogskolen-page.teaterhogskolen[data-index="18"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- `img[title="Masterstudium i opera"]`
+- `.kunst-og-handverk-page.kunst-og-handverk[data-index="20"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 

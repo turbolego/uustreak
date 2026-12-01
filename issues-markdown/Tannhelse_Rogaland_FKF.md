@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tannhelse Rogaland FKF
 
-**Timestamp:** 2026-11-29T06:43:23.315Z
+**Timestamp:** 2026-12-01T15:24:14.626Z
 **URL:** [https://tannhelserogaland.no/](https://tannhelserogaland.no/)
 **Total Violations:** 3
 

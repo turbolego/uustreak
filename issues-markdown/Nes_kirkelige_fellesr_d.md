@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nes kirkelige fellesråd
 
-**Timestamp:** 2026-11-29T06:06:41.846Z
+**Timestamp:** 2026-12-01T14:57:04.628Z
 **URL:** [https://kirkenines.no/](https://kirkenines.no/)
 **Total Violations:** 4
 
@@ -37,13 +37,12 @@
 - **Description:** Ensure links have discernible text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 8
+- **Count:** 7
 
 #### Affected Elements:
 
 - `#top-search-trigger`
-- `#dnn_ctr380_ModuleContent > .article-odd > .image-container-odd > a`
-- `.c_head.no_title_container > .article-even > .image-container-even > a`
+- `.c_content > .article-odd > .image-container-odd > a`
 - `.news-item.col-sm-3:nth-child(2) > a:nth-child(1)`
 - `.news-item.col-sm-3:nth-child(3) > a:nth-child(1)`
 - `.news-item.col-sm-3:nth-child(4) > a:nth-child(1)`
@@ -56,7 +55,7 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 34
+- **Count:** 27
 
 #### Affected Elements:
 
@@ -66,31 +65,24 @@
 - `#dnn_ctr380_ModuleContent > .article-odd`
 - `#dnn_ctr380_ContentPane > .article-even`
 - `.c_content > .article-odd`
-- `.c_head.no_title_container > .article-even`
 - `#section4`
 - `.hele-kalender`
 - `.calendar-item-front:nth-child(2) > .calendar-data-front`
-- `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
-- `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
-- `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
-- `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(2) > .event-time-front`
-- `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .info-text-front`
-- `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
-- `.event-front:nth-child(3) > .event-time-front`
-- `.event-front:nth-child(3) > .event-info-front > .info-text-front`
-- `.event-front:nth-child(3) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-time-front`
+- `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
+- `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
 - `.calendar-item-front-alt:nth-child(3) > .calendar-data-front`
 - `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-time-front`
 - `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
 - `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
 - `.calendar-item-front:nth-child(4) > .calendar-data-front`
-- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-time-front`
-- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
-- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
+- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
+- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- `.event-front:nth-child(2) > .event-time-front`
+- `.event-front:nth-child(2) > .event-info-front > .info-text-front`
+- `.event-front:nth-child(2) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
 - `.calendar-item-front-alt:nth-child(5) > .calendar-data-front`
-- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
-- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
-- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
-- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(2) > .event-time-front`
-- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .info-text-front`
-- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-time-front`
+- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
+- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`

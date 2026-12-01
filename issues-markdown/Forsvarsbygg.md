@@ -1,6 +1,6 @@
 # WCAG Violations Report for Forsvarsbygg
 
-**Timestamp:** 2026-11-29T06:34:44.834Z
+**Timestamp:** 2026-12-01T14:53:23.963Z
 **URL:** [https://www.forsvarsbygg.no/](https://www.forsvarsbygg.no/)
 **Total Violations:** 1
 

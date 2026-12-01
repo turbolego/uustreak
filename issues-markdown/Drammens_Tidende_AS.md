@@ -1,22 +1,10 @@
 # WCAG Violations Report for Drammens Tidende AS
 
-**Timestamp:** 2026-11-29T06:25:18.482Z
+**Timestamp:** 2026-12-01T14:50:09.368Z
 **URL:** [https://www.dt.no/](https://www.dt.no/)
-**Total Violations:** 9
+**Total Violations:** 6
 
 ## Violation Details
-
-### ARIA commands must have an accessible name
-
-- **Impact:** serious
-- **Description:** Ensure every ARIA button, link and menuitem has an accessible name
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright
-- **Tags:** cat.aria, wcag2a, wcag412, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #cbb`
 
 ### Buttons must have discernible text
 
@@ -36,12 +24,11 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
 - `#eaframe, #brokerimage-container-11363344 > .brokerinfo-container > div > .brokertitle`
-- `.ad-text_location`
 
 ### Frames must have an accessible name
 
@@ -49,11 +36,10 @@
 - **Description:** Ensure <iframe> and <frame> elements have an accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag412, section508, section508.22.i, TTv5, TT12.d, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-2.1.1
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
-- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #\32 00_287_express_html_inpage_0\.if`
 - `#eaframe`
 
 ### Images must have alternative text
@@ -62,62 +48,26 @@
 - **Description:** Ensure <img> elements have alternative text or a role of none or presentation
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 28
+- **Count:** 16
 
 #### Affected Elements:
 
-- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #\32 00_287_express_html_inpage_0\.if, #logo`
-- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #\32 00_287_express_html_inpage_0\.if, #cta`
-- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #\32 00_287_express_html_inpage_0\.if, #maintext`
-- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #\32 00_287_express_html_inpage_0\.if, #subtext_01`
-- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #\32 00_287_express_html_inpage_0\.if, #subtext_02`
-- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #\32 00_287_express_html_inpage_0\.if, #plaster`
 - `#eaframe, .avis-logo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(1) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11363344 > .brokerimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11363344 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(2) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11365117 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11365117 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11367446 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11367446 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(3) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11362118 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11362118 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11367170 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11367170 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(4) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11367499 > .brokerimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11367499 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(5) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11367170 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11367170 > .brokerinfo-container > .brokerlogo`
-- `#eaframe, .ad-container.swiper-slide:nth-child(6) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11367446 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11367446 > .brokerinfo-container > .brokerlogo`
-- `#eaframe, .ad-container.swiper-slide:nth-child(7) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11360437 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11360437 > .brokerinfo-container > .brokerlogo`
-
-### Elements must have their visible text as part of their accessible name
-
-- **Impact:** serious
-- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
-- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 1
-
-#### Affected Elements:
-
-- `.swiper-slide-active > .tivoli-job-ad.fokus[target="_blank"]`
-
-### Links must have discernible text
-
-- **Impact:** serious
-- **Description:** Ensure links have discernible text
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
-- **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #\32 00_287_express_html_inpage_0\.if, #banner`
+- `#eaframe, #brokerimage-container-11365117 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11365117 > .brokerinfo-container > .brokerlogo`
 
 ### Elements marked as presentational should be consistently ignored
 

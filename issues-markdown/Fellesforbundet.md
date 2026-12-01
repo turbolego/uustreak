@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fellesforbundet
 
-**Timestamp:** 2026-11-29T06:30:50.981Z
+**Timestamp:** 2026-12-01T14:46:21.579Z
 **URL:** [https://www.fellesforbundet.no/](https://www.fellesforbundet.no/)
 **Total Violations:** 3
 
@@ -36,7 +36,7 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 15
+- **Count:** 13
 
 #### Affected Elements:
 
@@ -44,14 +44,12 @@
 - `video`
 - `.wp-container-core-group-is-layout-2518a440`
 - `#nyheter`
+- `.post-18089`
 - `.post-18031 > .wp-container-core-group-is-layout-13fec421.has-white-background-color.is-content-justification-left > .wp-container-core-group-is-layout-3fc47171.is-vertical.wp-block-group-is-layout-flex`
 - `.post-18031 > .wp-container-core-group-is-layout-13fec421.has-white-background-color.is-content-justification-left > .taxonomy-category.wp-block-post-terms > a[rel="tag"]:nth-child(1)`
-- `.post-18031 > .wp-container-core-group-is-layout-13fec421.has-white-background-color.is-content-justification-left > .taxonomy-category.wp-block-post-terms > a[rel="tag"]:nth-child(3)`
+- `a[rel="tag"]:nth-child(3)`
 - `a[rel="tag"]:nth-child(5)`
 - `.post-18020`
-- `.post-17953 > .wp-container-core-group-is-layout-13fec421.has-white-background-color.is-content-justification-left > .wp-container-core-group-is-layout-3fc47171.is-vertical.wp-block-group-is-layout-flex`
-- `.post-17953 > .wp-container-core-group-is-layout-13fec421.has-white-background-color.is-content-justification-left > .taxonomy-category.wp-block-post-terms > a[rel="tag"]:nth-child(1)`
-- `.post-17953 > .wp-container-core-group-is-layout-13fec421.has-white-background-color.is-content-justification-left > .taxonomy-category.wp-block-post-terms > a[rel="tag"]:nth-child(3)`
 - `.max-1160 > .wp-container-core-buttons-is-layout-89ff3872.is-content-justification-left.wp-block-buttons`
 - `.alignwide.wp-block-group-is-layout-constrained.has-global-padding:nth-child(4)`
 - `.wp-container-core-columns-is-layout-461897f4 > .wp-block-column.wp-block-column-is-layout-flow.is-layout-flow:nth-child(1)`

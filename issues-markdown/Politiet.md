@@ -1,6 +1,6 @@
 # WCAG Violations Report for Politiet
 
-**Timestamp:** 2026-11-29T06:18:27.363Z
+**Timestamp:** 2026-12-01T15:12:22.131Z
 **URL:** [https://www.politiet.no/](https://www.politiet.no/)
 **Total Violations:** 2
 
@@ -16,9 +16,9 @@
 
 #### Affected Elements:
 
-- `#politiloggen-thread-card--26jv35`
-- `#politiloggen-thread-card--267bwz`
-- `#politiloggen-thread-card--260dzj`
+- `#politiloggen-thread-card--26jvxd`
+- `#politiloggen-thread-card--264rxt`
+- `#politiloggen-thread-card--26fjzm`
 
 ### All page content should be contained by landmarks
 

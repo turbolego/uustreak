@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vegamot AS
 
-**Timestamp:** 2026-11-29T06:54:00.071Z
+**Timestamp:** 2026-12-01T15:26:10.710Z
 **URL:** [https://www.vegamot.no/](https://www.vegamot.no/)
 **Total Violations:** 4
 
@@ -41,7 +41,7 @@
 #### Affected Elements:
 
 - `#coiOverlay`
-- `#c-navigation-menu-6b0b5d13a8f68`
+- `#c-navigation-menu-6b0eb3a0f2db9`
 
 ### All page content should be contained by landmarks
 

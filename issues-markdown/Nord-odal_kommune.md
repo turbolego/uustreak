@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nord-odal kommune
 
-**Timestamp:** 2026-11-29T06:07:58.951Z
+**Timestamp:** 2026-12-01T14:57:19.918Z
 **URL:** [https://www.nord-odal.kommune.no/](https://www.nord-odal.kommune.no/)
 **Total Violations:** 6
 
@@ -28,7 +28,7 @@
 
 #### Affected Elements:
 
-- `article[data-articleid="507670"] > a[target="_self"] > .card-body > h3[itemprop="headline"]`
+- `article[data-articleid="508642"] > a[target="_self"] > .card-body > h3[itemprop="headline"]`
 
 ### Elements must have their visible text as part of their accessible name
 

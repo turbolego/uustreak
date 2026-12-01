@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lierne nasjonalparksenter IKS
 
-**Timestamp:** 2026-11-29T07:03:40.615Z
+**Timestamp:** 2026-12-01T15:04:05.152Z
 **URL:** [https://nasjonalparken.no/](https://nasjonalparken.no/)
 **Total Violations:** 13
 
@@ -52,12 +52,12 @@
 
 #### Affected Elements:
 
-- `ul[data-accordion="aaqtkh-accordion"]`
-- `ul[data-accordion="qnrslb-accordion"]`
-- `ul[data-accordion="b6nfw6-accordion"]`
-- `ul[data-accordion="yw5610-accordion"]`
-- `ul[data-accordion="wefk7l-accordion"]`
-- `ul[data-accordion="qb5mr1-accordion"]`
+- `ul[data-accordion="38vvgv-accordion"]`
+- `ul[data-accordion="g25bak-accordion"]`
+- `ul[data-accordion="ufmbxv-accordion"]`
+- `ul[data-accordion="st92z2-accordion"]`
+- `ul[data-accordion="bszk15-accordion"]`
+- `ul[data-accordion="egxk57-accordion"]`
 
 ### Certain ARIA roles must be contained by particular parents
 
@@ -69,12 +69,12 @@
 
 #### Affected Elements:
 
-- `#v20zd5-accordion-label`
-- `#qo3wjm-accordion-label`
-- `#uibwap-accordion-label`
-- `#n94pa7-accordion-label`
-- `#g0cfoy-accordion-label`
-- `#m8awvc-accordion-label`
+- `#bozoyq-accordion-label`
+- `#pjvvos-accordion-label`
+- `#a9g25u-accordion-label`
+- `#lfaqti-accordion-label`
+- `#\35 mzgh1-accordion-label`
+- `#tk0nlp-accordion-label`
 
 ### Buttons must have discernible text
 
@@ -149,9 +149,9 @@
 #### Affected Elements:
 
 - `#branding > .site-logo[rel="home"][href$="nasjonalparken.no/"]`
-- `iframe[name="fe82c0bda74ca8e01"], #u_0_1_tu`
-- `iframe[name="f2c2e897d9a285291"], #u_0_1_JB`
-- `iframe[name="f13af5bfd65112e59"], #u_0_1_Fa`
+- `iframe[name="fa407d53f604a0ecc"], #u_0_1_2O`
+- `iframe[name="fa69b6e6b69ad8377"], #u_0_1_\/I`
+- `iframe[name="f8bd2679a0b1a1c75"], #u_0_1_np`
 
 ### <li> elements must be contained in a <ul> or <ol>
 
@@ -163,12 +163,12 @@
 
 #### Affected Elements:
 
-- `ul[data-accordion="aaqtkh-accordion"] > .accordion-item[data-accordion-item=""]`
-- `ul[data-accordion="qnrslb-accordion"] > .accordion-item[data-accordion-item=""]`
-- `ul[data-accordion="b6nfw6-accordion"] > .accordion-item[data-accordion-item=""]`
-- `ul[data-accordion="yw5610-accordion"] > .accordion-item[data-accordion-item=""]`
-- `ul[data-accordion="wefk7l-accordion"] > .accordion-item[data-accordion-item=""]`
-- `ul[data-accordion="qb5mr1-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="38vvgv-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="g25bak-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="ufmbxv-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="st92z2-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="bszk15-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="egxk57-accordion"] > .accordion-item[data-accordion-item=""]`
 
 ### All page content should be contained by landmarks
 
@@ -185,8 +185,8 @@
 - `.intro-text`
 - `#post-6604 > .entry-content`
 - `.more-posts`
-- `div[data-equalizer="3ez6fv-equalizer"]`
-- `div[data-equalizer="pt5umy-equalizer"]`
+- `div[data-equalizer="5if99x-equalizer"]`
+- `div[data-equalizer="qoohdo-equalizer"]`
 - `a[title="Les mer 'Naturopplevelser'"] > .page_row_image.large-6[data-equalizer-watch=""]`
 - `a[title="Les mer 'Naturopplevelser'"] > .page_row_content.large-6[data-equalizer-watch=""] > .entry-title`
 - `a[title="Les mer 'Naturopplevelser'"] > .page_row_content.large-6[data-equalizer-watch=""] > .entry-content > p:nth-child(1)`
@@ -194,12 +194,12 @@
 - `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoVideoTitleContainer`
 - `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoOverlay`
 - `iframe[title="Vinteropplevelser i Lierne"], .quick-actions-wrapper`
-- `div[data-equalizer="5uxp1o-equalizer"]`
+- `div[data-equalizer="i0xmii-equalizer"]`
 - `.facts > h3`
-- `#v20zd5-accordion-label`
-- `#qo3wjm-accordion-label`
-- `#uibwap-accordion-label`
-- `#n94pa7-accordion-label`
-- `#g0cfoy-accordion-label`
-- `#m8awvc-accordion-label`
+- `#bozoyq-accordion-label`
+- `#pjvvos-accordion-label`
+- `#a9g25u-accordion-label`
+- `#lfaqti-accordion-label`
+- `#\35 mzgh1-accordion-label`
+- `#tk0nlp-accordion-label`
 - `.information`

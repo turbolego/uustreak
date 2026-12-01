@@ -1,6 +1,6 @@
 # WCAG Violations Report for Widerøe AS
 
-**Timestamp:** 2026-11-29T06:59:25.425Z
+**Timestamp:** 2026-12-01T15:19:23.323Z
 **URL:** [https://www.wideroe.no/](https://www.wideroe.no/)
 **Total Violations:** 8
 
@@ -16,9 +16,9 @@
 
 #### Affected Elements:
 
-- `.Footer-module__q7ZRWa__column:nth-child(1) > .Footer-module__q7ZRWa__columnList[role="navigation"]`
-- `.Footer-module__q7ZRWa__column:nth-child(2) > .Footer-module__q7ZRWa__columnList[role="navigation"]`
-- `.Footer-module__q7ZRWa__column:nth-child(3) > .Footer-module__q7ZRWa__columnList[role="navigation"]`
+- `.q7ZRWa_column:nth-child(1) > .q7ZRWa_columnList[role="navigation"]`
+- `.q7ZRWa_column:nth-child(2) > .q7ZRWa_columnList[role="navigation"]`
+- `.q7ZRWa_column:nth-child(3) > .q7ZRWa_columnList[role="navigation"]`
 
 ### Required ARIA attributes must be provided
 
@@ -30,8 +30,8 @@
 
 #### Affected Elements:
 
-- `.ToggleGroup-module__8OuBQG__active`
-- `.ToggleGroup-module__8OuBQG__button.Button-module__xaXzvq__ghost[role="radio"]:nth-child(3)`
+- `._8OuBQG_active`
+- `._8OuBQG_button.xaXzvq_ghost[role="radio"]:nth-child(3)`
 
 ### Certain ARIA roles must contain particular children
 
@@ -43,7 +43,7 @@
 
 #### Affected Elements:
 
-- `.SearchTabs-module__3-nUmG__tabList`
+- `._3-nUmG_tabList`
 
 ### Certain ARIA roles must be contained by particular parents
 
@@ -55,7 +55,7 @@
 
 #### Affected Elements:
 
-- `.SearchTabs-module__3-nUmG__active`
+- `._3-nUmG_active`
 - `button[aria-controls="flight-search-1"]`
 - `button[aria-controls="flight-search-2"]`
 
@@ -106,23 +106,23 @@
 
 #### Affected Elements:
 
-- `.SearchTabs-module__3-nUmG__listItem:nth-child(1)`
-- `.SearchTabs-module__3-nUmG__listItem:nth-child(2)`
-- `.SearchTabs-module__3-nUmG__listItem:nth-child(3)`
-- `.Footer-module__q7ZRWa__column:nth-child(1) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(1)`
-- `.Footer-module__q7ZRWa__column:nth-child(1) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(2)`
-- `.Footer-module__q7ZRWa__column:nth-child(1) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(3)`
-- `.Footer-module__q7ZRWa__column:nth-child(1) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(4)`
-- `.Footer-module__q7ZRWa__column:nth-child(1) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(5)`
-- `.Footer-module__q7ZRWa__column:nth-child(1) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(6)`
-- `.Footer-module__q7ZRWa__column:nth-child(2) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(1)`
-- `.Footer-module__q7ZRWa__column:nth-child(2) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(2)`
-- `.Footer-module__q7ZRWa__column:nth-child(2) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(3)`
-- `.Footer-module__q7ZRWa__column:nth-child(2) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(4)`
-- `.Footer-module__q7ZRWa__column:nth-child(2) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(5)`
-- `.Footer-module__q7ZRWa__column:nth-child(3) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(1)`
-- `.Footer-module__q7ZRWa__column:nth-child(3) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(2)`
-- `.Footer-module__q7ZRWa__column:nth-child(3) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(3)`
-- `.Footer-module__q7ZRWa__column:nth-child(3) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(4)`
-- `.Footer-module__q7ZRWa__column:nth-child(3) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(5)`
-- `.Footer-module__q7ZRWa__column:nth-child(3) > .Footer-module__q7ZRWa__columnList[role="navigation"] > li:nth-child(6)`
+- `._3-nUmG_listItem:nth-child(1)`
+- `._3-nUmG_listItem:nth-child(2)`
+- `._3-nUmG_listItem:nth-child(3)`
+- `.q7ZRWa_column:nth-child(1) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(1)`
+- `.q7ZRWa_column:nth-child(1) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(2)`
+- `.q7ZRWa_column:nth-child(1) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(3)`
+- `.q7ZRWa_column:nth-child(1) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(4)`
+- `.q7ZRWa_column:nth-child(1) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(5)`
+- `.q7ZRWa_column:nth-child(1) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(6)`
+- `.q7ZRWa_column:nth-child(2) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(1)`
+- `.q7ZRWa_column:nth-child(2) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(2)`
+- `.q7ZRWa_column:nth-child(2) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(3)`
+- `.q7ZRWa_column:nth-child(2) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(4)`
+- `.q7ZRWa_column:nth-child(2) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(5)`
+- `.q7ZRWa_column:nth-child(3) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(1)`
+- `.q7ZRWa_column:nth-child(3) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(2)`
+- `.q7ZRWa_column:nth-child(3) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(3)`
+- `.q7ZRWa_column:nth-child(3) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(4)`
+- `.q7ZRWa_column:nth-child(3) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(5)`
+- `.q7ZRWa_column:nth-child(3) > .q7ZRWa_columnList[role="navigation"] > li:nth-child(6)`

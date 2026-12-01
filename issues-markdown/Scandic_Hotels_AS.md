@@ -1,6 +1,6 @@
 # WCAG Violations Report for Scandic Hotels AS
 
-**Timestamp:** 2026-11-29T06:25:16.117Z
+**Timestamp:** 2026-12-01T15:15:35.984Z
 **URL:** [https://www.scandichotels.com/no](https://www.scandichotels.com/no)
 **Total Violations:** 5
 
@@ -16,7 +16,7 @@
 
 #### Affected Elements:
 
-- `label[data-testid="bookingCode.flag"]`
+- `.dyJZCG_variant-text.dyJZCG_size-lg.WuwJsW_Body-Paragraph-mdBold > ._86uaVq_wrapper > .i4iVga_checkbox.i4iVga_sm`
 
 ### Heading levels should only increase by one
 
@@ -28,8 +28,8 @@
 
 #### Affected Elements:
 
-- `.contentCard-module__iL1q4W__link[href$="black-week"] > .contentCard-module__iL1q4W__card > .contentCard-module__iL1q4W__content > h4`
-- `a[href$="scandic-hotels"] > .contentCard-module__iL1q4W__card > .contentCard-module__iL1q4W__content > h4`
+- `.iL1q4W_link[href$="julebord"] > article > .iL1q4W_content > h4`
+- `a[href$="scandic-hotels"] > article > .iL1q4W_content > h4`
 
 ### Elements must have their visible text as part of their accessible name
 
@@ -41,8 +41,8 @@
 
 #### Affected Elements:
 
-- `#react-aria6193111845-_r_8a_`
-- `#react-aria6193111845-_r_8c_`
+- `#react-aria4652137052-_r_95_`
+- `#react-aria4652137052-_r_97_`
 
 ### Interactive controls must not be nested
 
@@ -54,7 +54,7 @@
 
 #### Affected Elements:
 
-- `.booking-code-module__wWrYrG__container > .button-module__dyJZCG__variant-text.button-module__dyJZCG__size-lg.typography-module__WuwJsW__Body-Paragraph-mdBold`
+- `.wWrYrG_container > .dyJZCG_variant-text.dyJZCG_size-lg.WuwJsW_Body-Paragraph-mdBold`
 
 ### All page content should be contained by landmarks
 
@@ -62,9 +62,8 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
 - `#skip-link`
-- `.campaignBanner-module__nhWwQq__innerContent`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Handel og Kontor i Norge
 
-**Timestamp:** 2026-11-29T06:38:56.029Z
+**Timestamp:** 2026-12-01T14:48:01.613Z
 **URL:** [https://hk.no/](https://hk.no/)
 **Total Violations:** 5
 

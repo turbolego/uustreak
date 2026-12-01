@@ -1,36 +1,10 @@
 # WCAG Violations Report for Dagsavisen AS
 
-**Timestamp:** 2026-11-29T06:21:05.598Z
+**Timestamp:** 2026-12-01T14:42:37.973Z
 **URL:** [https://www.dagsavisen.no/](https://www.dagsavisen.no/)
 **Total Violations:** 8
 
 ## Violation Details
-
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 15
-
-#### Affected Elements:
-
-- `.placement-top > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(6) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `#offer_f70bb3ed327133b6ee99-0, .pw-button`
-- `.row.large-12.small-12:nth-child(12) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `#offer_56afa1b3874ca25dd5ca-0, .pw-button`
-- `.row.large-12.small-12:nth-child(18) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(24) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(30) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(36) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `#offer_56afa1b3874ca25dd5ca-1, .pw-button`
-- `.row.large-12.small-12:nth-child(42) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(48) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(54) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(60) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `#offer_f70bb3ed327133b6ee99-1, .pw-button`
 
 ### Headings should not be empty
 
@@ -50,16 +24,15 @@
 - **Description:** Ensure <iframe> and <frame> elements have an accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag412, section508, section508.22.i, TTv5, TT12.d, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-2.1.1
-- **Count:** 6
+- **Count:** 5
 
 #### Affected Elements:
 
-- `#offer_f70bb3ed327133b6ee99-0`
+- `#offer_00c7379d983c39c932ac-0`
 - `iframe[data-testid="embed-iframe"]`
-- `#offer_56afa1b3874ca25dd5ca-0`
-- `#offer_56afa1b3874ca25dd5ca-1`
-- `#offer_f70bb3ed327133b6ee99-1`
-- `#offer_7dcc5c8837e47ed2b630-0`
+- `#offer_59dc168a95d88c084eeb-0`
+- `#offer_59dc168a95d88c084eeb-1`
+- `#offer_00c7379d983c39c932ac-1`
 
 ### Heading levels should only increase by one
 
@@ -72,6 +45,21 @@
 #### Affected Elements:
 
 - `h5`
+
+### Images must have alternative text
+
+- **Impact:** critical
+- **Description:** Ensure <img> elements have alternative text or a role of none or presentation
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
+- **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
+- **Count:** 4
+
+#### Affected Elements:
+
+- `#offer_00c7379d983c39c932ac-0, img`
+- `#offer_59dc168a95d88c084eeb-0, img`
+- `#offer_59dc168a95d88c084eeb-1, img`
+- `#offer_00c7379d983c39c932ac-1, img`
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
@@ -91,11 +79,14 @@
 - **Description:** Ensure links have discernible text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 2
+- **Count:** 5
 
 #### Affected Elements:
 
-- `#google_ads_iframe_\/38586112\/dagsavisen\/toppbanner_0, #aw0`
+- `#offer_00c7379d983c39c932ac-0, a`
+- `#offer_59dc168a95d88c084eeb-0, a`
+- `#offer_59dc168a95d88c084eeb-1, a`
+- `#offer_00c7379d983c39c932ac-1, a`
 - `.singleline.font-PTSans.tm17 > a[href$="dagsavisen"][target="_blank"]`
 
 ### All page content should be contained by landmarks
@@ -104,73 +95,67 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 162
+- **Count:** 140
 
 #### Affected Elements:
 
 - `h1`
 - `.placement-top > .google-ad.display-label.large-abs-12 > .ad-label`
-- `#notice-10657296 > .content > h2`
-- `time[datetime="2026-11-28T18:17:20.000Z"]`
-- `div[title="Bosettere angrep palestinere"] > h2`
-- `time[datetime="2026-11-28T17:08:41.000Z"]`
-- `#notice-10657293 > .content > h2`
-- `time[datetime="2026-11-28T17:07:37.000Z"]`
-- `div[title="Utvist for lugging"] > h2`
-- `time[datetime="2026-11-28T15:57:11.000Z"]`
-- `div[title="Store protester i Albania"] > h2`
-- `time[datetime="2026-11-28T15:56:25.000Z"]`
-- `div[title="Ti elever drept i eksplosjon"] > h2`
-- `time[datetime="2026-11-28T14:56:00.000Z"]`
-- `#notice-10657223 > .content > h2`
-- `time[datetime="2026-11-28T14:33:59.000Z"]`
-- `#notice-10657197 > .content > h2`
-- `time[datetime="2026-11-28T13:39:22.000Z"]`
-- `#notice-10657098 > .content > h2`
-- `time[datetime="2026-11-28T13:14:49.000Z"]`
-- `#notice-10657089 > .content > h2`
-- `time[datetime="2026-11-28T13:47:25.000Z"]`
-- `div[title="Bolig overtent i Nordre Follo"] > h2`
-- `time[datetime="2026-11-28T11:58:29.000Z"]`
-- `#notice-10656995 > .content > h2`
-- `time[datetime="2026-11-28T10:36:55.000Z"]`
-- `#notice-10656945 > .content > h2`
-- `time[datetime="2026-11-28T09:39:51.000Z"]`
-- `#notice-10656928 > .content > h2`
-- `time[datetime="2026-11-28T09:14:01.000Z"]`
-- `#notice-10656914 > .content > h2`
-- `time[datetime="2026-11-28T09:39:08.000Z"]`
-- `#notice-10656905 > .content > h2`
-- `time[datetime="2026-11-28T07:59:34.000Z"]`
-- `#notice-10656890 > .content > h2`
-- `time[datetime="2026-11-28T07:32:42.000Z"]`
-- `#notice-10656857 > .content > h2`
-- `time[datetime="2026-11-27T20:52:25.000Z"]`
-- `#notice-10656834 > .content > h2`
-- `time[datetime="2026-11-27T19:50:46.000Z"]`
-- `div[title="Putin avduket ny atomubåt"] > h2`
-- `time[datetime="2026-11-27T19:49:21.000Z"]`
+- `div[title="Pakkerekord hos Posten"] > h2`
+- `div[title="Pakkerekord hos Posten"] > .meta`
+- `#notice-10661260 > .content > h2`
+- `#notice-10661260 > .content > .meta`
+- `#notice-10660998 > .content > h2`
+- `time[datetime="2026-12-01T11:31:25.000Z"]`
+- `#notice-10660969 > .content > h2`
+- `time[datetime="2026-12-01T11:14:52.000Z"]`
+- `#notice-10660968 > .content > h2`
+- `time[datetime="2026-12-01T11:06:31.000Z"]`
+- `div[title="Obos-prisene falt i november"] > h2`
+- `div[title="Obos-prisene falt i november"] > .meta`
+- `#notice-10660832 > .content > h2`
+- `#notice-10660832 > .content > .meta`
+- `div[title="Israel avviser FN-rapport"] > h2`
+- `div[title="Israel avviser FN-rapport"] > .meta`
+- `div[title="Nettleien øker fra årsskiftet"] > h2`
+- `div[title="Nettleien øker fra årsskiftet"] > .meta`
+- `div[title="Prishopp på bensin i Sverige"] > h2`
+- `div[title="Prishopp på bensin i Sverige"] > .meta`
+- `#notice-10660452 > .content > h2`
+- `#notice-10660452 > .content > .meta`
+- `div[title="Kirker i brann på Vestbredden"] > h2`
+- `div[title="Kirker i brann på Vestbredden"] > .meta`
+- `div[title="EU tetter hull i karbontollen"] > h2`
+- `div[title="EU tetter hull i karbontollen"] > .meta`
+- `div[title="Snøskredsesongen i gang"] > h2`
+- `div[title="Snøskredsesongen i gang"] > .meta`
+- `#notice-10660099 > .content > h2`
+- `#notice-10660099 > .content > .meta`
+- `#notice-10660098 > .content > h2`
+- `#notice-10660098 > .content > .meta`
+- `#notice-10660097 > .content > h2`
+- `#notice-10660097 > .content > .meta`
+- `#notice-10660061 > .content > h2`
+- `time[datetime="2026-11-30T20:31:39.000Z"]`
+- `#notice-10660060 > .content > h2`
+- `time[datetime="2026-11-30T20:48:40.000Z"]`
+- `#notice-10660004 > .content > h2`
+- `time[datetime="2026-11-30T18:11:48.000Z"]`
 - `.row.large-12.small-12:nth-child(2)`
 - `.row.large-12.small-12:nth-child(3)`
 - `.row.large-12.small-12:nth-child(4)`
 - `.row.large-12.small-12:nth-child(5)`
-- `.row.large-12.small-12:nth-child(6) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(7)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(8)`
-- `.color_mobile_no_bg_color.row.large-12:nth-child(9)`
-- `#offer_f70bb3ed327133b6ee99-0, img`
-- `#offer_f70bb3ed327133b6ee99-0, .pw-text`
-- `.row.large-12.small-12:nth-child(11)`
-- `.row.large-12.small-12:nth-child(12) > .google-ad.display-label.large-abs-12 > .ad-label`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(7)`
 - `.has-row-header`
-- `#offer_56afa1b3874ca25dd5ca-0, img`
-- `#offer_56afa1b3874ca25dd5ca-0, .pw-text`
-- `.row.large-12.small-12:nth-child(16)`
+- `#offer_00c7379d983c39c932ac-0, div[ng-show="!terminalError"]`
+- `.row.large-12.small-12:nth-child(10)`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(13)`
+- `#offer_59dc168a95d88c084eeb-0, div[ng-show="!terminalError"]`
+- `.row.large-12.small-12:nth-child(15)`
 - `.color_mobile_bg-quaternary`
 - `.border-bg-quinary-light.mobile_border-bg-quinary-light.hasBorder > ul`
 - `.border-bg-quinary-light.mobile_border-bg-quinary-light.hasBorder > .columns.large-4.large-abs-4`
 - `#markup_9880678`
-- `.row.large-12.small-12:nth-child(18) > .google-ad.display-label.large-abs-12 > .ad-label`
 - `.t28`
 - `#markup_10656856 > .fullwidthTarget.content > unite-player,#status-container`
 - `article[data-instance="10656855"] > .content > .floatingTextSubset.media > .floatingText`
@@ -210,61 +195,45 @@
 - `article[data-instance="10614268"] > .align-center.mobile_text_align_align-center.content > .floatingTextSubset.media > .floatingText`
 - `#markup_10614271 > .fullwidthTarget.content > unite-player,#status-container`
 - `article[data-instance="10614270"] > .align-center.mobile_text_align_align-center.content > .floatingTextSubset.media > .floatingText`
+- `.row.large-12.small-12:nth-child(19)`
 - `.bg-quinary.color_mobile_bg-quinary.hasContentPadding > .lab-scrollbox-headline.t25.font-InterTight`
 - `.bg-quinary.color_mobile_bg-quinary.hasContentPadding > .scroll-container.swipehelper.snap-container-x`
 - `.row.large-12.small-12:nth-child(21)`
 - `.articlescroller-header.t25.tm18`
 - `#article_list_10188193 > .inner.fullwidthTarget.content > .articles.count_4.scroll-container`
-- `.articlescroller-header.t34.font-InterTight`
-- `#article_list_10643235 > .inner.fullwidthTarget.content > .articles.count_4.scroll-container`
-- `.row.large-12.small-12:nth-child(24) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.mobile_no_border_color.color_mobile_no_bg_color.row:nth-child(25)`
+- `.mobile_no_border_color.color_mobile_no_bg_color.row:nth-child(23)`
 - `.lab-scrollbox-headline.t25.tm18`
 - `#article_list_10184114 > .content > .scroll-container.swipehelper.snap-container-x`
+- `.row.large-12.small-12:nth-child(26)`
 - `.row.large-12.small-12:nth-child(27)`
 - `.row.large-12.small-12:nth-child(28)`
 - `.row.large-12.small-12:nth-child(29)`
-- `.row.large-12.small-12:nth-child(30) > .google-ad.display-label.large-abs-12 > .ad-label`
 - `.row.large-12.small-12:nth-child(31)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(32)`
+- `.row.large-12.small-12:nth-child(32)`
 - `.row.large-12.small-12:nth-child(33)`
 - `.row.large-12.small-12:nth-child(34)`
-- `.row.large-12.small-12:nth-child(35)`
-- `.row.large-12.small-12:nth-child(36) > .google-ad.display-label.large-abs-12 > .ad-label`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(35)`
 - `.row.large-12.small-12:nth-child(37)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(38)`
+- `.row.large-12.small-12:nth-child(38)`
 - `.row.large-12.small-12:nth-child(39)`
-- `.row.large-12.small-12:nth-child(40)`
-- `#offer_56afa1b3874ca25dd5ca-1, img`
-- `#offer_56afa1b3874ca25dd5ca-1, .pw-text`
-- `.row.large-12.small-12:nth-child(42) > .google-ad.display-label.large-abs-12 > .ad-label`
+- `#offer_59dc168a95d88c084eeb-1, div[ng-show="!terminalError"]`
+- `.color_mobile_no_bg_color.row.large-12:nth-child(41)`
 - `.row.large-12.small-12:nth-child(43)`
-- `.row.large-12.small-12:nth-child(44)`
+- `.t34`
+- `#article_list_10643235 > .inner.fullwidthTarget.content > .articles.count_4.scroll-container`
 - `.row.large-12.small-12:nth-child(45)`
 - `.row.large-12.small-12:nth-child(46)`
 - `.row.large-12.small-12:nth-child(47)`
-- `.row.large-12.small-12:nth-child(48) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(49)`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(49)`
 - `.row.large-12.small-12:nth-child(50)`
-- `.row.large-12.small-12:nth-child(51)`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(51)`
 - `.row.large-12.small-12:nth-child(52)`
 - `.row.large-12.small-12:nth-child(53)`
-- `.row.large-12.small-12:nth-child(54) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(55)`
-- `.row.large-12.small-12:nth-child(56)`
+- `.bg-secondary.color_mobile_bg-secondary.hasContentPadding`
 - `#article_list_10372156 > .content > .lab-scrollbox-headline.t25.font-InterTight`
 - `#article_list_10372156 > .content > .scroll-container.swipehelper.snap-container-x`
-- `.bg-secondary.color_mobile_bg-secondary.hasContentPadding`
-- `.row.large-12.small-12:nth-child(59)`
-- `.row.large-12.small-12:nth-child(60) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(61)`
-- `.row.large-12.small-12:nth-child(62)`
-- `#offer_f70bb3ed327133b6ee99-1, img`
-- `#offer_f70bb3ed327133b6ee99-1, .pw-text`
-- `#offer_7dcc5c8837e47ed2b630-0, img`
-- `#offer_7dcc5c8837e47ed2b630-0, .pw-subtitle`
-- `#offer_7dcc5c8837e47ed2b630-0, .pw-offer`
-- `#offer_7dcc5c8837e47ed2b630-0, #pw-countdown`
+- `.row.large-12.small-12:nth-child(57)`
+- `#offer_00c7379d983c39c932ac-1, div[ng-show="!terminalError"]`
 - `.lab-scrollbox-headline.italic.m-italic`
 - `#article_list_10291490 > .content > .scroll-container.swipehelper.snap-container-x`
 - `.tm20`

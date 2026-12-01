@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statistisk sentralbyrå
 
-**Timestamp:** 2026-11-29T06:31:27.034Z
+**Timestamp:** 2026-12-01T15:07:42.356Z
 **URL:** [https://www.ssb.no/](https://www.ssb.no/)
 **Total Violations:** 2
 
@@ -29,5 +29,5 @@
 #### Affected Elements:
 
 - `a[aria-describedby="0-text"]`
-- `a[aria-describedby="1-text"]`
+- `a[aria-label="Oslo er kulturhovedstad"]`
 - `a[aria-label="SSBs historie"]`

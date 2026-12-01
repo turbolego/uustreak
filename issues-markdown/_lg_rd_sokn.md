@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ålgård sokn
 
-**Timestamp:** 2026-11-29T07:00:38.373Z
+**Timestamp:** 2026-12-01T14:36:18.997Z
 **URL:** [https://algard.kirken.no/](https://algard.kirken.no/)
 **Total Violations:** 3
 
@@ -69,19 +69,19 @@
 - `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
 - `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
 - `.calendar-item-front-alt:nth-child(3) > .calendar-data-front`
-- `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-time-front`
-- `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
-- `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
-- `.calendar-item-front:nth-child(4) > .calendar-data-front`
-- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
-- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
-- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
+- `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
+- `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
 - `.event-front:nth-child(2) > .event-time-front`
 - `.event-front:nth-child(2) > .event-info-front > .info-text-front`
 - `.event-front:nth-child(2) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
 - `.event-front:nth-child(3) > .event-time-front`
 - `.event-front:nth-child(3) > .event-info-front > .info-text-front`
 - `.event-front:nth-child(3) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- `.calendar-item-front:nth-child(4) > .calendar-data-front`
+- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-time-front`
+- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
+- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
 - `.calendar-item-front-alt:nth-child(5) > .calendar-data-front`
 - `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-time-front`
 - `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`

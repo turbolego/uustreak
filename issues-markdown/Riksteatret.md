@@ -1,6 +1,6 @@
 # WCAG Violations Report for Riksteatret
 
-**Timestamp:** 2026-11-29T06:20:59.230Z
+**Timestamp:** 2026-12-01T15:03:05.183Z
 **URL:** [https://www.riksteatret.no/](https://www.riksteatret.no/)
 **Total Violations:** 3
 
@@ -34,7 +34,7 @@
 
 #### Affected Elements:
 
-- `.listItem__link-wrapper[data-content-reference="1173464"][data-epi-block-id="1170785"] > img`
+- `.listItem__link-wrapper[data-content-reference="1173629"][data-epi-block-id="1170785"] > img`
 - `.listItem__link-wrapper[data-content-reference="1173320"][data-epi-block-id="1170785"] > img`
 - `.listItem__link-wrapper[data-content-reference="1168970"][data-epi-block-id="1170785"] > img`
 

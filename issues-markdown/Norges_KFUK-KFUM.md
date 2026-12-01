@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norges KFUK-KFUM
 
-**Timestamp:** 2026-11-29T06:11:00.033Z
+**Timestamp:** 2026-12-01T15:09:29.713Z
 **URL:** [https://kfuk-kfum.no/](https://kfuk-kfum.no/)
 **Total Violations:** 5
 
@@ -62,7 +62,7 @@
 #### Affected Elements:
 
 - `#main-login`
-- `a[aria-label="40 år med Ten Sing Norway"]`
+- `.newsbit-big > .newsbit-body > .button-red.button`
 - `.col-md-6.col-12:nth-child(3) > .newsbit.newsbit-frontpage > .newsbit-body > .button-red.button`
 - `.col-md-6.col-12:nth-child(4) > .newsbit.newsbit-frontpage > .newsbit-body > .button-red.button`
 
