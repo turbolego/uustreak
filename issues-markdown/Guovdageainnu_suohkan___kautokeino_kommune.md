@@ -1,6 +1,6 @@
 # WCAG Violations Report for Guovdageainnu suohkan – kautokeino kommune
 
-**Timestamp:** 2026-12-04T00:14:18.980Z
+**Timestamp:** 2026-12-04T13:24:25.981Z
 **URL:** [https://www.guovdageainnu.suohkan.no/](https://www.guovdageainnu.suohkan.no/)
 **Total Violations:** 5
 

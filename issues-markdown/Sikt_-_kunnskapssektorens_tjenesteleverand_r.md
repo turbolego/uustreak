@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sikt - kunnskapssektorens tjenesteleverandør
 
-**Timestamp:** 2026-12-04T00:42:16.568Z
+**Timestamp:** 2026-12-04T13:39:43.209Z
 **URL:** [https://www.sikt.no/](https://www.sikt.no/)
 **Total Violations:** 3
 

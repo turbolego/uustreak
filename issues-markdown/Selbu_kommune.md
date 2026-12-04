@@ -1,6 +1,6 @@
 # WCAG Violations Report for Selbu kommune
 
-**Timestamp:** 2026-12-04T00:30:47.306Z
+**Timestamp:** 2026-12-04T13:39:54.293Z
 **URL:** [https://www.selbu.kommune.no/](https://www.selbu.kommune.no/)
 **Total Violations:** 2
 

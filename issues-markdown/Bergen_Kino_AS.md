@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergen Kino AS
 
-**Timestamp:** 2026-12-04T00:05:52.325Z
+**Timestamp:** 2026-12-04T13:15:34.460Z
 **URL:** [https://www.bergenkino.no/](https://www.bergenkino.no/)
 **Total Violations:** 9
 
@@ -12,18 +12,26 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 80
+- **Count:** 148
 
 #### Affected Elements:
 
 - `.cookies-prompt__description`
 - `.text-dark-primary`
-- `#obj3ba0a68e190b4b1ab9399770b42d7a2c_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `a[href="/showtime/3097462"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#objf383ca13fe69415f8cf5dc90b05a3f64_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj3d2cc623c29c471191ff6583add3a130 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(1) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj3d2cc623c29c471191ff6583add3a130 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(1) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj3d2cc623c29c471191ff6583add3a130 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(1) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj3d2cc623c29c471191ff6583add3a130 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(1) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj3d2cc623c29c471191ff6583add3a130 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(1) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3096989"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3070789"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3070790"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `a[href="/showtime/3097197"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj3d2cc623c29c471191ff6583add3a130 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(2) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj3d2cc623c29c471191ff6583add3a130 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(2) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj3d2cc623c29c471191ff6583add3a130 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(2) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj3d2cc623c29c471191ff6583add3a130 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(2) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj3d2cc623c29c471191ff6583add3a130 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(2) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3096971"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3070795"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3096962"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
@@ -31,69 +39,129 @@
 - `a[href="/showtime/3096972"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3070796"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097056"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#objc40bc0ebb3cd442fbaba8fb8357f5a37_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `a[href="/showtime/3097371"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj60819df05a9549aeab24cde85e96ea07_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj047b135283c345bba06c9273a8c89335 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj047b135283c345bba06c9273a8c89335 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj047b135283c345bba06c9273a8c89335 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj047b135283c345bba06c9273a8c89335 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj047b135283c345bba06c9273a8c89335 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3096985"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3070801"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3070802"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#objc4d9a3a2417b42ec87b0c009b2b7391f_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `a[href="/showtime/3097218"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `a[href="/showtime/3097217"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj7e8587206df54aae963a5e3267ce223f_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3097258"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3070848"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097009"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097204"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3070825"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3070826"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#obja7ad4ff0d5454a2bae7bca1f13f43ff9_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `a[href="/showtime/3097230"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `a[href="/showtime/3097215"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj4907cf3bbaad4beea331fdc761eac72a_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj9cccf87a4d9e495791fe3402058d330a > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj9cccf87a4d9e495791fe3402058d330a > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj9cccf87a4d9e495791fe3402058d330a > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj9cccf87a4d9e495791fe3402058d330a > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj9cccf87a4d9e495791fe3402058d330a > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
+- `#obj9cccf87a4d9e495791fe3402058d330a > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj9cccf87a4d9e495791fe3402058d330a > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj9cccf87a4d9e495791fe3402058d330a > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj9cccf87a4d9e495791fe3402058d330a > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj9cccf87a4d9e495791fe3402058d330a > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3097075"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097083"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097076"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#objdaa052beb71049efb1cc11308907b11f_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `a[href="/showtime/3097235"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `a[href="/showtime/3097243"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj1a1d0235e08945df8b6d3010560eaf80_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(1) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap:nth-child(2) > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3097245"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097069"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097064"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#obj2cafa98fc072492ca13700870c31fbb2_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj02002b81cbfe4ca981b7bfea28aa9082_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
 - `a[href="/showtime/3097249"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097085"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097011"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#obj916334e7b1734ef4bac9b821cf0284fd_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obja3e3cb58298e46c587f861fc8bc7a72e_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
 - `a[href="/showtime/3070807"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3070808"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#obj532ed5e92f70465fbab9fc85c65c8713_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `a[href="/showtime/3097207"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#objddb5ffc40b3b4b1f887e91ce3d8850f9_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj436bb83507c245fe8f56e04f6e761b4d > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj436bb83507c245fe8f56e04f6e761b4d > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj436bb83507c245fe8f56e04f6e761b4d > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj436bb83507c245fe8f56e04f6e761b4d > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj436bb83507c245fe8f56e04f6e761b4d > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3097206"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097052"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097053"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `a[href="/showtime/3097221"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#objf8a283b329f3449088fc7373b4888401 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#objf8a283b329f3449088fc7373b4888401 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#objf8a283b329f3449088fc7373b4888401 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#objf8a283b329f3449088fc7373b4888401 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#objf8a283b329f3449088fc7373b4888401 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3097224"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097073"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#objdc95a13fb97c4c359a960f065a07a07a_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `a[href="/showtime/3097241"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#objbed9a1fbfa804164b52a817fe62b4c76_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj30d736f7bd104632994f37aebc28fba3 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj30d736f7bd104632994f37aebc28fba3 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj30d736f7bd104632994f37aebc28fba3 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj30d736f7bd104632994f37aebc28fba3 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj30d736f7bd104632994f37aebc28fba3 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3097237"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097062"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3097071"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#objfbb88134274044148b93004560cc35c0_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#objdcc3a988af2c4c58b8b9bbabcca8b391_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
 - `a[href="/showtime/3070845"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `a[href="/showtime/3097191"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj45fa60839b104d668b04c8a611800950 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(2) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj45fa60839b104d668b04c8a611800950 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(2) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj45fa60839b104d668b04c8a611800950 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(2) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj45fa60839b104d668b04c8a611800950 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(2) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj45fa60839b104d668b04c8a611800950 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin:nth-child(2) > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3097192"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `a[href="/showtime/3097234"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#objcefb7fe259ba4dd0bd870628c69dedf2 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#objcefb7fe259ba4dd0bd870628c69dedf2 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#objcefb7fe259ba4dd0bd870628c69dedf2 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#objcefb7fe259ba4dd0bd870628c69dedf2 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#objcefb7fe259ba4dd0bd870628c69dedf2 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3097244"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#obj3642fae3c4624c7b8fc5e869a1e79a35_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obja18f1992ef75470b82b2395e8483e860_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
 - `a[href="/showtime/3097060"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#obj4b77e00fdb544648b7ffd291e400ea68_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `a[href="/showtime/3097284"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj25d971de90944eb9bb37a77a078aea06_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#objcbd7297298b44abe85663525ab513fa8 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#objcbd7297298b44abe85663525ab513fa8 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#objcbd7297298b44abe85663525ab513fa8 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#objcbd7297298b44abe85663525ab513fa8 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#objcbd7297298b44abe85663525ab513fa8 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `a[href="/showtime/3083670"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
 - `a[href="/showtime/3083669"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#objd18dad7389154c6ea6665bdb0202b53d_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `a[href="/showtime/3097210"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `#objb67bf1252ca941d18594d7b372590496_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#objfbebe125b05a404b83d0bf6c4c0936d1_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj7dfa3f3088b94903989a01e8281e5a76 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj7dfa3f3088b94903989a01e8281e5a76 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj7dfa3f3088b94903989a01e8281e5a76 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj7dfa3f3088b94903989a01e8281e5a76 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj7dfa3f3088b94903989a01e8281e5a76 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
+- `#obj7aca818ac9814052b5cd7252e9153458_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
 - `a[href="/showtime/3097390"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-- `a[href="/showtime/3097291"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj831c7ff8e5ac451ba1bd6b579330bf33 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeProvider.font-extrasmall.mb-1`
+- `#obj831c7ff8e5ac451ba1bd6b579330bf33 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime`
+- `#obj831c7ff8e5ac451ba1bd6b579330bf33 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .program__showtimeTime > .program__showtime-endtime`
+- `#obj831c7ff8e5ac451ba1bd6b579330bf33 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(1)`
+- `#obj831c7ff8e5ac451ba1bd6b579330bf33 > .gr-showtimes.flex-column.w-100 > .gr-showtimes__wrapper.gr-showtimes__wrapper_margin > .gr-showtimes__container-template.rounded > .showtime_card-wrapper.mb-0 > .expired-showtimed.showtime-wrap > .expired-showtimed.showtime_card.p-2 > .justify-content-center.flex-column.align-items-center > .program__showtime-notes:nth-child(2)`
 - `.top-list_subtitle`
 - `.text-capitalize`
 
@@ -107,8 +175,8 @@
 
 #### Affected Elements:
 
-- `#obj532ed5e92f70465fbab9fc85c65c8713_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
-- `#objdc95a13fb97c4c359a960f065a07a07a_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
+- `#objddb5ffc40b3b4b1f887e91ce3d8850f9_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
+- `#objbed9a1fbfa804164b52a817fe62b4c76_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
 - `div:nth-child(1) > .footer__download_btn[rel="noopener noreferrer"][target="_blank"] > .footer__download_img`
 - `div:nth-child(2) > .footer__download_btn[rel="noopener noreferrer"][target="_blank"] > .footer__download_img`
 - `#\#ticket_icon_id`
@@ -178,7 +246,7 @@
 #### Affected Elements:
 
 - `meta[name="viewport"]:nth-child(7)`
-- `meta[name="viewport"]:nth-child(35)`
+- `meta[name="viewport"]:nth-child(34)`
 
 ### Page should contain a level-one heading
 
@@ -205,8 +273,8 @@
 - `.cookies-prompt__main-block`
 - `.cookies-prompt__actions-wrap`
 - `.header-transparent`
-- `#swiper-wrapper-341a4a96c23109a28`
-- `.objc3c9f1e157f344e1b4f2eb7b0142c381 > section > .flex-row.font-weight-semi-bold.mb-4`
+- `#swiper-wrapper-aea9eb03e4439b33`
+- `.objd3ff2adce92e4a9296231a1848e92039 > section > .flex-row.font-weight-semi-bold.mb-4`
 - `a[href="/f/viqueens/2937"] > .card_item__title.font-weight-bold.mt-3`
 - `a[href="/f/viqueens/2937"] > .card_item__subtitle.mt-1`
 - `a[href$="barnas-superkino"] > .card_item__title.font-weight-bold.mt-3`
@@ -219,116 +287,116 @@
 - `a[href="/f/dune-part-three/2934"] > .card_item__subtitle.mt-1`
 - `a[href="/f/avengers-doomsday/2933"] > .card_item__title.font-weight-bold.mt-3`
 - `a[href="/f/avengers-doomsday/2933"] > .card_item__subtitle.mt-1`
-- `#obj01a36a5977b54289b869afb8a72091df_adform`
+- `#obj18499b87f268451c9c0d3d23393c8d28_adform`
 - `.py-4.container > section > .flex-row.font-weight-semi-bold.mb-4`
-- `#obj37036f24b1964883b4c72c60491bde4b_dates`
-- `#obj37036f24b1964883b4c72c60491bde4b_sortOptions`
-- `#obj37036f24b1964883b4c72c60491bde4b_screens`
-- `#obj6243d166e78d42fcade88af16460ca92`
-- `#obj3ba0a68e190b4b1ab9399770b42d7a2c_showtimes > .movie-title.font-weight-semi-bold.h5`
-- `#obj3ba0a68e190b4b1ab9399770b42d7a2c_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#obj3ba0a68e190b4b1ab9399770b42d7a2c_showtimes > p`
-- `#objd3a9a6758d8b4b749d0bbf2f45c52443`
-- `#obj051356f7c33845a4b4432eb491718326`
+- `#obja19c5465fa8b42d8a3b694891d57bf79_dates`
+- `#obja19c5465fa8b42d8a3b694891d57bf79_sortOptions`
+- `#obja19c5465fa8b42d8a3b694891d57bf79_screens`
+- `#obj0b09242174224152971cd6c8749ad3b6`
+- `#objf383ca13fe69415f8cf5dc90b05a3f64_showtimes > .movie-title.font-weight-semi-bold.h5`
+- `#objf383ca13fe69415f8cf5dc90b05a3f64_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#objf383ca13fe69415f8cf5dc90b05a3f64_showtimes > p`
+- `#obj3d2cc623c29c471191ff6583add3a130`
+- `#obj1de60aca95ec4d72b4b46434b48b297a`
 - `.movie-title.font-weight-semi-bold[href="/f/ebenezer/2890"]`
-- `#objc40bc0ebb3cd442fbaba8fb8357f5a37_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#objc40bc0ebb3cd442fbaba8fb8357f5a37_showtimes > p`
-- `#objf0948c6167154544a13a163d697d1446`
-- `#obj97249bca5f564929a740e796d1a6f835`
+- `#obj60819df05a9549aeab24cde85e96ea07_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj60819df05a9549aeab24cde85e96ea07_showtimes > p`
+- `#obj047b135283c345bba06c9273a8c89335`
+- `#obj1421187d00b54181bac52a335c252f0b`
 - `.movie-title.font-weight-semi-bold[href="/f/julenissens-verksted/2616"]`
-- `#objc4d9a3a2417b42ec87b0c009b2b7391f_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#objc4d9a3a2417b42ec87b0c009b2b7391f_showtimes > p`
-- `#objd1bbee609fe2439395f5bd89754f4d27`
-- `#obje8504921dbe0497098a96885c9e2a879_adform`
-- `#obj365714122c8c4a8191c6e299fd1711e8`
+- `#obj7e8587206df54aae963a5e3267ce223f_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj7e8587206df54aae963a5e3267ce223f_showtimes > p`
+- `#obj85b5a64f431f49f7a9ddf80677d9551e`
+- `#obj35d04b66d4c744528a8f01e82dd29aa5_adform`
+- `#objdcdac4f3be0b4c17bae1cb20db619483`
 - `a[href="/f/violent-night-2/2891"]`
-- `#obj824b988c77fd4bfbba57764d3b60cbb4_showtimes > p`
-- `#obj4c8dd73dcd0e43419b959407c725f99a`
-- `#objbd37901cbafa425eb173c8d5a550d341`
+- `#obj6c9df1734f794a679c580cfe95dfd97e_showtimes > p`
+- `#obj3f00519d82d142ababb355309734dee8`
+- `#objab64582364e644898eba1dcf6a49e19e`
 - `.movie-title.font-weight-semi-bold[href="/f/you-can-see-everything/3108"]`
-- `#obja7ad4ff0d5454a2bae7bca1f13f43ff9_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#obja7ad4ff0d5454a2bae7bca1f13f43ff9_showtimes > p`
-- `#obj553499bcd12a4ab4a072149799e58d5d`
-- `#obj17caa51a3a4444e1aea450bb862050c2`
+- `#obj4907cf3bbaad4beea331fdc761eac72a_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj4907cf3bbaad4beea331fdc761eac72a_showtimes > p`
+- `#obj9cccf87a4d9e495791fe3402058d330a`
+- `#obj874939e4f962438bb0ea21824ec0241f`
 - `.movie-title.font-weight-semi-bold[href="/f/pensjonskuppet/2645"]`
-- `#objdaa052beb71049efb1cc11308907b11f_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#objdaa052beb71049efb1cc11308907b11f_showtimes > p`
-- `#objd9b6d91bfdee406ea3b852629120094f`
-- `#obj191acb5b906344fcad873a5f32ac6188`
+- `#obj1a1d0235e08945df8b6d3010560eaf80_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj1a1d0235e08945df8b6d3010560eaf80_showtimes > p`
+- `#obj801a3463d5714bc2b9e3746fdf98fa16`
+- `#objf95915a3682d4e93a1c43794dc20729e`
 - `a[href="/f/velkommen-til-familien/3110"]`
-- `#obj2cafa98fc072492ca13700870c31fbb2_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#obj2cafa98fc072492ca13700870c31fbb2_showtimes > p`
-- `#obj09508239d1f04deebf5f1302490945e0`
-- `#obj250899f0219a4d14b5fac9a96f2190ef`
+- `#obj02002b81cbfe4ca981b7bfea28aa9082_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj02002b81cbfe4ca981b7bfea28aa9082_showtimes > p`
+- `#obj17fbf9ebee284772a5ddfc80837df13c`
+- `#obj3c3ad5c618774a32bb9e0139531a1b8f`
 - `.movie-title.font-weight-semi-bold[href="/f/focker-in-law/2641"]`
-- `#obj916334e7b1734ef4bac9b821cf0284fd_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#obj916334e7b1734ef4bac9b821cf0284fd_showtimes > p`
-- `#obj2b440d7e0ee5420f9f46749768e21fd5`
-- `#obj8b636e7d00024b7ead94c4ad3ab798d6`
+- `#obja3e3cb58298e46c587f861fc8bc7a72e_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obja3e3cb58298e46c587f861fc8bc7a72e_showtimes > p`
+- `#obje9a4e0e54a0e4f2f83e816df729fa973`
+- `#obj5bd6df03a97149f4817923749aaeaf02`
 - `a[href="/f/wild-horse-nine/2889"]`
-- `#obj532ed5e92f70465fbab9fc85c65c8713_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#obj532ed5e92f70465fbab9fc85c65c8713_showtimes > p`
-- `#obj532ed5e92f70465fbab9fc85c65c8713_showtimes > .my-3 > .kinoclub`
-- `#obj319a2f4486b842469fc09027983e1525`
-- `#obj280dd6d4b8034b2aa3b2039fe9fb926b`
+- `#objddb5ffc40b3b4b1f887e91ce3d8850f9_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#objddb5ffc40b3b4b1f887e91ce3d8850f9_showtimes > p`
+- `#objddb5ffc40b3b4b1f887e91ce3d8850f9_showtimes > .my-3 > .kinoclub`
+- `#obj436bb83507c245fe8f56e04f6e761b4d`
+- `#objc665d801be83426da34e045f6c124019`
 - `a[href="/f/katten-med-hatten/2640"]`
-- `#objedc91c237fe54a23a84f5b02c49b4b3d_showtimes > p`
-- `#obj7288ea1fccc8410f9ffe9ed1b675d977`
-- `#obj2874354838e64e29a6dd137427f570ed`
+- `#obja7d5b39b1dbc4e3a82044ea664b3b5dc_showtimes > p`
+- `#objf8a283b329f3449088fc7373b4888401`
+- `#obj4ebc0677979e411698d5dbc09ba0af41`
 - `.movie-title.font-weight-semi-bold[href="/f/markens-grode/2860"]`
-- `#objdc95a13fb97c4c359a960f065a07a07a_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#objdc95a13fb97c4c359a960f065a07a07a_showtimes > p`
-- `#objdc95a13fb97c4c359a960f065a07a07a_showtimes > .my-3 > .kinoclub`
-- `#obj19c0f747a35145b9a1c9c63aa2781c18`
-- `#obj1c03981baa8f42a3952c412adc3b2fcf`
+- `#objbed9a1fbfa804164b52a817fe62b4c76_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#objbed9a1fbfa804164b52a817fe62b4c76_showtimes > p`
+- `#objbed9a1fbfa804164b52a817fe62b4c76_showtimes > .my-3 > .kinoclub`
+- `#obj30d736f7bd104632994f37aebc28fba3`
+- `#objfea18617b5d84787a342252550ab7fcc`
 - `a[href="/f/hexe-det-magiske-riket/2929"]`
-- `#objfbb88134274044148b93004560cc35c0_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#objfbb88134274044148b93004560cc35c0_showtimes > p`
-- `#obj5c6bb16caa594f7288132d5bb1e42dc0`
-- `#obj2e20ae083f534445bfb8034f277b6330`
-- `#objac66222564c44804bdfaaea4966ca6c9_showtimes > .movie-title.font-weight-semi-bold.h5`
-- `#objac66222564c44804bdfaaea4966ca6c9_showtimes > p`
-- `#obj9cae9f002ec345db85fee1d180087cb8`
-- `#obj021994bedc4842ce90d0bfc83cad65dc`
+- `#objdcc3a988af2c4c58b8b9bbabcca8b391_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#objdcc3a988af2c4c58b8b9bbabcca8b391_showtimes > p`
+- `#obj45fa60839b104d668b04c8a611800950`
+- `#objaa3094a790b9435ca8b795f929a19da7`
+- `#obj289ea1ef63354853aee6b08f6a09f99e_showtimes > .movie-title.font-weight-semi-bold.h5`
+- `#obj289ea1ef63354853aee6b08f6a09f99e_showtimes > p`
+- `#objcefb7fe259ba4dd0bd870628c69dedf2`
+- `#objd053b50f85234ee8bd1e94591f24e720`
 - `a[href="/f/resident-evil/2881"]`
-- `#obj3642fae3c4624c7b8fc5e869a1e79a35_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#obj3642fae3c4624c7b8fc5e869a1e79a35_showtimes > p`
-- `#objc95721c14e37453894bad40f3042c90d`
+- `#obja18f1992ef75470b82b2395e8483e860_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obja18f1992ef75470b82b2395e8483e860_showtimes > p`
+- `#obje2c319e0e95547018e44f882929c05e1`
 - `div[onclick="goTo('/f/bitter-jul/2885')"] > img[alt="poster"][loading="lazy"]`
 - `a[href="/f/bitter-jul/2885"]`
-- `#obj4b77e00fdb544648b7ffd291e400ea68_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#obj4b77e00fdb544648b7ffd291e400ea68_showtimes > p`
-- `#objaf0c4bf1c8f44fea869a37228426832e`
-- `#obja000d2b5e0324749adb1e25ece87085f`
+- `#obj25d971de90944eb9bb37a77a078aea06_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj25d971de90944eb9bb37a77a078aea06_showtimes > p`
+- `#objcbd7297298b44abe85663525ab513fa8`
+- `#obj03140c00288e4c798d87aaf41049f066`
 - `a[href="/f/the-holiday-2006/718"]`
-- `#obj913a692248464d6089482e54f37e835a_showtimes > p`
-- `#objc5f85e425962409bae3d0178ca59af78`
+- `#obj9b45719e6a794d65974d57e9992c468f_showtimes > p`
+- `#obj1693e349e37340df80336adfab494785`
 - `div[onclick="goTo('/f/love-actually/3118')"] > img[alt="poster"][loading="lazy"]`
 - `a[href="/f/love-actually/3118"]`
-- `#objfdbc8db06a3c4ed58ffd85f669389fbc_showtimes > p`
-- `#obj0647ee831359448daa8cbfb0a36b123c`
-- `#obj8c941e9454b54510b63a6028051deffc`
+- `#objf4997e34ba614872b5289624380c8356_showtimes > p`
+- `#obj4e41d9828e124a708e27dc73f82bf1b1`
+- `#obj9e041e97541345939c7d90923fb303f6`
 - `a[href="/f/mysteriepakken/2863"]`
-- `#objd18dad7389154c6ea6665bdb0202b53d_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#objd18dad7389154c6ea6665bdb0202b53d_showtimes > p`
-- `#obj929b0eba450c4691b036854f91c078a7`
-- `#obj235c142bbc90424193ee00a4c3ae7b6f`
+- `#objfbebe125b05a404b83d0bf6c4c0936d1_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#objfbebe125b05a404b83d0bf6c4c0936d1_showtimes > p`
+- `#obj7dfa3f3088b94903989a01e8281e5a76`
+- `#obj61e5cf74e2af4fc8a1818b8f3177896f`
 - `a[href="/f/glemselens-oy/2882"]`
-- `#objb67bf1252ca941d18594d7b372590496_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-- `#objb67bf1252ca941d18594d7b372590496_showtimes > p`
-- `#obj17e922229f8347b79056248477d440fe`
-- `#objf5a6adfee0b646e6844ff75bc21c9292`
+- `#obj7aca818ac9814052b5cd7252e9153458_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- `#obj7aca818ac9814052b5cd7252e9153458_showtimes > p`
+- `#obj291e13b3e3cd43d3b3cfbf71c9078d8d`
+- `#objd128977e106340a1af6df801ad39c119`
 - `a[href="/f/a-talent-for-murder/3111"]`
-- `#objb9a9e75103ca4619b902850f31722615_showtimes > p`
-- `#obj4eff7d5a7b924445ab144e5d5f3222ba`
-- `.objab36d1a0bc2f4591a38870de29511b1a > section > .flex-row.font-weight-semi-bold.mb-4`
+- `#obje64a2c313dd54772b7a320dd6e6e6fa9_showtimes > p`
+- `#obj831c7ff8e5ac451ba1bd6b579330bf33`
+- `.objbc8a6f66b1594e2ea9ed1009777a493e > section > .flex-row.font-weight-semi-bold.mb-4`
 - `.top-list_subtitle`
-- `#objdbbfc2f46f2a489eb96c1f7dee68e65c > .top-card_wrapper.d-flex`
-- `#obj1901235234aa4383a47f6c89b493f868 > .top-card_wrapper.d-flex`
-- `#obj94ebdfdb3797457e99dd3a4791144cb5 > .top-card_wrapper.d-flex`
-- `#obj3cbae9807286489096442f92309f6ec4 > .top-card_wrapper.d-flex`
-- `#obj6dbb2cbae88e4a2f971de876f548a9c9 > .top-card_wrapper.d-flex`
-- `#obj9790b8843dd942a695d13bcc2e6ef0b7 > .top-card_wrapper.d-flex`
+- `#obj4b17c55ee0884268b9737d51aff99e5c > .top-card_wrapper.d-flex`
+- `#obj1e4f5ba408b44721b8bd6da5dac3ac20 > .top-card_wrapper.d-flex`
+- `#obj664f4873da98495ab1d15d8410d10614 > .top-card_wrapper.d-flex`
+- `#obje76effd1b99f4e4fbbcdc508eeacaaea > .top-card_wrapper.d-flex`
+- `#objf21c02d3c79f47f888b0558e60b0226f > .top-card_wrapper.d-flex`
+- `#obj0e4b10d0d7514ff9874db8188c9783ed > .top-card_wrapper.d-flex`
 - `.col-sm-12.col-md-3:nth-child(1)`
 - `.col-sm-12.col-md-3:nth-child(2)`
 - `.footer__subtitle.pt-2.mb-2`
@@ -350,9 +418,9 @@
 
 #### Affected Elements:
 
-- `#obj37036f24b1964883b4c72c60491bde4b_dates`
-- `#obj37036f24b1964883b4c72c60491bde4b_sortOptions`
-- `#obj37036f24b1964883b4c72c60491bde4b_screens`
+- `#obja19c5465fa8b42d8a3b694891d57bf79_dates`
+- `#obja19c5465fa8b42d8a3b694891d57bf79_sortOptions`
+- `#obja19c5465fa8b42d8a3b694891d57bf79_screens`
 - `.movie-filter-dropdown`
 - `#date_picker`
 - `#showtime_dropdown`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ullensvang kommune
 
-**Timestamp:** 2026-12-04T00:39:51.883Z
+**Timestamp:** 2026-12-04T13:50:20.791Z
 **URL:** [https://ullensvang.kommune.no/](https://ullensvang.kommune.no/)
 **Total Violations:** 1
 

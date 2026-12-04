@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ikt indre namdal IKS
 
-**Timestamp:** 2026-12-04T00:28:44.203Z
+**Timestamp:** 2026-12-04T13:26:31.444Z
 **URL:** [https://iktin.no/](https://iktin.no/)
 **Total Violations:** 2
 

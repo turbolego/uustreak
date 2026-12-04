@@ -1,6 +1,6 @@
 # WCAG Violations Report for Våler kommune
 
-**Timestamp:** 2026-12-04T00:50:27.949Z
+**Timestamp:** 2026-12-04T13:48:54.864Z
 **URL:** [https://www.valer.kommune.no/](https://www.valer.kommune.no/)
 **Total Violations:** 6
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Delecto kompetanse AS
 
-**Timestamp:** 2026-12-04T00:08:17.024Z
+**Timestamp:** 2026-12-04T13:17:28.886Z
 **URL:** [https://delectokragero.no/](https://delectokragero.no/)
 **Total Violations:** 4
 

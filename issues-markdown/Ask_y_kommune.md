@@ -1,6 +1,6 @@
 # WCAG Violations Report for Askøy kommune
 
-**Timestamp:** 2026-12-04T00:15:22.239Z
+**Timestamp:** 2026-12-04T13:13:32.365Z
 **URL:** [https://www.askoy.kommune.no/](https://www.askoy.kommune.no/)
 **Total Violations:** 2
 

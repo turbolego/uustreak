@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stormberg AS
 
-**Timestamp:** 2026-12-04T00:34:54.095Z
+**Timestamp:** 2026-12-04T13:44:34.701Z
 **URL:** [https://www.stormberg.com/no](https://www.stormberg.com/no)
 **Total Violations:** 7
 
@@ -25,45 +25,44 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 35
+- **Count:** 34
 
 #### Affected Elements:
 
 - `.h2.e0.e1 > div > div`
-- `.h4.am.an`
+- `.h4.am.ap`
 - `a[aria-label="Nordlys termodress"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `a[aria-label="Nordlys termodress"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
 - `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `a[aria-label="Ullensvang ullongs"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Ullensvang ullongs"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `a[aria-label="Ullensvang ulltrøye"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Ullensvang ulltrøye"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+- `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
 - `a[aria-label="Vehusknausen isolert turbukse"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `a[aria-label="Vehusknausen isolert turbukse"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+- `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
 - `a[aria-label="Nordvik ull tøffel"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `a[aria-label="Nordvik ull tøffel"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
 - `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `a[aria-label="Frostgrep vanntett piggsko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Frostgrep vanntett piggsko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+- `a[aria-label="Tøyen boot"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- `a[aria-label="Tøyen boot"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
 - `a[aria-label="Snøfonn høy fôret boots"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `a[aria-label="Snøfonn høy fôret boots"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
 - `a[aria-label="Frostgrep høy vanntett piggsko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `a[aria-label="Frostgrep høy vanntett piggsko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `li:nth-child(3) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `li:nth-child(3) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
 - `a[aria-label="Majorstua vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `a[aria-label="Majorstua vinterjakke"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+- `li:nth-child(4) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- `li:nth-child(4) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
 - `li:nth-child(5) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `li:nth-child(5) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
 - `a[aria-label="Voss 2-lags ullongs"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `a[aria-label="Voss 2-lags ullongs barn 8-14"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 - `a[aria-label="Voss 2-lags ulltrøye barn 8-14"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- `a[aria-label="Voss 2-lags ullongs barn 1-7"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
 
 ### Headings should not be empty
 
@@ -87,17 +86,17 @@
 
 #### Affected Elements:
 
-- `div:nth-child(1) > .aq.am.an > .au.as[width="11"]`
-- `div:nth-child(2) > .aq.am.an > .au.as[width="11"]`
-- `div:nth-child(3) > .aq.am.an > .au.as[width="11"]`
+- `div:nth-child(1) > .aq.am.ap > .au.as[width="11"]`
+- `div:nth-child(2) > .aq.am.ap > .au.as[width="11"]`
+- `div:nth-child(3) > .aq.am.ap > .au.as[width="11"]`
 - `.hs > .hx.hw.au`
-- `a[href$="gavekort"] > .ju.ht.hu > .hx.a2.hw`
-- `.jt.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .ju.ht.hu > .hx.a2.hw`
-- `.jt.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .ju.ht.hu > .hx.a2.hw`
-- `.jx.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .ju.ht.hu > .hx.a2.hw`
-- `.jx.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .ju.ht.hu > .hx.a2.hw`
-- `a[href$="tilbehor"] > .ju.ht.hu > .hx.a2.hw`
-- `.jx.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .ju.ht.hu > .hx.a2.hw`
+- `.jj.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
+- `.jj.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
+- `.jj.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
+- `.jn.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
+- `.jn.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
+- `a[href$="tilbehor"] > .jk.ht.hu > .hx.a2.hw`
+- `.jn.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
 
 ### Elements must have their visible text as part of their accessible name
 
@@ -112,24 +111,24 @@
 - `button[title="Tom handlekurv"]`
 - `a[aria-label="Nordlys termodress"]`
 - `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie`
-- `a[aria-label="Ullensvang ullongs"]`
-- `a[aria-label="Ullensvang ulltrøye"]`
+- `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie`
 - `a[aria-label="Vehusknausen isolert turbukse"]`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie`
+- `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie`
 - `a[aria-label="Nordvik ull tøffel"]`
+- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie`
 - `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie`
-- `a[aria-label="Frostgrep vanntett piggsko"]`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie`
+- `a[aria-label="Nordlia ull tøffel"]`
+- `a[aria-label="Tøyen boot"]`
 - `a[aria-label="Snøfonn høy fôret boots"]`
 - `a[aria-label="Frostgrep høy vanntett piggsko"]`
-- `li:nth-child(3) > .ic.id[aria-label="Røros IceTrack vanntett tursko"]`
 - `a[aria-label="Majorstua vinterjakke"]`
+- `li:nth-child(4) > .ic.id[aria-label="Røros IceTrack vanntett tursko"]`
 - `li:nth-child(5) > .ic.id[aria-label="Røros IceTrack vanntett tursko"]`
-- `li:nth-child(1) > .ic.id[aria-label="Hemsedal 2-lags ullsett"]`
+- `a[aria-label="Hemsedal 2-lags ullsett"]`
 - `a[aria-label="Voss 2-lags ullongs"]`
 - `a[aria-label="Voss 2-lags ullongs barn 8-14"]`
-- `li:nth-child(4) > .ic.id[aria-label="Hemsedal 2-lags ullsett"]`
 - `a[aria-label="Voss 2-lags ulltrøye barn 8-14"]`
+- `a[aria-label="Voss 2-lags ullongs barn 1-7"]`
 
 ### Links must have discernible text
 
@@ -142,13 +141,13 @@
 #### Affected Elements:
 
 - `a[href$="vintersalg"]`
-- `a[href$="gavekort"]`
-- `.jt.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-- `.jt.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-- `.jx.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-- `.jx.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.jj.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.jj.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.jj.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.jn.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.jn.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
 - `a[href$="tilbehor"]`
-- `.jx.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.jn.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
 
 ### All page content should be contained by landmarks
 

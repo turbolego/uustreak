@@ -1,8 +1,8 @@
 # WCAG Violations Report for Asker og Bærum Budstikke AS
 
-**Timestamp:** 2026-12-04T00:04:40.226Z
+**Timestamp:** 2026-12-04T13:13:53.992Z
 **URL:** [https://www.budstikka.no/](https://www.budstikka.no/)
-**Total Violations:** 5
+**Total Violations:** 6
 
 ## Violation Details
 
@@ -42,16 +42,28 @@
 
 - `#eaframe, .avis-logo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(1) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11371341 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11371341 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11369380 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11369380 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(2) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11370130 > .brokerimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11370130 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(3) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11370131 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(4) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11369380 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11369380 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11371341 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11371341 > .brokerinfo-container > .brokerlogo`
+
+### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
+
+- **Impact:** moderate
+- **Description:** Ensure landmarks are unique
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- `brick-carousel-v3[data-slides="3"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
 
 ### Elements marked as presentational should be consistently ignored
 

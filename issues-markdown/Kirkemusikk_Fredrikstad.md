@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kirkemusikk Fredrikstad
 
-**Timestamp:** 2026-12-04T00:19:01.328Z
+**Timestamp:** 2026-12-04T13:28:28.231Z
 **URL:** [https://www.kirkemusikkfredrikstad.no/](https://www.kirkemusikkfredrikstad.no/)
 **Total Violations:** 3
 

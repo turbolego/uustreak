@@ -1,6 +1,6 @@
 # WCAG Violations Report for Indre østfold brann og redning IKS
 
-**Timestamp:** 2026-12-04T00:17:11.788Z
+**Timestamp:** 2026-12-04T13:26:35.151Z
 **URL:** [https://www.iobr.no/](https://www.iobr.no/)
 **Total Violations:** 1
 
@@ -16,4 +16,4 @@
 
 #### Affected Elements:
 
-- `iframe, #u_0_1_s1`
+- `iframe, #u_0_1_sc`

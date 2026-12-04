@@ -1,6 +1,6 @@
 # WCAG Violations Report for Direktoratet for medisinske produkter
 
-**Timestamp:** 2026-12-04T00:08:58.799Z
+**Timestamp:** 2026-12-04T13:18:17.532Z
 **URL:** [https://www.dmp.no/](https://www.dmp.no/)
 **Total Violations:** 3
 

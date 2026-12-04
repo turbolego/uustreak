@@ -1,6 +1,6 @@
 # WCAG Violations Report for BKK AS
 
-**Timestamp:** 2026-12-04T00:17:17.239Z
+**Timestamp:** 2026-12-04T13:15:26.745Z
 **URL:** [https://www.bkk.no/](https://www.bkk.no/)
 **Total Violations:** 5
 
@@ -12,22 +12,24 @@
 - **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 13
+- **Count:** 15
 
 #### Affected Elements:
 
 - `a[aria-label="Se kart over strømstans"]`
 - `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(1)`
 - `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(2)`
-- `a[href$="ekstremvaeret-amy"]`
+- `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(3)`
 - `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(4)`
-- `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(5)`
-- `a[href$="na-kommer-studentene"]`
+- `a[href$="ekstremvaeret-amy"]`
+- `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(6)`
 - `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(7)`
-- `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(8)`
+- `a[href$="na-kommer-studentene"]`
 - `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(9)`
 - `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(10)`
 - `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(11)`
+- `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(12)`
+- `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(13)`
 - `a[href$="maalerbytte"]`
 
 ### Form elements must have labels
@@ -66,12 +68,12 @@
 
 #### Affected Elements:
 
-- `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(2) > .rc_link-card__content > .rc_link-card__image.rc_link-card__image--photo > img[aria-hidden="false"][height="800"][width="800"]`
-- `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(5) > .rc_link-card__content > .rc_link-card__image.rc_link-card__image--photo > img[aria-hidden="false"][height="800"][width="800"]`
-- `a[href$="na-kommer-studentene"] > .rc_link-card__content > .rc_link-card__image.rc_link-card__image--photo > img[aria-hidden="false"][height="800"][width="800"]`
+- `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(4) > .rc_link-card__content > .rc_link-card__image.rc_link-card__image--photo > img[aria-hidden="false"][height="800"][width="800"]`
 - `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(7) > .rc_link-card__content > .rc_link-card__image.rc_link-card__image--photo > img[aria-hidden="false"][height="800"][width="800"]`
+- `a[href$="na-kommer-studentene"] > .rc_link-card__content > .rc_link-card__image.rc_link-card__image--photo > img[aria-hidden="false"][height="800"][width="800"]`
 - `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(9) > .rc_link-card__content > .rc_link-card__image.rc_link-card__image--photo > img[aria-hidden="false"][height="800"][width="800"]`
 - `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(11) > .rc_link-card__content > .rc_link-card__image.rc_link-card__image--photo > img[aria-hidden="false"][height="800"][width="800"]`
+- `.rc_link-card.rc_link-card--nyhet.css-tf5rs8:nth-child(13) > .rc_link-card__content > .rc_link-card__image.rc_link-card__image--photo > img[aria-hidden="false"][height="800"][width="800"]`
 
 ### All page content should be contained by landmarks
 

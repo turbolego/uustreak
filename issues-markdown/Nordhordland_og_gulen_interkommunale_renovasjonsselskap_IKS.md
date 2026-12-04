@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nordhordland og gulen interkommunale renovasjonsselskap IKS
 
-**Timestamp:** 2026-12-04T00:25:30.364Z
+**Timestamp:** 2026-12-04T13:35:10.719Z
 **URL:** [https://www.ngir.no/](https://www.ngir.no/)
 **Total Violations:** 6
 

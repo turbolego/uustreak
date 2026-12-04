@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nordland fylkeskommune
 
-**Timestamp:** 2026-12-04T00:35:59.562Z
+**Timestamp:** 2026-12-04T13:33:38.162Z
 **URL:** [https://www.nfk.no/](https://www.nfk.no/)
 **Total Violations:** 1
 

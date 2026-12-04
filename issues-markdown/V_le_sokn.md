@@ -1,6 +1,6 @@
 # WCAG Violations Report for Våle sokn
 
-**Timestamp:** 2026-12-04T00:40:13.909Z
+**Timestamp:** 2026-12-04T13:49:00.778Z
 **URL:** [https://re.kirken.no/](https://re.kirken.no/)
 **Total Violations:** 3
 

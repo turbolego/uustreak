@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bremanger kommune
 
-**Timestamp:** 2026-12-04T00:06:36.704Z
+**Timestamp:** 2026-12-04T13:15:44.299Z
 **URL:** [https://www.bremanger.kommune.no/](https://www.bremanger.kommune.no/)
 **Total Violations:** 1
 

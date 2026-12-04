@@ -1,6 +1,6 @@
 # WCAG Violations Report for Manpower AS
 
-**Timestamp:** 2026-12-04T00:22:47.602Z
+**Timestamp:** 2026-12-04T13:32:06.151Z
 **URL:** [https://www.manpower.no/nb](https://www.manpower.no/nb)
 **Total Violations:** 6
 
@@ -63,13 +63,13 @@
 
 - `.col > .country-links > .lang-nav > .language-wrapper > .country[role="button"][aria-label="(Manpower-Global) pop up opens"]`
 - `a[aria-label="User Login"]`
-- `a[href$="fagomrader"][aria-label="READ MORE"][target="_blank"]`
-- `a[href$="mypath"][aria-label="READ MORE"][target="_blank"]`
-- `a[href$="jobb-i-manpower"][aria-label="READ MORE"][target="_blank"]`
-- `a[href$="bemanning"][aria-label="READ MORE"][target="_blank"]`
-- `a[href$="fast-rekruttering"][aria-label="READ MORE"][target="_blank"]`
-- `.cardInfoContainer.col-md-6.col-lg-3:nth-child(3) > .manpower_light.card > .card-wrapper > div:nth-child(2) > .align-bottom > .textLink > a[aria-label="READ MORE"][target="_blank"]`
-- `a[href$="academy"][aria-label="READ MORE"][target="_blank"]`
+- `a[href$="fagomrader"][aria-label="services-read-more"][target="_blank"]`
+- `a[href$="mypath"][aria-label="services-read-more"][target="_blank"]`
+- `a[href$="jobb-i-manpower"][aria-label="services-read-more"][target="_blank"]`
+- `a[href$="bemanning"][aria-label="services-read-more"][target="_blank"]`
+- `a[href$="fast-rekruttering"][aria-label="services-read-more"][target="_blank"]`
+- `.cardInfoContainer.col-md-6.col-lg-3:nth-child(3) > .manpower_light.card > .card-wrapper > div:nth-child(2) > .align-bottom > .textLink > a[aria-label="services-read-more"][target="_blank"]`
+- `a[href$="academy"][aria-label="services-read-more"][target="_blank"]`
 - `button[aria-label="Slide1"]`
 - `button[aria-label="Slide2"]`
 - `.sub-footer-disclaimer-inner > .country-links > .lang-nav > .language-wrapper > .country[role="button"][aria-label="(Manpower-Global) pop up opens"]`

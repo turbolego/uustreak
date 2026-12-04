@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hemsedal kommune
 
-**Timestamp:** 2026-12-04T00:15:56.027Z
+**Timestamp:** 2026-12-04T13:25:25.910Z
 **URL:** [https://www.hemsedal.kommune.no/](https://www.hemsedal.kommune.no/)
 **Total Violations:** 1
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statistisk sentralbyrå
 
-**Timestamp:** 2026-12-04T00:32:55.901Z
+**Timestamp:** 2026-12-04T13:42:02.208Z
 **URL:** [https://www.ssb.no/](https://www.ssb.no/)
 **Total Violations:** 2
 
@@ -28,6 +28,6 @@
 
 #### Affected Elements:
 
-- `a[aria-label="Hva er vanlig lønn i Norge?"]`
-- `a[aria-describedby="1-text"]`
+- `a[aria-describedby="0-text"]`
+- `a[aria-label="Hva er vanlig lønn?"]`
 - `a[aria-label="SSBs historie"]`

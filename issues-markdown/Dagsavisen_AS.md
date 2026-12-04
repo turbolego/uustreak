@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dagsavisen AS
 
-**Timestamp:** 2026-12-04T00:08:50.285Z
+**Timestamp:** 2026-12-04T13:18:51.454Z
 **URL:** [https://www.dagsavisen.no/](https://www.dagsavisen.no/)
 **Total Violations:** 8
 
@@ -95,12 +95,26 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 158
+- **Count:** 163
 
 #### Affected Elements:
 
 - `h1`
 - `.placement-top > .google-ad.display-label.large-abs-12 > .ad-label`
+- `#notice-10667286 > .content > h2`
+- `#notice-10667286 > .content > .meta`
+- `#notice-10667110 > .content > h2`
+- `#notice-10667110 > .content > .meta`
+- `div[title="Inflasjonen stiger i Sverige"] > h2`
+- `div[title="Inflasjonen stiger i Sverige"] > .meta`
+- `#notice-10666694 > .content > h2`
+- `#notice-10666694 > .content > .meta`
+- `div[title="Trump med ny runde benådninger"] > h2`
+- `div[title="Trump med ny runde benådninger"] > .meta`
+- `div[title="Børsfall i Asia"] > h2`
+- `div[title="Børsfall i Asia"] > .meta`
+- `div[title="Tre pågrepet etter ran i Oslo"] > h2`
+- `div[title="Tre pågrepet etter ran i Oslo"] > .meta`
 - `#notice-10666608 > .content > h2`
 - `time[datetime="2026-12-03T20:18:12.000Z"]`
 - `#notice-10666496 > .content > h2`
@@ -125,33 +139,18 @@
 - `div[title="Klæbo kan vinne gjev BBC-pris"] > .meta`
 - `#notice-10664659 > .content > h2`
 - `#notice-10664659 > .content > .meta`
-- `div[title="WMO: Rekordsterk El Niño"] > h2`
-- `div[title="WMO: Rekordsterk El Niño"] > .meta`
-- `#notice-10664602 > .content > h2`
-- `#notice-10664602 > .content > .meta`
 - `#notice-10664575 > .content > h2`
 - `#notice-10664575 > .content > .meta`
-- `div[title="Missil skutt ned over Riyadh"] > h2`
-- `div[title="Missil skutt ned over Riyadh"] > .meta`
-- `#notice-10664478 > .content > h2`
-- `time[datetime="2026-12-02T19:53:59.000Z"]`
-- `div[title="Oscar Bobb må opereres"] > h2`
-- `time[datetime="2026-12-02T18:31:49.000Z"]`
-- `#notice-10664236 > .content > h2`
-- `time[datetime="2026-12-02T16:16:03.000Z"]`
-- `#notice-10664020 > .content > h2`
-- `time[datetime="2026-12-02T14:51:24.000Z"]`
 - `.row.large-12.small-12:nth-child(2)`
 - `.row.large-12.small-12:nth-child(3)`
 - `.row.large-12.small-12:nth-child(4)`
-- `.bg-white.color_mobile_bg-white.hasContentPadding:nth-child(5)`
-- `.row.large-12.small-12:nth-child(7)`
+- `.row.large-12.small-12:nth-child(5)`
+- `.bg-black`
 - `#offer_00c7379d983c39c932ac-0, div[ng-show="!terminalError"]`
-- `.row.large-12.small-12:nth-child(9)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(10)`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(9)`
 - `.has-row-header`
 - `#offer_59dc168a95d88c084eeb-0, div[ng-show="!terminalError"]`
-- `.row.large-12.small-12:nth-child(15)`
+- `.row.large-12.small-12:nth-child(14)`
 - `.color_mobile_bg-quaternary`
 - `.border-bg-quinary-light.mobile_border-bg-quinary-light.hasBorder > ul`
 - `.border-bg-quinary-light.mobile_border-bg-quinary-light.hasBorder > .columns.large-4.large-abs-4`
@@ -199,16 +198,17 @@
 - `article[data-instance="10614268"] > .mobile_text_align_align-center.align-center.content > .floatingTextSubset.media > .floatingText`
 - `#markup_10614271 > .fullwidthTarget.content > unite-player,#status-container`
 - `article[data-instance="10614270"] > .mobile_text_align_align-center.align-center.content > .floatingTextSubset.media > .floatingText`
+- `.row.large-12.small-12:nth-child(17)`
 - `.row.large-12.small-12:nth-child(19)`
 - `.bg-quinary.color_mobile_bg-quinary.hasContentPadding > .lab-scrollbox-headline.t25.font-InterTight`
 - `.bg-quinary.color_mobile_bg-quinary.hasContentPadding > .scroll-container.swipehelper.snap-container-x`
-- `.row.large-12.small-12:nth-child(21)`
 - `.articlescroller-header.t25.tm18`
 - `#article_list_10188193 > .inner.fullwidthTarget.content > .articles.count_4.scroll-container`
-- `.mobile_no_border_color.color_mobile_no_bg_color.row:nth-child(23)`
+- `.mobile_no_border_color.color_mobile_no_bg_color.row:nth-child(22)`
+- `.row.large-12.small-12:nth-child(23)`
 - `.lab-scrollbox-headline.t25.tm18`
 - `#article_list_10184114 > .content > .scroll-container.swipehelper.snap-container-x`
-- `.row.large-12.small-12:nth-child(26)`
+- `.bg-white.color_mobile_bg-white.hasContentPadding:nth-child(26)`
 - `.articlescroller-header.t34.font-InterTight`
 - `#article_list_10643235 > .inner.fullwidthTarget.content > .articles.count_4.scroll-container`
 - `.row.large-12.small-12:nth-child(28)`
@@ -222,40 +222,45 @@
 - `.row.large-12.small-12:nth-child(38)`
 - `.row.large-12.small-12:nth-child(39)`
 - `#offer_59dc168a95d88c084eeb-1, div[ng-show="!terminalError"]`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(41)`
+- `.row.large-12.small-12:nth-child(41)`
 - `.row.large-12.small-12:nth-child(43)`
 - `.row.large-12.small-12:nth-child(44)`
 - `.row.large-12.small-12:nth-child(45)`
 - `.row.large-12.small-12:nth-child(46)`
-- `.row.large-12.small-12:nth-child(47)`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(47)`
 - `.row.large-12.small-12:nth-child(49)`
 - `.row.large-12.small-12:nth-child(50)`
 - `.row.large-12.small-12:nth-child(51)`
 - `.row.large-12.small-12:nth-child(52)`
 - `.row.large-12.small-12:nth-child(53)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(55)`
+- `.row.large-12.small-12:nth-child(55)`
 - `#article_list_10372156 > .content > .lab-scrollbox-headline.t25.font-InterTight`
 - `#article_list_10372156 > .content > .scroll-container.swipehelper.snap-container-x`
 - `.row.large-12.small-12:nth-child(57)`
 - `.row.large-12.small-12:nth-child(58)`
 - `.row.large-12.small-12:nth-child(59)`
-- `.color_mobile_no_bg_color.row.large-12:nth-child(61)`
-- `.row.large-12.small-12:nth-child(62)`
+- `.row.large-12.small-12:nth-child(61)`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(62)`
 - `.row.large-12.small-12:nth-child(63)`
 - `.row.large-12.small-12:nth-child(64)`
 - `.row.large-12.small-12:nth-child(65)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(66)`
+- `.color_mobile_no_bg_color.row.large-12:nth-child(66)`
 - `.row.large-12.small-12:nth-child(67)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(68)`
+- `.row.large-12.small-12:nth-child(68)`
 - `.row.large-12.small-12:nth-child(69)`
 - `.row.large-12.small-12:nth-child(70)`
-- `.bg-secondary.color_mobile_bg-secondary.hasContentPadding`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(71)`
 - `.row.large-12.small-12:nth-child(72)`
-- `#offer_00c7379d983c39c932ac-1, div[ng-show="!terminalError"]`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(73)`
+- `.row.large-12.small-12:nth-child(74)`
+- `.row.large-12.small-12:nth-child(75)`
 - `.lab-scrollbox-headline.italic.m-italic`
 - `#article_list_10291490 > .content > .scroll-container.swipehelper.snap-container-x`
+- `.bg-secondary.color_mobile_bg-secondary.hasContentPadding`
 - `.tm20`
 - `#article_list_9904930 > .inner.fullwidthTarget.content > .articles.count_4.scroll-container`
+- `.row.large-12.small-12:nth-child(79)`
+- `#offer_00c7379d983c39c932ac-1, div[ng-show="!terminalError"]`
 - `.powered-by`
 
 ### Scrollable region must have keyboard access

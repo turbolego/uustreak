@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jobzone Norge AS
 
-**Timestamp:** 2026-12-04T00:18:06.066Z
+**Timestamp:** 2026-12-04T13:27:27.745Z
 **URL:** [https://jobzone.no/](https://jobzone.no/)
 **Total Violations:** 6
 
@@ -24,9 +24,9 @@
 - `.candidate-image > div > div > .container-fluid.frontpage > div:nth-child(1) > span`
 - `.company-tab`
 - `.candidate-container > div > div:nth-child(1) > .block-wrapper.is-tablet.columns > .is-half-tablet.column:nth-child(2) > .box.is-mobile > .left-arrow.link.rusty-red > .rusty-red`
-- `.buttons-href-button[href="/ledige-stillinger/74383"]`
-- `.buttons-href-button[href="/ledige-stillinger/74426"]`
-- `.buttons-href-button[href="/ledige-stillinger/74424"]`
+- `.buttons-href-button[href="/ledige-stillinger/74429"]`
+- `.buttons-href-button[href="/ledige-stillinger/74428"]`
+- `.buttons-href-button[href="/ledige-stillinger/74430"]`
 - `.buttons-href-button[href="/ledige-stillinger/74421"]`
 - `.button-component`
 - `.information > section > .main-menu-wrapper > .top-menu:nth-child(1) > .jobseeker.is-marginless.is-multiline > h5`
@@ -81,9 +81,9 @@
 - `.page-link.colums:nth-child(3) > a[href$="avdelinger/"] > .is-mobile.columns > .page-link-arrow.is-narrow.column > .rotate[src$="arrow-down.svg"]`
 - `.candidate-container > div > div:nth-child(1) > .block-wrapper.is-tablet.columns > .is-half-tablet.column:nth-child(1) > .job-search-helper > .page-link.colums:nth-child(4) > a > .is-mobile.columns > .page-link-icon.is-narrow.column > img`
 - `.candidate-container > div > div:nth-child(1) > .block-wrapper.is-tablet.columns > .is-half-tablet.column:nth-child(1) > .job-search-helper > .page-link.colums:nth-child(4) > a > .is-mobile.columns > .page-link-arrow.is-narrow.column > .rotate[src$="arrow-down.svg"]`
-- `div[data-position-id="74383"] > img`
-- `div[data-position-id="74426"] > img`
-- `div[data-position-id="74424"] > img`
+- `div[data-position-id="74429"] > img`
+- `div[data-position-id="74428"] > img`
+- `div[data-position-id="74430"] > img`
 - `div[data-position-id="74421"] > img`
 - `img[src$="House.svg"]`
 - `.is-6.is-12-mobile.column:nth-child(2) > img[src$="Article.svg"][type="image/svg+xml"]`

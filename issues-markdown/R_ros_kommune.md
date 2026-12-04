@@ -1,6 +1,6 @@
 # WCAG Violations Report for Røros kommune
 
-**Timestamp:** 2026-12-04T00:30:08.692Z
+**Timestamp:** 2026-12-04T13:39:44.090Z
 **URL:** [https://www.roros.kommune.no/](https://www.roros.kommune.no/)
 **Total Violations:** 4
 
@@ -28,9 +28,9 @@
 
 #### Affected Elements:
 
-- `hsk-event-list,a[aria-label="See details for Jul på Røros"]`
+- `hsk-event-list,.jul-i-galleriet-kunst-and-kaos-VgK1J > footer > a[target="_self"]`
+- `hsk-event-list,.julemarked-roros-hG72K > footer > a[target="_self"]`
 - `hsk-event-list,.hundekjoring-i-nydelig-roros-natur-lGOj8 > footer > a[target="_self"]`
-- `hsk-event-list,.omvisning-pa-rorosmeieriet-wuvWIR > footer > a[target="_self"]`
 
 ### Page should contain a level-one heading
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ukm norge trøndelag FKF
 
-**Timestamp:** 2026-12-04T00:48:56.829Z
+**Timestamp:** 2026-12-04T13:47:10.340Z
 **URL:** [https://www.ukm.no/](https://www.ukm.no/)
 **Total Violations:** 2
 
@@ -42,19 +42,20 @@
 - `a[aria-label="UKM Nordhordland lokalfestival"]`
 - `.grayscale.block[aria-label="KICK OFF"]`
 - `.grayscale.block:nth-child(2)`
+- `.grayscale.block[aria-label="i Andebu"]`
 - `.grayscale.block[aria-label="Larvik høst 26"]`
 - `.grayscale.block[aria-label="Workshop; maske i leire"]`
-- `.grayscale.block:nth-child(5)`
+- `.grayscale.block:nth-child(6)`
 - `.grayscale.block[aria-label="Kunstutstilling"]`
 - `.grayscale.block[aria-label="Ullern og Vestre Aker Kick Off"]`
 - `.grayscale.block[aria-label="UKM Barn Malvik"]`
-- `.grayscale.block:nth-child(9)`
+- `.grayscale.block:nth-child(10)`
 - `.grayscale.block[aria-label="UKM Sandefjord 2026"]`
 - `.grayscale.block[aria-label="Ung kulturfestival"]`
 - `.grayscale.block[aria-label="Holmestrand"]`
 - `.grayscale.block[aria-label="Bandworkshop"]`
-- `.grayscale.block:nth-child(14)`
 - `.grayscale.block:nth-child(15)`
+- `.grayscale.block:nth-child(16)`
 - `.grayscale.block[aria-label="Arrangør Trondheim-Tråante"]`
 - `.grayscale.block[aria-label="band workshop med orkland 2026"]`
 - `.grayscale.block[aria-label="UKM Band Tour 2026"]`
@@ -63,7 +64,6 @@
 - `.grayscale.block[aria-label="UKM Band Tour Nordkapp"]`
 - `.grayscale.block[aria-label="Kræsjkurs i band Hvittingfoss"]`
 - `.grayscale.block[aria-label="Band Tour Alta"]`
-- `.grayscale.block:nth-child(24)`
 
 ### Page should contain a level-one heading
 

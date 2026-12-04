@@ -1,6 +1,6 @@
 # WCAG Violations Report for Studentsamskipnaden i Agder
 
-**Timestamp:** 2026-12-04T00:35:14.837Z
+**Timestamp:** 2026-12-04T13:44:51.750Z
 **URL:** [https://www.sia.no/](https://www.sia.no/)
 **Total Violations:** 11
 
@@ -166,7 +166,7 @@
 #### Affected Elements:
 
 - `.desktop-navbar__logo`
-- `#react-select-3-input`
 - `#react-select-4-input`
+- `#react-select-5-input`
 - `.desktop-navbar__search-btn`
 - `.desktop-navbar__hamburger`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stor-elvdal kommune
 
-**Timestamp:** 2026-12-04T00:45:34.681Z
+**Timestamp:** 2026-12-04T13:43:16.237Z
 **URL:** [https://www.stor-elvdal.kommune.no/](https://www.stor-elvdal.kommune.no/)
 **Total Violations:** 8
 
@@ -75,7 +75,7 @@
 - **Description:** Ensure links have discernible text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 9
+- **Count:** 10
 
 #### Affected Elements:
 
@@ -86,6 +86,7 @@
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(4) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(5) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(6) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
+- `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(7) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
 - `a[data-id="234"]`
 - `a[data-id="235"]`
 
@@ -109,7 +110,7 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 35
+- **Count:** 36
 
 #### Affected Elements:
 
@@ -137,12 +138,13 @@
 - `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(3) > .sc-92d550d1-1.kIMNTn`
 - `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, img[alt="Illustrasjon for dugurdssang"]`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-7a6549a8-0`
-- `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB > .cm-visually-hidden`
+- `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB.sc-7008ad0c-2[scale="0.5"]:nth-child(1) > .cm-visually-hidden`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eEhJKC.sc-7008ad0c-2[scale="0.75"]:nth-child(2) > .cm-visually-hidden`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eSaJHT.sc-7008ad0c-2[scale="1"]:nth-child(3) > .cm-visually-hidden`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .esmnbR > .cm-visually-hidden`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eSaJHT.sc-7008ad0c-2[scale="1"]:nth-child(5) > .cm-visually-hidden`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eEhJKC.sc-7008ad0c-2[scale="0.75"]:nth-child(6) > .cm-visually-hidden`
+- `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB.sc-7008ad0c-2[scale="0.5"]:nth-child(7) > .cm-visually-hidden`
 - `div[data-id="55"]`
 - `div[data-id="56"]`
 - `div[data-id="21"]`

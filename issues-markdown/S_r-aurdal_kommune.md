@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sør-aurdal kommune
 
-**Timestamp:** 2026-12-04T00:43:24.677Z
+**Timestamp:** 2026-12-04T13:40:54.183Z
 **URL:** [https://www.sor-aurdal.kommune.no/](https://www.sor-aurdal.kommune.no/)
 **Total Violations:** 5
 
@@ -68,7 +68,7 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 16
+- **Count:** 19
 
 #### Affected Elements:
 
@@ -80,9 +80,12 @@
 - `.container > ul`
 - `.container > .webPartBunnLink`
 - `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_45 > h2`
-- `.event-date`
-- `h3`
-- `.event-location`
+- `.event:nth-child(1) > .event-date`
+- `.event:nth-child(1) > .event-text > h3`
+- `.event:nth-child(1) > .event-text > .event-location`
+- `.event:nth-child(2) > .event-date`
+- `.event:nth-child(2) > .event-text > h3`
+- `.event:nth-child(2) > .event-text > .event-location`
 - `.calWPFooter`
 - `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_174 > h2`
 - `.client-content-widget > p`

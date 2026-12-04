@@ -1,6 +1,6 @@
 # WCAG Violations Report for Family Sports Club AS
 
-**Timestamp:** 2026-12-04T00:22:30.416Z
+**Timestamp:** 2026-12-04T13:20:41.387Z
 **URL:** [https://sporty.no/](https://sporty.no/)
 **Total Violations:** 5
 
