@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kulturfabrikken sortland KF
 
-**Timestamp:** 2026-12-02T20:45:07.346Z
+**Timestamp:** 2026-12-04T00:20:38.590Z
 **URL:** [https://kulturfabrikkensortland.no/](https://kulturfabrikkensortland.no/)
 **Total Violations:** 5
 
@@ -68,22 +68,22 @@
 - `.main-page-navigation`
 - `.\35 491.\35 441.item:nth-child(1) > .image-wrapper`
 - `.\35 491.\35 441.item:nth-child(1) > .item-link`
-- `.\35 495.\31 090.\35 441 > .image-wrapper`
-- `.\35 495.\31 090.\35 441 > .item-link`
-- `.\35 569.\35 578.\35 441 > .image-wrapper`
-- `.\35 569.\35 578.\35 441 > .item-link`
-- `.\35 491.\35 441.item:nth-child(6) > .image-wrapper`
-- `.\35 491.\35 441.item:nth-child(6) > .item-link`
+- `.\35 491.\35 441.item:nth-child(2) > .image-wrapper`
+- `.\35 491.\35 441.item:nth-child(2) > .item-link`
 - `.\35 574.\31 090.\35 441 > .image-wrapper`
 - `.\35 574.\31 090.\35 441 > .item-link`
-- `.\35 494.\35 491.\35 441:nth-child(13) > .image-wrapper`
-- `.\35 494.\35 491.\35 441:nth-child(13) > .item-link`
-- `.\35 492.\35 495.\35 493:nth-child(14) > .image-wrapper`
-- `.\35 492.\35 495.\35 493:nth-child(14) > .item-link`
-- `.\35 492.\35 495.\35 493:nth-child(15) > .image-wrapper`
-- `.\35 492.\35 495.\35 493:nth-child(15) > .item-link`
+- `.\35 494.\35 491.\35 441:nth-child(9) > .image-wrapper`
+- `.\35 494.\35 491.\35 441:nth-child(9) > .item-link`
+- `.\35 495.\35 492.\35 493:nth-child(10) > .image-wrapper`
+- `.\35 495.\35 492.\35 493:nth-child(10) > .item-link`
+- `.\35 495.\35 492.\35 493:nth-child(11) > .image-wrapper`
+- `.\35 495.\35 492.\35 493:nth-child(11) > .item-link`
+- `.\35 491.\35 441.item:nth-child(14) > .image-wrapper`
+- `.\35 491.\35 441.item:nth-child(14) > .item-link`
 - `.\35 493.\31 091.\35 441 > .image-wrapper`
 - `.\35 493.\31 091.\35 441 > .item-link`
+- `.\35 650.\35 578.\35 494 > .image-wrapper`
+- `.\35 650.\35 578.\35 494 > .item-link`
 - `#grid > .see-all[onclick="ShowAllPrograms(event, this);"][href="#"]`
 - `.bottom-section > .container`
 - `.order-item.col-sm-6.col-12:nth-child(1) > .order-title`

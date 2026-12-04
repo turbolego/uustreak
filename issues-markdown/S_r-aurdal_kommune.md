@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sør-aurdal kommune
 
-**Timestamp:** 2026-12-02T20:54:26.231Z
+**Timestamp:** 2026-12-04T00:43:24.677Z
 **URL:** [https://www.sor-aurdal.kommune.no/](https://www.sor-aurdal.kommune.no/)
 **Total Violations:** 5
 
@@ -24,7 +24,7 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 7
+- **Count:** 8
 
 #### Affected Elements:
 
@@ -35,6 +35,7 @@
 - `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(5) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
 - `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(6) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
 - `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(7) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+- `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(8) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
 
 ### Frames must have an accessible name
 
