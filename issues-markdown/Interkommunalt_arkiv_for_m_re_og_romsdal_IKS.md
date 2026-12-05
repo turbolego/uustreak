@@ -1,6 +1,6 @@
 # WCAG Violations Report for Interkommunalt arkiv for møre og romsdal IKS
 
-**Timestamp:** 2026-12-04T13:28:17.705Z
+**Timestamp:** 2026-12-05T06:36:28.303Z
 **URL:** [https://ikamr.no/](https://ikamr.no/)
 **Total Violations:** 1
 

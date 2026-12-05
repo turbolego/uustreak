@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hemit HF
 
-**Timestamp:** 2026-12-04T13:25:22.280Z
+**Timestamp:** 2026-12-05T06:36:52.714Z
 **URL:** [https://www.hemit.no/](https://www.hemit.no/)
 **Total Violations:** 1
 

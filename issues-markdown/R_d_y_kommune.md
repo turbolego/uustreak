@@ -1,6 +1,6 @@
 # WCAG Violations Report for Rødøy kommune
 
-**Timestamp:** 2026-12-04T13:40:27.467Z
+**Timestamp:** 2026-12-05T06:48:35.550Z
 **URL:** [https://www.rodoy.kommune.no/](https://www.rodoy.kommune.no/)
 **Total Violations:** 1
 

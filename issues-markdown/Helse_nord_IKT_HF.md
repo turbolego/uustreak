@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helse nord IKT HF
 
-**Timestamp:** 2026-12-04T13:25:09.361Z
+**Timestamp:** 2026-12-05T06:33:53.344Z
 **URL:** [https://www.helsenordikt.no/](https://www.helsenordikt.no/)
 **Total Violations:** 1
 

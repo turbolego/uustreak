@@ -1,6 +1,6 @@
 # WCAG Violations Report for Meråker kommune
 
-**Timestamp:** 2026-12-04T13:32:13.837Z
+**Timestamp:** 2026-12-05T06:41:16.611Z
 **URL:** [https://www.meraker.kommune.no/](https://www.meraker.kommune.no/)
 **Total Violations:** 2
 

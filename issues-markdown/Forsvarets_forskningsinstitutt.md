@@ -1,6 +1,6 @@
 # WCAG Violations Report for Forsvarets forskningsinstitutt
 
-**Timestamp:** 2026-12-04T13:22:12.012Z
+**Timestamp:** 2026-12-05T06:33:41.573Z
 **URL:** [https://www.ffi.no/](https://www.ffi.no/)
 **Total Violations:** 1
 

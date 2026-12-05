@@ -1,6 +1,6 @@
 # WCAG Violations Report for Høgskolen i molde
 
-**Timestamp:** 2026-12-04T13:25:39.560Z
+**Timestamp:** 2026-12-05T06:37:13.846Z
 **URL:** [https://www.himolde.no/](https://www.himolde.no/)
 **Total Violations:** 1
 

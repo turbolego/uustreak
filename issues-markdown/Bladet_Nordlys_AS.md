@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bladet Nordlys AS
 
-**Timestamp:** 2026-12-04T13:14:50.948Z
+**Timestamp:** 2026-12-05T06:23:51.806Z
 **URL:** [https://www.nordlys.no/](https://www.nordlys.no/)
 **Total Violations:** 7
 
@@ -28,7 +28,7 @@
 
 #### Affected Elements:
 
-- `.rodimus-complex-front[data-group="ghost"]:nth-child(37) > brick-teaser-group-v1[data-color-skin="custom-one"][data-layout="block"] > header > h2`
+- `.rodimus-complex-front[data-group="ghost"]:nth-child(37) > brick-teaser-group-v1 > header > h2`
 
 ### Frames must have an accessible name
 

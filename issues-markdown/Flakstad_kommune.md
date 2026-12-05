@@ -1,6 +1,6 @@
 # WCAG Violations Report for Flakstad kommune
 
-**Timestamp:** 2026-12-04T13:22:06.617Z
+**Timestamp:** 2026-12-05T06:30:44.789Z
 **URL:** [https://flakstad.kommune.no/](https://flakstad.kommune.no/)
 **Total Violations:** 3
 

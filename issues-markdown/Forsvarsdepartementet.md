@@ -1,6 +1,6 @@
 # WCAG Violations Report for Forsvarsdepartementet
 
-**Timestamp:** 2026-12-04T13:23:27.399Z
+**Timestamp:** 2026-12-05T06:31:06.987Z
 **URL:** [https://www.regjeringen.no/no/dep/fd/id380/](https://www.regjeringen.no/no/dep/fd/id380/)
 **Total Violations:** 2
 

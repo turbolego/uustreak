@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tromsø brann og redning KF
 
-**Timestamp:** 2026-12-04T13:46:36.303Z
+**Timestamp:** 2026-12-05T06:58:54.738Z
 **URL:** [https://www.tromsobrannogredning.no/](https://www.tromsobrannogredning.no/)
 **Total Violations:** 7
 

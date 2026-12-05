@@ -1,6 +1,6 @@
 # WCAG Violations Report for Deloitte Norge
 
-**Timestamp:** 2026-12-04T13:19:42.072Z
+**Timestamp:** 2026-12-05T06:27:03.099Z
 **URL:** [https://www.deloitte.com/no/no.html](https://www.deloitte.com/no/no.html)
 **Total Violations:** 5
 
@@ -50,14 +50,14 @@
 
 - `#search-button`
 - `button[aria-label="nettstedvelger"]`
-- `#promo-v3-54e5031b`
-- `#promo-v3-85006f3f`
-- `#promo-v3-074d42d6`
-- `#promo-v3-45210262`
-- `#promo-v3-02909fec`
-- `#promo-v3-efa27f51`
-- `#promo-v3-9743f22d`
-- `#promo-v3-39680e62`
+- `#promo-v3-9563b668`
+- `#promo-v3-fb237564`
+- `#promo-v3-8007decc`
+- `#promo-v3-fc3bd3f5`
+- `#promo-v3-b6b4db36`
+- `#promo-v3-3188bf60`
+- `#promo-v3-3c26c8e8`
+- `#promo-v3-397ad1b7`
 - `.ot-cookie-policy-link`
 
 ### <ul> and <ol> must only directly contain <li>, <script> or <template> elements

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sirkla ressurs AS
 
-**Timestamp:** 2026-12-04T13:41:38.677Z
+**Timestamp:** 2026-12-05T06:49:53.748Z
 **URL:** [https://www.sirklaressurs.no/](https://www.sirklaressurs.no/)
 **Total Violations:** 5
 

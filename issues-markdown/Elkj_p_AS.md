@@ -1,6 +1,6 @@
 # WCAG Violations Report for Elkjøp AS
 
-**Timestamp:** 2026-12-04T13:20:15.141Z
+**Timestamp:** 2026-12-05T06:28:37.708Z
 **URL:** [https://www.elkjop.no/](https://www.elkjop.no/)
 **Total Violations:** 1
 
@@ -16,4 +16,4 @@
 
 #### Affected Elements:
 
-- `.cms-header`
+- `.group-has-\[\.system-notification-header\]\/top-header\:hidden`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jomfruland nasjonalpark
 
-**Timestamp:** 2026-12-04T13:28:51.750Z
+**Timestamp:** 2026-12-05T06:37:00.541Z
 **URL:** [https://jomfrulandnasjonalpark.no/](https://jomfrulandnasjonalpark.no/)
 **Total Violations:** 10
 

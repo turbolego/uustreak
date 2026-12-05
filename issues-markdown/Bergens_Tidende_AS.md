@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergens Tidende AS
 
-**Timestamp:** 2026-12-04T13:15:53.720Z
+**Timestamp:** 2026-12-05T06:23:24.461Z
 **URL:** [https://www.bt.no/](https://www.bt.no/)
 **Total Violations:** 4
 
@@ -12,16 +12,11 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 6
+- **Count:** 1
 
 #### Affected Elements:
 
-- `#feed > smart-frame > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(1) > a`
-- `#feed > smart-frame > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(2) > a`
-- `#feed > smart-frame > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(3) > a`
-- `#feed > smart-frame > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(4) > a`
-- `#feed > smart-frame > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(5) > a`
-- `#feed > smart-frame > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(6) > a`
+- `iframe[title="widget"], span`
 
 ### Frames must have an accessible name
 
@@ -33,7 +28,7 @@
 
 #### Affected Elements:
 
-- `#feed > smart-frame > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"]`
+- `#feed > smart-frame[data-pulse-provider-id="bt"] > iframe[allowtransparency=""][allow="web-share"][allowfullscreen=""]`
 
 ### Elements must have their visible text as part of their accessible name
 

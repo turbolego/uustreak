@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ukm norge trøndelag FKF
 
-**Timestamp:** 2026-12-04T13:47:10.340Z
+**Timestamp:** 2026-12-05T06:59:31.277Z
 **URL:** [https://www.ukm.no/](https://www.ukm.no/)
 **Total Violations:** 2
 
@@ -17,45 +17,46 @@
 #### Affected Elements:
 
 - `a[aria-label="CREW - Tokke og Vinje"]`
-- `a[aria-label="Åpen dansesal med Lise"]`
 - `a[aria-label="KickOff i Harstad"]`
 - `a[href$="2026-vang-vang"]`
 - `a[aria-label="Mangakurs"]`
 - `a[aria-label="Arendal"]`
 - `a[aria-label="Pepperkakeverksted"]`
 - `a[aria-label="Åpen scene"]`
+- `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(8)`
 - `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(9)`
-- `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(10)`
 - `a[aria-label="Juleverksted med UKM Oppdal"]`
-- `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(12)`
+- `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(11)`
 - `a[aria-label="GAMING KVELD PÅ B7"]`
 - `a[aria-label="Lær å streame – fra scratch!"]`
-- `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(15)`
+- `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(14)`
 - `a[aria-label="Aure og Smøla 2027"]`
 - `a[aria-label="UKM-festivalen i Vestfold"]`
 - `a[aria-label="UKM Ringebu"]`
 - `a[aria-label="Kick-off"]`
-- `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(20)`
+- `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(19)`
 - `a[aria-label="UKM Oppdal 2027"]`
 - `a[href$="2027-asker-asker"]`
-- `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(23)`
+- `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(22)`
 - `a[aria-label="UKM Nordhordland lokalfestival"]`
+- `a[aria-label="Kvitsøy og Randaberg"]`
+- `.grayscale.block[aria-label="Åpen dansesal med Lise"]`
 - `.grayscale.block[aria-label="KICK OFF"]`
-- `.grayscale.block:nth-child(2)`
+- `.grayscale.block:nth-child(3)`
 - `.grayscale.block[aria-label="i Andebu"]`
 - `.grayscale.block[aria-label="Larvik høst 26"]`
 - `.grayscale.block[aria-label="Workshop; maske i leire"]`
-- `.grayscale.block:nth-child(6)`
+- `.grayscale.block:nth-child(7)`
 - `.grayscale.block[aria-label="Kunstutstilling"]`
 - `.grayscale.block[aria-label="Ullern og Vestre Aker Kick Off"]`
 - `.grayscale.block[aria-label="UKM Barn Malvik"]`
-- `.grayscale.block:nth-child(10)`
+- `.grayscale.block:nth-child(11)`
 - `.grayscale.block[aria-label="UKM Sandefjord 2026"]`
 - `.grayscale.block[aria-label="Ung kulturfestival"]`
 - `.grayscale.block[aria-label="Holmestrand"]`
 - `.grayscale.block[aria-label="Bandworkshop"]`
-- `.grayscale.block:nth-child(15)`
 - `.grayscale.block:nth-child(16)`
+- `.grayscale.block:nth-child(17)`
 - `.grayscale.block[aria-label="Arrangør Trondheim-Tråante"]`
 - `.grayscale.block[aria-label="band workshop med orkland 2026"]`
 - `.grayscale.block[aria-label="UKM Band Tour 2026"]`
@@ -63,7 +64,6 @@
 - `.grayscale.block[aria-label="DJ kurs med Sebastian"]`
 - `.grayscale.block[aria-label="UKM Band Tour Nordkapp"]`
 - `.grayscale.block[aria-label="Kræsjkurs i band Hvittingfoss"]`
-- `.grayscale.block[aria-label="Band Tour Alta"]`
 
 ### Page should contain a level-one heading
 

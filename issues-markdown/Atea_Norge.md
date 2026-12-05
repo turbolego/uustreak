@@ -1,10 +1,22 @@
 # WCAG Violations Report for Atea Norge
 
-**Timestamp:** 2026-12-04T13:14:12.371Z
+**Timestamp:** 2026-12-05T06:22:45.977Z
 **URL:** [https://www.atea.no/](https://www.atea.no/)
-**Total Violations:** 6
+**Total Violations:** 8
 
 ## Violation Details
+
+### Elements must only use supported ARIA attributes
+
+- **Impact:** critical
+- **Description:** Ensure an element's role supports its ARIA attributes
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright
+- **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `#widget2, .ytmVideoInfoVideoTitle`
 
 ### ARIA role should be appropriate for the element
 
@@ -41,6 +53,18 @@
 #### Affected Elements:
 
 - `#widget2, #movie_player`
+
+### Buttons must have discernible text
+
+- **Impact:** critical
+- **Description:** Ensure buttons have discernible text
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright
+- **Tags:** cat.name-role-value, wcag2a, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `#widget2, .ytmVideoInfoChannelAvatar`
 
 ### Frames with focusable content must not have tabindex=-1
 

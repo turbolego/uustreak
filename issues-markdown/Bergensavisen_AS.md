@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergensavisen AS
 
-**Timestamp:** 2026-12-04T13:15:28.849Z
+**Timestamp:** 2026-12-05T06:23:56.333Z
 **URL:** [https://www.ba.no/](https://www.ba.no/)
 **Total Violations:** 4
 
@@ -40,7 +40,7 @@
 
 #### Affected Elements:
 
-- `img[loading="eager"]`
+- `img[height="80"]`
 
 ### All page content should be contained by landmarks
 

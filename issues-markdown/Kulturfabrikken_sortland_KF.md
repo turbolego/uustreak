@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kulturfabrikken sortland KF
 
-**Timestamp:** 2026-12-04T13:29:57.473Z
+**Timestamp:** 2026-12-05T06:39:03.460Z
 **URL:** [https://kulturfabrikkensortland.no/](https://kulturfabrikkensortland.no/)
 **Total Violations:** 5
 
@@ -68,22 +68,22 @@
 - `.main-page-navigation`
 - `.\35 491.\35 441.item:nth-child(1) > .image-wrapper`
 - `.\35 491.\35 441.item:nth-child(1) > .item-link`
-- `.\35 491.\35 441.item:nth-child(2) > .image-wrapper`
-- `.\35 491.\35 441.item:nth-child(2) > .item-link`
 - `.\35 574.\31 090.\35 441 > .image-wrapper`
 - `.\35 574.\31 090.\35 441 > .item-link`
-- `.\35 491.\35 494.\35 441:nth-child(9) > .image-wrapper`
-- `.\35 491.\35 494.\35 441:nth-child(9) > .item-link`
-- `.\35 495.\35 492.\35 493:nth-child(10) > .image-wrapper`
-- `.\35 495.\35 492.\35 493:nth-child(10) > .item-link`
-- `.\35 495.\35 492.\35 493:nth-child(11) > .image-wrapper`
-- `.\35 495.\35 492.\35 493:nth-child(11) > .item-link`
-- `.\35 491.\35 441.item:nth-child(14) > .image-wrapper`
-- `.\35 491.\35 441.item:nth-child(14) > .item-link`
+- `.\35 491.\35 494.\35 441:nth-child(7) > .image-wrapper`
+- `.\35 491.\35 494.\35 441:nth-child(7) > .item-link`
+- `.\35 495.\35 492.\35 493:nth-child(8) > .image-wrapper`
+- `.\35 495.\35 492.\35 493:nth-child(8) > .item-link`
+- `.\35 495.\35 492.\35 493:nth-child(9) > .image-wrapper`
+- `.\35 495.\35 492.\35 493:nth-child(9) > .item-link`
+- `.\35 491.\35 441.item:nth-child(12) > .image-wrapper`
+- `.\35 491.\35 441.item:nth-child(12) > .item-link`
 - `.\35 493.\31 091.\35 441 > .image-wrapper`
 - `.\35 493.\31 091.\35 441 > .item-link`
 - `.\35 578.\35 650.\35 493 > .image-wrapper`
 - `.\35 578.\35 650.\35 493 > .item-link`
+- `.\35 578.\35 493.\31 090:nth-child(19) > .image-wrapper`
+- `.\35 578.\35 493.\31 090:nth-child(19) > .item-link`
 - `#grid > .see-all[onclick="ShowAllPrograms(event, this);"][href="#"]`
 - `.bottom-section > .container`
 - `.order-item.col-sm-6.col-12:nth-child(1) > .order-title`

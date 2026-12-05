@@ -1,6 +1,6 @@
 # WCAG Violations Report for Synsam Norge AS
 
-**Timestamp:** 2026-12-04T13:45:03.774Z
+**Timestamp:** 2026-12-05T06:57:17.475Z
 **URL:** [https://www.synsam.no/](https://www.synsam.no/)
 **Total Violations:** 2
 
@@ -24,7 +24,7 @@
 - **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 79
+- **Count:** 78
 
 #### Affected Elements:
 
@@ -33,21 +33,20 @@
 - `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(2)`
 - `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(3)`
 - `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(4)`
-- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(5)`
 - `a[aria-label="Fellepini G1 Grey Black S/M"]`
+- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(6)`
 - `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(7)`
-- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(8)`
 - `a[aria-label="Fellepini G1 Pink Pink S/M"]`
-- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(10)`
+- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(9)`
 - `a[aria-label="Fellepini G5 Grey Black XS"]`
+- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(11)`
 - `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(12)`
-- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(13)`
 - `a[aria-label="Oscar Eide G3 Grey Black M/L"]`
-- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(15)`
+- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(14)`
 - `a[aria-label="Oscar Eide G3 Grey Green M/L"]`
 - `a[aria-label="Fellepini G3 Grey White L"]`
+- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(17)`
 - `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(18)`
-- `.ContentSection_content-section__roiLZ:nth-child(4) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(19)`
 - `a[aria-label="Fellepini G5 Pink Pink XS"]`
 - `a[aria-label="Erling Haaland HAL S60 C1 5917"]`
 - `a[aria-label="Erling Haaland HAL S60 C6 5917"]`
@@ -82,7 +81,7 @@
 - `a[aria-label="Gucci GG1680S 001 5217"]`
 - `a[aria-label="Ray-Ban Wayfarer RB2140 901 50"]`
 - `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(19)`
-- `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(20)`
+- `.ProductCard_product-card__ccISC:nth-child(20)`
 - `a[aria-label="Prada PR 17WS 2AU8C1 4920"]`
 - `a[aria-label="Prada PR 26ZS 14L09Z 5516"]`
 - `.ProductCard_product-card__ccISC:nth-child(23)`

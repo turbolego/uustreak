@@ -1,6 +1,6 @@
 # WCAG Violations Report for Adresseavisen AS
 
-**Timestamp:** 2026-12-04T13:11:34.695Z
+**Timestamp:** 2026-12-05T06:20:17.658Z
 **URL:** [https://www.adressa.no/](https://www.adressa.no/)
 **Total Violations:** 8
 
@@ -18,18 +18,6 @@
 
 - `.left`
 - `.right`
-
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- `#dakapo_postopbar, button`
 
 ### Frames must have an accessible name
 
@@ -53,7 +41,7 @@
 
 #### Affected Elements:
 
-- `.gridspotlightside.life20.hot50 > a > .t100 > h4`
+- `.flipped.OnePlusXTeasers.grid:nth-child(1) > .gridspotlightside.life40.hot50 > a > .t100 > h3`
 
 ### Main landmark should not be contained in another landmark
 
@@ -65,105 +53,105 @@
 
 #### Affected Elements:
 
-- `.Bundles:nth-child(1) > .OnePlusXTeasers.grid > .gridspotlight.card-size-large.hot60 > a > .t100`
-- `.variant-a.is-section-sport-skin.is-skin > a > .t100`
-- `.Bundles:nth-child(1) > .OnePlusXTeasers.grid > .gridspotlightside.life40.hot50:nth-child(3) > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(1) > .gridspotlightside.life20.hot50 > a > .t100`
-- `.life60.gridspotlight.card-size-large > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(1) > .grade.gridspotlightside.life40 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(4) > .life20.gridtriple.hot50:nth-child(1) > a > .t100`
-- `.ThreeTeasers.grid:nth-child(4) > .is-section-sport-skin.is-skin.life20 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(4) > .life20.gridtriple.hot50:nth-child(3) > a > .t100`
-- `.grade.is-section-kultur-skin.gridspotlight > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(9) > .is-section-kultur-skin.is-skin.gridspotlightside > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(9) > .is-section-sport-skin.hot60.is-skin > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(9) > .no-image.is-hendelse-skin.is-skin > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(11) > .gridspotlightside.life20.hot50 > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(11) > .is-section-kultur-skin.gridspotlight.card-size-large > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(11) > .is-section-kultur-skin.is-skin.gridspotlightside > a > .t100`
-- `.life60.is-section-kultur-skin.hot70 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(13) > .is-section-mn24-skin.is-skin.life20 > a > .t100`
-- `.variant-a.gridtriple.life40 > a > .t100`
-- `.AdWithTeaser.grid:nth-child(15) > .hot70.gridtriple.life40 > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(16) > .gridspotlight.hot70.card-size-large > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(16) > .gridspotlightside.life20.hot50:nth-child(2) > a > .t100`
-- `.variant-a.opinion.is-section-meninger-skin > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(16) > .no-image.is-hendelse-skin.is-skin > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(19) > .gridspotlightside.life20.hot50:nth-child(1) > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(19) > .gridspotlight.card-size-large.hot60 > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(19) > .gridspotlightside.life40.hot50 > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(19) > .no-image.is-hendelse-skin.is-skin > a > .t100`
-- `.is-section-mn24-skin.hot70.is-skin > a > .t100`
-- `.ThreeTeasers.grid:nth-child(20) > .hot70.gridtriple.life40:nth-child(2) > a > .t100`
-- `.ThreeTeasers.grid:nth-child(20) > .life20.gridtriple.hot50 > a > .t100`
-- `.is-hendelse-skin.hot70.is-skin > a > .t100`
-- `.ThreeTeasers.grid:nth-child(22) > .is-hendelse-skin.is-skin.life20:nth-child(2) > a > .t100`
-- `.ThreeTeasers.grid:nth-child(22) > .is-section-sport-skin.hot60.is-skin > a > .t100`
-- `.grade.life60.is-section-kultur-skin > a > .t100`
-- `.ThreeTeasers.grid:nth-child(23) > .hot60.life20.gridtriple > a > .t100`
-- `.is-section-sport-skin.life60.hot70 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(25) > .is-section-mn24-skin.is-skin.life20 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(25) > .gridtriple.life40.hot50 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(25) > .opinion.is-section-meninger-skin.is-skin > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(26) > .gridspotlight.card-size-large.hot60 > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(26) > .hot60.gridspotlightside.life40 > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(26) > .life60.hot70.gridspotlightside > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(28) > .hot60.gridspotlightside.life20 > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(28) > .gridspotlight.hot70.card-size-large > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(28) > .is-hendelse-skin.is-skin.gridspotlightside > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(28) > .no-image.gridspotlightside.life20 > a > .t100`
-- `.AdWithTeaser.flipped.grid:nth-child(29) > .life20.gridtriple.hot50 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(30) > .gridtriple.life40.hot50 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(30) > .hot60.life20.gridtriple > a > .t100`
-- `.breakingvarsel > a > .t100`
-- `.AdWithTeaser.grid:nth-child(32) > .is-section-kultur-skin.hot70.is-skin > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(33) > .is-section-kultur-skin.gridspotlight.card-size-large > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(33) > .opinion.is-section-meninger-skin.is-skin > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(33) > .no-image.gridspotlightside.life20 > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(33) > .grade.gridspotlightside.life40 > a > .t100`
-- `.AdWithTeaser.flipped.grid:nth-child(34) > .life20.gridtriple.hot50 > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(36) > .gridspotlightside.life20.hot50:nth-child(1) > a > .t100`
+- `.variant-c > a > .t100`
 - `.is-section-mn24-skin.gridspotlight.card-size-large > a > .t100`
-- `.is-section-mn24-skin.is-skin.gridspotlightside > a > .t100`
-- `.variant-a.life20.gridtriple > a > .t100`
-- `.ThreeTeasers.grid:nth-child(38) > .life20.gridtriple.hot50:nth-child(1) > a > .t100`
-- `.ThreeTeasers.grid:nth-child(38) > .life20.gridtriple.hot50:nth-child(2) > a > .t100`
-- `.ThreeTeasers.grid:nth-child(38) > .is-section-mn24-skin.is-skin.life20 > a > .t100`
-- `.AdWithTeaser.flipped.grid:nth-child(39) > .gridtriple.life40.hot50 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(40) > .is-hendelse-skin.is-skin.life20 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(40) > .life20.gridtriple.hot50:nth-child(2) > a > .t100`
-- `.ThreeTeasers.grid:nth-child(40) > .life20.gridtriple.hot50:nth-child(3) > a > .t100`
-- `.AdWithTeaser.grid:nth-child(41) > .is-hendelse-skin.is-skin.life20 > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(42) > .gridspotlight.card-size-large.hot60 > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(42) > .opinion.is-section-meninger-skin.is-skin > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(42) > .is-section-kultur-skin.is-skin.gridspotlightside > a > .t100`
-- `.hot60.gridspotlightside.life40:nth-child(1) > a > .t100`
-- `.opinion.is-section-meninger-skin.gridspotlight > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(43) > .hot60.gridspotlightside.life40:nth-child(3) > a > .t100`
+- `.Bundles:nth-child(1) > .OnePlusXTeasers.grid > .hot70.life60.gridspotlightside > a > .t100`
+- `.is-rbk-skin > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(1) > .gridspotlightside.life40.hot50 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(1) > .gridspotlight.hot70.card-size-large > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(1) > .no-image.life20.gridspotlightside > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(1) > .hot70.life60.gridspotlightside > a > .t100`
+- `.ThreeTeasers.grid:nth-child(4) > .is-section-sport-skin.hot60.life20 > a > .t100`
+- `.opinion.is-section-sport-skin.hot70 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(4) > .hot70.gridtriple.life40:nth-child(3) > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(9) > .gridspotlight.hot70.card-size-large > a > .t100`
+- `.is-section-mn24-skin.life60.gridspotlightside > a > .t100`
+- `.hot60.life20.gridspotlightside > a > .t100`
+- `.breaking > a > .t100`
+- `.is-section-kultur-skin.hot60.gridspotlightside > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(11) > .gridspotlight.card-size-large.life60 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(11) > .is-hendelse-skin.life20.gridspotlightside > a > .t100`
+- `.ThreeTeasers.grid:nth-child(13) > .is-section-sport-skin.life20.is-skin:nth-child(1) > a > .t100`
+- `.ThreeTeasers.grid:nth-child(13) > .is-section-sport-skin.hot60.is-skin > a > .t100`
+- `.ThreeTeasers.grid:nth-child(13) > .is-section-sport-skin.life20.is-skin:nth-child(3) > a > .t100`
+- `.AdWithTeaser.grid:nth-child(15) > .hot70.gridtriple.life40 > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(16) > .grade.is-section-kultur-skin.gridspotlight > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(16) > .life20.gridspotlightside.hot50:nth-child(2) > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(16) > .is-section-meninger-skin.opinion.life20 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(19) > .is-section-meninger-skin.opinion.gridspotlightside > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(19) > .is-section-kultur-skin.gridspotlight.card-size-large > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(19) > .life20.gridspotlightside.hot50 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(20) > .gridtriple.life40.hot50:nth-child(1) > a > .t100`
+- `.variant-a.is-section-sport-skin.is-skin > a > .t100`
+- `.ThreeTeasers.grid:nth-child(20) > .life20.gridtriple.hot50 > a > .t100`
+- `.is-section-sport-skin.gridspotlight.card-size-large > a > .t100`
+- `.is-section-mn24-skin.hot70.gridspotlightside > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(22) > .life20.gridspotlightside.hot50 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(23) > .is-section-kultur-skin.is-skin.gridtriple > a > .t100`
+- `.ThreeTeasers.grid:nth-child(23) > .life20.gridtriple.hot50 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(23) > .hot70.gridtriple.life40 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(25) > .life20.gridspotlightside.hot50 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(25) > .is-section-kultur-skin.gridspotlight.hot70 > a > .t100`
+- `.grade.gridspotlightside.life40 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(26) > .gridtriple.life40.hot50 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(26) > .is-section-mn24-skin.life20.is-skin > a > .t100`
+- `.ThreeTeasers.grid:nth-child(26) > .is-section-sport-skin.life20.is-skin > a > .t100`
+- `.ThreeTeasers.grid:nth-child(28) > .is-section-kultur-skin.is-skin.gridtriple > a > .t100`
+- `.ThreeTeasers.grid:nth-child(28) > .life20.gridtriple.hot50:nth-child(2) > a > .t100`
+- `.ThreeTeasers.grid:nth-child(28) > .life20.gridtriple.hot50:nth-child(3) > a > .t100`
+- `.is-section-sport-skin.hot70.life60 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(30) > .life20.gridtriple.hot50 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(30) > .no-image.is-hendelse-skin.is-skin > a > .t100`
+- `.ThreeTeasers.grid:nth-child(30) > .variant-a.gridtriple.life40 > a > .t100`
+- `.AdWithTeaser.grid:nth-child(32) > .life20.gridtriple.hot50 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(33) > .hot70.life60.gridtriple > a > .t100`
+- `.variant-a.is-section-meninger-skin.opinion > a > .t100`
+- `.ThreeTeasers.grid:nth-child(33) > .life20.gridtriple.hot50:nth-child(3) > a > .t100`
+- `.AdWithTeaser.flipped.grid:nth-child(34) > .life20.gridtriple.hot50 > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(36) > .gridspotlight.card-size-large.hot60 > a > .t100`
+- `.is-section-mn24-skin.life20.gridspotlightside > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(36) > .is-hendelse-skin.life20.gridspotlightside:nth-child(3) > a > .t100`
+- `.no-image.is-hendelse-skin.life20 > a > .t100`
+- `.AdWithTeaser.grid:nth-child(37) > .is-section-mn24-skin.life20.is-skin > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(38) > .is-section-meninger-skin.opinion.life20 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(38) > .gridspotlight.card-size-large.hot60 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(38) > .gridspotlightside.life40.hot50 > a > .t100`
+- `.AdWithTeaser.flipped.grid:nth-child(39) > .hot60.gridtriple.life40 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(40) > .grade.is-section-kultur-skin.life60 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(40) > .gridtriple.life40.hot50 > a > .t100`
+- `.ThreeTeasers.grid:nth-child(40) > .is-hendelse-skin.life20.is-skin > a > .t100`
+- `.grade.gridtriple.life40 > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(42) > .is-section-kultur-skin.gridspotlight.card-size-large > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(42) > .gridspotlightside.life40.hot50 > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(42) > .hot70.gridspotlightside.life40 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(43) > .is-section-kultur-skin.gridspotlightside.is-skin > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(43) > .is-section-kultur-skin.gridspotlight.hot70 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(43) > .hot60.gridspotlightside.life40 > a > .t100`
 - `.AdWithTeaser.flipped.grid:nth-child(44) > .hot60.gridtriple.life40 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(45) > .opinion.is-section-meninger-skin.is-skin > a > .t100`
-- `.ThreeTeasers.grid:nth-child(45) > .hot60.gridtriple.life40 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(45) > .life60.hot60.gridtriple > a > .t100`
+- `.hot60.gridtriple.life40:nth-child(1) > a > .t100`
+- `.ThreeTeasers.grid:nth-child(45) > .hot60.gridtriple.life40:nth-child(2) > a > .t100`
+- `.hot60.gridtriple.life40:nth-child(3) > a > .t100`
 - `.h-low > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(46) > .gridspotlightside.life40.hot50 > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(46) > .life60.hot70.gridspotlightside > a > .t100`
-- `.AdWithTeaser.grid:nth-child(47) > .life60.hot60.gridtriple > a > .t100`
-- `.ThreeTeasers.grid:nth-child(48) > .is-hendelse-skin.is-skin.gridtriple > a > .t100`
+- `.is-section-meninger-skin.opinion.gridspotlightside:nth-child(2) > a > .t100`
+- `.is-section-meninger-skin.opinion.hot60 > a > .t100`
+- `.life60.hot60.gridtriple > a > .t100`
+- `.ThreeTeasers.grid:nth-child(48) > .hot70.life60.gridtriple > a > .t100`
 - `.ThreeTeasers.grid:nth-child(48) > .gridtriple.life40.hot50:nth-child(2) > a > .t100`
 - `.ThreeTeasers.grid:nth-child(48) > .gridtriple.life40.hot50:nth-child(3) > a > .t100`
-- `.AdWithTeaser.flipped.grid:nth-child(49) > .hot60.gridtriple.life40 > a > .t100`
+- `.AdWithTeaser.flipped.grid:nth-child(49) > .gridtriple.life40.hot50 > a > .t100`
 - `.flipped.OnePlusXTeasers.grid:nth-child(50) > .gridspotlightside.life40.hot50:nth-child(1) > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(50) > .gridspotlight.hot70.card-size-large > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(50) > .gridspotlightside.life40.hot50:nth-child(3) > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(52) > .gridspotlight.hot70.card-size-large > a > .t100`
-- `.life60.gridspotlightside.hot50 > a > .t100`
-- `.OnePlusXTeasers.grid:nth-child(52) > .gridspotlightside.life40.hot50 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(50) > .gridspotlight.card-size-large.life60 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(50) > .is-hendelse-skin.gridspotlightside.is-skin > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(52) > .is-section-kultur-skin.gridspotlight.card-size-large > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(52) > .gridspotlightside.life40.hot50:nth-child(2) > a > .t100`
+- `.OnePlusXTeasers.grid:nth-child(52) > .gridspotlightside.life40.hot50:nth-child(3) > a > .t100`
+- `.ThreeTeasers.grid:nth-child(53) > .life60.gridtriple.hot50 > a > .t100`
 - `.ThreeTeasers.grid:nth-child(53) > .gridtriple.life40.hot50 > a > .t100`
-- `.ThreeTeasers.grid:nth-child(53) > .hot70.gridtriple.life40:nth-child(2) > a > .t100`
-- `.hot70.gridtriple.life40:nth-child(3) > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(54) > .gridspotlightside.life40.hot50 > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(54) > .gridspotlight.hot70.card-size-large > a > .t100`
-- `.flipped.OnePlusXTeasers.grid:nth-child(54) > .hot60.gridspotlightside.life40 > a > .t100`
+- `.hot40 > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(54) > .hot70.life60.gridspotlightside > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(54) > .grade.is-section-kultur-skin.gridspotlight > a > .t100`
+- `.flipped.OnePlusXTeasers.grid:nth-child(54) > .life60.hot60.gridspotlightside > a > .t100`
+- `.gridfullsize.life60.hot60 > a > .t100`
 
 ### Document should not have more than one main landmark
 
@@ -189,6 +177,18 @@
 
 - `.top`
 - `.Layout`
+
+### All page content should be contained by landmarks
+
+- **Impact:** moderate
+- **Description:** Ensure all page content is contained by landmarks
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
+- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `.breaking-stripe`
 
 ### Elements should not have tabindex greater than zero
 

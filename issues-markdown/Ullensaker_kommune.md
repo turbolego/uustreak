@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ullensaker kommune
 
-**Timestamp:** 2026-12-04T13:50:15.079Z
+**Timestamp:** 2026-12-05T06:57:00.390Z
 **URL:** [https://www.ullensaker.kommune.no/](https://www.ullensaker.kommune.no/)
 **Total Violations:** 3
 
@@ -20,8 +20,8 @@
 - `.item:nth-child(2) > a > time`
 - `.item:nth-child(3) > a > time`
 - `.item:nth-child(4) > a > time`
+- `.item:nth-child(5) > a > time`
 - `a[href$="ny-minnelund/"] > time`
-- `.item:nth-child(6) > a > time`
 - `#accept-all`
 
 ### All page content should be contained by landmarks

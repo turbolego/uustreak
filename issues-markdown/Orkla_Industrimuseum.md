@@ -1,6 +1,6 @@
 # WCAG Violations Report for Orkla Industrimuseum
 
-**Timestamp:** 2026-12-04T13:36:13.120Z
+**Timestamp:** 2026-12-05T06:47:46.273Z
 **URL:** [https://oi.no/](https://oi.no/)
 **Total Violations:** 1
 

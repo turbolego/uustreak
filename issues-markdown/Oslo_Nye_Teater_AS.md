@@ -1,6 +1,6 @@
 # WCAG Violations Report for Oslo Nye Teater AS
 
-**Timestamp:** 2026-12-04T13:36:32.649Z
+**Timestamp:** 2026-12-05T06:48:05.673Z
 **URL:** [https://oslonye.no/](https://oslonye.no/)
 **Total Violations:** 4
 
@@ -63,7 +63,7 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 266
+- **Count:** 249
 
 #### Affected Elements:
 
@@ -110,8 +110,7 @@
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(4) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(4) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(5) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(5) > .large-7.cell > .content-holder > .cat-cover:nth-child(1) > .centralteatret.cat.hide1`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(5) > .large-7.cell > .content-holder > .cat-cover:nth-child(2)`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(5) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(5) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(5) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(6) > .large-2.cell`
@@ -119,7 +118,8 @@
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(6) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(6) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(7) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(7) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(7) > .large-7.cell > .content-holder > .cat-cover:nth-child(1) > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(7) > .large-7.cell > .content-holder > .cat-cover:nth-child(2)`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(7) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(7) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(8) > .large-2.cell`
@@ -127,20 +127,20 @@
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(8) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(8) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(9) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(9) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(9) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(9) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(9) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(10) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(10) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(10) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(10) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(10) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(11) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(11) > .large-7.cell > .content-holder > .cat-cover:nth-child(1) > .centralteatret.cat.hide1`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(11) > .large-7.cell > .content-holder > .cat-cover:nth-child(2)`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(11) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(11) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(11) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(12) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(12) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(12) > .large-7.cell > .content-holder > .cat-cover:nth-child(1) > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(12) > .large-7.cell > .content-holder > .cat-cover:nth-child(2)`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(12) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(12) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(13) > .large-2.cell`
@@ -190,8 +190,7 @@
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(23) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(23) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(24) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(24) > .large-7.cell > .content-holder > .cat-cover:nth-child(1) > .centralteatret.cat.hide1`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(24) > .large-7.cell > .content-holder > .cat-cover:nth-child(2)`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(24) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(24) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(24) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(25) > .large-2.cell`
@@ -199,7 +198,8 @@
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(25) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(25) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(26) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(26) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(26) > .large-7.cell > .content-holder > .cat-cover:nth-child(1) > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(26) > .large-7.cell > .content-holder > .cat-cover:nth-child(2)`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(26) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(26) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(27) > .large-2.cell`
@@ -215,16 +215,15 @@
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(29) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(29) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(30) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(30) > .large-7.cell > .content-holder > .cat-cover:nth-child(1) > .centralteatret.cat.hide1`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(30) > .large-7.cell > .content-holder > .cat-cover:nth-child(2)`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(30) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(30) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(30) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(31) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(31) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(31) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(31) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(31) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(32) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(32) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(32) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(32) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(32) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(33) > .large-2.cell`
@@ -232,15 +231,16 @@
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(33) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(33) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(34) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(34) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(34) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(34) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(34) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(35) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(35) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(35) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(35) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(35) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(36) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(36) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(36) > .large-7.cell > .content-holder > .cat-cover:nth-child(1) > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(36) > .large-7.cell > .content-holder > .cat-cover:nth-child(2)`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(36) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(36) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(37) > .large-2.cell`
@@ -273,8 +273,7 @@
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(43) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(43) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(44) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(44) > .large-7.cell > .content-holder > .cat-cover:nth-child(1) > .centralteatret.cat.hide1`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(44) > .large-7.cell > .content-holder > .cat-cover:nth-child(2)`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(44) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(44) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(44) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(45) > .large-2.cell`
@@ -282,19 +281,19 @@
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(45) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(45) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(46) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(46) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(46) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(46) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(46) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(47) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(47) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(47) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(47) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(47) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(48) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(48) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(48) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(48) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(48) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(49) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(49) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(49) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(49) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(49) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(50) > .large-2.cell`
@@ -314,22 +313,6 @@
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(53) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(53) > .text-sm-right.large-3.cell`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(54) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(54) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
+- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(54) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(54) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
 - `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(54) > .text-sm-right.large-3.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(55) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(55) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(55) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(55) > .text-sm-right.large-3.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(56) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(56) > .large-7.cell > .content-holder > .cat-cover > .centralteatret.cat.hide1`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(56) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(56) > .text-sm-right.large-3.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(57) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(57) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(57) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(57) > .text-sm-right.large-3.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(58) > .large-2.cell`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(58) > .large-7.cell > .content-holder > .cat-cover > .hovedscenen.cat.hide1`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(58) > .large-7.cell > .content-holder > .text-uppercase.title.text-white`
-- `.kommende-forestillinger.align-middle.grid-padding-x:nth-child(58) > .text-sm-right.large-3.cell`
