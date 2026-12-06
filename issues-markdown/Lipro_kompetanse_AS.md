@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lipro kompetanse AS
 
-**Timestamp:** 2026-12-05T06:40:23.225Z
+**Timestamp:** 2026-12-06T06:35:53.000Z
 **URL:** [https://www.lipro.no/](https://www.lipro.no/)
 **Total Violations:** 11
 
@@ -142,8 +142,8 @@
 
 #### Affected Elements:
 
-- `iframe[name="f86e2d574d1a43e44"], #u_0_1_xN`
-- `iframe[name="f86e2d574d1a43e44"], .lfloat._3-8_`
+- `iframe[name="f61ae0552cb1caefe"], #u_0_1_X2`
+- `iframe[name="f61ae0552cb1caefe"], .lfloat._3-8_`
 
 ### Page should contain a level-one heading
 
@@ -151,12 +151,13 @@
 - **Description:** Ensure that the page, or at least one of its frames contains a level-one heading
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 2
+- **Count:** 3
 
 #### Affected Elements:
 
 - `html`
-- `iframe[name="f86e2d574d1a43e44"], #facebook`
+- `iframe[name="f61ae0552cb1caefe"], #facebook`
+- `.elementor-custom-embed > iframe, html`
 
 ### All page content should be contained by landmarks
 

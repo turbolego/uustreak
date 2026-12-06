@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sør-aurdal kommune
 
-**Timestamp:** 2026-12-05T06:52:42.456Z
+**Timestamp:** 2026-12-06T06:41:50.070Z
 **URL:** [https://www.sor-aurdal.kommune.no/](https://www.sor-aurdal.kommune.no/)
 **Total Violations:** 5
 
