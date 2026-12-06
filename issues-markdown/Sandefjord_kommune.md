@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sandefjord kommune
 
-**Timestamp:** 2026-12-06T06:40:16.627Z
+**Timestamp:** 2026-12-06T06:34:52.122Z
 **URL:** [https://www.sandefjord.kommune.no/](https://www.sandefjord.kommune.no/)
 **Total Violations:** 2
 

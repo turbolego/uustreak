@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fjellinjen AS
 
-**Timestamp:** 2026-12-06T06:21:43.125Z
+**Timestamp:** 2026-12-06T06:43:41.121Z
 **URL:** [https://www.fjellinjen.no/](https://www.fjellinjen.no/)
 **Total Violations:** 2
 

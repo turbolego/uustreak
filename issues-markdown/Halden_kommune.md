@@ -1,6 +1,6 @@
 # WCAG Violations Report for Halden kommune
 
-**Timestamp:** 2026-12-06T06:23:32.397Z
+**Timestamp:** 2026-12-06T06:49:30.247Z
 **URL:** [https://www.halden.kommune.no/](https://www.halden.kommune.no/)
 **Total Violations:** 2
 

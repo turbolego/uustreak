@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kontoret for voldsoffererstatning
 
-**Timestamp:** 2026-12-06T06:28:57.315Z
+**Timestamp:** 2026-12-06T07:05:43.741Z
 **URL:** [https://www.voldsoffererstatning.no/](https://www.voldsoffererstatning.no/)
 **Total Violations:** 1
 

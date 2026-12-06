@@ -1,10 +1,22 @@
 # WCAG Violations Report for Utdanningsforbundet
 
-**Timestamp:** 2026-12-06T06:53:57.513Z
+**Timestamp:** 2026-12-06T07:04:52.407Z
 **URL:** [https://www.utdanningsforbundet.no/](https://www.utdanningsforbundet.no/)
-**Total Violations:** 6
+**Total Violations:** 7
 
 ## Violation Details
+
+### ARIA role should be appropriate for the element
+
+- **Impact:** minor
+- **Description:** Ensure role attribute has an appropriate value for the element
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright
+- **Tags:** cat.aria, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- `#declineButton`
 
 ### Elements must meet minimum color contrast ratio thresholds
 
@@ -12,14 +24,11 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 4
+- **Count:** 1
 
 #### Affected Elements:
 
 - `.HeaderPromotionBlock_headerPromotionLinks___zMeq > .PrimaryCTALink_center__UtgTK.PrimaryCTALink_primaryCTALink__1eh0T[target=""]`
-- `.BlockWrapper_span-3__H0f6B[data-display-option="full"]:nth-child(3) > .CampaignBlock_root__DhhXL > .CampaignBlock_contentWrapper__s0bF3 > .CampaignBlock_content___rOKV > .PrimaryCTALink_withIcon__ZuxFz.PrimaryCTALink_primaryCTALink__1eh0T[target=""]`
-- `.BlockWrapper_span-3__H0f6B[data-display-option="full"]:nth-child(5) > .CampaignBlock_root__DhhXL > .CampaignBlock_contentWrapper__s0bF3 > .CampaignBlock_content___rOKV > .PrimaryCTALink_withIcon__ZuxFz.PrimaryCTALink_primaryCTALink__1eh0T[target=""]`
-- `.Footer_promotionLinks__3_6W7 > .PrimaryCTALink_primaryCTALink__1eh0T[target=""]`
 
 ### Headings should not be empty
 
@@ -45,19 +54,17 @@
 
 - `iframe[frameborder="0"]`
 
-### Elements must have their visible text as part of their accessible name
+### Document should not have more than one banner landmark
 
-- **Impact:** serious
-- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
-- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 3
+- **Impact:** moderate
+- **Description:** Ensure the document has at most one banner landmark
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 1
 
 #### Affected Elements:
 
-- `article:nth-child(1) > .ArrangementHitListingCard_root__oZHvm`
-- `a[aria-label="Langlesing og temainnganger"]`
-- `article:nth-child(3) > .ArrangementHitListingCard_root__oZHvm`
+- `#coiOverlay`
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
@@ -65,10 +72,11 @@
 - **Description:** Ensure landmarks are unique
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 2
+- **Count:** 3
 
 #### Affected Elements:
 
+- `#coiOverlay`
 - `main`
 - `.BlockWrapper_span-3__H0f6B[data-display-option="full"]:nth-child(1) > div > .LocalNavigationTopLayout_localNavigationTop__I8NPN[aria-label="Lokal navigasjon"]`
 

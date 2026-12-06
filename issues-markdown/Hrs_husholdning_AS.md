@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hrs husholdning AS
 
-**Timestamp:** 2026-12-06T06:26:41.605Z
+**Timestamp:** 2026-12-06T06:56:19.430Z
 **URL:** [https://www.hrs.no/](https://www.hrs.no/)
 **Total Violations:** 4
 

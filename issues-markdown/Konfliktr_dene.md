@@ -1,6 +1,6 @@
 # WCAG Violations Report for Konfliktrådene
 
-**Timestamp:** 2026-12-06T06:33:04.865Z
+**Timestamp:** 2026-12-06T07:05:05.035Z
 **URL:** [https://konfliktraadet.no/](https://konfliktraadet.no/)
 **Total Violations:** 2
 

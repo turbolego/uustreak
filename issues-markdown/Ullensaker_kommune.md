@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ullensaker kommune
 
-**Timestamp:** 2026-12-06T06:52:54.889Z
+**Timestamp:** 2026-12-06T07:01:48.991Z
 **URL:** [https://www.ullensaker.kommune.no/](https://www.ullensaker.kommune.no/)
 **Total Violations:** 3
 

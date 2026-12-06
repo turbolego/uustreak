@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bardu kommune
 
-**Timestamp:** 2026-12-06T06:14:21.657Z
+**Timestamp:** 2026-12-06T06:23:10.737Z
 **URL:** [https://www.bardu.kommune.no/](https://www.bardu.kommune.no/)
 **Total Violations:** 4
 

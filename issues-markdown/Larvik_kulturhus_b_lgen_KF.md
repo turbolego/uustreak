@@ -1,8 +1,8 @@
 # WCAG Violations Report for Larvik kulturhus bølgen KF
 
-**Timestamp:** 2026-12-06T06:31:44.981Z
+**Timestamp:** 2026-12-06T07:13:27.322Z
 **URL:** [https://www.bolgenkulturhus.no/](https://www.bolgenkulturhus.no/)
-**Total Violations:** 8
+**Total Violations:** 7
 
 ## Violation Details
 
@@ -108,15 +108,3 @@
 - `a[href$="op.no/"]`
 - `.elementor-repeater-item-e3fc30c`
 - `.elementor-repeater-item-f4393ba`
-
-### All page content should be contained by landmarks
-
-- **Impact:** moderate
-- **Description:** Ensure all page content is contained by landmarks
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
-- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- `.skip-link`

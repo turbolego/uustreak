@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nord troms museum AS
 
-**Timestamp:** 2026-12-06T06:34:57.930Z
+**Timestamp:** 2026-12-06T06:20:01.706Z
 **URL:** [https://ntrm.no/](https://ntrm.no/)
 **Total Violations:** 9
 

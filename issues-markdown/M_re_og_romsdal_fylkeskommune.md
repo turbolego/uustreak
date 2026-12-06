@@ -1,6 +1,6 @@
 # WCAG Violations Report for Møre og romsdal fylkeskommune
 
-**Timestamp:** 2026-12-06T06:33:48.160Z
+**Timestamp:** 2026-12-06T06:17:38.859Z
 **URL:** [https://mrfylke.no/](https://mrfylke.no/)
 **Total Violations:** 2
 

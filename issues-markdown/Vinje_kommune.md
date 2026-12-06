@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vinje kommune
 
-**Timestamp:** 2026-12-06T06:55:45.629Z
+**Timestamp:** 2026-12-06T07:09:49.713Z
 **URL:** [https://www.vinje.kommune.no/](https://www.vinje.kommune.no/)
 **Total Violations:** 2
 

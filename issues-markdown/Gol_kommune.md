@@ -1,6 +1,6 @@
 # WCAG Violations Report for Gol kommune
 
-**Timestamp:** 2026-12-06T06:23:14.271Z
+**Timestamp:** 2026-12-06T06:48:47.849Z
 **URL:** [https://gol.kommune.no/](https://gol.kommune.no/)
 **Total Violations:** 1
 

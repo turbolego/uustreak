@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nes kirkelige fellesråd
 
-**Timestamp:** 2026-12-06T06:33:44.013Z
+**Timestamp:** 2026-12-06T06:18:33.468Z
 **URL:** [https://kirkenines.no/](https://kirkenines.no/)
 **Total Violations:** 4
 

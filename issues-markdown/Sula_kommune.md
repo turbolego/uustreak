@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sula kommune
 
-**Timestamp:** 2026-12-06T06:49:50.047Z
+**Timestamp:** 2026-12-06T06:51:43.064Z
 **URL:** [https://www.sula.kommune.no/](https://www.sula.kommune.no/)
 **Total Violations:** 4
 

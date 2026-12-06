@@ -1,6 +1,6 @@
 # WCAG Violations Report for Farsund kirkelige fellesråd
 
-**Timestamp:** 2026-12-06T06:20:47.473Z
+**Timestamp:** 2026-12-06T06:41:31.326Z
 **URL:** [https://farsund.kirken.no/](https://farsund.kirken.no/)
 **Total Violations:** 3
 

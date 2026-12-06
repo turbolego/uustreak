@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kunsthøgskolen i oslo
 
-**Timestamp:** 2026-12-06T06:30:19.775Z
+**Timestamp:** 2026-12-06T07:12:04.312Z
 **URL:** [https://khio.no/](https://khio.no/)
 **Total Violations:** 4
 

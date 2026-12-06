@@ -1,8 +1,8 @@
 # WCAG Violations Report for Teknisk Ukeblad Media AS
 
-**Timestamp:** 2026-12-06T06:46:32.695Z
+**Timestamp:** 2026-12-06T06:56:52.933Z
 **URL:** [https://www.tu.no/](https://www.tu.no/)
-**Total Violations:** 4
+**Total Violations:** 5
 
 ## Violation Details
 
@@ -12,13 +12,17 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 3
+- **Count:** 7
 
 #### Affected Elements:
 
-- `#sp_message_iframe_1517700, .acceptButton`
-- `#sp_message_iframe_1517700, .rejectButton`
-- `#sp_message_iframe_1517700, .customiseButton`
+- `.placement-top > .google-ad.display-label.disable-initial-load > .ad-label`
+- `.row.large-12.small-12:nth-child(7) > .google-ad.display-label.disable-initial-load > .ad-label`
+- `.row.large-12.small-12:nth-child(14) > .google-ad.display-label.disable-initial-load > .ad-label`
+- `.adZone-parallax > .ad-label`
+- `.row.large-12.small-12:nth-child(22) > .google-ad.display-label.disable-initial-load > .ad-label`
+- `.row.large-12.small-12:nth-child(25) > .google-ad.display-label.disable-initial-load > .ad-label`
+- `.row.large-12.small-12:nth-child(29) > .google-ad.display-label.disable-initial-load > .ad-label`
 
 ### Images must have alternative text
 
@@ -32,6 +36,19 @@
 
 - `img[width="80"]`
 - `img[width="128"]`
+
+### Document should have one main landmark
+
+- **Impact:** moderate
+- **Description:** Ensure the document has a main landmark
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 2
+
+#### Affected Elements:
+
+- `html`
+- `iframe[title="Tekjobb carousel"], html`
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 

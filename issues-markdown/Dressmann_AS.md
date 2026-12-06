@@ -1,8 +1,8 @@
 # WCAG Violations Report for Dressmann AS
 
-**Timestamp:** 2026-12-06T06:19:06.078Z
+**Timestamp:** 2026-12-06T06:37:07.233Z
 **URL:** [https://dressmann.com/no/](https://dressmann.com/no/)
-**Total Violations:** 1
+**Total Violations:** 2
 
 ## Violation Details
 
@@ -16,4 +16,16 @@
 
 #### Affected Elements:
 
-- `.css-smxovs-StyledCssSliderWrapper`
+- `#mobileTop`
+
+### Page should contain a level-one heading
+
+- **Impact:** moderate
+- **Description:** Ensure that the page, or at least one of its frames contains a level-one heading
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- `html`

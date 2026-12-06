@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dagens Næringsliv AS
 
-**Timestamp:** 2026-12-06T06:17:40.726Z
+**Timestamp:** 2026-12-06T06:31:56.462Z
 **URL:** [https://www.dn.no/](https://www.dn.no/)
 **Total Violations:** 9
 
@@ -50,10 +50,10 @@
 - `a[data-id="2-1-2079384"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2081407"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="6-1-2hSUhmY7"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
-- `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(2) > article > .kicker > span`
-- `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(3) > article > .kicker > span`
 - `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(4) > article > .kicker > span`
 - `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(5) > article > .kicker > span`
+- `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(6) > article > .kicker > span`
+- `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(7) > article > .kicker > span`
 - `a[data-id="2-1-2084105"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-1973053"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
 - `a[data-id="2-1-1973053"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`

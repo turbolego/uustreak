@@ -1,8 +1,8 @@
 # WCAG Violations Report for Drammens Tidende AS
 
-**Timestamp:** 2026-12-06T06:19:43.141Z
+**Timestamp:** 2026-12-06T06:36:41.817Z
 **URL:** [https://www.dt.no/](https://www.dt.no/)
-**Total Violations:** 5
+**Total Violations:** 8
 
 ## Violation Details
 
@@ -18,16 +18,30 @@
 
 - `#eaframe, button`
 
+### Elements must meet minimum color contrast ratio thresholds
+
+- **Impact:** serious
+- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
+- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
+- **Count:** 2
+
+#### Affected Elements:
+
+- `a[aria-label="Ledig stilling: Journalist"] > .jobad-wrapper > .ad-text > .ad-text_location`
+- `.swiper-slide-next > .tivoli-job-ad.fokus[target="_blank"] > .jobad-wrapper > .ad-text > .ad-text_location`
+
 ### Frames must have an accessible name
 
 - **Impact:** serious
 - **Description:** Ensure <iframe> and <frame> elements have an accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag412, section508, section508.22.i, TTv5, TT12.d, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-2.1.1
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
 
+- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #eaframe`
 - `#eaframe`
 
 ### Images must have alternative text
@@ -36,26 +50,56 @@
 - **Description:** Ensure <img> elements have alternative text or a role of none or presentation
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 16
+- **Count:** 18
 
 #### Affected Elements:
 
+- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #eaframe, img[data-tag="shoutimage"]`
+- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #eaframe, img[data-tag="logo"]`
 - `#eaframe, .avis-logo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(1) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11377825 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11377825 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11377824 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11377824 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(2) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11374444 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11374444 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11378802 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11378802 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(3) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11373015 > .brokerimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11373015 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(4) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11377824 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11377824 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11377825 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11377825 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(5) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11378802 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11378802 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11374444 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11374444 > .brokerinfo-container > .brokerlogo`
+
+### Elements must have their visible text as part of their accessible name
+
+- **Impact:** serious
+- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
+- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
+- **Count:** 2
+
+#### Affected Elements:
+
+- `a[aria-label="Ledig stilling: Journalist"]`
+- `.swiper-slide-next > .tivoli-job-ad.fokus[target="_blank"]`
+
+### Page should contain a level-one heading
+
+- **Impact:** moderate
+- **Description:** Ensure that the page, or at least one of its frames contains a level-one heading
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 4
+
+#### Affected Elements:
+
+- `html`
+- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, html`
+- `#google_ads_iframe_\/56257416\/www\.dt\.no\/toppbanner_0, #eaframe, html`
+- `#eaframe, html`
 
 ### Elements marked as presentational should be consistently ignored
 

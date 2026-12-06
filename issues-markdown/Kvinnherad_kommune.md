@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kvinnherad kommune
 
-**Timestamp:** 2026-12-06T06:31:24.482Z
+**Timestamp:** 2026-12-06T07:12:34.198Z
 **URL:** [https://www.kvinnherad.kommune.no/](https://www.kvinnherad.kommune.no/)
 **Total Violations:** 2
 

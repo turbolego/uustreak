@@ -1,8 +1,8 @@
 # WCAG Violations Report for Adresseavisen AS
 
-**Timestamp:** 2026-12-06T06:10:43.913Z
+**Timestamp:** 2026-12-06T06:16:09.545Z
 **URL:** [https://www.adressa.no/](https://www.adressa.no/)
-**Total Violations:** 7
+**Total Violations:** 8
 
 ## Violation Details
 
@@ -16,7 +16,7 @@
 
 #### Affected Elements:
 
-- `#dakapo_postopbar, button`
+- `.Abobutton`
 
 ### Frames must have an accessible name
 
@@ -40,7 +40,7 @@
 
 #### Affected Elements:
 
-- `.variant-d > a > .t100`
+- `.variant-a > a > .t100`
 - `a[href$="stjernesmellen"] > .t100`
 - `.opinion > a > .t100`
 - `.no-image > a > .t100`
@@ -71,6 +71,23 @@
 
 - `.top`
 - `.Layout`
+
+### Links must be distinguishable without relying on color
+
+- **Impact:** serious
+- **Description:** Ensure links are distinguished from surrounding text in a way that does not rely on color
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright
+- **Tags:** cat.color, wcag2a, wcag141, TTv5, TT13.a, EN-301-549, EN-9.1.4.1, RGAAv4, RGAA-10.6.1
+- **Count:** 6
+
+#### Affected Elements:
+
+- `a:nth-child(5)`
+- `section:nth-child(4) > div > div > .Tips > dl > dd > a[href="tel:46407200"]`
+- `div > div > p > a:nth-child(1)`
+- `p > a:nth-child(2)`
+- `a[href$="medietilsynet.no/"]`
+- `p > a:nth-child(4)`
 
 ### All page content should be contained by landmarks
 

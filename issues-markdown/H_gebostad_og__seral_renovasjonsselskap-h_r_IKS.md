@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hægebostad og åseral renovasjonsselskap-hår IKS
 
-**Timestamp:** 2026-12-06T06:23:25.844Z
+**Timestamp:** 2026-12-06T06:57:41.778Z
 **URL:** [https://har-renovasjon.no/](https://har-renovasjon.no/)
 **Total Violations:** 6
 
@@ -17,7 +17,7 @@
 #### Affected Elements:
 
 - `.post-item.col:nth-child(1) > .col-inner > .box.box-normal.box-text-bottom > .box-text.text-center > .box-text-inner.blog-post-inner > h5`
-- `#text-263074953 > h3`
+- `#text-2386892628 > h3`
 
 ### Main landmark should not be contained in another landmark
 
@@ -61,11 +61,10 @@
 - **Description:** Ensure links have discernible text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 4
+- **Count:** 3
 
 #### Affected Elements:
 
-- `.cookie-statement[data-relative_url=""][href$="har-renovasjon.no/"]`
 - `p:nth-child(1) > a`
 - `a[href$="aseral.kommune.no/"]`
 - `p:nth-child(3) > a`
