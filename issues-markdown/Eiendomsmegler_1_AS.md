@@ -1,6 +1,6 @@
 # WCAG Violations Report for Eiendomsmegler 1 AS
 
-**Timestamp:** 2026-12-05T06:28:15.634Z
+**Timestamp:** 2026-12-06T05:20:29.400Z
 **URL:** [https://www.eiendomsmegler1.no/](https://www.eiendomsmegler1.no/)
 **Total Violations:** 1
 
@@ -10,10 +10,14 @@
 
 - **Impact:** moderate
 - **Description:** Ensure the order of headings is semantically correct
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- `h5`
+- **Target:** `h5`
+  - **HTML:** `<h5 class="ffe-h5 bZqguG_topPadding"><strong>Dataskraping av nettsider</strong></h5>`
+  - **Failure summary:** Fix any of the following: Heading order invalid
+

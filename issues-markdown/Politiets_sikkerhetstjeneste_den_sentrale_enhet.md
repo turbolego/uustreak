@@ -1,6 +1,6 @@
 # WCAG Violations Report for Politiets sikkerhetstjeneste den sentrale enhet
 
-**Timestamp:** 2026-12-05T06:47:21.436Z
+**Timestamp:** 2026-12-06T05:11:17.428Z
 **URL:** [https://www.pst.no/](https://www.pst.no/)
 **Total Violations:** 1
 
@@ -10,10 +10,14 @@
 
 - **Impact:** moderate
 - **Description:** Ensure the order of headings is semantically correct
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- `.footer-core-pages > h4`
+- **Target:** `.footer-core-pages > h4`
+  - **HTML:** `<h4 class="type-h4-bold text-white footer-txt">Les mer</h4>`
+  - **Failure summary:** Fix any of the following: Heading order invalid
+

@@ -1,6 +1,6 @@
 # WCAG Violations Report for If Skadeforsikring NUF
 
-**Timestamp:** 2026-12-05T06:35:23.630Z
+**Timestamp:** 2026-12-06T05:41:41.003Z
 **URL:** [https://www.if.no/privat](https://www.if.no/privat)
 **Total Violations:** 3
 
@@ -10,39 +10,66 @@
 
 - **Impact:** minor
 - **Description:** Ensure role attribute has an appropriate value for the element
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright
 - **Tags:** cat.aria, best-practice
 - **Count:** 6
 
 #### Affected Elements:
 
-- `img[alt="Bilforsikring"]`
-- `img[alt="Møbler i en stue"]`
-- `img[alt="Best i test på skadeoppgjør!"]`
-- `img[alt="Mer enn bare forsikring"]`
-- `img[alt="Vi forsikrer bedriften din"]`
-- `#\33 bcc656a5e504e3f86c8b37a3ba866d6 > .split.small > .gap-0.section-content.op > .image > .size-100p.object-cover[loading="lazy"]`
+- **Target:** `img[alt="Bilforsikring"]`
+  - **HTML:** `<img class="if size-100p object-cover" loading="lazy" alt="Bilforsikring" src="https://v.imgi.no/d2t6q4aul3-MOODBOARD/2042" srcset="https://v.imgi.no/d2t6q4aul3-MOODBOARD/300 300w, https://v.imgi.no/d2t6q4aul3-MOODBOARD/660 660w" role="pre…`
+  - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
+
+- **Target:** `img[alt="Møbler i en stue"]`
+  - **HTML:** `<img class="if size-100p object-cover" loading="lazy" alt="Møbler i en stue" src="https://v.imgi.no/leuqjlyxrv-MOODBOARD/2042" srcset="https://v.imgi.no/leuqjlyxrv-MOODBOARD/300 300w, https://v.imgi.no/leuqjlyxrv-MOODBOARD/660 660w" role="…`
+  - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
+
+- **Target:** `img[alt="Best i test på skadeoppgjør!"]`
+  - **HTML:** `<img class="if size-100p object-..." loading="lazy" alt="Best i test på skade..." src="https://v.imgi.no/u8..." srcset="https://v.imgi.no/u8..." sizes="(max-width: 450px) 4..." role="presentation">`
+  - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
+
+- **Target:** `img[alt="Mer enn bare forsikring"]`
+  - **HTML:** `<img class="if size-100p object-..." loading="lazy" alt="Mer enn bare forsikr..." src="https://v.imgi.no/5c..." srcset="https://v.imgi.no/5c..." sizes="(max-width: 450px) 4..." role="presentation">`
+  - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
+
+- **Target:** `img[alt="Vi forsikrer bedriften din"]`
+  - **HTML:** `<img class="if size-100p object-..." loading="lazy" alt="Vi forsikrer bedrift..." src="https://v.imgi.no/yy..." srcset="https://v.imgi.no/yy..." sizes="(max-width: 450px) 4..." role="presentation">`
+  - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
+
+- **Target:** `#\37 b002dac6d6746ed92642e5669ae1bfd > .split.small > .gap-0.section-content.op > .image > .size-100p.object-cover[loading="lazy"]`
+  - **HTML:** `<img class="if size-100p object-..." loading="lazy" alt="Stressparadokset: vi..." src="https://v.imgi.no/6q..." srcset="https://v.imgi.no/6q..." sizes="(max-width: 450px) 4..." role="presentation">`
+  - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
+
 
 ### Heading levels should only increase by one
 
 - **Impact:** moderate
 - **Description:** Ensure the order of headings is semantically correct
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- `#\38 7ca5a3ebf7348f4962c234675f61565 > .weight-medium`
+- **Target:** `#\33 97b8161a5214480b58601e1d89dfd73 > .weight-medium`
+  - **HTML:** `<h4 class="if typography ui medium weight-medium">Jeg vil ...</h4>`
+  - **Failure summary:** Fix any of the following: Heading order invalid
+
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
 - **Impact:** moderate
 - **Description:** Ensure landmarks are unique
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- `#\38 7ca5a3ebf7348f4962c234675f61565`
+- **Target:** `#\33 97b8161a5214480b58601e1d89dfd73`
+  - **HTML:** `<nav class="if flex-column gap-16" id="397b8161a5214480b58601e1d89dfd73">`
+  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
+

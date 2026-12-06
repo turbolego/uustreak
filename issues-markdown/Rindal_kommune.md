@@ -1,6 +1,6 @@
 # WCAG Violations Report for Rindal kommune
 
-**Timestamp:** 2026-12-05T06:48:17.602Z
+**Timestamp:** 2026-12-06T05:13:54.438Z
 **URL:** [https://www.rindal.kommune.no/](https://www.rindal.kommune.no/)
 **Total Violations:** 1
 
@@ -10,10 +10,14 @@
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- `.global-bottom-container`
+- **Target:** `.global-bottom-container`
+  - **HTML:** `<section class="global-bottom-container">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
