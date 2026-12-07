@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stavanger Aftenblad AS
 
-**Timestamp:** 2026-12-06T06:43:19.100Z
+**Timestamp:** 2026-12-07T07:03:31.914Z
 **URL:** [https://www.aftenbladet.no/](https://www.aftenbladet.no/)
 **Total Violations:** 3
 
@@ -30,13 +30,14 @@
 - **Description:** Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright
 - **Tags:** cat.keyboard, wcag2a, wcag412, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
-- **Count:** 3
+- **Count:** 4
 
 #### Affected Elements:
 
-- `track-element[data-track-id="teaser:114045"] > ._podcast_drfin_1 > ._meta_drfin_64 > ._root_me3cj_65._small_me3cj_88[vendor="sa"]`
-- `track-element[data-track-id="teaser:114026"] > ._podcast_drfin_1 > ._meta_drfin_64 > ._root_me3cj_65._small_me3cj_88[vendor="sa"]`
-- `track-element[data-track-id="teaser:114003"] > ._podcast_drfin_1 > ._meta_drfin_64 > ._root_me3cj_65._small_me3cj_88[vendor="sa"]`
+- `._large_me3cj_83`
+- `track-element[data-track-id="teaser:114036"] > ._podcast_drfin_1 > ._meta_drfin_64 > ._small_me3cj_88._root_me3cj_65[vendor="sa"]`
+- `._small_me3cj_88._root_me3cj_65[asset-id="114045"]`
+- `._small_me3cj_88._root_me3cj_65[asset-id="114026"]`
 
 ### All page content should be contained by landmarks
 

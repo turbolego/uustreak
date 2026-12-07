@@ -1,6 +1,6 @@
 # WCAG Violations Report for Davvi álbmogiid guovddás os – senter for nordlige folk AS
 
-**Timestamp:** 2026-12-06T06:33:18.180Z
+**Timestamp:** 2026-12-07T06:37:56.563Z
 **URL:** [https://nordligefolk.no/](https://nordligefolk.no/)
 **Total Violations:** 6
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Irmat AS
 
-**Timestamp:** 2026-12-06T07:00:38.107Z
+**Timestamp:** 2026-12-07T06:46:58.808Z
 **URL:** [https://irmat.no/](https://irmat.no/)
 **Total Violations:** 4
 

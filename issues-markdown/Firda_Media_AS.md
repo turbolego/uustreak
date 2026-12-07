@@ -1,22 +1,10 @@
 # WCAG Violations Report for Firda Media AS
 
-**Timestamp:** 2026-12-06T06:43:13.371Z
+**Timestamp:** 2026-12-07T06:41:47.440Z
 **URL:** [https://www.firda.no/](https://www.firda.no/)
-**Total Violations:** 8
+**Total Violations:** 5
 
 ## Violation Details
-
-### ARIA commands must have an accessible name
-
-- **Impact:** serious
-- **Description:** Ensure every ARIA button, link and menuitem has an accessible name
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright
-- **Tags:** cat.aria, wcag2a, wcag412, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- `#google_ads_iframe_\/56257416\/www\.firda\.no\/takeover_0, #cbb`
 
 ### Buttons must have discernible text
 
@@ -30,33 +18,16 @@
 
 - `#eaframe, button`
 
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 3
-
-#### Affected Elements:
-
-- `.swiper-slide-active > .tivoli-job-ad.fokus[target="_blank"] > .jobad-wrapper > .ad-text > .ad-text_location`
-- `.swiper-slide-next > .tivoli-job-ad.fokus[target="_blank"] > .jobad-wrapper > .ad-text > .ad-text_location`
-- `div[data-swiper-slide-index="3"] > .tivoli-job-ad.fokus[target="_blank"] > .jobad-wrapper > .ad-text > .ad-text_location`
-
 ### Frames must have an accessible name
 
 - **Impact:** serious
 - **Description:** Ensure <iframe> and <frame> elements have an accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag412, section508, section508.22.i, TTv5, TT12.d, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-2.1.1
-- **Count:** 4
+- **Count:** 1
 
 #### Affected Elements:
 
-- `#google_ads_iframe_\/56257416\/www\.firda\.no\/takeover_0, iframe`
-- `#google_ads_iframe_\/56257416\/www\.firda\.no\/takeover_0, iframe, iframe[scrolling="no"]`
-- `#google_ads_iframe_\/56257416\/www\.firda\.no\/takeover_0, iframe, body > iframe`
 - `#eaframe`
 
 ### Images must have alternative text
@@ -71,64 +42,50 @@
 
 - `#eaframe, .avis-logo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(1) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11376039 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11376039 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11376042 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11376042 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(2) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11377658 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11377658 > .brokerinfo-container > .brokerlogo`
-- `#eaframe, .ad-container.swiper-slide:nth-child(3) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11377662 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11377662 > .brokerinfo-container > .brokerlogo`
-- `#eaframe, .ad-container.swiper-slide:nth-child(4) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11346227 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11346227 > .brokerinfo-container > .brokerlogo`
-- `#eaframe, .ad-container.swiper-slide:nth-child(5) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11374237 > .brokerimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11374237 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, .ad-container.swiper-slide:nth-child(3) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11367493 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11367493 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, .ad-container.swiper-slide:nth-child(4) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11371002 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11371002 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, .ad-container.swiper-slide:nth-child(5) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11377662 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11377662 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(6) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11346227 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11346227 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, .ad-container.swiper-slide:nth-child(7) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11378718 > .brokerimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11378718 > .brokerinfo-container > .brokerlogo`
-- `#eaframe, .ad-container.swiper-slide:nth-child(7) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11377660 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11377660 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(8) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11363357 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11363357 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11342989 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11342989 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(9) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11377656 > .brokerimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11377656 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(10) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11342989 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11342989 > .brokerinfo-container > .brokerlogo`
-- `#eaframe, .ad-container.swiper-slide:nth-child(11) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11374239 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11374239 > .brokerinfo-container > .brokerlogo`
-- `#eaframe, .ad-container.swiper-slide:nth-child(12) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11346225 > .brokerimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11346225 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, .ad-container.swiper-slide:nth-child(11) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11359660 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11359660 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, .ad-container.swiper-slide:nth-child(12) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11370999 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11370999 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(13) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11376042 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11376042 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11376039 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11376039 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(14) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-10941991 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-10941991 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, #brokerimage-container-11377660 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11377660 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(15) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11365575 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11365575 > .brokerinfo-container > .brokerlogo`
-
-### Elements must have their visible text as part of their accessible name
-
-- **Impact:** serious
-- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
-- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 3
-
-#### Affected Elements:
-
-- `.swiper-slide-active > .tivoli-job-ad.fokus[target="_blank"]`
-- `.swiper-slide-next > .tivoli-job-ad.fokus[target="_blank"]`
-- `div[data-swiper-slide-index="3"] > .tivoli-job-ad.fokus[target="_blank"]`
+- `#eaframe, #brokerimage-container-11363357 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11363357 > .brokerinfo-container > .brokerlogo`
 
 ### Elements marked as presentational should be consistently ignored
 
@@ -148,10 +105,9 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 3
+- **Count:** 2
 
 #### Affected Elements:
 
-- `.takeover-close`
 - `amedia-username`
 - `#toppbanner-1`

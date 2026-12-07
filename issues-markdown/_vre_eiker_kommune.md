@@ -1,6 +1,6 @@
 # WCAG Violations Report for Øvre eiker kommune
 
-**Timestamp:** 2026-12-06T07:16:12.986Z
+**Timestamp:** 2026-12-07T06:57:12.036Z
 **URL:** [https://ovre-eiker.kommune.no/](https://ovre-eiker.kommune.no/)
 **Total Violations:** 2
 

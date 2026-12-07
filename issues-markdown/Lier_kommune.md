@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lier kommune
 
-**Timestamp:** 2026-12-06T07:14:12.150Z
+**Timestamp:** 2026-12-07T06:51:37.799Z
 **URL:** [https://www.lier.kommune.no/?spama](https://www.lier.kommune.no/?spama)
 **Total Violations:** 5
 
@@ -40,7 +40,7 @@
 
 #### Affected Elements:
 
-- `#portalframe1, a[data-itemid="40140"] > .custom-event-info.col-xs-10 > h4`
+- `#portalframe1, a[data-itemid="39886"] > .custom-event-info.col-xs-10 > h4`
 
 ### All page content should be contained by landmarks
 
@@ -48,7 +48,7 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 9
+- **Count:** 11
 
 #### Affected Elements:
 
@@ -61,6 +61,8 @@
 - `.cc-header-container`
 - `.cc-text`
 - `#stcpDiv`
+- `#vFact_audioFrame, #vfact_testaudio`
+- `#vFact_audioFrame, h1`
 
 ### Select element must have an accessible name
 

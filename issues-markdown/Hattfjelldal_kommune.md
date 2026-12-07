@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hattfjelldal kommune
 
-**Timestamp:** 2026-12-06T06:51:09.479Z
+**Timestamp:** 2026-12-07T06:43:54.186Z
 **URL:** [https://hattfjelldal.kommune.no/](https://hattfjelldal.kommune.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stiftelsen helgeland museum
 
-**Timestamp:** 2026-12-06T06:48:57.678Z
+**Timestamp:** 2026-12-07T07:05:28.128Z
 **URL:** [https://helgelandmuseum.no/](https://helgelandmuseum.no/)
 **Total Violations:** 3
 

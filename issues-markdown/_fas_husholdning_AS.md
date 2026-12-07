@@ -1,6 +1,6 @@
 # WCAG Violations Report for Øfas husholdning AS
 
-**Timestamp:** 2026-12-06T07:14:46.880Z
+**Timestamp:** 2026-12-07T06:57:01.262Z
 **URL:** [https://www.ofas.no/](https://www.ofas.no/)
 **Total Violations:** 5
 

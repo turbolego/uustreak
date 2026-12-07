@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sykehusapotekene i midt-norge HF
 
-**Timestamp:** 2026-12-06T06:52:51.424Z
+**Timestamp:** 2026-12-07T07:05:42.785Z
 **URL:** [https://www.sykehusapoteket.no/](https://www.sykehusapoteket.no/)
 **Total Violations:** 1
 

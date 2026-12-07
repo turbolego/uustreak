@@ -1,6 +1,6 @@
 # WCAG Violations Report for Manpower AS
 
-**Timestamp:** 2026-12-06T06:15:10.023Z
+**Timestamp:** 2026-12-07T06:52:08.889Z
 **URL:** [https://www.manpower.no/nb](https://www.manpower.no/nb)
 **Total Violations:** 6
 
@@ -57,7 +57,7 @@
 - **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 12
+- **Count:** 14
 
 #### Affected Elements:
 
@@ -72,6 +72,8 @@
 - `a[href$="academy"][aria-label="READ MORE"][target="_blank"]`
 - `button[aria-label="Slide1"]`
 - `button[aria-label="Slide2"]`
+- `button[aria-label="Slide3"]`
+- `button[aria-label="Slide4"]`
 - `.sub-footer-disclaimer-inner > .country-links > .lang-nav > .language-wrapper > .country[role="button"][aria-label="(Manpower-Global) pop up opens"]`
 
 ### Interactive controls must not be nested

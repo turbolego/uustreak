@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kontrollutvalgssekretariatet i vest-finnmark IKS – oarje-finnmarku sgo darkkistanlavdegottecallingoddi
 
-**Timestamp:** 2026-12-06T07:06:12.201Z
+**Timestamp:** 2026-12-07T06:49:49.917Z
 **URL:** [https://kusek.no/](https://kusek.no/)
 **Total Violations:** 2
 

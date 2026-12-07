@@ -1,6 +1,6 @@
 # WCAG Violations Report for De nett AS
 
-**Timestamp:** 2026-12-06T06:33:44.977Z
+**Timestamp:** 2026-12-07T06:37:27.498Z
 **URL:** [https://denett.no/](https://denett.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ålgård sokn
 
-**Timestamp:** 2026-12-06T07:13:05.156Z
+**Timestamp:** 2026-12-07T06:32:26.958Z
 **URL:** [https://algard.kirken.no/](https://algard.kirken.no/)
 **Total Violations:** 3
 
@@ -24,7 +24,7 @@
 - **Description:** Ensure links have discernible text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 17
+- **Count:** 16
 
 #### Affected Elements:
 
@@ -39,12 +39,11 @@
 - `.news-item.col-sm-3:nth-child(1) > a:nth-child(1)`
 - `.news-item.col-sm-3:nth-child(2) > a:nth-child(1)`
 - `.news-item.col-sm-3:nth-child(3) > a:nth-child(1)`
-- `.news-item.col-sm-3:nth-child(4) > a:nth-child(1)`
+- `.news-item.col-sm-3:nth-child(6) > a:nth-child(1)`
 - `.news-item.col-sm-3:nth-child(7) > a:nth-child(1)`
 - `.news-item.col-sm-3:nth-child(8) > a:nth-child(1)`
 - `.news-item.col-sm-3:nth-child(9) > a:nth-child(1)`
-- `.news-item.col-sm-3:nth-child(10) > a:nth-child(1)`
-- `.news-item.col-sm-3:nth-child(12) > a:nth-child(1)`
+- `.news-item.col-sm-3:nth-child(11) > a:nth-child(1)`
 
 ### All page content should be contained by landmarks
 
@@ -73,13 +72,13 @@
 - `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
 - `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
 - `.calendar-item-front:nth-child(4) > .calendar-data-front`
-- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-time-front`
-- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
-- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
-- `.calendar-item-front-alt:nth-child(5) > .calendar-data-front`
-- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
-- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
-- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
+- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
+- `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
 - `.event-front:nth-child(2) > .event-time-front`
 - `.event-front:nth-child(2) > .event-info-front > .info-text-front`
 - `.event-front:nth-child(2) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- `.calendar-item-front-alt:nth-child(5) > .calendar-data-front`
+- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-time-front`
+- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
+- `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`

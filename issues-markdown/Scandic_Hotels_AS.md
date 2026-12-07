@@ -1,6 +1,6 @@
 # WCAG Violations Report for Scandic Hotels AS
 
-**Timestamp:** 2026-12-06T06:36:07.560Z
+**Timestamp:** 2026-12-07T07:00:43.508Z
 **URL:** [https://www.scandichotels.com/no](https://www.scandichotels.com/no)
 **Total Violations:** 5
 
@@ -41,8 +41,8 @@
 
 #### Affected Elements:
 
-- `#react-aria3611422718-_r_o_`
-- `#react-aria3611422718-_r_q_`
+- `#react-aria7475164116-_r_95_`
+- `#react-aria7475164116-_r_97_`
 
 ### Interactive controls must not be nested
 
@@ -62,9 +62,10 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 2
+- **Count:** 3
 
 #### Affected Elements:
 
+- `#skip-link`
 - `.SapCNa_textWrapper`
 - `.fKfqvq_alertSidepeek > .sr-only`

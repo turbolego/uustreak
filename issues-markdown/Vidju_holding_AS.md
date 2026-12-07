@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vidju holding AS
 
-**Timestamp:** 2026-12-06T07:09:06.739Z
+**Timestamp:** 2026-12-07T07:15:28.402Z
 **URL:** [https://vidju.no/](https://vidju.no/)
 **Total Violations:** 4
 

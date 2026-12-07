@@ -1,8 +1,8 @@
 # WCAG Violations Report for Færder nasjonalparksenter IKS
 
-**Timestamp:** 2026-12-06T06:48:08.597Z
+**Timestamp:** 2026-12-07T06:40:46.072Z
 **URL:** [https://ferdernasjonalpark.no/](https://ferdernasjonalpark.no/)
-**Total Violations:** 7
+**Total Violations:** 4
 
 ## Violation Details
 
@@ -30,20 +30,8 @@
 
 #### Affected Elements:
 
-- `#gt-wrapper-34915877 > a[title="English"][data-gt-lang="en"][aria-label="English"]`
-- `#gt-wrapper-34915877 > .gt-current-lang[title="Norwegian"][data-gt-lang="no"]`
-
-### Document should have one main landmark
-
-- **Impact:** moderate
-- **Description:** Ensure the document has a main landmark
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright
-- **Tags:** cat.semantics, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- `html`
+- `#gt-wrapper-14138771 > a[title="English"][data-gt-lang="en"][aria-label="English"]`
+- `#gt-wrapper-14138771 > .gt-current-lang[title="Norwegian"][data-gt-lang="no"]`
 
 ### Links must have discernible text
 
@@ -51,28 +39,17 @@
 - **Description:** Ensure links have discernible text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 6
+- **Count:** 7
 
 #### Affected Elements:
 
+- `.impressum[href$="ferdernasjonalpark.no/"][data-relative_url=""]`
 - `.elementor-element-563e00d > .elementor-widget-container > .elementor-icon-wrapper > .elementor-icon`
 - `.elementor-element-e045563 > .elementor-widget-container > .elementor-icon-wrapper > .elementor-icon`
 - `.elementor-element-a6a9bd2 > .elementor-widget-container > .elementor-icon-wrapper > .elementor-icon`
 - `.elementor-element-ef2ca0e > .elementor-widget-container > .elementor-icon-wrapper > .elementor-icon`
 - `.elementor-element-605db45 > .elementor-widget-container > .elementor-icon-wrapper > .elementor-icon`
 - `.elementor-element-354b737 > .elementor-widget-container > .elementor-icon-wrapper > .elementor-icon`
-
-### Page should contain a level-one heading
-
-- **Impact:** moderate
-- **Description:** Ensure that the page, or at least one of its frames contains a level-one heading
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
-- **Tags:** cat.semantics, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- `html`
 
 ### All page content should be contained by landmarks
 
@@ -101,15 +78,3 @@
 - `.elementor-element-791ec04`
 - `.elementor-element-feafe8a`
 - `.elementor-element-aef3e25`
-
-### The skip-link target should exist and be focusable
-
-- **Impact:** moderate
-- **Description:** Ensure all skip links have a focusable target
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/skip-link?application=playwright
-- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-12.7.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- `.skip-link`

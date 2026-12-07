@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kontrollutvalgssekretariatet for romsdal ko
 
-**Timestamp:** 2026-12-06T07:05:56.894Z
+**Timestamp:** 2026-12-07T06:49:44.758Z
 **URL:** [https://www.kontrollutvalgromsdal.no/](https://www.kontrollutvalgromsdal.no/)
 **Total Violations:** 5
 
@@ -52,7 +52,7 @@
 
 #### Affected Elements:
 
-- `#\32 BE23515-D517-4591-9EDC-ABA69263BE8D`
+- `#D4F498AF-7DCF-4235-8CD4-4A100895311A`
 
 ### Page should contain a level-one heading
 
