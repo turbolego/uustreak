@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vestnes kommune
 
-**Timestamp:** 2026-12-07T07:10:44.157Z
+**Timestamp:** 2026-12-08T10:50:01.363Z
 **URL:** [https://www.vestnes.kommune.no/](https://www.vestnes.kommune.no/)
 **Total Violations:** 2
 

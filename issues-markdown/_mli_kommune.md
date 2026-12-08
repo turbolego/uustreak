@@ -1,6 +1,6 @@
 # WCAG Violations Report for Åmli kommune
 
-**Timestamp:** 2026-12-07T06:31:57.842Z
+**Timestamp:** 2026-12-08T10:08:52.431Z
 **URL:** [https://www.amli.kommune.no/](https://www.amli.kommune.no/)
 **Total Violations:** 1
 

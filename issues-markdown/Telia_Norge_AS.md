@@ -1,6 +1,6 @@
 # WCAG Violations Report for Telia Norge AS
 
-**Timestamp:** 2026-12-07T07:11:36.103Z
+**Timestamp:** 2026-12-08T10:44:54.211Z
 **URL:** [https://www.telia.no/](https://www.telia.no/)
 **Total Violations:** 4
 
@@ -24,20 +24,14 @@
 - **Description:** Ensure <img> elements have alternative text or a role of none or presentation
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 12
+- **Count:** 6
 
 #### Affected Elements:
 
-- `.slide:nth-child(2) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
-- `.slide:nth-child(5) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
-- `.slide:nth-child(6) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
 - `.slide:nth-child(7) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
 - `.slide:nth-child(8) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
 - `.slide:nth-child(9) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
 - `.slide:nth-child(10) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
-- `.slide:nth-child(11) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
-- `.slide:nth-child(12) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
-- `.slide:nth-child(13) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
 - `.slide:nth-child(14) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
 - `.slide:nth-child(16) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
 

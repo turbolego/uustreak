@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ørland kommune
 
-**Timestamp:** 2026-12-07T06:57:39.696Z
+**Timestamp:** 2026-12-08T10:34:18.439Z
 **URL:** [https://www.orland.kommune.no/](https://www.orland.kommune.no/)
 **Total Violations:** 2
 

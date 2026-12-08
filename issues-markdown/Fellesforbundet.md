@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fellesforbundet
 
-**Timestamp:** 2026-12-07T06:41:24.964Z
+**Timestamp:** 2026-12-08T10:17:24.103Z
 **URL:** [https://www.fellesforbundet.no/](https://www.fellesforbundet.no/)
 **Total Violations:** 3
 
@@ -44,12 +44,12 @@
 - `video`
 - `.wp-container-core-group-is-layout-2518a440`
 - `#nyheter`
+- `.post-18421`
 - `.post-18089`
 - `.post-18031 > .wp-container-core-group-is-layout-13fec421.has-white-background-color.is-content-justification-left > .wp-container-core-group-is-layout-3fc47171.is-vertical.wp-block-group-is-layout-flex`
 - `.post-18031 > .wp-container-core-group-is-layout-13fec421.has-white-background-color.is-content-justification-left > .taxonomy-category.wp-block-post-terms > a[rel="tag"]:nth-child(1)`
 - `a[rel="tag"]:nth-child(3)`
 - `a[rel="tag"]:nth-child(5)`
-- `.post-18020`
 - `.max-1160 > .wp-container-core-buttons-is-layout-89ff3872.is-content-justification-left.wp-block-buttons`
 - `.alignwide.wp-block-group-is-layout-constrained.has-global-padding:nth-child(4)`
 - `.wp-container-core-columns-is-layout-461897f4 > .wp-block-column.wp-block-column-is-layout-flow.is-layout-flow:nth-child(1)`

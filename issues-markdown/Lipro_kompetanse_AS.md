@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lipro kompetanse AS
 
-**Timestamp:** 2026-12-07T06:51:57.164Z
+**Timestamp:** 2026-12-08T10:28:48.677Z
 **URL:** [https://www.lipro.no/](https://www.lipro.no/)
 **Total Violations:** 11
 
@@ -142,8 +142,8 @@
 
 #### Affected Elements:
 
-- `iframe[name="fcdc08eed3dff906b"], #u_0_1_YZ`
-- `iframe[name="fcdc08eed3dff906b"], .lfloat._3-8_`
+- `iframe[name="f3c41b7e0c23eb945"], #u_0_1_vo`
+- `iframe[name="f3c41b7e0c23eb945"], .lfloat._3-8_`
 
 ### Page should contain a level-one heading
 
@@ -156,7 +156,7 @@
 #### Affected Elements:
 
 - `html`
-- `iframe[name="fcdc08eed3dff906b"], #facebook`
+- `iframe[name="f3c41b7e0c23eb945"], #facebook`
 
 ### All page content should be contained by landmarks
 

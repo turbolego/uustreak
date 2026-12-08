@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jotunheimen og Valdresruten Bilselskap AS
 
-**Timestamp:** 2026-12-07T06:47:43.002Z
+**Timestamp:** 2026-12-08T10:24:55.047Z
 **URL:** [https://jvb.no/](https://jvb.no/)
 **Total Violations:** 6
 

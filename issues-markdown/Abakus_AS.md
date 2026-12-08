@@ -1,6 +1,6 @@
 # WCAG Violations Report for Abakus AS
 
-**Timestamp:** 2026-12-07T06:30:01.256Z
+**Timestamp:** 2026-12-08T10:07:11.099Z
 **URL:** [https://www.abakus.as/](https://www.abakus.as/)
 **Total Violations:** 1
 

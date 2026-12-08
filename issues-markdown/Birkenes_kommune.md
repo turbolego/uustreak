@@ -1,6 +1,6 @@
 # WCAG Violations Report for Birkenes kommune
 
-**Timestamp:** 2026-12-07T06:34:41.685Z
+**Timestamp:** 2026-12-08T10:11:56.672Z
 **URL:** [https://birkenes.kommune.no/](https://birkenes.kommune.no/)
 **Total Violations:** 6
 

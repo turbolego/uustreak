@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vest-agder-museet IKS
 
-**Timestamp:** 2026-12-07T07:13:10.233Z
+**Timestamp:** 2026-12-08T10:52:52.046Z
 **URL:** [https://www.vestagdermuseet.no/](https://www.vestagdermuseet.no/)
 **Total Violations:** 4
 
@@ -30,7 +30,7 @@
 
 - `.goog-te-gadget`
 - `.VIpgJd-ZVi9od-l4eHX-hSRGPd`
-- `time[datetime="05-12-2026 11:00"] > .event-list-item-month`
+- `time[datetime="08-12-2026 11:00"] > .event-list-item-month`
 - `a[title="D/S Hestmanden"] > p`
 - `a[title="Mandal museum"] > p`
 - `a[title="Setesdalsbanen"] > p`

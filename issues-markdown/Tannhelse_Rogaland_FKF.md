@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tannhelse Rogaland FKF
 
-**Timestamp:** 2026-12-07T07:08:13.900Z
+**Timestamp:** 2026-12-08T10:44:09.492Z
 **URL:** [https://tannhelserogaland.no/](https://tannhelserogaland.no/)
 **Total Violations:** 3
 
@@ -36,10 +36,11 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 10
+- **Count:** 11
 
 #### Affected Elements:
 
+- `.global-message-box`
 - `h1`
 - `#Sone2501`
 - `#ctl00_ctl00_ctl00_innhold_MidtSone_ucSearchField_txtSearch`

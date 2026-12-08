@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ålesund og volsdalen sokn
 
-**Timestamp:** 2026-12-07T06:31:36.629Z
+**Timestamp:** 2026-12-08T10:08:33.566Z
 **URL:** [https://aalesund.menighet.no/](https://aalesund.menighet.no/)
 **Total Violations:** 3
 

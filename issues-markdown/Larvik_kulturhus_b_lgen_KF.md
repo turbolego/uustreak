@@ -1,6 +1,6 @@
 # WCAG Violations Report for Larvik kulturhus bølgen KF
 
-**Timestamp:** 2026-12-07T06:51:20.095Z
+**Timestamp:** 2026-12-08T10:27:56.527Z
 **URL:** [https://www.bolgenkulturhus.no/](https://www.bolgenkulturhus.no/)
 **Total Violations:** 8
 
@@ -16,9 +16,9 @@
 
 #### Affected Elements:
 
+- `.post-866307`
 - `.post-865648`
 - `.post-865404`
-- `.post-205998`
 
 ### Heading levels should only increase by one
 
@@ -42,9 +42,9 @@
 
 #### Affected Elements:
 
+- `.post-866307 > .elementor-post__text > .elementor-post__read-more-wrapper > .elementor-post__read-more`
 - `.post-865648 > .elementor-post__text > .elementor-post__read-more-wrapper > .elementor-post__read-more`
 - `a[aria-label="Read more about De 10 siste"]`
-- `.post-205998 > .elementor-post__text > .elementor-post__read-more-wrapper > .elementor-post__read-more`
 
 ### Contentinfo landmark should not be contained in another landmark
 
@@ -99,8 +99,8 @@
 - `.post-850763.organizer-bald-and-beautiful-productions-as[\30 9\.12data-elementor-type="loop"] > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
 - `.post-857151.category-bolgetopp.category-dans > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
 - `.post-859713 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
-- `.post-863767 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
 - `.post-856823 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
+- `.post-863767 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
 - `.post-863714 > .elementor-element-6bb2467a.elementor-top-section[data-id="6bb2467a"] > .elementor-column-gap-default.elementor-container > .elementor-element-771cde29.elementor-col-100[data-id="771cde29"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-4c7e804d.elementor-inner-section[data-id="4c7e804d"] > .elementor-column-gap-default.elementor-container > .elementor-element-2a8e4c60.elementor-inner-column[data-id="2a8e4c60"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-2e52474a.elementor-widget-theme-post-featured-image[data-id="2e52474a"] > .elementor-widget-container > a`
 - `.post-865648 > .elementor-post__thumbnail__link`
 - `a[href$="nasta.no/"]`

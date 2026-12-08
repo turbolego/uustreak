@@ -1,6 +1,6 @@
 # WCAG Violations Report for Scandic Hotels AS
 
-**Timestamp:** 2026-12-07T07:00:43.508Z
+**Timestamp:** 2026-12-08T10:37:58.394Z
 **URL:** [https://www.scandichotels.com/no](https://www.scandichotels.com/no)
 **Total Violations:** 5
 
@@ -16,7 +16,7 @@
 
 #### Affected Elements:
 
-- `.dyJZCG_size-lg.dyJZCG_variant-text.dyJZCG_button > ._86uaVq_wrapper > .i4iVga_checkbox.i4iVga_sm`
+- `.dyJZCG_size-lg.dyJZCG_variant-text.WuwJsW_Body-Paragraph-mdBold > ._86uaVq_wrapper > .i4iVga_checkbox.i4iVga_sm`
 
 ### Heading levels should only increase by one
 
@@ -41,8 +41,8 @@
 
 #### Affected Elements:
 
-- `#react-aria7475164116-_r_95_`
-- `#react-aria7475164116-_r_97_`
+- `#react-aria6921711052-_r_95_`
+- `#react-aria6921711052-_r_97_`
 
 ### Interactive controls must not be nested
 
@@ -54,7 +54,7 @@
 
 #### Affected Elements:
 
-- `.wWrYrG_container > .dyJZCG_size-lg.dyJZCG_variant-text.dyJZCG_button`
+- `.wWrYrG_container > .dyJZCG_size-lg.dyJZCG_variant-text.WuwJsW_Body-Paragraph-mdBold`
 
 ### All page content should be contained by landmarks
 

@@ -1,25 +1,10 @@
 # WCAG Violations Report for Kristiansand kommune
 
-**Timestamp:** 2026-12-07T06:50:31.250Z
+**Timestamp:** 2026-12-08T10:29:11.203Z
 **URL:** [https://www.kristiansand.kommune.no/](https://www.kristiansand.kommune.no/)
-**Total Violations:** 4
+**Total Violations:** 3
 
 ## Violation Details
-
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 4
-
-#### Affected Elements:
-
-- `#accept-all-cookies`
-- `#accept-cookies`
-- `#reject-cookies`
-- `.learn-more`
 
 ### Elements must have their visible text as part of their accessible name
 

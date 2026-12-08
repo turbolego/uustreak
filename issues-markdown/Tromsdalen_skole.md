@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tromsdalen skole
 
-**Timestamp:** 2026-12-07T07:07:38.921Z
+**Timestamp:** 2026-12-08T10:46:16.455Z
 **URL:** [https://tromsdalen.tromsoskolen.no/](https://tromsdalen.tromsoskolen.no/)
 **Total Violations:** 9
 
@@ -145,4 +145,4 @@
 - `p:nth-child(3) > a:nth-child(5)`
 - `a:nth-child(7)`
 - `a[target="_blank"]:nth-child(9)`
-- `iframe[name="f43c30e589f733433"], #u_0_1_Le`
+- `iframe[name="f651bcb2daea3d8bd"], #u_0_1_Rl`

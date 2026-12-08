@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nordic Choice Hotels
 
-**Timestamp:** 2026-12-07T06:54:24.818Z
+**Timestamp:** 2026-12-08T10:32:07.050Z
 **URL:** [https://www.strawberry.no/](https://www.strawberry.no/)
 **Total Violations:** 2
 
@@ -16,8 +16,8 @@
 
 #### Affected Elements:
 
-- `.css-m9urpq`
-- `.css-rviocf`
+- `button[aria-label="Velg datoer"]`
+- `button[aria-controls="dialog-popup-Pstby:4-4"]`
 
 ### All page content should be contained by landmarks
 

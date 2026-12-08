@@ -1,8 +1,8 @@
 # WCAG Violations Report for Flytoget AS
 
-**Timestamp:** 2026-12-07T06:42:44.379Z
+**Timestamp:** 2026-12-08T10:18:52.787Z
 **URL:** [https://flytoget.no/](https://flytoget.no/)
-**Total Violations:** 7
+**Total Violations:** 6
 
 ## Violation Details
 
@@ -74,28 +74,13 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 9
+- **Count:** 6
 
 #### Affected Elements:
 
 - `.skip-to-main`
+- `.travel-warning`
 - `.travel-input-from`
 - `.travel-input-to`
-- `.date-label-container`
-- `div[title="07:50"]`
-- `.primary-row > .arrival.col-xs-4`
-- `.secondary-row`
-- `.travel-results-button-container`
+- `.travel-results-list`
 - `.shop-btn-container`
-
-### <svg> elements with an img or image role must have alternative text
-
-- **Impact:** serious
-- **Description:** Ensure <svg> elements with an img, image, graphics-document or graphics-symbol role have accessible text
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=playwright
-- **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.5
-- **Count:** 1
-
-#### Affected Elements:
-
-- `svg[viewBox="0 0 16 12"]`

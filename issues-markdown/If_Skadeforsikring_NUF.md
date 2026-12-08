@@ -1,6 +1,6 @@
 # WCAG Violations Report for If Skadeforsikring NUF
 
-**Timestamp:** 2026-12-07T06:46:18.220Z
+**Timestamp:** 2026-12-08T10:23:34.502Z
 **URL:** [https://www.if.no/privat](https://www.if.no/privat)
 **Total Violations:** 3
 
@@ -21,7 +21,7 @@
 - `img[alt="Best i test på skadeoppgjør!"]`
 - `img[alt="Mer enn bare forsikring"]`
 - `img[alt="Vi forsikrer bedriften din"]`
-- `#\31 e80f437735942e3966fa2f81b3c5bda > .split.small > .gap-0.section-content.op > .image > .size-100p.object-cover[loading="lazy"]`
+- `#\37 d2e5481f22f4ac98ab2ea84a3b6f528 > .split.small > .gap-0.section-content.op > .image > .size-100p.object-cover[loading="lazy"]`
 
 ### Heading levels should only increase by one
 
@@ -33,7 +33,7 @@
 
 #### Affected Elements:
 
-- `#ba7db8d879b940c0910f01fa5add6989 > .weight-medium`
+- `#fa7bfbac187f4feaaa80b6998f9c78f9 > .weight-medium`
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
@@ -45,4 +45,4 @@
 
 #### Affected Elements:
 
-- `#ba7db8d879b940c0910f01fa5add6989`
+- `#fa7bfbac187f4feaaa80b6998f9c78f9`

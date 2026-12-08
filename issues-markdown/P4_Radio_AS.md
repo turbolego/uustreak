@@ -1,6 +1,6 @@
 # WCAG Violations Report for P4 Radio AS
 
-**Timestamp:** 2026-12-07T06:58:38.561Z
+**Timestamp:** 2026-12-08T10:35:21.355Z
 **URL:** [https://www.lydenavradio.no/p4/](https://www.lydenavradio.no/p4/)
 **Total Violations:** 7
 
@@ -18,12 +18,12 @@
 
 - `.icon-button`
 - `.is-live`
-- `.engagement-buttons[data-v-4b932298=""][data-v-d0ba64b7=""] > .dislike[type="button"][data-v-4b932298=""]`
-- `.engagement-buttons[data-v-4b932298=""][data-v-d0ba64b7=""] > .like[data-v-ff04d4eb=""][type="button"]`
-- `.engagement-buttons-disclaimer[data-v-484baac5=""][data-v-d0ba64b7=""] > .close[data-v-484baac5=""]`
-- `.image-container[data-v-bbce7311=""] > .play-button.pulse.show`
+- `.engagement-buttons[data-v-4b932298=""][data-v-1d53f05b=""] > .dislike[type="button"][data-v-4b932298=""]`
+- `.engagement-buttons[data-v-4b932298=""][data-v-1d53f05b=""] > .like[data-v-ff04d4eb=""][type="button"]`
+- `.engagement-buttons-disclaimer[data-v-484baac5=""][data-v-1d53f05b=""] > .close[data-v-484baac5=""]`
+- `.image-container[data-v-dbbd4b2f=""] > .play-button.pulse.show`
 - `.play-button.pulse[data-v-2e87abb0=""]`
-- `.title-container[data-v-bbce7311=""] > .stroked.inverted.play-button`
+- `.title-container[data-v-dbbd4b2f=""] > .stroked.inverted.play-button`
 - `.sounds-container.section-container[data-v-5aec0ce8=""]:nth-child(8) > .section-player-box-wrapper[data-v-5aec0ce8=""] > .section-player-box.item[data-v-5aec0ce8=""] > .audio-items > .audio-item:nth-child(1) > .show-progress.stroked.inverted`
 - `.sounds-container.section-container[data-v-5aec0ce8=""]:nth-child(8) > .section-player-box-wrapper[data-v-5aec0ce8=""] > .section-player-box.item[data-v-5aec0ce8=""] > .audio-items > .audio-item:nth-child(2) > .show-progress.stroked.inverted`
 - `.sounds-container.section-container[data-v-5aec0ce8=""]:nth-child(8) > .section-player-box-wrapper[data-v-5aec0ce8=""] > .section-player-box.item[data-v-5aec0ce8=""] > .audio-items > .audio-item:nth-child(3) > .show-progress.stroked.inverted`
@@ -60,8 +60,8 @@
 
 #### Affected Elements:
 
-- `.large.contest-box.single > .content[data-v-42edf967=""] > .label[data-v-42edf967=""]`
-- `.medium-large.contest-box.single > .content[data-v-42edf967=""] > .label[data-v-42edf967=""]`
+- `.large.contest-box.single > .content[data-v-e8e119b7=""] > .label[data-v-e8e119b7=""]`
+- `.medium-large.contest-box.single > .content[data-v-e8e119b7=""] > .label[data-v-e8e119b7=""]`
 
 ### Images must have alternative text
 
@@ -111,17 +111,17 @@
 #### Affected Elements:
 
 - `.image-container[data-v-2e87abb0=""] > a[data-v-2e87abb0=""]`
-- `.content-box.compact[data-v-af7af042=""] > .image-link[data-v-af7af042=""]`
-- `.large.contest-box.single > .image-link[data-v-42edf967=""]`
-- `.medium-large.contest-box.single > .image-link[data-v-42edf967=""]`
-- `.image-link[href$="fem-pa/"][data-v-af7af042=""]`
-- `.grid > .medium-large.contest-box.item > .image-link[data-v-42edf967=""]`
-- `.large.section-box.item > .image-container[data-v-431fd6a7=""] > a[data-v-431fd6a7=""]`
-- `.small.section-box.item:nth-child(1) > .image-container[data-v-431fd6a7=""] > a[data-v-431fd6a7=""]`
-- `.small.section-box.item:nth-child(2) > .image-container[data-v-431fd6a7=""] > a[data-v-431fd6a7=""]`
-- `.small.section-box.item:nth-child(3) > .image-container[data-v-431fd6a7=""] > a[data-v-431fd6a7=""]`
-- `.small.section-box.item:nth-child(4) > .image-container[data-v-431fd6a7=""] > a[data-v-431fd6a7=""]`
-- `.small.section-box.item:nth-child(5) > .image-container[data-v-431fd6a7=""] > a[data-v-431fd6a7=""]`
+- `.content-box.compact[data-v-0039b892=""] > .image-link[data-v-0039b892=""]`
+- `.large.contest-box.single > .image-link[data-v-e8e119b7=""]`
+- `.medium-large.contest-box.single > .image-link[data-v-e8e119b7=""]`
+- `.image-link[href$="fem-pa/"][data-v-0039b892=""]`
+- `.grid > .medium-large.contest-box.item > .image-link[data-v-e8e119b7=""]`
+- `.large.section-box.item > .image-container[data-v-2ca5d4a1=""] > a[data-v-2ca5d4a1=""]`
+- `.small.section-box.item:nth-child(1) > .image-container[data-v-2ca5d4a1=""] > a[data-v-2ca5d4a1=""]`
+- `.small.section-box.item:nth-child(2) > .image-container[data-v-2ca5d4a1=""] > a[data-v-2ca5d4a1=""]`
+- `.small.section-box.item:nth-child(3) > .image-container[data-v-2ca5d4a1=""] > a[data-v-2ca5d4a1=""]`
+- `.small.section-box.item:nth-child(4) > .image-container[data-v-2ca5d4a1=""] > a[data-v-2ca5d4a1=""]`
+- `.small.section-box.item:nth-child(5) > .image-container[data-v-2ca5d4a1=""] > a[data-v-2ca5d4a1=""]`
 - `.editor-emblem > a[target="_blank"]`
 
 ### All page content should be contained by landmarks

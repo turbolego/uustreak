@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kulturfabrikken sortland KF
 
-**Timestamp:** 2026-12-07T06:50:39.643Z
+**Timestamp:** 2026-12-08T10:27:24.947Z
 **URL:** [https://kulturfabrikkensortland.no/](https://kulturfabrikkensortland.no/)
 **Total Violations:** 5
 
@@ -28,7 +28,7 @@
 
 #### Affected Elements:
 
-- `.carousel-item-next > .carousel-caption.d-xs-block.text-left > .btn-block.btn-default.btn`
+- `.carousel-caption.d-xs-block.text-left > .btn-block.btn-default[href$="nt-rasmus-paa-loffen/"]`
 
 ### Headings should not be empty
 
@@ -36,12 +36,11 @@
 - **Description:** Ensure headings have discernible text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=playwright
 - **Tags:** cat.name-role-value, best-practice
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
-- `.carousel-item-left.active.carousel-item > .carousel-caption.d-xs-block.text-left > h5`
-- `.carousel-item-next > .carousel-caption.d-xs-block.text-left > h5`
+- `.active.carousel-item > .carousel-caption.d-xs-block.text-left > h5`
 
 ### Links must have discernible text
 
@@ -61,31 +60,30 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 30
+- **Count:** 29
 
 #### Affected Elements:
 
-- `.carousel-item-left.active.carousel-item`
-- `.carousel-item-next`
+- `.active.carousel-item`
 - `.main-page-navigation`
 - `.\35 491.\35 441.item:nth-child(1) > .image-wrapper`
 - `.\35 491.\35 441.item:nth-child(1) > .item-link`
-- `.\35 491.\35 494.\35 441:nth-child(2) > .image-wrapper`
-- `.\35 491.\35 494.\35 441:nth-child(2) > .item-link`
-- `.\35 495.\35 492.\35 493:nth-child(3) > .image-wrapper`
-- `.\35 495.\35 492.\35 493:nth-child(3) > .item-link`
-- `.\35 495.\35 492.\35 493:nth-child(4) > .image-wrapper`
-- `.\35 495.\35 492.\35 493:nth-child(4) > .item-link`
-- `.\35 491.\35 441.item:nth-child(7) > .image-wrapper`
-- `.\35 491.\35 441.item:nth-child(7) > .item-link`
+- `.\35 491.\35 441.item:nth-child(4) > .image-wrapper`
+- `.\35 491.\35 441.item:nth-child(4) > .item-link`
 - `.\35 493.\31 091.\35 441 > .image-wrapper`
 - `.\35 493.\31 091.\35 441 > .item-link`
-- `.\35 578.\35 650.\35 493 > .image-wrapper`
-- `.\35 578.\35 650.\35 493 > .item-link`
-- `.\35 578.\35 493.\31 090:nth-child(14) > .image-wrapper`
-- `.\35 578.\35 493.\31 090:nth-child(14) > .item-link`
-- `.\31 091.\35 441.item:nth-child(16) > .image-wrapper`
-- `.\31 091.\35 441.item:nth-child(16) > .item-link`
+- `.\35 493.\35 578.\35 650 > .image-wrapper`
+- `.\35 493.\35 578.\35 650 > .item-link`
+- `.\35 493.\35 578.\31 090:nth-child(11) > .image-wrapper`
+- `.\35 493.\35 578.\31 090:nth-child(11) > .item-link`
+- `.\31 091.\35 441.item:nth-child(13) > .image-wrapper`
+- `.\31 091.\35 441.item:nth-child(13) > .item-link`
+- `.\35 491.\35 494.\35 441 > .image-wrapper`
+- `.\35 491.\35 494.\35 441 > .item-link`
+- `.\35 570.\31 090.\35 441:nth-child(20) > .image-wrapper`
+- `.\35 570.\31 090.\35 441:nth-child(20) > .item-link`
+- `.\35 490.\35 650.\35 494 > .image-wrapper`
+- `.\35 490.\35 650.\35 494 > .item-link`
 - `#grid > .see-all[onclick="ShowAllPrograms(event, this);"][href="#"]`
 - `.bottom-section > .container`
 - `.order-item.col-sm-6.col-12:nth-child(1) > .order-title`

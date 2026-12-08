@@ -1,22 +1,10 @@
 # WCAG Violations Report for Vegamot AS
 
-**Timestamp:** 2026-12-07T07:10:38.666Z
+**Timestamp:** 2026-12-08T10:50:43.884Z
 **URL:** [https://www.vegamot.no/](https://www.vegamot.no/)
-**Total Violations:** 4
+**Total Violations:** 3
 
 ## Violation Details
-
-### Heading levels should only increase by one
-
-- **Impact:** moderate
-- **Description:** Ensure the order of headings is semantically correct
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
-- **Tags:** cat.semantics, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- `.c-infomessage-list-view__heading`
 
 ### Document should not have more than one banner landmark
 
@@ -41,7 +29,7 @@
 #### Affected Elements:
 
 - `#coiOverlay`
-- `#c-navigation-menu-6b15e911b0ffc`
+- `#c-navigation-menu-6b173a8ec1f33`
 
 ### All page content should be contained by landmarks
 

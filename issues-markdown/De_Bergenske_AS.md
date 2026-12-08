@@ -1,6 +1,6 @@
 # WCAG Violations Report for De Bergenske AS
 
-**Timestamp:** 2026-12-07T06:38:03.060Z
+**Timestamp:** 2026-12-08T10:14:22.423Z
 **URL:** [https://www.debergenske.no/](https://www.debergenske.no/)
 **Total Violations:** 4
 
@@ -49,7 +49,7 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 17
+- **Count:** 18
 
 #### Affected Elements:
 
@@ -61,12 +61,13 @@
 - `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(2)`
 - `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(3)`
 - `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(4)`
-- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(5) > .py-15[data-v-38bb4abc=""] > .container[data-v-38bb4abc=""] > .heading.text-\[clamp\(theme\(fontSize\.4xl\)\,4vw\,theme\(fontSize\.6xl\)\)\].leading-\[1\.15\]`
-- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(6) > .py-15[data-v-38bb4abc=""] > .xl\:pr-0.xl\:pl-15.grid-cols-4 > .xl\:col-span-3.col-span-4.lg\:col-span-4`
+- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(5)`
+- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(6) > .py-15[data-v-38bb4abc=""] > .container[data-v-38bb4abc=""] > .heading.text-\[clamp\(theme\(fontSize\.4xl\)\,4vw\,theme\(fontSize\.6xl\)\)\].leading-\[1\.15\]`
 - `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(7) > .py-15[data-v-38bb4abc=""] > .xl\:pr-0.xl\:pl-15.grid-cols-4 > .xl\:col-span-3.col-span-4.lg\:col-span-4`
-- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(8)`
+- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(8) > .py-15[data-v-38bb4abc=""] > .xl\:pr-0.xl\:pl-15.grid-cols-4 > .xl\:col-span-3.col-span-4.lg\:col-span-4`
 - `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(9)`
-- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(10) > .py-15[data-v-38bb4abc=""] > .container[data-v-38bb4abc=""] > .heading.text-\[clamp\(theme\(fontSize\.4xl\)\,4vw\,theme\(fontSize\.6xl\)\)\].leading-\[1\.15\]`
-- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(11)`
+- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(10)`
+- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(11) > .py-15[data-v-38bb4abc=""] > .container[data-v-38bb4abc=""] > .heading.text-\[clamp\(theme\(fontSize\.4xl\)\,4vw\,theme\(fontSize\.6xl\)\)\].leading-\[1\.15\]`
+- `.\!bg-Theme\/Dark.DARK.\!text-white:nth-child(12)`
 - `.xl\:col-span-6 > .lg\:text-center`
 - `.xl\:col-span-6 > div:nth-child(2)`

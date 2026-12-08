@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bladet Nordlys AS
 
-**Timestamp:** 2026-12-07T06:35:42.516Z
+**Timestamp:** 2026-12-08T10:11:42.441Z
 **URL:** [https://www.nordlys.no/](https://www.nordlys.no/)
 **Total Violations:** 7
 
@@ -28,7 +28,7 @@
 
 #### Affected Elements:
 
-- `.rodimus-complex-front[data-group="ghost"]:nth-child(33) > brick-teaser-group-v1 > header > h2`
+- `.rodimus-complex-front[data-group="ghost"]:nth-child(30) > brick-teaser-group-v1[data-color-skin="custom-one"] > header > h2`
 
 ### Frames must have an accessible name
 
@@ -48,12 +48,14 @@
 - **Description:** Ensure <img> elements have alternative text or a role of none or presentation
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 2
+- **Count:** 4
 
 #### Affected Elements:
 
 - `#eaframe, .avis-logo`
-- `#eaframe, .shoutimage[loading="lazy"]:nth-child(1)`
+- `#eaframe, .property-image-container > .shoutimage[loading="lazy"]`
+- `#eaframe, .brokerlogo`
+- `#eaframe, .shoutimage-container > .shoutimage[loading="lazy"]:nth-child(1)`
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
@@ -65,7 +67,7 @@
 
 #### Affected Elements:
 
-- `brick-carousel-v3[data-slides="15"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
+- `brick-carousel-v3[data-slides="7"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
 
 ### Elements marked as presentational should be consistently ignored
 

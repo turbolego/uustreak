@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stor-elvdal kommune
 
-**Timestamp:** 2026-12-07T07:06:35.859Z
+**Timestamp:** 2026-12-08T10:45:25.714Z
 **URL:** [https://www.stor-elvdal.kommune.no/](https://www.stor-elvdal.kommune.no/)
 **Total Violations:** 8
 
@@ -131,9 +131,9 @@
 - `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, div:nth-child(4) > .sc-92d550d1-0.cvszcc > .sc-92d550d1-1.kIMNTn`
 - `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, img[alt="konsertpromo"]`
 - `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-ffbea1fe-0 > .sc-92d550d1-0.cvszcc:nth-child(1) > .sc-92d550d1-1.kIMNTn`
-- `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, img[alt="Illustrasjon av et kaffemøte"]`
-- `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-1.kIMNTn`
 - `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, img[alt="Illustrasjon for dugurdssang"]`
+- `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-1.kIMNTn`
+- `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-2.dSiEdz > img[loading="lazy"][width="400"][height="250"]`
 - `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(3) > .sc-92d550d1-1.kIMNTn`
 - `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(3) > .sc-92d550d1-2.dSiEdz > img[loading="lazy"][width="400"][height="250"]`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-7a6549a8-0`

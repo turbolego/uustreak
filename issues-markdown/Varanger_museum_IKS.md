@@ -1,6 +1,6 @@
 # WCAG Violations Report for Varanger museum IKS
 
-**Timestamp:** 2026-12-07T07:14:21.070Z
+**Timestamp:** 2026-12-08T10:48:53.016Z
 **URL:** [https://www.varangermuseum.no/](https://www.varangermuseum.no/)
 **Total Violations:** 5
 
@@ -63,15 +63,16 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 12
+- **Count:** 13
 
 #### Affected Elements:
 
 - `#slider > .idium-section-header.screenreader-container`
 - `a[href$="#skip-slider"]`
+- `.slide.cycle-slide:nth-child(7)`
 - `.cycle-slide-active`
-- `#DD0AEA86-6458-4E0B-8BFB-DE9C6D4B1A90`
-- `#\32 5B870EA-688E-4DB5-9FB6-15D9B67274FD`
+- `#\36 9BC1A8C-0C85-4E37-9D7F-AE74FD511CF3`
+- `#\37 F8ECECC-0B8B-4711-9316-84435925D029`
 - `.gm-style > div:nth-child(14)`
 - `.gmnoprint:nth-child(2) > .gm-style-cc[draggable="false"] > div:nth-child(2) > span`
 - `.gm-style-cc.gmnoprint[draggable="false"]`
