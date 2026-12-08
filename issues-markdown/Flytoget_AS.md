@@ -10,77 +10,122 @@
 
 - **Impact:** minor
 - **Description:** Ensure role attribute has an appropriate value for the element
+- **Source:** Embedded code from Cookie Information
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright
 - **Tags:** cat.aria, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- `#declineButton`
+- **Target:** `#declineButton`
+  - **HTML:** `<button tabindex="0" onclick="CookieInformation.declineAllCategories()" aria-label="Strengt nødvendige cookies" id="declineButton" class="coi-banner__decline" role="alert" aria-atomic="true" style="display: flex;">Strengt nødvendige cookie…`
+  - **Failure summary:** Fix any of the following: ARIA role alert is not allowed for given element
+
 
 ### Certain ARIA roles must contain particular children
 
 - **Impact:** critical
 - **Description:** Ensure elements with an ARIA role that require child roles contain them
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright
 - **Tags:** cat.aria, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
 - **Count:** 2
 
 #### Affected Elements:
 
-- `.travel-input-from`
-- `.travel-input-to`
+- **Target:** `.travel-input-from`
+  - **HTML:** `<div class="travel-input travel-input-from" aria-label="Fra" role="listbox">`
+  - **Failure summary:** Fix any of the following: Element has children which are not allowed: [role=combobox], [role=img]
+
+- **Target:** `.travel-input-to`
+  - **HTML:** `<div class="travel-input travel-input-to" aria-label="Til" role="listbox">`
+  - **Failure summary:** Fix any of the following: Element has children which are not allowed: [role=combobox], [role=img]
+
 
 ### Elements must meet minimum color contrast ratio thresholds
 
 - **Impact:** serious
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
 - **Count:** 2
 
 #### Affected Elements:
 
-- `button[aria-label="Godta alle"]`
-- `.btn-squared`
+- **Target:** `button[aria-label="Godta alle"]`
+  - **HTML:** `<button tabindex="0" onclick="CookieInformation.submitAllCategories();" aria-label="Godta alle" class="coi-banner__accept">Godta alle</button>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.33 (foreground color: #ffffff, background color: #fd4f00, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.btn-squared`
+  - **HTML:** `<a href="/billetter/?from=7699220&amp;to=7600100" class="btn btn-squared">Kjøp billett</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.33 (foreground color: #ffffff, background color: #fd4f00, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+
 
 ### Document should not have more than one banner landmark
 
 - **Impact:** moderate
 - **Description:** Ensure the document has at most one banner landmark
+- **Source:** Embedded code from Cookie Information
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- `#coiOverlay`
+- **Target:** `#coiOverlay`
+  - **HTML:** `<div id="coiOverlay" role="banner" aria-hidden="false" style="display: flex;">`
+  - **Failure summary:** Fix any of the following: Document has more than one banner landmark
+
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
 - **Impact:** moderate
 - **Description:** Ensure landmarks are unique
+- **Source:** Embedded code from Cookie Information
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- `#coiOverlay`
+- **Target:** `#coiOverlay`
+  - **HTML:** `<div id="coiOverlay" role="banner" aria-hidden="false" style="display: flex;">`
+  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
+
 
 ### All page content should be contained by landmarks
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 6
 
 #### Affected Elements:
 
-- `.skip-to-main`
-- `.travel-warning`
-- `.travel-input-from`
-- `.travel-input-to`
-- `.travel-results-list`
-- `.shop-btn-container`
+- **Target:** `.skip-to-main`
+  - **HTML:** `<a class="skip-to-main" href="#main-content">Gå til hovedinnholdet</a>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.travel-warning`
+  - **HTML:** `<div class="travel-warning">Sjekk din avgang for detaljer om reisen</div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.travel-input-from`
+  - **HTML:** `<div class="travel-input travel-input-from" aria-label="Fra" role="listbox">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.travel-input-to`
+  - **HTML:** `<div class="travel-input travel-input-to" aria-label="Til" role="listbox">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.travel-results-list`
+  - **HTML:** `<div class="row travel-results-container travel-results-list">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.shop-btn-container`
+  - **HTML:** `<div class="shop-btn-container" data-hj-ignore-attributes="true"><a href="/billetter/?from=7699220&amp;to=7600100" class="btn btn-squared">Kjøp billett</a></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
