@@ -73,3 +73,33 @@ test('does not assign a hostname declared by multiple organizations under differ
     assert.equal(plan.skipped.length, 2);
     assert.ok(plan.skipped.every(({ reason }) => reason === 'Same hostname declared by multiple organizations; manual review required'));
 });
+
+test('does not import subpages of an existing front page or deep subpages', () => {
+    const plan = planImport([{ name: 'Existing', baseURL: 'https://example.no/' }], [
+        declaration({ baseURL: 'https://example.no/tjenester/skjema' }),
+        declaration({ baseURL: 'https://example.no/tjeneste' }),
+        declaration({ baseURL: 'https://other.example.no/a/b/c', orgNumber: '987654321' }),
+        declaration({ baseURL: 'https://www.kirken.no/nb-NO/fellesrad/Test', orgNumber: '987654321' }),
+    ]);
+    assert.deepEqual(plan.added.map(({ baseURL }) => baseURL), [
+        'https://example.no/tjeneste',
+        'https://www.kirken.no/nb-NO/fellesrad/Test',
+    ]);
+    assert.equal(plan.skipped.length, 2);
+});
+
+test('does not import catalogue, course item, query-string or SSO pages', () => {
+    const plan = planImport([], [
+        declaration({ baseURL: 'https://lib.example.no/cgi-bin/m2' }),
+        declaration({ baseURL: 'https://laeringsplattformen.dfo.no/kursoversikt/et-kurs' }),
+        declaration({ baseURL: 'https://example.no/?q=search' }),
+        declaration({ baseURL: 'https://account.example.no/users/sign_in' }),
+        declaration({ baseURL: 'https://app.example.no/saml/feide' }),
+        declaration({ baseURL: 'https://example.no/admin/' }),
+        declaration({ baseURL: 'https://x.example.no/module/auth/' }),
+        // Trailing dot in the hostname must not evade the platform check.
+        declaration({ baseURL: 'https://kskunnskap.no./', orgNumber: '987654321' }),
+    ]);
+    assert.equal(plan.added.length, 0);
+    assert.equal(plan.skipped.length, 8);
+});

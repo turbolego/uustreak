@@ -81,7 +81,13 @@ manuell vurdering. Det samme gjelder vertsnavn oppgitt av flere organisasjoner
 selv om stiene er forskjellige, innloggingssider og sider på delte eksterne
 plattformer eller verktøy (for eksempel Skolon, Framsikt, Visma, Webcruiter
 eller SharePoint) som organisasjonen bruker uten at det er organisasjonens
-egen forside. Utelat `--apply` for å se forslaget uten å endre prosjektlisten.
+egen forside. Importereren hopper også over katalogsider (for eksempel
+`/cgi-bin/`), enkeltsider i kurskataloger, nettadresser med spørrestreng og
+undersider: dype stier med tre eller flere segmenter, og stier med to segmenter
+når forsiden på samme vertsnavn allerede finnes i prosjektlisten. Unntaket er
+fellesdomener der stien er underorganisasjonens egen forside, for eksempel
+fellesråd under `kirken.no` eller departementer under `regjeringen.no`.
+Utelat `--apply` for å se forslaget uten å endre prosjektlisten.
 
 ### Kontroll mot lokal Brreg-eksport
 
