@@ -77,7 +77,11 @@ mellom start av forespørsler på tvers av alle arbeidere (standard 500 ms).
 Importereren beholder eksisterende prosjekter og prestasjoner, slår sammen
 dupliserte nettadresser og lager unike, filnavnsikre prosjektnavn.
 Adresser oppgitt av flere forskjellige organisasjoner legges i rapporten for
-manuell vurdering. Utelat `--apply` for å se forslaget uten å endre prosjektlisten.
+manuell vurdering. Det samme gjelder vertsnavn oppgitt av flere organisasjoner
+selv om stiene er forskjellige, innloggingssider og sider på delte eksterne
+plattformer eller verktøy (for eksempel Skolon, Framsikt, Visma, Webcruiter
+eller SharePoint) som organisasjonen bruker uten at det er organisasjonens
+egen forside. Utelat `--apply` for å se forslaget uten å endre prosjektlisten.
 
 ### Kontroll mot lokal Brreg-eksport
 

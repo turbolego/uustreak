@@ -43,3 +43,33 @@ test('avoids unsafe or case-insensitively colliding generated filenames', () => 
     assert.ok(!plan.added[1].name.match(/[/:]/));
     assert.ok(plan.added[0].baseURL.includes('%27'));
 });
+
+test('does not import shared external tool pages or login pages', () => {
+    const plan = planImport([], [
+        // Skolon is an external solution used by the organisations, not
+        // their own front pages, whichever hostname it is declared under.
+        declaration({ baseURL: 'https://skolon.com/nb/hjem/', orgNumber: '111111111', siteName: 'Skolon' }),
+        declaration({ baseURL: 'https://app.skolon.com/login?callbackUrl=https%3A%2F%2Fapp.skolon.com%2F', orgNumber: '222222222', siteName: 'Skolon' }),
+        declaration({ baseURL: 'https://pub.framsikt.net/plan/example/plan-1/', orgNumber: '111111111' }),
+        declaration({ baseURL: 'https://tenant.sharepoint.com/sites/example', orgNumber: '222222222' }),
+        declaration({ baseURL: 'https://sites.google.com/example.no/school', orgNumber: '333333333' }),
+        declaration({ baseURL: 'https://uustatus.no/nb/erklaringer/publisert/example', orgNumber: '333333333' }),
+        declaration({ baseURL: 'https://example.no/login', orgNumber: '444444444' }),
+        declaration({ baseURL: 'https://login.example.no/', orgNumber: '555555555' }),
+    ]);
+    assert.equal(plan.added.length, 0);
+    assert.equal(plan.skipped.length, 8);
+    assert.ok(plan.skipped.every(({ declaration }) => declaration.baseURL));
+});
+
+test('does not assign a hostname declared by multiple organizations under different paths', () => {
+    const plan = planImport([], [
+        declaration({ baseURL: 'https://tools.example.no/kommune-a' }),
+        declaration({ baseURL: 'https://www.tools.example.no/kommune-b', orgNumber: '987654321' }),
+        declaration({ baseURL: 'https://own.example.no/', orgNumber: '987654321' }),
+    ]);
+    assert.equal(plan.added.length, 1);
+    assert.equal(plan.added[0].baseURL, 'https://own.example.no/');
+    assert.equal(plan.skipped.length, 2);
+    assert.ok(plan.skipped.every(({ reason }) => reason === 'Same hostname declared by multiple organizations; manual review required'));
+});
