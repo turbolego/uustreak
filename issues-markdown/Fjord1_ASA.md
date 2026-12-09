@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fjord1 ASA
 
-**Timestamp:** 2026-12-08T10:18:02.069Z
+**Timestamp:** 2026-12-09T14:39:58.418Z
 **URL:** [https://www.fjord1.no/](https://www.fjord1.no/)
 **Total Violations:** 3
 
@@ -106,7 +106,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#lh-book-card, #\:r7\:`
-  - **HTML:** `<input aria-invalid="false" autocomplete="off" id=":r7:" placeholder="DD.MM.YYYY" readonly="" type="text" inputmode="text" class="MuiInputBase-input M..." value="08.12.2026">`
+  - **HTML:** `<input aria-invalid="false" autocomplete="off" id=":r7:" placeholder="DD.MM.YYYY" readonly="" type="text" inputmode="text" class="MuiInputBase-input M..." value="09.12.2026">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#lh-book-card, .css-ul6kpk > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for TietoEVRY
 
-**Timestamp:** 2026-12-08T10:46:03.581Z
+**Timestamp:** 2026-12-09T14:54:29.365Z
 **URL:** [https://www.tieto.com/no/](https://www.tieto.com/no/)
 **Total Violations:** 3
 
@@ -34,19 +34,19 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.news-item.border-t.border-grey-300:nth-child(1) > .align-center.gap-8.border-r-4`
-  - **HTML:** `<a class="group align-center o..." href="/no/nyhetsrom/presse..." aria-label="Les mer: Ringerike k...">`
+  - **HTML:** `<a class="group align-center o..." href="/no/nyhetsrom/presse..." aria-label="Les mer: 32 kommuner...">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.news-item.border-t.border-grey-300:nth-child(2) > .align-center.gap-8.border-r-4`
-  - **HTML:** `<a class="group align-center o..." href="/no/nyhetsrom/presse..." aria-label="Les mer: Lendo velge...">`
+  - **HTML:** `<a class="group align-center o..." href="/no/nyhetsrom/presse..." aria-label="Les mer: Ringerike k...">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.news-item.border-t.border-grey-300:nth-child(3) > .align-center.gap-8.border-r-4`
-  - **HTML:** `<a class="group align-center o..." href="/no/nyhetsrom/presse..." aria-label="Les mer: Nordmenn tr...">`
+  - **HTML:** `<a class="group align-center o..." href="/no/nyhetsrom/presse..." aria-label="Les mer: Lendo velge...">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.news-item.border-t.border-grey-300:nth-child(4) > .align-center.gap-8.border-r-4`
-  - **HTML:** `<a class="group align-center o..." href="/no/nyhetsrom/presse..." aria-label="Les mer: Ny undersøk...">`
+  - **HTML:** `<a class="group align-center o..." href="/no/nyhetsrom/presse..." aria-label="Les mer: Nordmenn tr...">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `button[data-loc="footer"]`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ringebu kommune
 
-**Timestamp:** 2026-12-08T10:36:39.189Z
+**Timestamp:** 2026-12-09T14:31:45.107Z
 **URL:** [https://www.ringebu.kommune.no/](https://www.ringebu.kommune.no/)
 **Total Violations:** 3
 

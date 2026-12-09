@@ -1,6 +1,6 @@
 # WCAG Violations Report for De Bergenske AS
 
-**Timestamp:** 2026-12-08T10:14:22.423Z
+**Timestamp:** 2026-12-09T14:29:42.562Z
 **URL:** [https://www.debergenske.no/](https://www.debergenske.no/)
 **Total Violations:** 4
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `.chat-nudge`
-  - **HTML:** `<div data-v-45fb6ad1="" class="chat-nudge fixed bot..." role="button" tabindex="0" aria-label="Åpne chat" style="width: min(375px, -2...">`
+  - **HTML:** `<div data-v-4ae59f0c="" class="chat-nudge fixed bot..." role="button" tabindex="0" aria-label="Åpne chat" style="width: min(375px, -2...">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
@@ -54,7 +54,7 @@
 #### Affected Elements:
 
 - **Target:** `.chat-nudge`
-  - **HTML:** `<div data-v-45fb6ad1="" class="chat-nudge fixed bot..." role="button" tabindex="0" aria-label="Åpne chat" style="width: min(375px, -2...">`
+  - **HTML:** `<div data-v-4ae59f0c="" class="chat-nudge fixed bot..." role="button" tabindex="0" aria-label="Åpne chat" style="width: min(375px, -2...">`
   - **Failure summary:** Fix any of the following: Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden="true")
 
 

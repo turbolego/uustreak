@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kunst i offentlige rom KORO
 
-**Timestamp:** 2026-12-08T10:27:34.442Z
+**Timestamp:** 2026-12-09T15:07:06.894Z
 **URL:** [https://koro.no/](https://koro.no/)
 **Total Violations:** 2
 
@@ -17,7 +17,7 @@
 
 #### Affected Elements:
 
-- **Target:** `.tag-offentlig-kunst > .t2-post-link.wp-block-t2-post-link > .t2-post-inner-content.wp-block-group-is-layout-flow.wp-block-group > h3`
+- **Target:** `.tag-nytt-regjeringskvartal > .t2-post-link.wp-block-t2-post-link > .t2-post-inner-content.wp-block-group-is-layout-flow.wp-block-group > h3`
   - **HTML:** `<h3 class="t2-post-title wp-block-t2-post-title">Nytt regjeringskvartal</h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helsetjenestens driftsorganisasjon for nødnett HF
 
-**Timestamp:** 2026-12-08T10:22:19.284Z
+**Timestamp:** 2026-12-09T14:50:25.846Z
 **URL:** [https://www.hdo.no/](https://www.hdo.no/)
 **Total Violations:** 1
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for The Thief Hotel AS
 
-**Timestamp:** 2026-12-08T10:44:50.128Z
+**Timestamp:** 2026-12-09T14:53:58.674Z
 **URL:** [https://thethief.com/](https://thethief.com/)
 **Total Violations:** 5
 

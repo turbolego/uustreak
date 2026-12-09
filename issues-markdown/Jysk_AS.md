@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jysk AS
 
-**Timestamp:** 2026-12-08T10:25:02.578Z
+**Timestamp:** 2026-12-09T14:58:22.840Z
 **URL:** [https://jysk.no/](https://jysk.no/)
 **Total Violations:** 3
 
@@ -53,40 +53,32 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 8
+- **Count:** 6
 
 #### Affected Elements:
 
-- **Target:** `.snap-start:nth-child(1) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/gardiner/plissegardiner/lysdempende-plissegardiner/plissegardin-hven-60x130cm-hvit-down#DyProductRecommendations">`
+- **Target:** `.snap-start:nth-child(1) > article > .mb-4.w-full.flex-col > .w-full[data-testid="product-pdp-link"]`
+  - **HTML:** `<a aria-label="Se mer Skap ODDER 120x201 2 skyvedører m/speil hvit" data-testid="product-pdp-link" tabindex="0" class="cursor-pointer w-full" href="/oppbevaring/garderobeskap/skap-odder-120x201-2-skyvedorer-m-speil-hvit#DyProductRecommenda…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-describedby="5529702-_r_3_"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" aria-describedby="5529702-_r_3_" class="cursor-pointer text-left no-underline text-xs font-bold pt-1 pb-2" href="/gardiner/plissegardiner/lysdempende-plissegardiner/plissegardin-hven-60x130cm-hvit-down#DyP…`
+- **Target:** `.snap-start:nth-child(1) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
+  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/oppbevaring/garderobeskap/skap-odder-120x201-2-skyvedorer-m-speil-hvit#DyProductRecommendations">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.snap-start:nth-child(2) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/soverom/madrasser/overmadrasser/overmadrass-90x200-wellpur-frya-hvit-0#DyProductRecommendations">`
+  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/interior/dekorasjon/rammer/ramme-tord-50x70cm-mork-tre#DyProductRecommendations">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-describedby="3450732-_r_4_"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" aria-describedby="3450732-_r_4_" class="cursor-pointer text-left no-underline text-xs font-bold pt-1 pb-2" href="/soverom/madrasser/overmadrasser/overmadrass-90x200-wellpur-frya-hvit-0#DyProductRecommendat…`
+- **Target:** `.snap-start:nth-child(3) > article > .mb-4.w-full.flex-col > .w-full[data-testid="product-pdp-link"]`
+  - **HTML:** `<a aria-label="Se mer Skap BILLUND 80x193 2 dører 2 skuffer hvit/betongfarget" data-testid="product-pdp-link" tabindex="0" class="cursor-pointer w-full" href="/oppbevaring/garderobeskap/skap-billund-80x193-2-dorer-2-skuffer-hvit-betongfarg…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.snap-start:nth-child(3) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/soverom/madrasser/madrassbeskytter/madrassbeskytter-90x200-bergsfjorden#DyProductRecommendations">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `a[aria-describedby="3452432-_r_5_"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" aria-describedby="3452432-_r_5_" class="cursor-pointer text-left no-underline text-xs font-bold pt-1 pb-2" href="/soverom/madrasser/madrassbeskytter/madrassbeskytter-90x200-bergsfjorden#DyProductRecommenda…`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `.snap-start:nth-child(4) > article > .mb-4.w-full.flex-col > .w-full[data-testid="product-pdp-link"]`
-  - **HTML:** `<a aria-label="Se mer Skap FANDRUP 50x176 1 dør hvit" data-testid="product-pdp-link" tabindex="0" class="cursor-pointer w-full" href="/oppbevaring/garderobeskap/skap-fandrup-50x176-1-dor-hvit#DyProductRecommendations">`
+  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/oppbevaring/garderobeskap/skap-billund-80x193-2-dorer-2-skuffer-hvit-betongfarget#DyProductRecommendations">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.snap-start:nth-child(4) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/oppbevaring/garderobeskap/skap-fandrup-50x176-1-dor-hvit#DyProductRecommendations">`
+  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/stue/lenestoler/lenestol-vildsund-offwhite-teddy#DyProductRecommendations">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

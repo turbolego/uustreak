@@ -1,8 +1,8 @@
 # WCAG Violations Report for Flytoget AS
 
-**Timestamp:** 2026-12-08T10:18:52.787Z
+**Timestamp:** 2026-12-09T14:41:00.160Z
 **URL:** [https://flytoget.no/](https://flytoget.no/)
-**Total Violations:** 6
+**Total Violations:** 7
 
 ## Violation Details
 
@@ -101,16 +101,12 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 6
+- **Count:** 9
 
 #### Affected Elements:
 
 - **Target:** `.skip-to-main`
   - **HTML:** `<a class="skip-to-main" href="#main-content">Gå til hovedinnholdet</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.travel-warning`
-  - **HTML:** `<div class="travel-warning">Sjekk din avgang for detaljer om reisen</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.travel-input-from`
@@ -121,11 +117,43 @@
   - **HTML:** `<div class="travel-input travel-input-to" aria-label="Til" role="listbox">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.travel-results-list`
-  - **HTML:** `<div class="row travel-results-container travel-results-list">`
+- **Target:** `.date-label-container`
+  - **HTML:** `<div class="date-label-container">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="15:50"]`
+  - **HTML:** `<div class="col-xs-4 departure" title="15:50" date-fulldate="2026-12-09_15-50">9 min</div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.primary-row > .arrival.col-xs-4`
+  - **HTML:** `<div class="col-xs-4 arrival">16:12<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 12"><path d="M16.3 11.7L9 3.5l-7.3 8.2-1.4-1.4L9 .5l8.7 9.8z"></path></svg></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.secondary-row`
+  - **HTML:** `<div class="row secondary-row"><div class="col-xs-4 departure"><div class="track">Spor 3</div></div><div class="col-xs-4 center-col"></div><div class="col-xs-4 arrival"><div class="track">Spor 2</div></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.travel-results-button-container`
+  - **HTML:** `<div class="travel-results-button-container">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.shop-btn-container`
   - **HTML:** `<div class="shop-btn-container" data-hj-ignore-attributes="true"><a href="/billetter/?from=7699220&amp;to=7600100" class="btn btn-squared">Kjøp billett</a></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+
+### <svg> elements with an img or image role must have alternative text
+
+- **Impact:** serious
+- **Description:** Ensure <svg> elements with an img, image, graphics-document or graphics-symbol role have accessible text
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=playwright
+- **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.5
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `svg[viewBox="0 0 16 12"]`
+  - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 12" focusable="false" role="img"><path d="M7 11.5L.5 4.9l1.4-1.4 5.1 5L14.3.3l1.4 1.4z"></path></svg>`
+  - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 

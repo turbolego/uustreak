@@ -1,6 +1,6 @@
 # WCAG Violations Report for Circle K AS
 
-**Timestamp:** 2026-12-08T10:13:17.263Z
+**Timestamp:** 2026-12-09T14:26:10.516Z
 **URL:** [https://www.circlek.no/](https://www.circlek.no/)
 **Total Violations:** 8
 
@@ -18,23 +18,23 @@
 #### Affected Elements:
 
 - **Target:** `#uk-slider-3`
-  - **HTML:** `<li class="uk-width-4-4 uk-slide-active uk-active" role="tabpanel" aria-label="1 of 2" tabindex="-1" aria-hidden="false" id="uk-slider-3">`
-  - **Failure summary:** Fix any of the following: ARIA role tabpanel is not allowed for given element
-
-- **Target:** `#uk-slider-5`
-  - **HTML:** `<li role="tabpanel" aria-label="1 of 7" tabindex="-1" class="uk-slide-active uk-active" aria-hidden="false" id="uk-slider-5">`
+  - **HTML:** `<li class="uk-width-4-4 uk-slide-active uk-active" role="tabpanel" aria-label="1 of 3" tabindex="-1" aria-hidden="false" id="uk-slider-3">`
   - **Failure summary:** Fix any of the following: ARIA role tabpanel is not allowed for given element
 
 - **Target:** `#uk-slider-6`
-  - **HTML:** `<li role="tabpanel" aria-label="2 of 7" tabindex="-1" class="uk-active" aria-hidden="false" id="uk-slider-6">`
+  - **HTML:** `<li role="tabpanel" aria-label="1 of 7" tabindex="-1" class="uk-slide-active uk-active" aria-hidden="false" id="uk-slider-6">`
   - **Failure summary:** Fix any of the following: ARIA role tabpanel is not allowed for given element
 
 - **Target:** `#uk-slider-7`
-  - **HTML:** `<li role="tabpanel" aria-label="3 of 7" tabindex="-1" class="uk-active" aria-hidden="false" id="uk-slider-7">`
+  - **HTML:** `<li role="tabpanel" aria-label="2 of 7" tabindex="-1" class="uk-active" aria-hidden="false" id="uk-slider-7">`
   - **Failure summary:** Fix any of the following: ARIA role tabpanel is not allowed for given element
 
 - **Target:** `#uk-slider-8`
-  - **HTML:** `<li role="tabpanel" aria-label="4 of 7" tabindex="-1" class="uk-active" aria-hidden="false" id="uk-slider-8">`
+  - **HTML:** `<li role="tabpanel" aria-label="3 of 7" tabindex="-1" class="uk-active" aria-hidden="false" id="uk-slider-8">`
+  - **Failure summary:** Fix any of the following: ARIA role tabpanel is not allowed for given element
+
+- **Target:** `#uk-slider-9`
+  - **HTML:** `<li role="tabpanel" aria-label="4 of 7" tabindex="-1" class="uk-active" aria-hidden="false" id="uk-slider-9">`
   - **Failure summary:** Fix any of the following: ARIA role tabpanel is not allowed for given element
 
 

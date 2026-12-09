@@ -1,6 +1,6 @@
 # WCAG Violations Report for Herøy kommune
 
-**Timestamp:** 2026-12-08T10:22:02.020Z
+**Timestamp:** 2026-12-09T14:51:06.394Z
 **URL:** [https://www.heroy.kommune.no/](https://www.heroy.kommune.no/)
 **Total Violations:** 5
 
@@ -17,7 +17,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl03_WebpartId_410_WebpartId_410_rptArtikler_ctl05_hlLink > .datoPublisert`
+- **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl03_WebpartId_410_WebpartId_410_rptArtikler_ctl06_hlLink > .datoPublisert`
   - **HTML:** `<span class="datoPublisert">01.12.2026</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.86 (foreground color: #777777, background color: #edeef2, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bouvet Norge
 
-**Timestamp:** 2026-12-08T10:11:48.214Z
+**Timestamp:** 2026-12-09T14:23:46.994Z
 **URL:** [https://www.bouvet.no/](https://www.bouvet.no/)
 **Total Violations:** 6
 
@@ -242,31 +242,31 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(2) > .course-calendar-row.util-flex-row > .course-calendar-name`
-  - **HTML:** `<span class="course-calendar-name">Design thinking - for økt innovasjon med brukeren i sentrum</span>`
+  - **HTML:** `<span class="course-calendar-name">Scrum Product Owner by ALL</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(2) > .course-calendar-row.util-flex-row > .course-calendar-date`
-  - **HTML:** `<span class="course-calendar-date">9. des.</span>`
+  - **HTML:** `<span class="course-calendar-date">10. des.</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(2) > .course-calendar-row.util-flex-row > .course-calendar-main-category`
   - **HTML:** `<span class="course-calendar-main-category">Oslo</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[href$="digital-suverenitet"] > .course-calendar-row.util-flex-row > .course-calendar-name`
-  - **HTML:** `<span class="course-calendar-name">Pilot av heldagskurset «Digital suverenitet – fra begrep til handlingsrom»</span>`
+- **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-name`
+  - **HTML:** `<span class="course-calendar-name">DI2X Facilitator – lær å bruke DI2X-rammeverkene i utviklings- og endringsprosesser</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[href$="digital-suverenitet"] > .course-calendar-row.util-flex-row > .course-calendar-date`
-  - **HTML:** `<span class="course-calendar-date">9. des.</span>`
+- **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-date`
+  - **HTML:** `<span class="course-calendar-date">10. des.</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[href$="digital-suverenitet"] > .course-calendar-row.util-flex-row > .course-calendar-main-category`
+- **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-main-category`
   - **HTML:** `<span class="course-calendar-main-category">Oslo</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-name`
-  - **HTML:** `<span class="course-calendar-name">Scrum Product Owner by ALL</span>`
+  - **HTML:** `<span class="course-calendar-name">Teknologi og trender som vil prege 2027</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-date`
@@ -274,7 +274,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-main-category`
-  - **HTML:** `<span class="course-calendar-main-category">Oslo</span>`
+  - **HTML:** `<span class="course-calendar-main-category">Stavanger</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.layout-container[data-portal-component-type="layout"]:nth-child(12)`

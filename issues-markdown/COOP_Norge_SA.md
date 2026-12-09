@@ -1,6 +1,6 @@
 # WCAG Violations Report for COOP Norge SA
 
-**Timestamp:** 2026-12-08T10:12:50.416Z
+**Timestamp:** 2026-12-09T14:25:44.991Z
 **URL:** [https://www.coop.no/](https://www.coop.no/)
 **Total Violations:** 5
 
@@ -18,11 +18,11 @@
 #### Affected Elements:
 
 - **Target:** `.iu > .bt.bu.bx > .ch[placeholder="F.eks 0101 eller Oslo"][role="combobox"]`
-  - **HTML:** `<input type="text" aria-controls="2u286YjMFQBcmoPV6FnSSq-9-listbox" role="combobox" placeholder="F.eks 0101 eller Oslo" class="cf ak aa bs ax ay az b0 b1 bj cg av bo bp bq br i j ch" value="">`
+  - **HTML:** `<input type="text" aria-controls="2u286YjMFQBcmoPV6FnSSq-8-listbox" role="combobox" placeholder="F.eks 0101 eller Oslo" class="cf ak aa bs ax ay az b0 b1 bj cg av bo bp bq br i j ch" value="">`
   - **Failure summary:** Fix any of the following: Required ARIA attribute not present: aria-expanded
 
 - **Target:** `div:nth-child(1) > .iq.is.ir > .it > .bt.bu.bx > .ch[placeholder="F.eks 0101 eller Oslo"][role="combobox"]`
-  - **HTML:** `<input type="text" aria-controls="2r1zswuAuctKIPQTv9Iw8l-13-listbox" role="combobox" placeholder="F.eks 0101 eller Oslo" class="cf ak aa bs ax ay az b0 b1 bj cg av bo bp bq br i j ch" value="">`
+  - **HTML:** `<input type="text" aria-controls="2r1zswuAuctKIPQTv9Iw8l-12-listbox" role="combobox" placeholder="F.eks 0101 eller Oslo" class="cf ak aa bs ax ay az b0 b1 bj cg av bo bp bq br i j ch" value="">`
   - **Failure summary:** Fix any of the following: Required ARIA attribute not present: aria-expanded
 
 
@@ -42,12 +42,12 @@
   - **Failure summary:** Fix all of the following: Invalid ARIA attribute value: aria-controls="suggestions"
 
 - **Target:** `.iu > .bt.bu.bx > .ch[placeholder="F.eks 0101 eller Oslo"][role="combobox"]`
-  - **HTML:** `<input type="text" aria-controls="2u286YjMFQBcmoPV6FnSSq-9-listbox" role="combobox" placeholder="F.eks 0101 eller Oslo" class="cf ak aa bs ax ay az b0 b1 bj cg av bo bp bq br i j ch" value="">`
-  - **Failure summary:** Fix all of the following: Invalid ARIA attribute value: aria-controls="2u286YjMFQBcmoPV6FnSSq-9-listbox"
+  - **HTML:** `<input type="text" aria-controls="2u286YjMFQBcmoPV6FnSSq-8-listbox" role="combobox" placeholder="F.eks 0101 eller Oslo" class="cf ak aa bs ax ay az b0 b1 bj cg av bo bp bq br i j ch" value="">`
+  - **Failure summary:** Fix all of the following: Invalid ARIA attribute value: aria-controls="2u286YjMFQBcmoPV6FnSSq-8-listbox"
 
 - **Target:** `div:nth-child(1) > .iq.is.ir > .it > .bt.bu.bx > .ch[placeholder="F.eks 0101 eller Oslo"][role="combobox"]`
-  - **HTML:** `<input type="text" aria-controls="2r1zswuAuctKIPQTv9Iw8l-13-listbox" role="combobox" placeholder="F.eks 0101 eller Oslo" class="cf ak aa bs ax ay az b0 b1 bj cg av bo bp bq br i j ch" value="">`
-  - **Failure summary:** Fix all of the following: Invalid ARIA attribute value: aria-controls="2r1zswuAuctKIPQTv9Iw8l-13-listbox"
+  - **HTML:** `<input type="text" aria-controls="2r1zswuAuctKIPQTv9Iw8l-12-listbox" role="combobox" placeholder="F.eks 0101 eller Oslo" class="cf ak aa bs ax ay az b0 b1 bj cg av bo bp bq br i j ch" value="">`
+  - **Failure summary:** Fix all of the following: Invalid ARIA attribute value: aria-controls="2r1zswuAuctKIPQTv9Iw8l-12-listbox"
 
 
 ### Headings should not be empty

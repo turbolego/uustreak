@@ -1,6 +1,6 @@
 # WCAG Violations Report for Landkreditt Bank AS
 
-**Timestamp:** 2026-12-08T10:28:06.214Z
+**Timestamp:** 2026-12-09T15:08:27.061Z
 **URL:** [https://www.landkreditt.no/](https://www.landkreditt.no/)
 **Total Violations:** 7
 
@@ -45,27 +45,27 @@
 
 #### Affected Elements:
 
-- **Target:** `#calculator-e4d5010e-5930-4652-bca5-311821d73915 > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .row:nth-child(1) > .slider-input[data-input-size="large"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-minus.btn-haptic[data-bind="click: decrementValue"]`
+- **Target:** `#calculator-eabd4846-54f6-498f-a8ff-c30313c45ffa > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .row:nth-child(1) > .slider-input[data-input-size="large"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-minus.btn-haptic[data-bind="click: decrementValue"]`
   - **HTML:** `<button class="btn btn-haptic btn-minus" data-bind="click: decrementValue" tabindex="-1"><span class="icon icon-btn-minus"></span></button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
-- **Target:** `#calculator-e4d5010e-5930-4652-bca5-311821d73915 > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .row:nth-child(1) > .slider-input[data-input-size="large"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-plus.btn-haptic[data-bind="click: incrementValue"]`
+- **Target:** `#calculator-eabd4846-54f6-498f-a8ff-c30313c45ffa > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .row:nth-child(1) > .slider-input[data-input-size="large"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-plus.btn-haptic[data-bind="click: incrementValue"]`
   - **HTML:** `<button class="btn btn-haptic btn-plus" data-bind="click: incrementValue" tabindex="-1"><span class="icon icon-btn-plus"></span></button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
-- **Target:** `#calculator-e4d5010e-5930-4652-bca5-311821d73915 > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .row:nth-child(2) > .slider-input[data-input-size="small"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-minus.btn-haptic[data-bind="click: decrementValue"]`
+- **Target:** `#calculator-eabd4846-54f6-498f-a8ff-c30313c45ffa > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .row:nth-child(2) > .slider-input[data-input-size="small"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-minus.btn-haptic[data-bind="click: decrementValue"]`
   - **HTML:** `<button class="btn btn-haptic btn-minus" data-bind="click: decrementValue" tabindex="-1"><span class="icon icon-btn-minus"></span></button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
-- **Target:** `#calculator-e4d5010e-5930-4652-bca5-311821d73915 > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .row:nth-child(2) > .slider-input[data-input-size="small"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-plus.btn-haptic[data-bind="click: incrementValue"]`
+- **Target:** `#calculator-eabd4846-54f6-498f-a8ff-c30313c45ffa > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .row:nth-child(2) > .slider-input[data-input-size="small"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-plus.btn-haptic[data-bind="click: incrementValue"]`
   - **HTML:** `<button class="btn btn-haptic btn-plus" data-bind="click: incrementValue" tabindex="-1"><span class="icon icon-btn-plus"></span></button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
-- **Target:** `#calculator-e4d5010e-5930-4652-bca5-311821d73915 > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .panel-calc-slider-last.row > .slider-input[data-input-size="small"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-minus.btn-haptic[data-bind="click: decrementValue"]`
+- **Target:** `#calculator-eabd4846-54f6-498f-a8ff-c30313c45ffa > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .panel-calc-slider-last.row > .slider-input[data-input-size="small"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-minus.btn-haptic[data-bind="click: decrementValue"]`
   - **HTML:** `<button class="btn btn-haptic btn-minus" data-bind="click: decrementValue" tabindex="-1"><span class="icon icon-btn-minus"></span></button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
-- **Target:** `#calculator-e4d5010e-5930-4652-bca5-311821d73915 > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .panel-calc-slider-last.row > .slider-input[data-input-size="small"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-plus.btn-haptic[data-bind="click: incrementValue"]`
+- **Target:** `#calculator-eabd4846-54f6-498f-a8ff-c30313c45ffa > .container-responsive.container-fluid > .row > .col-sm-6.col-md-5:nth-child(1) > .panel-calc > .panel-calc-slider-last.row > .slider-input[data-input-size="small"] > .col-sm-12:nth-child(2) > .col-inner > .slider-control > .btn-plus.btn-haptic[data-bind="click: incrementValue"]`
   - **HTML:** `<button class="btn btn-haptic btn-plus" data-bind="click: incrementValue" tabindex="-1"><span class="icon icon-btn-plus"></span></button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
@@ -161,7 +161,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#swiper-wrapper-3d2beb9f2a4dc4d4`
-  - **HTML:** `<ul class="swiper-wrapper" id="swiper-wrapper-3d2beb9f2a4dc4d4" aria-live="polite" style="transform: translate3d(0px, 0px, 0px);">`
+- **Target:** `#swiper-wrapper-3532c1011024288a5d`
+  - **HTML:** `<ul class="swiper-wrapper" id="swiper-wrapper-3532c1011024288a5d" aria-live="polite" style="transform: translate3d(0px, 0px, 0px);">`
   - **Failure summary:** Fix all of the following: List element has direct children that are not allowed: [role=group]
 

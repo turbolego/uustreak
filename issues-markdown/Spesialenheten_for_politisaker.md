@@ -1,6 +1,6 @@
 # WCAG Violations Report for Spesialenheten for politisaker
 
-**Timestamp:** 2026-12-08T10:39:24.461Z
+**Timestamp:** 2026-12-09T14:39:37.824Z
 **URL:** [https://www.spesialenheten.no/](https://www.spesialenheten.no/)
 **Total Violations:** 2
 

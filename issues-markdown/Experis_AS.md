@@ -1,6 +1,6 @@
 # WCAG Violations Report for Experis AS
 
-**Timestamp:** 2026-12-08T10:16:32.747Z
+**Timestamp:** 2026-12-09T14:35:38.649Z
 **URL:** [https://www.experis.no/](https://www.experis.no/)
 **Total Violations:** 2
 
@@ -37,7 +37,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#onetrust-banner-sdk`
-  - **HTML:** `<div id="onetrust-banner-sdk" class="otCenterRounded default ot-wo-title vertical-align-content" tabindex="0" aria-label="Personvern" aria-describedby="onetrust-policy-text">`
+- **Target:** `#onetrust-policy-text`
+  - **HTML:** `<div id="onetrust-policy-text">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

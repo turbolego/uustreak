@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lier kommune
 
-**Timestamp:** 2026-12-08T10:28:29.346Z
+**Timestamp:** 2026-12-09T15:09:25.145Z
 **URL:** [https://www.lier.kommune.no/?spama](https://www.lier.kommune.no/?spama)
 **Total Violations:** 5
 
@@ -49,8 +49,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#portalframe1, a[data-itemid="39029"] > .custom-event-info.col-xs-10 > h4`
-  - **HTML:** `<h4>Tormod Heier: Hvorfor vender USA ryggen til Norge og Europa?</h4>`
+- **Target:** `#portalframe1, a[data-itemid="40578"] > .custom-event-info.col-xs-10 > h4`
+  - **HTML:** `<h4>Julekonsert</h4>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 
@@ -61,7 +61,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 11
+- **Count:** 9
 
 #### Affected Elements:
 
@@ -99,14 +99,6 @@
 
 - **Target:** `#stcpDiv`
   - **HTML:** `<div id="stcpDiv" style="position: absolute; top: -1999px; left: -1988px;">ShareThis Copy and Paste</div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#vFact_audioFrame, #vfact_testaudio`
-  - **HTML:** `<audio id="vfact_testaudio" controls=""> not supported</audio>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#vFact_audioFrame, h1`
-  - **HTML:** `<h1>Her er framen</h1>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 

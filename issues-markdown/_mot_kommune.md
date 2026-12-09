@@ -1,6 +1,6 @@
 # WCAG Violations Report for Åmot kommune
 
-**Timestamp:** 2026-12-08T10:07:56.023Z
+**Timestamp:** 2026-12-09T15:10:24.722Z
 **URL:** [https://www.amot.kommune.no/](https://www.amot.kommune.no/)
 **Total Violations:** 5
 

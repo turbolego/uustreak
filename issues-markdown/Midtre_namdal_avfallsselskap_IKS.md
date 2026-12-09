@@ -1,6 +1,6 @@
 # WCAG Violations Report for Midtre namdal avfallsselskap IKS
 
-**Timestamp:** 2026-12-08T10:30:32.833Z
+**Timestamp:** 2026-12-09T14:14:11.401Z
 **URL:** [https://mna.no/](https://mna.no/)
 **Total Violations:** 5
 

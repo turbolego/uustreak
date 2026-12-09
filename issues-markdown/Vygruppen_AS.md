@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vygruppen AS
 
-**Timestamp:** 2026-12-08T10:50:57.177Z
+**Timestamp:** 2026-12-09T15:07:56.511Z
 **URL:** [https://www.vy.no/](https://www.vy.no/)
 **Total Violations:** 4
 
@@ -22,7 +22,7 @@
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-43gtu1 > .css-1dc70b0[role="listitem"][data-discover="true"]`
-  - **HTML:** `<a aria-label="Göteborg, Tog. Fra 3..." role="listitem" class="css-1dc70b0" href="/se-reiseforslag?fro..." data-discover="true">`
+  - **HTML:** `<a aria-label="Göteborg, Tog. Fra 2..." role="listitem" class="css-1dc70b0" href="/se-reiseforslag?fro..." data-discover="true">`
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-1o36ap5 > .css-1dc70b0[role="listitem"][data-discover="true"]`
@@ -30,7 +30,7 @@
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-nans3h > .css-1dc70b0[role="listitem"][data-discover="true"]`
-  - **HTML:** `<a aria-label="Geilo, Tog. Fra 309 ..." role="listitem" class="css-1dc70b0" href="/se-reiseforslag?fro..." data-discover="true">`
+  - **HTML:** `<a aria-label="Geilo, Tog. Fra 349 ..." role="listitem" class="css-1dc70b0" href="/se-reiseforslag?fro..." data-discover="true">`
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(1)`

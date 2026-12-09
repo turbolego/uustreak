@@ -1,6 +1,6 @@
 # WCAG Violations Report for Våle sokn
 
-**Timestamp:** 2026-12-08T10:48:47.069Z
+**Timestamp:** 2026-12-09T15:08:25.567Z
 **URL:** [https://re.kirken.no/](https://re.kirken.no/)
 **Total Violations:** 3
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `html`
-  - **HTML:** `<html lang="nb-NO" dir="ltr" class="wf-opensans-n8-active wf-opensans-n4-active wf-opensans-n3-active wf-opensans-n6-active wf-opensans-n7-active wf-opensans-i6-active wf-opensans-i7-active wf-opensans-i3-active wf-opensans-i4-active wf-op…`
+  - **HTML:** `<html lang="nb-NO" dir="ltr" class="wf-opensans-n8-active wf-opensans-n6-active wf-opensans-n4-active wf-opensans-n7-active wf-opensans-n3-active wf-opensans-i6-active wf-opensans-i8-active wf-opensans-i3-active wf-opensans-i4-active wf-op…`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 

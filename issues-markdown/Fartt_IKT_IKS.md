@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fartt IKT IKS
 
-**Timestamp:** 2026-12-08T10:20:23.479Z
+**Timestamp:** 2026-12-09T14:37:34.281Z
 **URL:** [https://www.fartt.no/](https://www.fartt.no/)
 **Total Violations:** 2
 
@@ -34,7 +34,7 @@
 #### Affected Elements:
 
 - **Target:** `.opening`
-  - **HTML:** `<div class="opening"><span class="open">FARTT Service er åpen</span><br><p>For ansatte: <a href="https://service.fartt.no/tas/public" target="_blank" rel="noopener">gå til serviceportal</a><br>For eksterne, kontakt <a href="https://www.far…`
+  - **HTML:** `<div class="opening">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.wp-block-list`

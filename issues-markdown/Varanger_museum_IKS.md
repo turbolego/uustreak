@@ -1,6 +1,6 @@
 # WCAG Violations Report for Varanger museum IKS
 
-**Timestamp:** 2026-12-08T10:48:53.016Z
+**Timestamp:** 2026-12-09T15:02:28.350Z
 **URL:** [https://www.varangermuseum.no/](https://www.varangermuseum.no/)
 **Total Violations:** 5
 
@@ -89,7 +89,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 13
+- **Count:** 12
 
 #### Affected Elements:
 
@@ -101,20 +101,16 @@
   - **HTML:** `<a href="#skip-slider" class="screenreader focusable">Skip Karusell.</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.slide.cycle-slide:nth-child(7)`
-  - **HTML:** `<div class="slide cycle-slide" style="position: absolute; top: 0px; left: 0px; z-index: 100; visibility: visible; opacity: 0.988634; display: block;">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
 - **Target:** `.cycle-slide-active`
-  - **HTML:** `<div class="slide cycle-slide cycle-slide-active" style="position: absolute; top: 0px; left: 0px; z-index: 99; visibility: visible; opacity: 0.0107095; display: block;">`
+  - **HTML:** `<div class="slide cycle-slide cycle-slide-active" style="position: absolute; top: 0px; left: 0px; z-index: 99; visibility: visible; opacity: 1; display: block;">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#\36 9BC1A8C-0C85-4E37-9D7F-AE74FD511CF3`
-  - **HTML:** `<button draggable="false" aria-label="Vis gatekart" title="Vis gatekart" type="button" role="menuitemradio" aria-checked="true" aria-haspopup="true" style="background: padding-..." id="69BC1A8C-0C85-4E37-9...">`
+- **Target:** `#\30 522FDFB-EEF7-4FC3-B549-BC3E7A70A7A1`
+  - **HTML:** `<button draggable="false" aria-label="Vis gatekart" title="Vis gatekart" type="button" role="menuitemradio" aria-checked="true" aria-haspopup="true" style="background: padding-..." id="0522FDFB-EEF7-4FC3-B...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#\37 F8ECECC-0B8B-4711-9316-84435925D029`
-  - **HTML:** `<button draggable="false" aria-label="Vis satellittbilder" title="Vis satellittbilder" type="button" role="menuitemradio" aria-checked="false" aria-haspopup="true" style="background: padding-..." id="7F8ECECC-0B8B-4711-9...">`
+- **Target:** `#EE32F004-E197-4227-A065-A057A058C38E`
+  - **HTML:** `<button draggable="false" aria-label="Vis satellittbilder" title="Vis satellittbilder" type="button" role="menuitemradio" aria-checked="false" aria-haspopup="true" style="background: padding-..." id="EE32F004-E197-4227-A...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.gm-style > div:nth-child(14)`

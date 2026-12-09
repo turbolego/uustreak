@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norefjell Ski & Spa AS
 
-**Timestamp:** 2026-12-08T10:32:30.272Z
+**Timestamp:** 2026-12-09T14:20:33.613Z
 **URL:** [https://www.norefjell.com/](https://www.norefjell.com/)
 **Total Violations:** 3
 
@@ -33,8 +33,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#mxek8gcpb6h69c2o89-contact\:email`
-  - **HTML:** `<input class="mhForm__input mhForm__input--email" id="mxek8gcpb6h69c2o89-contact:email" name="contact:email" type="email" aria-describedby="mxek8gcpb6h69c2o89-error-contact:email" autocomplete="email">`
+- **Target:** `#mxg7tlpz3jzf83y9v53-contact\:email`
+  - **HTML:** `<input class="mhForm__input mhForm__input--email" id="mxg7tlpz3jzf83y9v53-contact:email" name="contact:email" type="email" aria-describedby="mxg7tlpz3jzf83y9v53-error-contact:email" autocomplete="email">`
   - **Failure summary:** Fix all of the following: Only title used to generate label for form element
 
 
@@ -49,7 +49,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#mxek8gcpb6h69c2o89-contact\:email`
-  - **HTML:** `<input class="mhForm__input mhForm__input--email" id="mxek8gcpb6h69c2o89-contact:email" name="contact:email" type="email" aria-describedby="mxek8gcpb6h69c2o89-error-contact:email" autocomplete="email">`
+- **Target:** `#mxg7tlpz3jzf83y9v53-contact\:email`
+  - **HTML:** `<input class="mhForm__input mhForm__input--email" id="mxg7tlpz3jzf83y9v53-contact:email" name="contact:email" type="email" aria-describedby="mxg7tlpz3jzf83y9v53-error-contact:email" autocomplete="email">`
   - **Failure summary:** Fix all of the following: Form element has explicit <label> that is hidden
 

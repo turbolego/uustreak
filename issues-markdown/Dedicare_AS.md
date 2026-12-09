@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dedicare AS
 
-**Timestamp:** 2026-12-08T10:17:27.610Z
+**Timestamp:** 2026-12-09T14:30:08.937Z
 **URL:** [https://www.dedicare.no/](https://www.dedicare.no/)
 **Total Violations:** 9
 
@@ -66,7 +66,7 @@
 #### Affected Elements:
 
 - **Target:** `.page-content > h3`
-  - **HTML:** `<h3>Med 30 års erfaring som vikarbyrå innen helse-og sosialsektoren, er vi eksperter på å matche spennende oppdrag med riktig kompetanse.</h3>`
+  - **HTML:** `<h3>Med 30 års erfaring innen helse- og sosialsektoren er vi eksperter på å matche spennende oppdrag med riktig kompetanse. <strong>Vi hjelper kommuner, sykehus og private virksomheter med fast rekruttering, komplette team og drift av hels…`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 - **Target:** `.col-xl-4.col-md-12.col-lg-12:nth-child(2) > .column-section-box-height.column-section-box > .column-section-content.link-color-primary.page-content > h4`
@@ -142,7 +142,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe[title="reCAPTCHA"]`
-  - **HTML:** `<iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-8y3vliidan8d" frameborder="0" scrolling="no" sandbox="allow-forms allow-po..." src="https://www.google.c..." tabindex="-1">`
+  - **HTML:** `<iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-tb8cxg2tjdby" frameborder="0" scrolling="no" sandbox="allow-forms allow-po..." src="https://www.google.c..." tabindex="-1">`
   - **Failure summary:** Fix all of the following: Element is not focusable.
 
 

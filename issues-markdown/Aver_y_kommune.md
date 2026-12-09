@@ -1,6 +1,6 @@
 # WCAG Violations Report for Averøy kommune
 
-**Timestamp:** 2026-12-08T10:09:38.721Z
+**Timestamp:** 2026-12-09T14:17:59.934Z
 **URL:** [https://www.averoy.kommune.no/](https://www.averoy.kommune.no/)
 **Total Violations:** 2
 

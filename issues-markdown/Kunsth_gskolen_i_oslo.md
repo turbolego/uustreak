@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kunsthøgskolen i oslo
 
-**Timestamp:** 2026-12-08T10:29:50.558Z
+**Timestamp:** 2026-12-09T15:07:20.063Z
 **URL:** [https://khio.no/](https://khio.no/)
 **Total Violations:** 4
 
@@ -101,8 +101,8 @@
   - **HTML:** `<img src="/system/images/W1siZiIsIjIwMjUvMTAvMjgvNDIyenY0NWw0ZF9EU0MwMDU0OS5qcGciXSxbInAiLCJ0aHVtYiIsIjEwMjR4NjgyIyJdXQ/DSC00549.jpg" class="imgloader" loading="lazy" width="1024" height="682" title="Praktisk-pedagogisk utdanning i sceneku…`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
-- **Target:** `.preloaded`
-  - **HTML:** `<img src="/system/images/W1siZ..." class="imgloader loaded pre..." width="1024" height="682" title="Bachelorstudium i sa..." alt="Bachelorstudium i sa...">`
+- **Target:** `img[title="Bachelorstudium i samtidsdans"]`
+  - **HTML:** `<img src="/system/images/W1siZiIsIjIwMjQvMDYvMDkvOHFxZ2wybWlic19QaG90b19ZYW5pdl9Db2hlbl85MzE5LmpwZyJdLFsicCIsInRodW1iIiwiMTAyNHg2ODIjIl1d/Photo_Yaniv_Cohen-9319.jpg" class="imgloader loaded" width="1024" height="682" title="Bachelorstudium…`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
 - **Target:** `.kunst-og-handverk-page.kunst-og-handverk[data-index="18"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`

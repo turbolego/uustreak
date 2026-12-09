@@ -1,10 +1,26 @@
 # WCAG Violations Report for Bladet Vesterålen AS
 
-**Timestamp:** 2026-12-08T10:11:26.897Z
+**Timestamp:** 2026-12-09T14:23:06.575Z
 **URL:** [https://www.blv.no/](https://www.blv.no/)
-**Total Violations:** 7
+**Total Violations:** 9
 
 ## Violation Details
+
+### ARIA commands must have an accessible name
+
+- **Impact:** serious
+- **Description:** Ensure every ARIA button, link and menuitem has an accessible name
+- **Source:** Embedded code from Annonser
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright
+- **Tags:** cat.aria, wcag2a, wcag412, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.blv\.no\/toppbanner_0, #cbb`
+  - **HTML:** `<div id="cbb" class="cbb" tabindex="0" role="button">`
+  - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
+
 
 ### Elements must meet minimum color contrast ratio thresholds
 
@@ -66,7 +82,7 @@
 #### Affected Elements:
 
 - **Target:** `brick-carousel-v3[data-slides="20"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
-  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-098afe2c-ad4b-42cd-9d6b-81c5b83593da">`
+  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-e191e807-b975-4670-afd3-ab43aa156a7e">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 
@@ -77,13 +93,41 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
+
+- **Target:** `#www\.blv\.no\/toppbanner_1 > a[target="_blank"]`
+  - **HTML:** `<a href="https://adclick.g.do..." target="_blank" style="display: block; heig...">`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `a[data-k5a-section="commercial"]`
   - **HTML:** `<a href="https://annonse.blv...." data-k5a-section="commercial" data-k5a-subsection="øvrig affiliate" data-k5a-type="article" data-k5a-title=" " data-k5a-image="//g.acdn.no/api/lumi..." itemprop="url" style="" class="teaser_body brick-c-..…`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+
+### Page should contain a level-one heading
+
+- **Impact:** moderate
+- **Description:** Ensure that the page, or at least one of its frames contains a level-one heading
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 3
+
+#### Affected Elements:
+
+- **Target:** `html`
+  - **HTML:** `<html lang="nb-NO" data-sitekey="blaves" data-paywall="false" data-pagemodel="rodimus" data-isfrontpage="true">`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.blv\.no\/toppbanner_0, html`
+  - **HTML:** `<html>`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
+
+- **Target:** `#eaframe, html`
+  - **HTML:** `<html xmlns="https://www.w3.org/1999/xhtml" style="margin:0;padding:0;">`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
 
 
 ### Elements marked as presentational should be consistently ignored
@@ -117,7 +161,7 @@
   - **HTML:** `<amedia-username orderpage="//www.blv.no/tilbud" subscription-platform="amedia" publication="www.blv.no" subscription-text="Bli abonnent" subscription-link="true" links="" locale="nb-NO" theme="alfa">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#toppbanner-1`
-  - **HTML:** `<bazaar-ad data-component-layou...="commercial" position="toppbanner" class="am-bazaar-ad lp_topp..." labeled="true" display-config="" aria-labelledby="toppbanner-1-label" ad-index="1" id="toppbanner-1" data-id="toppbanner-1" tag-id="www.b…`
+- **Target:** `#toppbanner-1-label`
+  - **HTML:** `<span class="am-bazaar-ad--label" id="toppbanner-1-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

@@ -1,8 +1,8 @@
 # WCAG Violations Report for Sula kommune
 
-**Timestamp:** 2026-12-08T10:43:13.645Z
+**Timestamp:** 2026-12-09T14:49:03.075Z
 **URL:** [https://www.sula.kommune.no/](https://www.sula.kommune.no/)
-**Total Violations:** 4
+**Total Violations:** 3
 
 ## Violation Details
 
@@ -36,22 +36,6 @@
 - **Target:** `.logoimg`
   - **HTML:** `<img class="logoimg" src="/design/sula_kommune/sula/v2018/assets/images/sula-logo.svg" alt="Sula kommune">`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
-
-
-### Elements must have their visible text as part of their accessible name
-
-- **Impact:** serious
-- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
-- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#cornered_kari`
-  - **HTML:** `<button class="bai-open-chat medium" id="cornered_kari" aria-label="Hva kan jeg hjelpe deg med?" data-filter="null">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
 ### All page content should be contained by landmarks

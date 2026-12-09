@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sør-aurdal kommune
 
-**Timestamp:** 2026-12-08T10:41:32.673Z
+**Timestamp:** 2026-12-09T14:51:58.050Z
 **URL:** [https://www.sor-aurdal.kommune.no/](https://www.sor-aurdal.kommune.no/)
 **Total Violations:** 5
 
@@ -34,7 +34,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(1) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Nasjonalforeningen Hedalen Helselag</td>`
+  - **HTML:** `<td class="g-color-primary">Sør-Aurdal folkebibliotek</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(2) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
@@ -42,19 +42,19 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(3) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Sør-Aurdal kommune</td>`
+  - **HTML:** `<td class="g-color-primary">Raudt Valdres</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(4) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Sør-Aurdal folkebibliotek</td>`
+  - **HTML:** `<td class="g-color-primary">Friskis og svettis Valdres Sør</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(5) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Sør-Aurdal folkebibliotek</td>`
+  - **HTML:** `<td class="g-color-primary">Sør-Aurdal Frivilligsentral</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(6) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Sør-Aurdalkoret</td>`
+  - **HTML:** `<td class="g-color-primary">Bangsmoen Husflidsutsalg.</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(7) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
@@ -62,7 +62,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(8) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Sør-Aurdal folkebibliotek</td>`
+  - **HTML:** `<td class="g-color-primary">Friskis og svettis Valdres Sør</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 
@@ -150,7 +150,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(1) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18062&amp;lang=1&amp;MId1=8">Kommunestyret</a></h3>`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18064&amp;lang=1&amp;MId1=8">Kommunestyret</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(1) > .event-text > .event-location`
@@ -162,7 +162,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(2) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18063&amp;lang=1&amp;MId1=8">Formannskapet</a></h3>`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18065&amp;lang=1&amp;MId1=8">Formannskapet</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(2) > .event-text > .event-location`

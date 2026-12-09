@@ -1,8 +1,8 @@
 # WCAG Violations Report for Synsam Norge AS
 
-**Timestamp:** 2026-12-08T10:47:42.462Z
+**Timestamp:** 2026-12-09T14:51:26.979Z
 **URL:** [https://www.synsam.no/](https://www.synsam.no/)
-**Total Violations:** 2
+**Total Violations:** 3
 
 ## Violation Details
 
@@ -169,15 +169,15 @@
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Erling Haaland HAL S5 C6 5815" href="/erling-haaland-hal-s5-c6-5815">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(1)`
+- **Target:** `.ContentSection_content-section__roiLZ:nth-child(10) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(1)`
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Ray-Ban Boyfriend RB4147 710/51 60" href="/ray-ban-boyfriend-rb4147-710-51-60">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(2)`
+- **Target:** `.ContentSection_content-section__roiLZ:nth-child(10) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(2)`
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Oakley Radar Ev Path Prizm Black OO9208-5238" href="/oakley-radar-ev-path-prizm-black-oo9208-5238">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(3)`
+- **Target:** `.ContentSection_content-section__roiLZ:nth-child(10) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(3)`
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Ray-Ban Zaya RB4456 135987 5319" href="/ray-ban-zaya-rb4456-135987-5319">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -185,7 +185,7 @@
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Prada PR 17WS 1AB5S0 4920" href="/prada-pr-17ws-1ab5s0-4920">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(5)`
+- **Target:** `.ContentSection_content-section__roiLZ:nth-child(10) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(5)`
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Oakley Radar Ev Path Prizm Sapphire OO9208-7338" href="/oakley-radar-ev-path-prizm-sapphire-oo9208-7338">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -205,15 +205,15 @@
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Prada PR 26ZS 16K08Z 5516" href="/prada-pr-26zs-16k08z-5516">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(10)`
+- **Target:** `.ContentSection_content-section__roiLZ:nth-child(10) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(10)`
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Oakley Eye Jacket Redux Prizm Grey OO9438-0158" href="/oakley-eye-jacket-redux-prizm-grey-oo9438-0158">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(11)`
+- **Target:** `.ContentSection_content-section__roiLZ:nth-child(10) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(11)`
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Ray-Ban Boyfriend RB4147 601/32 60" href="/ray-ban-boyfriend-rb4147-601-32-60">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(12)`
+- **Target:** `.ContentSection_content-section__roiLZ:nth-child(10) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(12)`
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Carrera GRAND PRIX 2 T4M/9O 6409" href="/carrera-grand-prix-2-t4m-9o-6409">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -225,11 +225,11 @@
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Erling Haaland HAL S46 C5 5518" href="/erling-haaland-hal-s46-c5-5518">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(15)`
+- **Target:** `.ContentSection_content-section__roiLZ:nth-child(10) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(15)`
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Oakley Radar EV Path Prizm Sapphire Snow OO9208-47" href="/oakley-radar-ev-path-prizm-sapphire-snow-oo9208-47">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(16)`
+- **Target:** `.ContentSection_content-section__roiLZ:nth-child(10) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(16)`
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Oakley Eye Jacket Redux Prizm Black Polarized OO9438-0558" href="/oakley-eye-jacket-redux-prizm-black-polarized-oo9438-0558">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -241,7 +241,7 @@
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Ray-Ban Wayfarer RB2140 901 50" href="/ray-ban-wayfarer-rb2140-901-50">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.ContentSection_content-section__roiLZ:nth-child(9) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(19)`
+- **Target:** `.ContentSection_content-section__roiLZ:nth-child(10) > .container > .undefined > .ProductGrid_product-grid__19vbk.ProductGrid_is-carousel__oZqQs > .ProductGrid_product-grid-content__1vSIo > .ProductCard_product-card__ccISC:nth-child(19)`
   - **HTML:** `<a class="ProductCard_product-card__ccISC" aria-label="Oakley Radar Ev Path Prizm Road OO9208-4638" href="/oakley-radar-ev-path-prizm-road-oo9208-4638">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -342,6 +342,22 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.ot-cookie-policy-link`
-  - **HTML:** `<a class="ot-cookie-policy-link" href="https://www.synsam.no/cookies" aria-label="Mer informasjon om personvernet ditt, åpnes i en ny fane" rel="noopener noreferrer" target="_blank">Cookie policy</a>`
+  - **HTML:** `<a class="ot-cookie-policy-link" href="https://www.synsam.no/cookies" aria-label="Mer informasjon om personvernet ditt, åpnes i en ny fane" rel="noopener noreferrer" target="_blank">Om informasjonskapsler</a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+
+### All page content should be contained by landmarks
+
+- **Impact:** moderate
+- **Description:** Ensure all page content is contained by landmarks
+- **Source:** Embedded code from OneTrust
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
+- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#onetrust-banner-sdk`
+  - **HTML:** `<div id="onetrust-banner-sdk" class="otCenterRounded default vertical-align-content" aria-label="Vi verdsetter personvernet ditt" aria-describedby="onetrust-policy-text">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

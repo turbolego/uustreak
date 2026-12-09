@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stor-elvdal kommune
 
-**Timestamp:** 2026-12-08T10:45:25.714Z
+**Timestamp:** 2026-12-09T14:46:37.860Z
 **URL:** [https://www.stor-elvdal.kommune.no/](https://www.stor-elvdal.kommune.no/)
 **Total Violations:** 8
 
@@ -114,7 +114,7 @@
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(1) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/ordfoerers-adventskalender-8desember"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/ordfoerers-adventskalender-9desember"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(2) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
@@ -250,54 +250,54 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-ffbea1fe-0 > .sc-92d550d1-0.cvszcc:nth-child(1) > .sc-92d550d1-1.kIMNTn`
-  - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Dugurdssang på Aktivitetshuset</span><div class="sc-92d550d1-7 dpwVBp"><strong>Tirsdag 8. desember, kl. 11:00</strong></div></div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, img[alt="Illustrasjon for dugurdssang"]`
-  - **HTML:** `<img alt="Illustrasjon for dug..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-1.kIMNTn`
   - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Frivilligfrisk- sosialtreff og veiledet trening</span><div class="sc-92d550d1-7 dpwVBp"><strong>Torsdag 10. desember, kl. 09:00</strong></div></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-2.dSiEdz > img[loading="lazy"][width="400"][height="250"]`
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-ffbea1fe-0 > .sc-92d550d1-0.cvszcc:nth-child(1) > .sc-92d550d1-2.dSiEdz > img[loading="lazy"][width="400"][height="250"]`
   - **HTML:** `<img alt="Illustrasjon for fri..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(3) > .sc-92d550d1-1.kIMNTn`
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-1.kIMNTn`
   - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Disputas: Lucas Nahuel Lopez </span><div class="sc-92d550d1-7 dpwVBp"><strong>Torsdag 10. desember, kl. 11:15</strong></div></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(3) > .sc-92d550d1-2.dSiEdz > img[loading="lazy"][width="400"][height="250"]`
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-2.dSiEdz > img[loading="lazy"][width="400"][height="250"]`
   - **HTML:** `<img alt="Blid mann står på ei..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(3) > .sc-92d550d1-1.kIMNTn`
+  - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Strikkekaffe på Aktivitetshuset</span><div class="sc-92d550d1-7 dpwVBp"><strong>Torsdag 10. desember, kl. 12:00</strong></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, img[alt="Illustrasjon strikkekaffe"]`
+  - **HTML:** `<img alt="Illustrasjon strikke..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-7a6549a8-0`
   - **HTML:** `<div class="sc-b3813819-0 sc-7a6549a8-0 iiEawA ktwQKl">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB.sc-7008ad0c-2[scale="0.5"]:nth-child(1) > .cm-visually-hidden`
+- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eEhJKC.sc-7008ad0c-2[scale="0.75"]:nth-child(1) > .cm-visually-hidden`
   - **HTML:** `<span class="cm-visually-hidden">Gi til siden 0</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eEhJKC.sc-7008ad0c-2[scale="0.75"]:nth-child(2) > .cm-visually-hidden`
+- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eSaJHT.sc-7008ad0c-2[scale="1"]:nth-child(2) > .cm-visually-hidden`
   - **HTML:** `<span class="cm-visually-hidden">Gi til siden 1</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eSaJHT.sc-7008ad0c-2[scale="1"]:nth-child(3) > .cm-visually-hidden`
+- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .esmnbR > .cm-visually-hidden`
   - **HTML:** `<span class="cm-visually-hidden">Gi til siden 2</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .esmnbR > .cm-visually-hidden`
+- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eSaJHT.sc-7008ad0c-2[scale="1"]:nth-child(4) > .cm-visually-hidden`
   - **HTML:** `<span class="cm-visually-hidden">Gi til siden 3</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eSaJHT.sc-7008ad0c-2[scale="1"]:nth-child(5) > .cm-visually-hidden`
+- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eEhJKC.sc-7008ad0c-2[scale="0.75"]:nth-child(5) > .cm-visually-hidden`
   - **HTML:** `<span class="cm-visually-hidden">Gi til siden 4</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eEhJKC.sc-7008ad0c-2[scale="0.75"]:nth-child(6) > .cm-visually-hidden`
+- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB.sc-7008ad0c-2[scale="0.5"]:nth-child(6) > .cm-visually-hidden`
   - **HTML:** `<span class="cm-visually-hidden">Gi til siden 5</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

@@ -1,8 +1,8 @@
 # WCAG Violations Report for Færder nasjonalparksenter IKS
 
-**Timestamp:** 2026-12-08T10:16:59.095Z
+**Timestamp:** 2026-12-09T14:43:56.562Z
 **URL:** [https://ferdernasjonalpark.no/](https://ferdernasjonalpark.no/)
-**Total Violations:** 4
+**Total Violations:** 7
 
 ## Violation Details
 
@@ -41,13 +41,29 @@
 
 #### Affected Elements:
 
-- **Target:** `#gt-wrapper-12494423 > a[title="English"][data-gt-lang="en"][aria-label="English"]`
+- **Target:** `#gt-wrapper-57775232 > a[title="English"][data-gt-lang="en"][aria-label="English"]`
   - **HTML:** `<a href="#" title="English" data-gt-lang="en" aria-label="English" class="glink nturl notranslate">EN</a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#gt-wrapper-12494423 > .gt-current-lang[title="Norwegian"][data-gt-lang="no"]`
+- **Target:** `#gt-wrapper-57775232 > .gt-current-lang[title="Norwegian"][data-gt-lang="no"]`
   - **HTML:** `<a href="#" title="Norwegian" data-gt-lang="no" aria-label="Norwegian" class="glink nturl notranslate gt-current-lang">NO</a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+
+### Document should have one main landmark
+
+- **Impact:** moderate
+- **Description:** Ensure the document has a main landmark
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `html`
+  - **HTML:** `<html lang="nb-NO" prefix="og: https://ogp.me/ns#">`
+  - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 
 ### Links must have discernible text
@@ -84,6 +100,22 @@
 - **Target:** `.elementor-element-354b737 > .elementor-widget-container > .elementor-icon-wrapper > .elementor-icon`
   - **HTML:** `<a class="elementor-icon" href="https://www.youtube.com/@beskssenterfrdernasjonalpa1453"> <i aria-hidden="true" class="fab fa-youtube"></i> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+
+### Page should contain a level-one heading
+
+- **Impact:** moderate
+- **Description:** Ensure that the page, or at least one of its frames contains a level-one heading
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `html`
+  - **HTML:** `<html lang="nb-NO" prefix="og: https://ogp.me/ns#">`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
 
 
 ### All page content should be contained by landmarks
@@ -164,4 +196,20 @@
 - **Target:** `.elementor-element-aef3e25`
   - **HTML:** `<div class="elementor-element elementor-element-aef3e25 e-flex e-con-boxed e-con e-parent" data-id="aef3e25" data-element_type="container" data-e-type="container" data-settings="{"background_background":"classic","jet_parallax_layout_list"…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+
+### The skip-link target should exist and be focusable
+
+- **Impact:** moderate
+- **Description:** Ensure all skip links have a focusable target
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/skip-link?application=playwright
+- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-12.7.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `.skip-link`
+  - **HTML:** `<a class="skip-link screen-reader-text" href="#content">Skip to content</a>`
+  - **Failure summary:** Fix any of the following: No skip link target
 

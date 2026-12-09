@@ -1,10 +1,26 @@
 # WCAG Violations Report for Østlendingen AS
 
-**Timestamp:** 2026-12-08T10:35:02.243Z
+**Timestamp:** 2026-12-09T15:12:54.831Z
 **URL:** [https://www.ostlendingen.no/](https://www.ostlendingen.no/)
-**Total Violations:** 4
+**Total Violations:** 8
 
 ## Violation Details
+
+### ARIA commands must have an accessible name
+
+- **Impact:** serious
+- **Description:** Ensure every ARIA button, link and menuitem has an accessible name
+- **Source:** Embedded code from Annonser
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright
+- **Tags:** cat.aria, wcag2a, wcag412, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.ostlendingen\.no\/toppbanner_0, #cbb`
+  - **HTML:** `<div id="cbb" class="cbb" tabindex="0" role="button">`
+  - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
+
 
 ### Elements must meet minimum color contrast ratio thresholds
 
@@ -38,6 +54,90 @@
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
+### Elements must have their visible text as part of their accessible name
+
+- **Impact:** serious
+- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
+- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
+- **Count:** 8
+
+#### Affected Elements:
+
+- **Target:** `a[aria-labelledby="titleId-haw9bjk6tt"]`
+  - **HTML:** `<a href="/vis/reels/reels?selected=80-69-379328" class="brick-c-mlprt reels-teaser" aria-labelledby="titleId-haw9bjk6tt" data-adp-clicklabel="brick-teaser-reels" data-adp-clickvalue="open-reel">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-labelledby="titleId-n72zm9ffw5"]`
+  - **HTML:** `<a href="/vis/reels/reels?selected=80-69-377300" class="brick-c-mlprt reels-teaser" aria-labelledby="titleId-n72zm9ffw5" data-adp-clicklabel="brick-teaser-reels" data-adp-clickvalue="open-reel">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-labelledby="titleId-zs3xtl7jr6r"]`
+  - **HTML:** `<a href="/vis/reels/reels?selected=80-69-376013" class="brick-c-mlprt reels-teaser" aria-labelledby="titleId-zs3xtl7jr6r" data-adp-clicklabel="brick-teaser-reels" data-adp-clickvalue="open-reel">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-labelledby="titleId-e90zs4k4dif"]`
+  - **HTML:** `<a href="/vis/reels/reels?selected=80-69-373224" class="brick-c-mlprt reels-teaser" aria-labelledby="titleId-e90zs4k4dif" data-adp-clicklabel="brick-teaser-reels" data-adp-clickvalue="open-reel">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-labelledby="titleId-63y8i8xyjsg"]`
+  - **HTML:** `<a href="/vis/reels/reels?selected=80-69-368510" class="brick-c-mlprt reels-teaser" aria-labelledby="titleId-63y8i8xyjsg" data-adp-clicklabel="brick-teaser-reels" data-adp-clickvalue="open-reel">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `.swiper-slide-active > .tivoli-job-ad.fokus[target="_blank"]`
+  - **HTML:** `<a href="https://www.ostlendingen.no/vis/stillingledig/4586630?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Virksomhetsleder Organisasjon og utvikling" target="_blank">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-label="Ledig stilling: HR-direktør"]`
+  - **HTML:** `<a href="https://www.ostlendingen.no/vis/stillingledig/4586787?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: HR-direktør" target="_blank">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `div[data-swiper-slide-index="3"] > .tivoli-job-ad.fokus[target="_blank"]`
+  - **HTML:** `<a href="https://www.ostlendingen.no/vis/stillingledig/4586849?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Fagleder teknologi" target="_blank">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+
+### Links must have discernible text
+
+- **Impact:** serious
+- **Description:** Ensure links have discernible text
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
+- **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#www\.ostlendingen\.no\/toppbanner_1 > a[target="_blank"]`
+  - **HTML:** `<a href="https://adclick.g.do..." target="_blank" style="display: block; heig...">`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+
+### Page should contain a level-one heading
+
+- **Impact:** moderate
+- **Description:** Ensure that the page, or at least one of its frames contains a level-one heading
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 3
+
+#### Affected Elements:
+
+- **Target:** `html`
+  - **HTML:** `<html lang="nb-NO" data-sitekey="ostlen" data-paywall="false" data-pagemodel="rodimus" data-isfrontpage="true">`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.ostlendingen\.no\/toppbanner_0, html`
+  - **HTML:** `<html>`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
+
+- **Target:** `#eaframe, html`
+  - **HTML:** `<html xmlns="https://www.w3.org/1999/xhtml" style="margin:0;padding:0;">`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
+
+
 ### Elements marked as presentational should be consistently ignored
 
 - **Impact:** minor
@@ -69,7 +169,7 @@
   - **HTML:** `<amedia-username orderpage="//www.ostlendingen.no/tilbud" subscription-platform="amedia" publication="www.ostlendingen.no" subscription-text="Bli abonnent" subscription-link="true" links="" locale="nb-NO" theme="alfa">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#toppbanner-1`
-  - **HTML:** `<bazaar-ad data-component-layou...="commercial" position="toppbanner" class="am-bazaar-ad lp_topp..." labeled="true" display-config="" aria-labelledby="toppbanner-1-label" ad-index="1" id="toppbanner-1" data-id="toppbanner-1" tag-id="www.o…`
+- **Target:** `#toppbanner-1-label`
+  - **HTML:** `<span class="am-bazaar-ad--label" id="toppbanner-1-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

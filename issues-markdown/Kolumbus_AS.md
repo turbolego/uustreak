@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kolumbus AS
 
-**Timestamp:** 2026-12-08T10:26:00.967Z
+**Timestamp:** 2026-12-09T15:00:05.433Z
 **URL:** [https://www.kolumbus.no/](https://www.kolumbus.no/)
 **Total Violations:** 7
 
@@ -29,7 +29,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 7
+- **Count:** 5
 
 #### Affected Elements:
 
@@ -52,14 +52,6 @@
 - **Target:** `.linkblock.displaymode-one-third-on-lg-md-full-on-sm-xs-screens.col-lg-4:nth-child(4) > .link-block > .block-content > .text-center > h2`
   - **HTML:** `<h2>Skoleskyss</h2>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.67 (foreground color: #ffffff, background color: #3cb454, font size: 15.0pt (20.02px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[title="Om personvern i Kolumbus"]`
-  - **HTML:** `<a title="Om personvern i Kolumbus" href="/hjelp-og-kontakt/reisevilkar/personvern/">Personvern</a>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.5 (foreground color: #3cb454, background color: #f8f7f7, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[rel="noopener"] > strong`
-  - **HTML:** `<strong>Tilgjengelighetserklæring (bokmål)</strong>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.5 (foreground color: #3cb454, background color: #f8f7f7, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 
 ### Images must have alternative text

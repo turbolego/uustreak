@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nibio - norsk institutt for bioøkonomi
 
-**Timestamp:** 2026-12-08T10:30:40.370Z
+**Timestamp:** 2026-12-09T14:16:49.338Z
 **URL:** [https://nibio.no/](https://nibio.no/)
 **Total Violations:** 3
 
@@ -18,11 +18,11 @@
 #### Affected Elements:
 
 - **Target:** `h5`
-  - **HTML:** `<h5>Kostnader og dekning bremser beiteteknologi</h5>`
+  - **HTML:** `<h5>Korleis skal vi bruke skogen utan å miste det som lever der?</h5>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 - **Target:** `article:nth-child(1) > a > .date-wrapper > h4`
-  - **HTML:** `<h4>Sluttseminar prosjekt SOLUTIONS – Nye løsninger for nedvisning av potetris, bekjempelse av ugras og utløpere i jordbær og ugraskontroll i eplehager</h4>`
+  - **HTML:** `<h4>Workshop: Bedre sambruk i utmarka (DIGI-Rangeland)</h4>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 

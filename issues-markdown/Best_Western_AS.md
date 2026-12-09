@@ -1,6 +1,6 @@
 # WCAG Violations Report for Best Western AS
 
-**Timestamp:** 2026-12-08T10:10:38.328Z
+**Timestamp:** 2026-12-09T14:21:41.083Z
 **URL:** [https://www.bestwestern.no/](https://www.bestwestern.no/)
 **Total Violations:** 3
 
@@ -81,8 +81,8 @@
 
 #### Affected Elements:
 
-- **Target:** `.not-focus\:visually-hidden`
-  - **HTML:** `<a class="inline-flex w-fit ho..." href="#main" tabindex="0" title="" aria-label="">`
+- **Target:** `.top-1\/2`
+  - **HTML:** `<a class="flex gap-1 items-cen..." href="#main">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href$="bestwestern.com/"]`

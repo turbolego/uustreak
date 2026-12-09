@@ -1,6 +1,6 @@
 # WCAG Violations Report for Scandic Hotels AS
 
-**Timestamp:** 2026-12-08T10:37:58.394Z
+**Timestamp:** 2026-12-09T14:35:13.669Z
 **URL:** [https://www.scandichotels.com/no](https://www.scandichotels.com/no)
 **Total Violations:** 5
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `.dyJZCG_size-lg.dyJZCG_variant-text.WuwJsW_Body-Paragraph-mdBold > ._86uaVq_wrapper > .i4iVga_checkbox.i4iVga_sm`
-  - **HTML:** `<label aria-expanded="false" id="react-aria6921711052-_r_a1_" data-react-aria-pressable="true" class="i4iVga_checkbox i4iVga_sm" data-rac="">`
+  - **HTML:** `<label aria-expanded="false" id="react-aria3436477218-_r_a1_" data-react-aria-pressable="true" class="i4iVga_checkbox i4iVga_sm" data-rac="">`
   - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-expanded="false"
 
 
@@ -53,11 +53,11 @@
 
 #### Affected Elements:
 
-- **Target:** `#react-aria6921711052-_r_95_`
+- **Target:** `#react-aria3436477218-_r_95_`
   - **HTML:** `<button type="button" tabindex="0" data-react-aria-pressable="true" aria-labelledby="bookingWidgetDatePickerLabel" aria-haspopup="dialog" aria-expanded="false" aria-controls="datePickerPopover" class="wt7Aiq_triggerButton WuwJsW_Body-Parag…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#react-aria6921711052-_r_97_`
+- **Target:** `#react-aria3436477218-_r_97_`
   - **HTML:** `<button type="button" tabindex="0" data-react-aria-pressable="true" aria-labelledby="rooms-and-guests" aria-haspopup="dialog" aria-expanded="false" aria-controls="guestsPopover" class="XTx5Fa_triggerButton WuwJsW_Body-Paragraph-mdRegular" …`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -74,7 +74,7 @@
 #### Affected Elements:
 
 - **Target:** `.wWrYrG_container > .dyJZCG_size-lg.dyJZCG_variant-text.WuwJsW_Body-Paragraph-mdBold`
-  - **HTML:** `<button type="button" tabindex="0" aria-expanded="false" id="react-aria6921711052-_r_a1_" data-react-aria-pressable="true" class="dyJZCG_button dyJZCG_variant-text dyJZCG_size-lg WuwJsW_Body-Paragraph-mdBold" data-rac="">`
+  - **HTML:** `<button type="button" tabindex="0" aria-expanded="false" id="react-aria3436477218-_r_a1_" data-react-aria-pressable="true" class="dyJZCG_button dyJZCG_variant-text dyJZCG_size-lg WuwJsW_Body-Paragraph-mdBold" data-rac="">`
   - **Failure summary:** Fix any of the following: Element has focusable descendants. Move them outside of the element, or remove them.
 
 
@@ -94,7 +94,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.SapCNa_textWrapper`
-  - **HTML:** `<div class="SapCNa_textWrapper"><h2 class="WuwJsW_Body-Paragraph-mdBold">Vær oppmerksom på falske WhatsApp-meldinger</h2><p class="WuwJsW_Body-Paragraph-mdRegular">Hvis du mottar en melding, ikke klikk på lenker og del aldri betalingsopply…`
+  - **HTML:** `<div class="SapCNa_textWrapper"><h2 class="WuwJsW_Body-Paragraph-mdBold">Vær oppmerksom på phishingforsøk</h2><p class="WuwJsW_Body-Paragraph-mdRegular">Hvis du mottar en mistenkelig melding eller telefonsamtale, ikke klikk på lenker og ik…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.fKfqvq_alertSidepeek > .sr-only`

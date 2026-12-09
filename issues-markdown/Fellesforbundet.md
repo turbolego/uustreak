@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fellesforbundet
 
-**Timestamp:** 2026-12-08T10:17:24.103Z
+**Timestamp:** 2026-12-09T14:38:01.123Z
 **URL:** [https://www.fellesforbundet.no/](https://www.fellesforbundet.no/)
 **Total Violations:** 3
 
@@ -45,7 +45,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 13
+- **Count:** 6
 
 #### Affected Elements:
 
@@ -54,43 +54,15 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `video`
-  - **HTML:** `<video class="wp-block-cover__video-background intrinsic-ignore" autoplay="" muted="" loop="" playsinline="" src="https://www.fellesforbundet.no/wp-content/uploads/2026/01/herofilm-fellesforbundet.mov" data-object-fit="cover"></video>`
+  - **HTML:** `<video data-wp-init="callbacks.stopBackgr..." data-wp-interactive="core/cover" class="wp-block-cover__vide..." autoplay="" muted="" loop="" playsinline="" src="https://www.fellesfo..." data-object-fit="cover">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.wp-container-core-group-is-layout-2518a440`
   - **HTML:** `<div class="wp-block-group align..." style="margin-top:var(--wp-...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#nyheter`
-  - **HTML:** `<h2 id="nyheter" class="wp-block-heading alignwide" style="font-style:normal;font-weight:700">Nyheter</h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.post-18421`
-  - **HTML:** `<li class="wp-block-post post-18421 post type-post status-publish format-standard has-post-thumbnail hentry category-nyheter">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.post-18089`
-  - **HTML:** `<li class="wp-block-post post-18089 post type-post status-publish format-standard has-post-thumbnail hentry category-nyheter">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.post-18031 > .wp-container-core-group-is-layout-13fec421.has-white-background-color.is-content-justification-left > .wp-container-core-group-is-layout-3fc47171.is-vertical.wp-block-group-is-layout-flex`
-  - **HTML:** `<div class="wp-block-group is-vertical is-layout-flex wp-container-core-group-is-layout-3fc47171 wp-block-group-is-layout-flex">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.post-18031 > .wp-container-core-group-is-layout-13fec421.has-white-background-color.is-content-justification-left > .taxonomy-category.wp-block-post-terms > a[rel="tag"]:nth-child(1)`
-  - **HTML:** `<a href="https://www.fellesforbundet.no/aktuelt/category/luftfart/" rel="tag">Luftfart</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[rel="tag"]:nth-child(3)`
-  - **HTML:** `<a href="https://www.fellesforbundet.no/aktuelt/category/nyheter/" rel="tag">Nyheter</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[rel="tag"]:nth-child(5)`
-  - **HTML:** `<a href="https://www.fellesforbundet.no/aktuelt/category/tariffoppgjoret-2026/" rel="tag">Tariffoppgjøret 2026</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.max-1160 > .wp-container-core-buttons-is-layout-89ff3872.is-content-justification-left.wp-block-buttons`
-  - **HTML:** `<div class="wp-block-buttons alignwide is-content-justification-left is-layout-flex wp-container-core-buttons-is-layout-89ff3872 wp-block-buttons-is-layout-flex" style="margin-top:var(--wp--preset--spacing--40)">`
+- **Target:** `.max-1160`
+  - **HTML:** `<div class="wp-block-group alignwide max-1160 has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="margin-top:var(--wp--preset--spacing--80);margin-bottom:var(--wp--preset--spacing--80)">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.alignwide.wp-block-group-is-layout-constrained.has-global-padding:nth-child(4)`

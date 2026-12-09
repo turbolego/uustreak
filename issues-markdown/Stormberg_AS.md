@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stormberg AS
 
-**Timestamp:** 2026-12-08T10:42:36.875Z
+**Timestamp:** 2026-12-09T14:47:20.961Z
 **URL:** [https://www.stormberg.com/no](https://www.stormberg.com/no)
 **Total Violations:** 7
 
@@ -33,7 +33,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 33
+- **Count:** 35
 
 #### Affected Elements:
 
@@ -45,14 +45,6 @@
   - **HTML:** `<a class="a4 a5 am an h4 ap" data-scope-link="true" href="/no/kampanje/vintersalg">HER!</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[aria-label="Nordlys termodress"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">40%</div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[aria-label="Nordlys termodress"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-  - **HTML:** `<span class="jd i0 bd">1 499,-</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
-
 - **Target:** `a[aria-label="Isvard vattert lang parkas"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
   - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">82%</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
@@ -61,20 +53,28 @@
   - **HTML:** `<span class="jd i0 bd">499,-</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[aria-label="Vehusknausen isolert turbukse"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">62%</div>`
+- **Target:** `a[aria-label="Isvard parkas"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">80%</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[aria-label="Vehusknausen isolert turbukse"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+- **Target:** `a[aria-label="Isvard parkas"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
   - **HTML:** `<span class="jd i0 bd">499,-</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[aria-label="Nordtoppen vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">62%</div>`
+- **Target:** `li:nth-child(3) > .ic.id[aria-label="Nordlys termodress"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">40%</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[aria-label="Nordtoppen vinterjakke"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-  - **HTML:** `<span class="jd i0 bd">499,-</span>`
+- **Target:** `li:nth-child(3) > .ic.id[aria-label="Nordlys termodress"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+  - **HTML:** `<span class="jd i0 bd">1 499,-</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `li:nth-child(4) > .ic.id[aria-label="Nordlys termodress"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">40%</div>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `li:nth-child(4) > .ic.id[aria-label="Nordlys termodress"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+  - **HTML:** `<span class="jd i0 bd">1 499,-</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
@@ -93,35 +93,67 @@
   - **HTML:** `<span class="jd i0 bd">199,-</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[aria-label="Frostgrep høy vanntett piggsko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- **Target:** `a[aria-label="Frostgrep vanntett piggsko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
   - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">INTROPRIS</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[aria-label="Frostgrep høy vanntett piggsko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-  - **HTML:** `<span class="jd i0 bd">799,-</span>`
+- **Target:** `a[aria-label="Frostgrep vanntett piggsko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+  - **HTML:** `<span class="jd i0 bd">699,-</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">60%</div>`
+- **Target:** `li:nth-child(3) > .ic.id[aria-label="Tøyen boot"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">43%</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+- **Target:** `li:nth-child(3) > .ic.id[aria-label="Tøyen boot"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
   - **HTML:** `<span class="jd i0 bd">399,-</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[aria-label="Røros IceTrack vanntett tursko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- **Target:** `li:nth-child(4) > .ic.id[aria-label="Tøyen boot"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">43%</div>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `li:nth-child(4) > .ic.id[aria-label="Tøyen boot"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+  - **HTML:** `<span class="jd i0 bd">399,-</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">60%</div>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+  - **HTML:** `<span class="jd i0 bd">399,-</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[aria-label="Grefsen vanntett vinterstøvel"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
   - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">INTROPRIS</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[aria-label="Røros IceTrack vanntett tursko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+- **Target:** `a[aria-label="Grefsen vanntett vinterstøvel"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+  - **HTML:** `<span class="jd i0 bd">499,-</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `li:nth-child(2) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">INTROPRIS</div>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `li:nth-child(2) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
   - **HTML:** `<span class="jd i0 bd">599,-</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `li:nth-child(1) > .ic.id[aria-label="Majorstua vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- **Target:** `a[aria-label="Majorstua vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
   - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">INTROPRIS</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `li:nth-child(1) > .ic.id[aria-label="Majorstua vinterjakke"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+- **Target:** `a[aria-label="Majorstua vinterjakke"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
+  - **HTML:** `<span class="jd i0 bd">599,-</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `li:nth-child(4) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">INTROPRIS</div>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `li:nth-child(4) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
   - **HTML:** `<span class="jd i0 bd">599,-</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
@@ -133,31 +165,7 @@
   - **HTML:** `<span class="jd i0 bd">399,-</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[aria-label="Hardanger Half Zip ullgenser"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">INTROPRIS</div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[aria-label="Hardanger Half Zip ullgenser"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-  - **HTML:** `<span class="jd i0 bd">599,-</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[aria-label="Frostgrep vanntett piggsko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">INTROPRIS</div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[aria-label="Frostgrep vanntett piggsko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-  - **HTML:** `<span class="jd i0 bd">699,-</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `li:nth-child(5) > .ic.id[aria-label="Majorstua vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-  - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">INTROPRIS</div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `li:nth-child(5) > .ic.id[aria-label="Majorstua vinterjakke"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-  - **HTML:** `<span class="jd i0 bd">599,-</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ff0099, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[aria-label="Voss 2-lags ullongs"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- **Target:** `a[aria-label="Voss 2-lags ulltrøye"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
   - **HTML:** `<div class="ip bc bd aj ak ac iq ir is bf ey it gz iu">LAVPRIS</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.67 (foreground color: #ffffff, background color: #ff0099, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -197,15 +205,15 @@
 
 #### Affected Elements:
 
-- **Target:** `div:nth-child(1) > .aq.am.ap > .au.as[width="11"]`
+- **Target:** `div:nth-child(1) > .aq.am.an > .au.as[width="11"]`
   - **HTML:** `<img width="11" class="ar as at au" src="/contentassets/7a69847315af4a2a9490bb7184004777/mediamodifier-design.svg?ref=21C3EEBBD2">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `div:nth-child(2) > .aq.am.ap > .au.as[width="11"]`
+- **Target:** `div:nth-child(2) > .aq.am.an > .au.as[width="11"]`
   - **HTML:** `<img width="11" class="ar as at au" src="/contentassets/7a69847315af4a2a9490bb7184004777/mediamodifier-design.svg?ref=21C3EEBBD2">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `div:nth-child(3) > .aq.am.ap > .au.as[width="11"]`
+- **Target:** `div:nth-child(3) > .aq.am.an > .au.as[width="11"]`
   - **HTML:** `<img width="11" class="ar as at au" src="/contentassets/7a69847315af4a2a9490bb7184004777/mediamodifier-design.svg?ref=21C3EEBBD2">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
@@ -213,31 +221,31 @@
   - **HTML:** `<img src="/globalassets/2026/forside/vintersalg/1400x500-vintersalg-3.jpg?ref=CACC46F157" class="ar as at au y bv hv hw hx">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `.jl.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
+- **Target:** `.jj.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
   - **HTML:** `<img class="ar as at au a2 y bv hv hw hx">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `.jl.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
+- **Target:** `.jj.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
   - **HTML:** `<img class="ar as at au a2 y bv hv hw hx">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `.jl.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
+- **Target:** `.jj.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
   - **HTML:** `<img class="ar as at au a2 y bv hv hw hx">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `.jp.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
+- **Target:** `.jn.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
   - **HTML:** `<img class="ar as at au a2 y bv hv hw hx">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `.jp.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
+- **Target:** `.jn.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
   - **HTML:** `<img class="ar as at au a2 y bv hv hw hx">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `a[href$="tilbehor"] > .jm.ht.hu > .hx.a2.hw`
+- **Target:** `a[href$="tilbehor"] > .jk.ht.hu > .hx.a2.hw`
   - **HTML:** `<img class="ar as at au a2 y bv hv hw hx">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `.jp.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
+- **Target:** `.jn.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jk.ht.hu > .hx.a2.hw`
   - **HTML:** `<img class="ar as at au a2 y bv hv hw hx">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
@@ -257,20 +265,20 @@
   - **HTML:** `<button title="Tom handlekurv" data-test-id="minicart-button" tabindex="0" aria-expanded="false" aria-label="Kundvagn" type="button" class="f h i k l m n s t u v w co bz ai ah cp c8 c9 af ay cq cr cs ct cu cv cw cx cy cz d0 d1 d2 d3 d4 d5 …`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Nordlys termodress"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Nordlys termodress" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/kjeledresser/nordlys-termodress-10972790001">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
 - **Target:** `a[aria-label="Isvard vattert lang parkas"]`
   - **HTML:** `<a data-test-id="product-link" aria-label="Isvard vattert lang parkas" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/jakker/parkas/isvard-vattert-lang-parkas-11629185091">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Vehusknausen isolert turbukse"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Vehusknausen isolert turbukse" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/herre/bukser/turbukser/vehusknausen-isolert-turbukse-11514265…`
+- **Target:** `a[aria-label="Isvard parkas"]`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Isvard parkas" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/jakker/parkas/isvard-parkas-11628759352">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Nordtoppen vinterjakke"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Nordtoppen vinterjakke" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/herre/jakker/vinterjakker/nordtoppen-vinterjakke-11520590001">`
+- **Target:** `li:nth-child(3) > .ic.id[aria-label="Nordlys termodress"]`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Nordlys termodress" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/kjeledresser/nordlys-termodress-10972790001">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `li:nth-child(4) > .ic.id[aria-label="Nordlys termodress"]`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Nordlys termodress" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/herre/kjeledresser/nordlys-termodress-10994590001">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `div:nth-child(3) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie`
@@ -281,52 +289,48 @@
   - **HTML:** `<a data-test-id="product-link" aria-label="Nordvik ull tøffel" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/sko/tofler/nordvik-ull-toffel-11435280036">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Frostgrep høy vanntett piggsko"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Frostgrep høy vanntett piggsko" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/sko/piggsko/frostgrep-hoy-vanntett-piggsko-11661490001">`
+- **Target:** `a[aria-label="Frostgrep vanntett piggsko"]`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Frostgrep vanntett piggsko" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/sko/piggsko/frostgrep-vanntett-piggsko-11660490001">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie`
+- **Target:** `li:nth-child(3) > .ic.id[aria-label="Tøyen boot"]`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Tøyen boot" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/sko/vintersko/toyen-boot-11422090001">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `li:nth-child(4) > .ic.id[aria-label="Tøyen boot"]`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Tøyen boot" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/sko/vintersko/toyen-boot-11422010025">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie`
   - **HTML:** `<a data-test-id="product-link" aria-label="Vinterpote vanntett ullfôret vintersko barn/junior" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/sko/vintersko/vinterpote-vanntett-ullfor…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Røros IceTrack vanntett tursko"]`
+- **Target:** `a[aria-label="Grefsen vanntett vinterstøvel"]`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Grefsen vanntett vinterstøvel" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/sko/vintersko/grefsen-vanntett-vinterstovel-11421270061">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `li:nth-child(2) > .ic.id[aria-label="Røros IceTrack vanntett tursko"]`
   - **HTML:** `<a data-test-id="product-link" aria-label="Røros IceTrack vanntett tursko" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/sko/fjell--og-turstovler/roros-icetrack-vanntett-tursko-1166…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Nordlia ull tøffel"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Nordlia ull tøffel" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/sko/tofler/nordlia-ull-toffel-11435180036">`
+- **Target:** `a[aria-label="Majorstua vinterjakke"]`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Majorstua vinterjakke" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/herre/jakker/vinterjakker/majorstua-vinterjakke-11632890001">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `li:nth-child(1) > .ic.id[aria-label="Majorstua vinterjakke"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Majorstua vinterjakke" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/herre/jakker/vinterjakker/majorstua-vinterjakke-11632890001">`
+- **Target:** `li:nth-child(4) > .ic.id[aria-label="Røros IceTrack vanntett tursko"]`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Røros IceTrack vanntett tursko" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/herre/sko/vintersko/roros-icetrack-vanntett-tursko-116656900…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `a[aria-label="Snøfonn høy fôret boots"]`
   - **HTML:** `<a data-test-id="product-link" aria-label="Snøfonn høy fôret boots" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/sko/vintersko/snofonn-hoy-foret-boots-11656090001">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Hardanger Half Zip ullgenser"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Hardanger Half Zip ullgenser" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/herre/gensere/ullgensere/hardanger-half-zip-ullgenser-11298560…`
+- **Target:** `a[aria-label="Voss 2-lags ulltrøye"]`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Voss 2-lags ulltrøye" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/undertoy/ullundertoy/ulltroye/voss-2-lags-ulltroye-11291570404">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Frostgrep vanntett piggsko"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Frostgrep vanntett piggsko" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/sko/piggsko/frostgrep-vanntett-piggsko-11660490001">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `li:nth-child(5) > .ic.id[aria-label="Majorstua vinterjakke"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Majorstua vinterjakke" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/jakker/vinterjakker/majorstua-vinterjakke-11633090001">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `a[aria-label="Voss 2-lags ullongs"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Voss 2-lags ullongs" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/undertoy/ullundertoy/ullongs/voss-2-lags-ullongs-11291670404">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `li:nth-child(2) > .ic.id[aria-label="Hemsedal 2-lags ullsett"]`
+- **Target:** `a[aria-label="Hemsedal 2-lags ullsett"]`
   - **HTML:** `<a data-test-id="product-link" aria-label="Hemsedal 2-lags ullsett" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/herre/undertoy/ullundertoy/ulltroye/hemsedal-2-lags-ullsett-1153987…`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `li:nth-child(3) > .ic.id[aria-label="Hemsedal 2-lags ullsett"]`
-  - **HTML:** `<a data-test-id="product-link" aria-label="Hemsedal 2-lags ullsett" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/dame/undertoy/ullundertoy/ulltroye/hemsedal-2-lags-ullsett-11539759…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `a[aria-label="Voss 2-lags ullongs barn 8-14"]`
@@ -335,6 +339,10 @@
 
 - **Target:** `a[aria-label="Voss 2-lags ulltrøye barn 8-14"]`
   - **HTML:** `<a data-test-id="product-link" aria-label="Voss 2-lags ulltrøye barn 8-14" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/barn/ullklar/voss-2-lags-ulltroye-barn-8-14-11357365494">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie`
+  - **HTML:** `<a data-test-id="product-link" aria-label="Hemsedal 2-lags ullsett barn 1-7" class="an ao ap fr a4 a5 a6 fy fx fs ft bv d b c f1 dd ic id ie if ig" data-scope-link="true" href="/no/barn/undertoy/ullundertoy/ulltroye/hemsedal-2-lags-ullsett…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
@@ -353,32 +361,32 @@
   - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/vintersalg"><div class="di e3 hr hs ay ht hu"><img src="/globalassets/2026/forside/vintersalg/1400x500-vintersalg-3.jpg?ref=CACC46F157" class="ar as at au y bv hv hw hx"></div><…`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.jl.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/intropriser-nyheter"><div class="di e3 hr jm ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
+- **Target:** `.jj.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/intropriser-nyheter"><div class="di e3 hr jk ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.jl.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/ukens-deals/ullundertoy"><div class="di e3 hr jm ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
+- **Target:** `.jj.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/ukens-deals/ullundertoy"><div class="di e3 hr jk ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.jl.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/ukens-deals/jakker"><div class="di e3 hr jm ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
+- **Target:** `.jj.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/ukens-deals/jakker"><div class="di e3 hr jk ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.jp.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/ukens-deals/sko/vintersko"><div class="di e3 hr jm ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
+- **Target:** `.jn.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/ukens-deals/sko/vintersko"><div class="di e3 hr jk ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.jp.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/ukens-deals/fleece"><div class="di e3 hr jm ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
+- **Target:** `.jn.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/ukens-deals/fleece"><div class="di e3 hr jk ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `a[href$="tilbehor"]`
-  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/tilbehor"><div class="di e3 hr jm ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
+  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/tilbehor"><div class="di e3 hr jk ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.jp.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/ukens-deals/vinterbukser"><div class="di e3 hr jm ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
+- **Target:** `.jn.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+  - **HTML:** `<a class="a4 a5 a6" data-scope-link="true" href="/no/kampanje/ukens-deals/vinterbukser"><div class="di e3 hr jk ay ht hu"><img class="ar as at au a2 y bv hv hw hx"></div></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 

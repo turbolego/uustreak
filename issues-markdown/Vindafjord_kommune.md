@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vindafjord kommune
 
-**Timestamp:** 2026-12-08T10:53:25.243Z
+**Timestamp:** 2026-12-09T15:06:19.814Z
 **URL:** [https://www.vindafjord.kommune.no/](https://www.vindafjord.kommune.no/)
 **Total Violations:** 3
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(1) > .event-date > .event-date-day`
-  - **HTML:** `<div class="event-date-day">08</div>`
+  - **HTML:** `<div class="event-date-day">10</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(1) > .event-date > .event-date-month`
@@ -34,7 +34,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(3) > .event-date > .event-date-day`
-  - **HTML:** `<div class="event-date-day">10</div>`
+  - **HTML:** `<div class="event-date-day">11</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(3) > .event-date > .event-date-month`
@@ -42,7 +42,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(4) > .event-date > .event-date-day`
-  - **HTML:** `<div class="event-date-day">11</div>`
+  - **HTML:** `<div class="event-date-day">14</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(4) > .event-date > .event-date-month`
@@ -50,7 +50,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="113"] > .calWebPart > .calWPContent > ul > .event:nth-child(1) > .event-date > .event-date-day`
-  - **HTML:** `<div class="event-date-day">08</div>`
+  - **HTML:** `<div class="event-date-day">15</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="113"] > .calWebPart > .calWPContent > ul > .event:nth-child(1) > .event-date > .event-date-month`
@@ -58,15 +58,15 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="113"] > .calWebPart > .calWPContent > ul > .event:nth-child(2) > .event-date > .event-date-day`
-  - **HTML:** `<div class="event-date-day">15</div>`
+  - **HTML:** `<div class="event-date-day">04</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="113"] > .calWebPart > .calWPContent > ul > .event:nth-child(2) > .event-date > .event-date-month`
-  - **HTML:** `<div class="event-date-month">des</div>`
+  - **HTML:** `<div class="event-date-month">feb</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="113"] > .calWebPart > .calWPContent > ul > .event:nth-child(3) > .event-date > .event-date-day`
-  - **HTML:** `<div class="event-date-day">04</div>`
+  - **HTML:** `<div class="event-date-day">08</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="113"] > .calWebPart > .calWPContent > ul > .event:nth-child(3) > .event-date > .event-date-month`

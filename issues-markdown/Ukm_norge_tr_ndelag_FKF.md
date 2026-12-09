@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ukm norge trøndelag FKF
 
-**Timestamp:** 2026-12-08T10:50:32.266Z
+**Timestamp:** 2026-12-09T14:58:04.626Z
 **URL:** [https://www.ukm.no/](https://www.ukm.no/)
 **Total Violations:** 2
 
@@ -53,15 +53,19 @@
   - **HTML:** `<a aria-label="GAMING KVELD PÅ B7" href="/arrangement/2026-vestreaker-ukmgamingkveldpab7">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
+- **Target:** `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(10)`
+  - **HTML:** `<a aria-label="Foto Workshop med Petter Wikøren" href="/arrangement/2027-sirdal-fotoworkshopmedpetterwikoren">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
 - **Target:** `a[aria-label="Lær å streame – fra scratch!"]`
   - **HTML:** `<a aria-label="Lær å streame – fra scratch!" href="/arrangement/2026-kongsberg-workshopistreaming">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(11)`
+- **Target:** `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(12)`
   - **HTML:** `<a aria-label="Luster og Sogndal - UngArrangør, Media og Konferansier - Oppstart" href="/arrangement/2027-luster-sogndal-lusterogsogndal">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Kreativ Møteplass"]:nth-child(12)`
+- **Target:** `a[aria-label="Kreativ Møteplass"]:nth-child(13)`
   - **HTML:** `<a aria-label="Kreativ Møteplass" href="/arrangement/2027-kongsberg-kreativmoteplass">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -81,7 +85,7 @@
   - **HTML:** `<a aria-label="Kick-off" href="/arrangement/2027-namsos-kick-off">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(17)`
+- **Target:** `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(18)`
   - **HTML:** `<a aria-label="Workshops og kurs i Lillestrøm!" href="/arrangement/2027-lillestrom-workshopsogkursilillestrom">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -89,7 +93,7 @@
   - **HTML:** `<a aria-label="Workshop om stemmebruk" href="/arrangement/2027-ovreeiker-lardegasnakke">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Kreativ Møteplass"]:nth-child(19)`
+- **Target:** `a[aria-label="Kreativ Møteplass"]:nth-child(20)`
   - **HTML:** `<a aria-label="Kreativ Møteplass" href="/arrangement/2027-kongsberg-kreativmoteplass2">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -101,16 +105,12 @@
   - **HTML:** `<a aria-label="UKM Asker 2027" href="/arrangement/2027-asker-asker">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(22)`
+- **Target:** `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(23)`
   - **HTML:** `<a aria-label="Kunst & kulturverksted på Holmlia Kulturhavn" href="/arrangement/2027-sondrenordstrand-kunstkulturverkstedpaholmliakulturhavn">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `a[aria-label="UKM Nordhordland lokalfestival"]`
   - **HTML:** `<a aria-label="UKM Nordhordland lokalfestival" href="/arrangement/2027-alver-austrheim-ukmnordhordland">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `a[aria-label="Kvitsøy og Randaberg"]`
-  - **HTML:** `<a aria-label="Kvitsøy og Randaberg" href="/arrangement/2027-kvitsoy-randaberkvitsoyograndaberg">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.grayscale.block[aria-label="Arendal"]`

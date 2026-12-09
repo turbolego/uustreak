@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norges grønne fagskole - Vea
 
-**Timestamp:** 2026-12-08T10:32:43.649Z
+**Timestamp:** 2026-12-09T14:21:31.386Z
 **URL:** [https://www.vea-fs.no/](https://www.vea-fs.no/)
 **Total Violations:** 8
 
@@ -70,7 +70,7 @@
 #### Affected Elements:
 
 - **Target:** `.elementor-element-8c7e535`
-  - **HTML:** `<header class="elementor-element elementor-element-8c7e535 elementor-hidden-mobile e-con-full e-flex e-con e-parent e-lazyloaded is-mac" data-id="8c7e535" data-element_type="container" data-e-type="container" data-settings="{"background_ba…`
+  - **HTML:** `<header class="elementor-element elementor-element-8c7e535 elementor-hidden-mobile e-con-full e-flex e-con e-parent e-lazyloaded" data-id="8c7e535" data-element_type="container" data-e-type="container" data-settings="{"background_backgroun…`
   - **Failure summary:** Fix any of the following: The banner landmark is contained in another landmark.
 
 
@@ -146,7 +146,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.elementor-element-bf03930`
-  - **HTML:** `<div class="elementor-element elementor-element-bf03930 elementor-widget elementor-widget-heading is-mac" data-id="bf03930" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">`
+  - **HTML:** `<div class="elementor-element elementor-element-bf03930 elementor-widget elementor-widget-heading" data-id="bf03930" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.e-loop-item-51581`

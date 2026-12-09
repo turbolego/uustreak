@@ -1,6 +1,6 @@
 # WCAG Violations Report for P4 Radio AS
 
-**Timestamp:** 2026-12-08T10:35:21.355Z
+**Timestamp:** 2026-12-09T14:27:52.602Z
 **URL:** [https://www.lydenavradio.no/p4/](https://www.lydenavradio.no/p4/)
 **Total Violations:** 7
 
@@ -157,15 +157,11 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `.large.contest-box.single > .content[data-v-e8e119b7=""] > .label[data-v-e8e119b7=""]`
-  - **HTML:** `<div class="label" data-v-e8e119b7="">Konkurranse på P4</div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.31 (foreground color: #eeb2d8, background color: #6d6365, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `.medium-large.contest-box.single > .content[data-v-e8e119b7=""] > .label[data-v-e8e119b7=""]`
+- **Target:** `.contest-box.medium-large.single > .content[data-v-e8e119b7=""] > .label[data-v-e8e119b7=""]`
   - **HTML:** `<div class="label" data-v-e8e119b7="">Konkurranse på P4</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.31 (foreground color: #eeb2d8, background color: #6d6365, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -182,7 +178,7 @@
 #### Affected Elements:
 
 - **Target:** `img[width="100"]`
-  - **HTML:** `<img data-v-1d53f05b="" src="https://ddjh0q34m0xak.cloudfront.net/mmo/MusicLibrary/bc5ae823-8709-48ee-9fed-85707770e8ab.jpg?w=200&amp;ar=1x1" width="100" height="100" style="opacity: 1;">`
+  - **HTML:** `<img data-v-1d53f05b="" src="https://ddjh0q34m0xak.cloudfront.net/mmo/MusicLibrary/3f25c83e-87c7-481e-a4a8-80997579ed95.jpg?w=200&amp;ar=1x1" width="100" height="100" style="opacity: 1;">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 
@@ -234,27 +230,27 @@
 #### Affected Elements:
 
 - **Target:** `.image-container[data-v-2e87abb0=""] > a[data-v-2e87abb0=""]`
-  - **HTML:** `<a href="/podkast/6/fem-paa/episode/351236/80-aarsdag-med-lukt" data-v-2e87abb0=""><!--[--><img data-v-2e87abb0="" src="https://ddjh0q34m0xak.cloudfront.net/mmo/tagimages/96ef0edf-024b-4a47-b766-1ffe1728f8b0.png?w=640" alt="" loading="lazy…`
+  - **HTML:** `<a href="/podkast/5/p4s-radiofrokost/episode/351344/tysk-guide-paa-turistbuss-i-oslo" data-v-2e87abb0="">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.content-box.compact[data-v-0039b892=""] > .image-link[data-v-0039b892=""]`
   - **HTML:** `<a href="/p4/om/endelig-tilbake-pa-google-assistant/artikkel/980673/" data-v-0039b892="" class="image-link" style="background: none;">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.large.contest-box.single > .image-link[data-v-e8e119b7=""]`
-  - **HTML:** `<a href="/p4/handballem26/vinn-en-finalehelg-for-to/artikkel/1015500/" data-v-e8e119b7="" class="image-link" style="background: none;">`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `.medium-large.contest-box.single > .image-link[data-v-e8e119b7=""]`
-  - **HTML:** `<a href="/p4/aktiviteter/jackpot/prov-deg-pa-jackpot-og-vinn-100000-/artikkel/692930/" data-v-e8e119b7="" class="image-link" style="background: none;">`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
 - **Target:** `.image-link[href$="fem-pa/"][data-v-0039b892=""]`
   - **HTML:** `<a href="/p4/underholdning/fem-pa/" data-v-0039b892="" class="image-link" style="background: none;">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.grid > .medium-large.contest-box.item > .image-link[data-v-e8e119b7=""]`
+- **Target:** `.contest-box.medium-large.single > .image-link[data-v-e8e119b7=""]`
+  - **HTML:** `<a href="/p4/aktiviteter/jackpot/prov-deg-pa-jackpot-og-vinn-100000-/artikkel/692930/" data-v-e8e119b7="" class="image-link" style="background: none;">`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+- **Target:** `.grid > .contest-box.medium-large.item > .image-link[data-v-e8e119b7=""]`
   - **HTML:** `<a href="/delta/bli-popkonge-og-vinn-kule-premier/artikkel/1013655/" data-v-e8e119b7="" class="image-link" style="background: none;">`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+- **Target:** `.image-link[rel="noopener noreferrer"][target="_blank"]`
+  - **HTML:** `<a href="https://www.lydenavnorge.no/hjelp/slik-faar-du-p4-gruppens-kanaler-paa-sonos" rel="noopener noreferrer" target="_blank" class="image-link" data-v-0039b892="" style="background: none;">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.large.section-box.item > .image-container[data-v-2ca5d4a1=""] > a[data-v-2ca5d4a1=""]`

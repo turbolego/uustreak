@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vestlia Resort AS
 
-**Timestamp:** 2026-12-08T10:49:53.240Z
+**Timestamp:** 2026-12-09T15:04:48.586Z
 **URL:** [https://vestlia.no/](https://vestlia.no/)
 **Total Violations:** 7
 
@@ -13,7 +13,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 13
+- **Count:** 12
 
 #### Affected Elements:
 
@@ -26,7 +26,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.61 (foreground color: #ffffff, background color: #a87f50, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#widgetContainer, button[aria-controls="radix-P0-2"] > .min-w-0.pr-3.flex-col > .flex-row.gap-2.justify-between > .text-bv_smallFontSize.text-ellipsis.text-bv_inputColor`
-  - **HTML:** `<p class="overflow-hidden text-ellipsis whitespace-nowrap text-bv_smallFontSize text-bv_inputColor">8 Dec 2026</p>`
+  - **HTML:** `<p class="overflow-hidden text-ellipsis whitespace-nowrap text-bv_smallFontSize text-bv_inputColor">9 Dec 2026</p>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #b68e58, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#widgetContainer, button[aria-controls="radix-P0-3"] > .min-w-0.pr-3.flex-col > .flex-row.gap-2.justify-between > .text-bv_smallFontSize.text-ellipsis.text-bv_inputColor`
@@ -60,10 +60,6 @@
 - **Target:** `.button-12 > .fusion-button-text.awb-button__text.awb-button__text--default`
   - **HTML:** `<span class="fusion-button-text awb-button__text awb-button__text--default">Les mer</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #ffffff, background color: #b68e58, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `.fusion-title-18 > h3`
-  - **HTML:** `<h3 class="fusion-title-heading title-heading-left" style="margin:0;">Julebord med Showbøck</h3>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.87 (foreground color: #ab8b65, background color: #ebf5ff, font size: 24.0pt (32px), font weight: normal). Expected contrast ratio of 3:1
 
 - **Target:** `.button-14 > .fusion-button-text.awb-button__text.awb-button__text--default`
   - **HTML:** `<span class="fusion-button-text awb-button__text awb-button__text--default">Les mer</span>`
@@ -213,15 +209,15 @@
   - **HTML:** `<div class="fusion-fullwidth ful..." style="--link_hover_color: ...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div:nth-child(24)`
-  - **HTML:** `<div style="position: fixed; wid...">`
+- **Target:** `iframe[title="reCAPTCHA"], .rc-anchor-invisible-text`
+  - **HTML:** `<div class="rc-anchor-invisible-text"><span>beskyttet av <strong>reCAPTCHA</strong></span><div class="rc-anchor-pt"></div></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div:nth-child(25)`
-  - **HTML:** `<div style="position: fixed; lef...">`
+  - **HTML:** `<div style="position: fixed; wid...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `iframe[title="reCAPTCHA"], .rc-anchor-invisible-text`
-  - **HTML:** `<div class="rc-anchor-invisible-text"><span>beskyttet av <strong>reCAPTCHA</strong></span><div class="rc-anchor-pt"></div></div>`
+- **Target:** `div:nth-child(26)`
+  - **HTML:** `<div style="position: fixed; lef...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

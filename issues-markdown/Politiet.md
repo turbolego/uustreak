@@ -1,6 +1,6 @@
 # WCAG Violations Report for Politiet
 
-**Timestamp:** 2026-12-08T10:35:53.761Z
+**Timestamp:** 2026-12-09T14:28:29.543Z
 **URL:** [https://www.politiet.no/](https://www.politiet.no/)
 **Total Violations:** 2
 
@@ -17,15 +17,15 @@
 
 #### Affected Elements:
 
-- **Target:** `#politiloggen-thread-card--26sz3q`
-  - **HTML:** `<a href="https://www.politiet..." id="politiloggen-thread-..." aria-label="Gå til hendelse: Tra..." class="relative flex flex-c...">`
+- **Target:** `#politiloggen-thread-card--261lkf`
+  - **HTML:** `<a href="https://www.politiet..." id="politiloggen-thread-..." aria-label="Gå til hendelse: Bra..." class="relative flex flex-c...">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#politiloggen-thread-card--26dv33`
-  - **HTML:** `<a href="https://www.politiet..." id="politiloggen-thread-..." aria-label="Gå til hendelse: Tra..." class="relative flex flex-c...">`
+- **Target:** `#politiloggen-thread-card--26phbd`
+  - **HTML:** `<a href="https://www.politiet..." id="politiloggen-thread-..." aria-label="Gå til hendelse: Bra..." class="relative flex flex-c...">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#politiloggen-thread-card--26f5qm`
+- **Target:** `#politiloggen-thread-card--26bdc6`
   - **HTML:** `<a href="https://www.politiet..." id="politiloggen-thread-..." aria-label="Gå til hendelse: Tra..." class="relative flex flex-c...">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
