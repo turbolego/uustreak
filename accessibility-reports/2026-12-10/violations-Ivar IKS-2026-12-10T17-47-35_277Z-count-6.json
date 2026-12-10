@@ -1,0 +1,209 @@
+{
+  "project": "Ivar IKS",
+  "timestamp": "2026-12-10T17:47:35.277Z",
+  "url": "https://www.ivar.no/",
+  "total_violations": 6,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "aria-required-parent",
+      "impact": "critical",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "violation_count": 5,
+      "nodes": [
+        {
+          "html": "<button class=\"nav-link\" id=\"tabItem-vann-tab\" data-toggle=\"tab\" data-target=\"#tabItem-vann\" type=\"button\" role=\"tab\" aria-controls=\"tabItem-vann\" aria-selected=\"false\">",
+          "target": [
+            "#tabItem-vann-tab"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: tablist"
+        },
+        {
+          "html": "<button class=\"nav-link\" id=\"tabItem-avlop-tab\" data-toggle=\"tab\" data-target=\"#tabItem-avlop\" type=\"button\" role=\"tab\" aria-controls=\"tabItem-avlop\" aria-selected=\"false\">",
+          "target": [
+            "#tabItem-avlop-tab"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: tablist"
+        },
+        {
+          "html": "<button class=\"nav-link\" id=\"tabItem-gjenvinning-tab\" data-toggle=\"tab\" data-target=\"#tabItem-gjenvinning\" type=\"button\" role=\"tab\" aria-controls=\"tabItem-gjenvinning\" aria-selected=\"false\">",
+          "target": [
+            "#tabItem-gjenvinning-tab"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: tablist"
+        },
+        {
+          "html": "<button class=\"nav-link\" id=\"tabItem-r-elsk-tab\" data-toggle=\"tab\" data-target=\"#tabItem-r-elsk\" type=\"button\" role=\"tab\" aria-controls=\"tabItem-r-elsk\" aria-selected=\"false\">",
+          "target": [
+            "#tabItem-r-elsk-tab"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: tablist"
+        },
+        {
+          "html": "<button class=\"nav-link\" id=\"tabItem-ryfylke-tab\" data-toggle=\"tab\" data-target=\"#tabItem-ryfylke\" type=\"button\" role=\"tab\" aria-controls=\"tabItem-ryfylke\" aria-selected=\"false\">",
+          "target": [
+            "#tabItem-ryfylke-tab"
+          ],
+          "failureSummary": "Fix any of the following:\n  Required ARIA parent role not present: tablist"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h3 itemprop=\"headline\">Åpningstider jul og nyttår 2026</h3>",
+          "target": [
+            "article[data-articleid=\"1120\"] > a[target=\"_self\"] > div > h3[itemprop=\"headline\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a href=\"#placeholder-collapse-top-1\" id=\"element_d5751740_2\" data-toggle=\"collapse\" class=\"search toggler collapsed\" aria-label=\"Åpne søkefelt\" aria-expanded=\"false\">",
+          "target": [
+            "#element_d5751740_2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<nav class=\"tile-content \">",
+          "target": [
+            ".language-selector > nav"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "impact": "serious",
+      "description": "Ensure that lists are structured correctly",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=playwright",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<ul class=\"nav nav-tabs\">",
+          "target": [
+            ".nav-tabs"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: [role=presentation]"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 5,
+      "nodes": [
+        {
+          "html": "<div class=\"info-message-header\">",
+          "target": [
+            ".info-message-header"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"info-message-content\">",
+          "target": [
+            ".info-message-content"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"text-content\">",
+          "target": [
+            ".article-content > .text-content"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"article-image image-content d-print-none duotone-wrapper base-green-lightest foreground-blue-dark\">",
+          "target": [
+            ".article-image"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"coretrek-footer\" class=\"d-print-none\">",
+          "target": [
+            "#coretrek-footer"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

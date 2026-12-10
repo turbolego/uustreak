@@ -1,0 +1,163 @@
+{
+  "project": "Telia Norge AS",
+  "timestamp": "2026-12-10T17:06:25.335Z",
+  "url": "https://www.telia.no/",
+  "total_violations": 4,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h4 class=\"_teddy-heading_jnz07_4 _teddy-heading--title-500_jnz07_84 _teddy-card__heading_st0b8_73 cta-card_heading title-500\">Junior: Halv pris i et halvt år</h4>",
+          "target": [
+            "._teddy-heading--title-500_jnz07_84"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "violation_count": 5,
+      "nodes": [
+        {
+          "html": "<img class=\"_teddy-image_gy5sn_4\">",
+          "target": [
+            ".slide:nth-child(7) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"_teddy-image_gy5sn_4\">",
+          "target": [
+            ".slide:nth-child(8) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"_teddy-image_gy5sn_4\">",
+          "target": [
+            ".slide:nth-child(9) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"_teddy-image_gy5sn_4\">",
+          "target": [
+            ".slide:nth-child(13) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"_teddy-image_gy5sn_4\">",
+          "target": [
+            ".slide:nth-child(15) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "nested-interactive",
+      "impact": "serious",
+      "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+      "help": "Interactive controls must not be nested",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "violation_count": 4,
+      "nodes": [
+        {
+          "html": "<div tabindex=\"0\" role=\"button\" class=\"_teddy-grid_xju9v_4 _teddy-card_st0b8_4 _teddy-card--purple-light_st0b8_246 undefined _teddy-card--layout_st0b8_64 _teddy-card--navigation-vertical_st0b8_105\">",
+          "target": [
+            "._teddy-card--navigation-vertical_st0b8_105._teddy-card--purple-light_st0b8_246[role=\"button\"]:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden=\"true\")"
+        },
+        {
+          "html": "<div tabindex=\"0\" role=\"button\" class=\"_teddy-grid_xju9v_4 _teddy-card_st0b8_4 _teddy-card--purple-light_st0b8_246 undefined _teddy-card--layout_st0b8_64 _teddy-card--navigation-vertical_st0b8_105\">",
+          "target": [
+            "._teddy-card--navigation-vertical_st0b8_105._teddy-card--purple-light_st0b8_246[role=\"button\"]:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden=\"true\")"
+        },
+        {
+          "html": "<div tabindex=\"0\" role=\"button\" class=\"_teddy-grid_xju9v_4 _teddy-card_st0b8_4 _teddy-card--purple-light_st0b8_246 undefined _teddy-card--layout_st0b8_64 _teddy-card--navigation-vertical_st0b8_105\">",
+          "target": [
+            "._teddy-card--navigation-vertical_st0b8_105._teddy-card--purple-light_st0b8_246[role=\"button\"]:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden=\"true\")"
+        },
+        {
+          "html": "<div tabindex=\"0\" role=\"button\" class=\"_teddy-grid_xju9v_4 _teddy-card_st0b8_4 _teddy-card--purple-light_st0b8_246 undefined _teddy-card--layout_st0b8_64 _teddy-card--navigation-vertical_st0b8_105\">",
+          "target": [
+            "._teddy-card--navigation-vertical_st0b8_105._teddy-card--purple-light_st0b8_246[role=\"button\"]:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden=\"true\")"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<div id=\"snowfall-container\" class=\"snowfall-container\" style=\"position: fixed; top: 0px; left: 0px; width: 100%; height: 100%; pointer-events: none;\">",
+          "target": [
+            "#snowfall-container"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}
