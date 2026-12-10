@@ -1,0 +1,114 @@
+{
+  "project": "Manpower AS",
+  "timestamp": "2026-12-10T13:47:05.508Z",
+  "url": "https://www.manpower.no/nb",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<a class=\"primary-button \" aria-label=\"LES MER OM MANPOWER ACADEMY\" href=\"/nb/jobbsoker/manpower-academy\">LES MER OM MANPOWER ACADEMY</a>",
+          "target": [
+            "a[aria-label=\"LES MER OM MANPOWER ACADEMY\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.06 (foreground color: #c25700, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<div class=\"d-flex justify-content-center\">loading</div>",
+          "target": [
+            ".hubspot-render > div > .d-flex.justify-content-center"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.23 (foreground color: #8d8f93, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 7,
+      "nodes": [
+        {
+          "html": "<div role=\"button\" tabindex=\"0\" class=\"country\" aria-label=\"(Manpower-Global) pop up opens\"><div class=\"title\">Norway</div>(Norsk)</div>",
+          "target": [
+            ".col > .country-links > .lang-nav > .language-wrapper > .country[role=\"button\"][aria-label=\"(Manpower-Global) pop up opens\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a href=\"#\" tabindex=\"0\" aria-label=\"User Login\" aria-expanded=\"false\"><span><div class=\"user-icon\"></div><div class=\"login__text\">Logg inn/Registrer deg</div></span></a>",
+          "target": [
+            "a[href=\"#\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<button aria-label=\"Slide1\" aria-current=\"true\">1</button>",
+          "target": [
+            "button[aria-label=\"Slide1\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<button aria-label=\"Slide2\" aria-current=\"false\">2</button>",
+          "target": [
+            "button[aria-label=\"Slide2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<button aria-label=\"Slide3\" aria-current=\"false\">3</button>",
+          "target": [
+            "button[aria-label=\"Slide3\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<button aria-label=\"Slide4\" aria-current=\"false\">4</button>",
+          "target": [
+            "button[aria-label=\"Slide4\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<div role=\"button\" tabindex=\"0\" class=\"country\" aria-label=\"(Manpower-Global) pop up opens\"><div class=\"title\">Norway</div>(Norsk)</div>",
+          "target": [
+            ".sub-footer-disclaimer-inner > .country-links > .lang-nav > .language-wrapper > .country[role=\"button\"][aria-label=\"(Manpower-Global) pop up opens\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    }
+  ]
+}

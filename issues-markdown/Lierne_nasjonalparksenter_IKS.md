@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lierne nasjonalparksenter IKS
 
-**Timestamp:** 2026-12-09T15:09:37.639Z
+**Timestamp:** 2026-12-10T13:40:37.072Z
 **URL:** [https://nasjonalparken.no/](https://nasjonalparken.no/)
 **Total Violations:** 13
 
@@ -10,374 +10,196 @@
 
 - **Impact:** critical
 - **Description:** Ensure an element's role supports its ARIA attributes
-- **Source:** Embedded code from Innhold i iframe
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright
 - **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoVideoTitle`
-  - **HTML:** `<a class="ytmVideoInfoVideoTitle" aria-level="2" href="https://www.youtube.com/watch?v=VhSLyfFT0Bk"><span class="ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap" style="">Vinteropplevelser i Lierne</span></a>`
-  - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-level="2"
-
+- `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoVideoTitle`
 
 ### ARIA role should be appropriate for the element
 
 - **Impact:** minor
 - **Description:** Ensure role attribute has an appropriate value for the element
-- **Source:** Embedded code from Cookie Information
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright
 - **Tags:** cat.aria, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `#declineButton`
-  - **HTML:** `<button tabindex="0" onclick="CookieInformation.declineAllCategories()" aria-label="Avvis alle" id="declineButton" class="coi-banner__decline" role="alert" aria-atomic="true" style="display: flex;"> Avvis alle </button>`
-  - **Failure summary:** Fix any of the following: ARIA role alert is not allowed for given element
-
+- `#declineButton`
 
 ### Elements must only use permitted ARIA attributes
 
 - **Impact:** serious
 - **Description:** Ensure ARIA attributes are not prohibited for an element's role
-- **Source:** Embedded code from Innhold i iframe
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright
 - **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `iframe[title="Vinteropplevelser i Lierne"], #movie_player`
-  - **HTML:** `<div class="html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode" tabindex="" id="movie_player" data-version="/s/player/65ba00d2/player_embed_es6_tcl.vflset/nb_NO/base.js…`
-  - **Failure summary:** Fix all of the following: aria-label attribute cannot be used on "div" elements with no valid role attribute.
-
+- `iframe[title="Vinteropplevelser i Lierne"], #movie_player`
 
 ### Certain ARIA roles must contain particular children
 
 - **Impact:** critical
 - **Description:** Ensure elements with an ARIA role that require child roles contain them
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright
 - **Tags:** cat.aria, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
 - **Count:** 6
 
 #### Affected Elements:
 
-- **Target:** `ul[data-accordion="wlfk6k-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="wlfk6k-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
-  - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
-
-- **Target:** `ul[data-accordion="49363u-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="49363u-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
-  - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
-
-- **Target:** `ul[data-accordion="v37m6g-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="v37m6g-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
-  - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
-
-- **Target:** `ul[data-accordion="afd808-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="afd808-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
-  - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
-
-- **Target:** `ul[data-accordion="8bhaxg-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="8bhaxg-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
-  - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
-
-- **Target:** `ul[data-accordion="o5hmmf-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="o5hmmf-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
-  - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
-
+- `ul[data-accordion="34xhgt-accordion"]`
+- `ul[data-accordion="p91ekf-accordion"]`
+- `ul[data-accordion="s2r0jc-accordion"]`
+- `ul[data-accordion="zaum8n-accordion"]`
+- `ul[data-accordion="a6q40n-accordion"]`
+- `ul[data-accordion="w7nivw-accordion"]`
 
 ### Certain ARIA roles must be contained by particular parents
 
 - **Impact:** critical
 - **Description:** Ensure elements with an ARIA role that require parent roles are contained by them
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=playwright
 - **Tags:** cat.aria, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
 - **Count:** 6
 
 #### Affected Elements:
 
-- **Target:** `#s0mvs4-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="s0mvs4-accordion" role="tab" id="s0mvs4-accordion-label" aria-expanded="false" aria-selected="false">Blåfjella-Skjækerfjella/ Låarte-Skæhkere nasjonalpark</a>`
-  - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
-
-- **Target:** `#\38 czt2m-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="8czt2m-accordion" role="tab" id="8czt2m-accordion-label" aria-expanded="false" aria-selected="false">Lierne/Lirje nasjonalpark</a>`
-  - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
-
-- **Target:** `#du7k5u-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="du7k5u-accordion" role="tab" id="du7k5u-accordion-label" aria-expanded="false" aria-selected="false">Innfallsport Lierne og Grong</a>`
-  - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
-
-- **Target:** `#\31 ywzby-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="1ywzby-accordion" role="tab" id="1ywzby-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Snåsa</a>`
-  - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
-
-- **Target:** `#vkopk0-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="vkopk0-accordion" role="tab" id="vkopk0-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Steinkjer</a>`
-  - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
-
-- **Target:** `#qx2nqv-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="qx2nqv-accordion" role="tab" id="qx2nqv-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Verdal</a>`
-  - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
-
+- `#\31 oflo3-accordion-label`
+- `#tj6ag1-accordion-label`
+- `#hpyq4f-accordion-label`
+- `#\39 li1qc-accordion-label`
+- `#\39 76uwn-accordion-label`
+- `#z95lzm-accordion-label`
 
 ### Buttons must have discernible text
 
 - **Impact:** critical
 - **Description:** Ensure buttons have discernible text
-- **Source:** Embedded code from Innhold i iframe
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoChannelAvatar`
-  - **HTML:** `<button class="ytmVideoInfoLink ytmVideoInfoChannelAvatar"><img class="ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill" alt="thumbnail-image" style="backg…`
-  - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
-
+- `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoChannelAvatar`
 
 ### Elements must meet minimum color contrast ratio thresholds
 
 - **Impact:** serious
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Source:** Embedded code from Cookie Information
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
 - **Count:** 2
 
 #### Affected Elements:
 
-- **Target:** `.coi-banner__policy`
-  - **HTML:** `<a href="javascript:TogglePage(this, 'coiPage-3');" class="coi-banner__policy">Les mer om informasjonskapsler</a>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.18 (foreground color: #068484, background color: #f6f6f6, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `#coiPage-1 > .coi-banner__footer > .coi-banner__branding > .coi-external-link[href$="cookieinformation.com/"][target="_blank"]`
-  - **HTML:** `<a class="coi-external-link" href="https://cookieinformation.com/" target="_blank">Cookie Information</a>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.18 (foreground color: #068484, background color: #f6f6f6, font size: 7.1pt (9.45px), font weight: normal). Expected contrast ratio of 4.5:1
-
+- `.coi-banner__policy`
+- `#coiPage-1 > .coi-banner__footer > .coi-banner__branding > .coi-external-link[href$="cookieinformation.com/"][target="_blank"]`
 
 ### Form elements should have a visible label
 
 - **Impact:** serious
 - **Description:** Ensure that every form element has a visible label and is not solely labeled using hidden labels, or the title or aria-describedby attributes
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-title-only?application=playwright
 - **Tags:** cat.forms, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `.search-form.small-12.columns > form > .search-field[type="search"][placeholder="Søk"]`
-  - **HTML:** `<input type="search" id="s" class="search-field" placeholder="Søk" value="" name="s" title="Søk">`
-  - **Failure summary:** Fix all of the following: Only title used to generate label for form element
-
+- `.search-form.small-12.columns > form > .search-field[type="search"][placeholder="Søk"]`
 
 ### Document should not have more than one banner landmark
 
 - **Impact:** moderate
 - **Description:** Ensure the document has at most one banner landmark
-- **Source:** Embedded code from Cookie Information
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `#coiOverlay`
-  - **HTML:** `<div id="coiOverlay" role="banner" aria-hidden="false" style="display: flex;">`
-  - **Failure summary:** Fix any of the following: Document has more than one banner landmark
-
+- `#coiOverlay`
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
 - **Impact:** moderate
 - **Description:** Ensure landmarks are unique
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 2
 
 #### Affected Elements:
 
-- **Target:** `#coiOverlay`
-  - **HTML:** `<div id="coiOverlay" role="banner" aria-hidden="false" style="display: flex;">`
-  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
-
-- **Target:** `#text-2`
-  - **HTML:** `<aside id="text-2" class="columns small-12 medium-6 large-4 widget widget_text">`
-  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
-
+- `#coiOverlay`
+- `#text-2`
 
 ### Links must have discernible text
 
 - **Impact:** serious
 - **Description:** Ensure links have discernible text
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
 - **Count:** 4
 
 #### Affected Elements:
 
-- **Target:** `#branding > .site-logo[rel="home"][href$="nasjonalparken.no/"]`
-  - **HTML:** `<a class="site-logo" href="https://nasjonalparken.no/" rel="home">`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `iframe[name="f3158eb38db737431"], #u_0_1_Ob`
-  - **HTML:** `<a href="https://www.facebook.com/liernenasjonalparksenter?ref=embed_page" target="_blank" id="u_0_1_Ob"></a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `iframe[name="f1c9c6b3ef3dd9ffb"], #u_0_1_mz`
-  - **HTML:** `<a href="https://www.facebook.com/blafjellaskjakerfjella?ref=embed_page" target="_blank" id="u_0_1_mz"></a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `iframe[name="f271872441634cae6"], #u_0_1_OV`
-  - **HTML:** `<a href="https://www.facebook.com/liernenasjonalpark?ref=embed_page" target="_blank" id="u_0_1_OV"></a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
+- `#branding > .site-logo[rel="home"][href$="nasjonalparken.no/"]`
+- `iframe[name="f967ea2a4441bcd38"], #u_0_1_CJ`
+- `iframe[name="ff91be109d0ac7fd7"], #u_0_1_Vj`
+- `iframe[name="fa0560abb904d4f72"], #u_0_1_5D`
 
 ### <li> elements must be contained in a <ul> or <ol>
 
 - **Impact:** serious
 - **Description:** Ensure <li> elements are used semantically
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/listitem?application=playwright
 - **Tags:** cat.structure, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
 - **Count:** 6
 
 #### Affected Elements:
 
-- **Target:** `ul[data-accordion="wlfk6k-accordion"] > .accordion-item[data-accordion-item=""]`
-  - **HTML:** `<li class="accordion-item" data-accordion-item="">`
-  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
-
-- **Target:** `ul[data-accordion="49363u-accordion"] > .accordion-item[data-accordion-item=""]`
-  - **HTML:** `<li class="accordion-item" data-accordion-item="">`
-  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
-
-- **Target:** `ul[data-accordion="v37m6g-accordion"] > .accordion-item[data-accordion-item=""]`
-  - **HTML:** `<li class="accordion-item" data-accordion-item="">`
-  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
-
-- **Target:** `ul[data-accordion="afd808-accordion"] > .accordion-item[data-accordion-item=""]`
-  - **HTML:** `<li class="accordion-item" data-accordion-item="">`
-  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
-
-- **Target:** `ul[data-accordion="8bhaxg-accordion"] > .accordion-item[data-accordion-item=""]`
-  - **HTML:** `<li class="accordion-item" data-accordion-item="">`
-  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
-
-- **Target:** `ul[data-accordion="o5hmmf-accordion"] > .accordion-item[data-accordion-item=""]`
-  - **HTML:** `<li class="accordion-item" data-accordion-item="">`
-  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
-
+- `ul[data-accordion="34xhgt-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="p91ekf-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="s2r0jc-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="zaum8n-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="a6q40n-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="w7nivw-accordion"] > .accordion-item[data-accordion-item=""]`
 
 ### All page content should be contained by landmarks
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 23
 
 #### Affected Elements:
 
-- **Target:** `a[href$="#content"]`
-  - **HTML:** `<a class="skip-link screen-reader-text" href="#content">Gå til innholdet</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.screen-reader-font-size`
-  - **HTML:** `<a class="skip-link screen-reader-text screen-reader-font-size" href="#">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.intro-text`
-  - **HTML:** `<div class="intro-text">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#post-6604 > .entry-content`
-  - **HTML:** `<div class="entry-content"> <p>Welcome to Lierne and Blåfjella–Skjækerfjella National Parks Are you visiting Norway this summer and planning a trip to Lierne, Blåfjella–Skjækerfjella …</p> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.more-posts`
-  - **HTML:** `<div class="more-posts"> Se <a title="Aktuelt" href="/aktuelt">aktuelt</a> eller følg oss på <a href="#" title="Følg oss på Facebook">Facebook</a> for flere oppdateringer. </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[data-equalizer="785ck5-equalizer"]`
-  - **HTML:** `<div class="page_row fullwidth-row" data-equalizer="785ck5-equalizer" data-equalize-on="large" data-resize="h7gibk-eq">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[data-equalizer="9z1hw4-equalizer"]`
-  - **HTML:** `<div class="page_row fullwidth-row" data-equalizer="9z1hw4-equalizer" data-equalize-on="large" data-resize="1sv1r3-eq">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Les mer 'Naturopplevelser'"] > .page_row_image.large-6[data-equalizer-watch=""]`
-  - **HTML:** `<div class="page_row_image small-12 medium-12 large-6 columns" style="background-image: url("https://nasjonalparken.no/wp-content/uploads/2018/11/christer-rognerud-skjkerfjell-02-18-952x576.jpg"); height: 853px;" data-equalizer-watch="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Les mer 'Naturopplevelser'"] > .page_row_content.large-6[data-equalizer-watch=""] > .entry-title`
-  - **HTML:** `<h2 class="entry-title">Naturopplevelser</h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Les mer 'Naturopplevelser'"] > .page_row_content.large-6[data-equalizer-watch=""] > .entry-content > p:nth-child(1)`
-  - **HTML:** `<p>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `iframe[title="Vinteropplevelser i Lierne"], #player`
-  - **HTML:** `<div id="player" style="width: 100%; height: 100%;">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoVideoTitleContainer`
-  - **HTML:** `<div class="ytmVideoInfoVideoTitleContainer ytmVideoInfoLogoEnabled">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoOverlay`
-  - **HTML:** `<div class="ytmVideoInfoOverlay">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `iframe[title="Vinteropplevelser i Lierne"], .quick-actions-wrapper`
-  - **HTML:** `<div class="quick-actions-wrapper">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[data-equalizer="xpa7vt-equalizer"]`
-  - **HTML:** `<div class="page_row fullwidth-row" data-equalizer="xpa7vt-equalizer" data-equalize-on="large" data-resize="uq2qlq-eq">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.facts > h3`
-  - **HTML:** `<h3>Besøksinfo Lierne Nasjonalparksenter</h3>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#s0mvs4-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="s0mvs4-accordion" role="tab" id="s0mvs4-accordion-label" aria-expanded="false" aria-selected="false">Blåfjella-Skjækerfjella/ Låarte-Skæhkere nasjonalpark</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#\38 czt2m-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="8czt2m-accordion" role="tab" id="8czt2m-accordion-label" aria-expanded="false" aria-selected="false">Lierne/Lirje nasjonalpark</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#du7k5u-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="du7k5u-accordion" role="tab" id="du7k5u-accordion-label" aria-expanded="false" aria-selected="false">Innfallsport Lierne og Grong</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#\31 ywzby-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="1ywzby-accordion" role="tab" id="1ywzby-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Snåsa</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#vkopk0-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="vkopk0-accordion" role="tab" id="vkopk0-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Steinkjer</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#qx2nqv-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="qx2nqv-accordion" role="tab" id="qx2nqv-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Verdal</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.information`
-  - **HTML:** `<div class="information">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
+- `a[href$="#content"]`
+- `.screen-reader-font-size`
+- `.intro-text`
+- `#post-6604 > .entry-content`
+- `.more-posts`
+- `div[data-equalizer="1yntvs-equalizer"]`
+- `div[data-equalizer="fj2ypq-equalizer"]`
+- `a[title="Les mer 'Naturopplevelser'"] > .page_row_image.large-6[data-equalizer-watch=""]`
+- `a[title="Les mer 'Naturopplevelser'"] > .page_row_content.large-6[data-equalizer-watch=""] > .entry-title`
+- `a[title="Les mer 'Naturopplevelser'"] > .page_row_content.large-6[data-equalizer-watch=""] > .entry-content > p:nth-child(1)`
+- `iframe[title="Vinteropplevelser i Lierne"], #player`
+- `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoVideoTitleContainer`
+- `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoOverlay`
+- `iframe[title="Vinteropplevelser i Lierne"], .quick-actions-wrapper`
+- `div[data-equalizer="y95wso-equalizer"]`
+- `.facts > h3`
+- `#\31 oflo3-accordion-label`
+- `#tj6ag1-accordion-label`
+- `#hpyq4f-accordion-label`
+- `#\39 li1qc-accordion-label`
+- `#\39 76uwn-accordion-label`
+- `#z95lzm-accordion-label`
+- `.information`
