@@ -1,6 +1,6 @@
 # WCAG Violations Report for Akershus fylkeskommune
 
-**Timestamp:** 2026-12-10T13:17:12.827Z
+**Timestamp:** 2026-12-11T17:37:46.201Z
 **URL:** [https://afk.no/](https://afk.no/)
 **Total Violations:** 1
 

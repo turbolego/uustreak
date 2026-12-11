@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kontrollutvalgssekretariatet for romsdal ko
 
-**Timestamp:** 2026-12-10T13:34:37.848Z
+**Timestamp:** 2026-12-11T18:25:54.395Z
 **URL:** [https://www.kontrollutvalgromsdal.no/](https://www.kontrollutvalgromsdal.no/)
 **Total Violations:** 5
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `div[role="button"]:nth-child(3)`
-  - **HTML:** `<div role="button" tabindex="0" style="width: 26px; height: 37px; overflow: hidden; position: absolute; left: -116px; top: -40px; z-index: -3;">`
+  - **HTML:** `<div role="button" style="width: 26px; height: 37px; overflow: hidden; position: absolute; left: -116px; top: -40px; z-index: -3;" tabindex="0">`
   - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
 
 - **Target:** `div[role="button"]:nth-child(4)`
@@ -97,8 +97,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#DF528195-7E47-4C21-AD8A-156F2CDBEFFF`
-  - **HTML:** `<button draggable="false" aria-label="Endre kartstil" title="Endre kartstil" type="button" aria-haspopup="true" aria-expanded="false" id="DF528195-7E47-4C21-A..." style="background: padding-...">`
+- **Target:** `#EAB20113-8FD4-4580-9F5C-AEF5A7D559C6`
+  - **HTML:** `<button draggable="false" aria-label="Endre kartstil" title="Endre kartstil" type="button" aria-haspopup="true" aria-expanded="false" id="EAB20113-8FD4-4580-9..." style="background: padding-...">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

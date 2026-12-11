@@ -1,6 +1,6 @@
 # WCAG Violations Report for Rindal kommune
 
-**Timestamp:** 2026-12-10T13:58:08.693Z
+**Timestamp:** 2026-12-11T18:02:40.001Z
 **URL:** [https://www.rindal.kommune.no/](https://www.rindal.kommune.no/)
 **Total Violations:** 1
 

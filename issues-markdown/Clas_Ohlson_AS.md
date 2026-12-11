@@ -1,6 +1,6 @@
 # WCAG Violations Report for Clas Ohlson AS
 
-**Timestamp:** 2026-12-10T13:23:53.387Z
+**Timestamp:** 2026-12-11T17:50:17.935Z
 **URL:** [https://www.clasohlson.com/no/](https://www.clasohlson.com/no/)
 **Total Violations:** 7
 
@@ -54,7 +54,7 @@
 #### Affected Elements:
 
 - **Target:** `.carousel__component.carousel-component-parent.right-shadow:nth-child(6)`
-  - **HTML:** `<section class="carousel__component carousel-component-parent right-shadow scrolling-init" aria-labelledby="carousel-heading-cmsitem_00580009">`
+  - **HTML:** `<section class="carousel__component carousel-component-parent right-shadow scrolling-init" aria-labelledby="carousel-heading-cmsitem_00556188">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 

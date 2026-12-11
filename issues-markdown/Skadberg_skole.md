@@ -1,6 +1,6 @@
 # WCAG Violations Report for Skadberg skole
 
-**Timestamp:** 2026-12-10T13:59:50.354Z
+**Timestamp:** 2026-12-11T18:11:16.516Z
 **URL:** [https://skadberg.solaskolen.no/](https://skadberg.solaskolen.no/)
 **Total Violations:** 3
 
@@ -41,6 +41,10 @@
 
 #### Affected Elements:
 
+- **Target:** `a[href="index.php?artID=444&navB=1"]`
+  - **HTML:** `<a href="index.php?artID=444&navB=1" aria-label="Uteskole">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
 - **Target:** `a[href="index.php?artID=428&navB=1"]`
   - **HTML:** `<a href="index.php?artID=428&navB=1" aria-label="En opplevelsesrik og lærerik dag på museum for 4A og 4C!">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
@@ -51,10 +55,6 @@
 
 - **Target:** `a[href="index.php?artID=418&navB=1"]`
   - **HTML:** `<a href="index.php?artID=418&navB=1" aria-label="Innkjøring i skolegården">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `a[href="index.php?artID=416&navB=1"]`
-  - **HTML:** `<a href="index.php?artID=416&navB=1" aria-label="FAU inviterer til kostymebyttedag">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

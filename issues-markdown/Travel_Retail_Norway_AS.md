@@ -1,6 +1,6 @@
 # WCAG Violations Report for Travel Retail Norway AS
 
-**Timestamp:** 2026-12-10T14:08:37.747Z
+**Timestamp:** 2026-12-11T18:30:43.996Z
 **URL:** [https://www.tax-free.no/no/](https://www.tax-free.no/no/)
 **Total Violations:** 9
 
@@ -69,7 +69,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 40
+- **Count:** 39
 
 #### Affected Elements:
 
@@ -82,7 +82,7 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.media-banner_wrapper_section-LEFT.media-banner_wrapper[_ngcontent-ng-c2412726223=""] > .media-banner_link[href$="gaveideer"][title="KJØP NÅ"]`
-  - **HTML:** `<a _ngcontent-ng-c2412726223="" class="media-banner_link" aria-label="Julegavesett fra Prada, Charlotte Tilbury og Yves Saint Laurent i et snødekt vinterlandskap." title="KJØP NÅ" href="/no/category1000/gaveideer" target="_self">`
+  - **HTML:** `<a _ngcontent-ng-c2412726223="" class="media-banner_link" aria-label="Gi bort litt luksus. Tre julesett i snøen: Charlotte Tilbury Pillow Talk til 369 kr, Sprekenhus Oriental Plum til 499 kr og Dior J’Adore til 1 399 kr." title="KJØP NÅ" h…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `#scrollable_viewport_20 > trn-product-card:nth-child(1) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
@@ -111,10 +111,6 @@
 
 - **Target:** `#scrollable_viewport_20 > trn-product-card:nth-child(7) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
   - **HTML:** `<button _ngcontent-ng-c3803406788="" type="button" trn-button="" size="small" class="trn-button w-100 justify-between trn-button--primary trn-button--small" aria-label="Legg i handlekurven Freia Kvikk Lunsj Freia 89,90 NOK">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `#scrollable_viewport_20 > trn-product-card:nth-child(8) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
-  - **HTML:** `<button _ngcontent-ng-c3803406788="" type="button" trn-button="" size="small" class="trn-button w-100 justify-between trn-button--primary trn-button--small" aria-label="Legg i handlekurven Toblerone Milk Bar Toblerone 175,00 NOK">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.Section2A > trn-click-and-collect-card > section > .card > .card__content[_ngcontent-ng-c2178495239=""] > .card__steps-block[_ngcontent-ng-c2178495239=""] > .card__steps[_ngcontent-ng-c2178495239=""] > trn-airport-pill > .pill[aria-label="Butikkvelger"][_ngcontent-ng-c3902919230=""]`

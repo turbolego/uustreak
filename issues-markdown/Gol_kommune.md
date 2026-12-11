@@ -1,10 +1,26 @@
 # WCAG Violations Report for Gol kommune
 
-**Timestamp:** 2026-12-10T13:30:14.166Z
+**Timestamp:** 2026-12-11T18:08:52.238Z
 **URL:** [https://gol.kommune.no/](https://gol.kommune.no/)
-**Total Violations:** 1
+**Total Violations:** 2
 
 ## Violation Details
+
+### Elements must meet minimum color contrast ratio thresholds
+
+- **Impact:** serious
+- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
+- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#corner_text`
+  - **HTML:** `<span class="animated bounceOutRight" id="corner_text" aria-label="Hva kan jeg hjelpe deg med?">Kva kan eg hjelpe deg med?</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.46 (foreground color: #ffeeee, background color: #fb6f6d, font size: 14.3pt (19px), font weight: bold). Expected contrast ratio of 3:1
+
 
 ### Elements must have their visible text as part of their accessible name
 

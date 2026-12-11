@@ -1,6 +1,6 @@
 # WCAG Violations Report for Farsund kirkelige fellesråd
 
-**Timestamp:** 2026-12-10T13:35:28.997Z
+**Timestamp:** 2026-12-11T18:01:33.667Z
 **URL:** [https://farsund.kirken.no/](https://farsund.kirken.no/)
 **Total Violations:** 3
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `html`
-  - **HTML:** `<html lang="nb-NO" dir="ltr" class="wf-opensans-i3-active wf-opensans-i6-active wf-opensans-i7-active wf-opensans-i4-active wf-opensans-i8-active wf-opensans-n3-active wf-opensans-n8-active wf-opensans-n7-active wf-opensans-n6-active wf-op…`
+  - **HTML:** `<html lang="nb-NO" dir="ltr" class="wf-opensans-i3-active wf-opensans-i6-active wf-opensans-i4-active wf-opensans-i7-active wf-opensans-i8-active wf-opensans-n7-active wf-opensans-n6-active wf-opensans-n3-active wf-opensans-n4-active wf-op…`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 
@@ -94,7 +94,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
-  - **HTML:** `<p class="info-text-front"> <a href="/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=d2fc4ebb-d220-46ef-9f62-8ddddf8fa1a1&amp;OccurenceId=d2fc4ebb-d220-46ef-9f62-8ddddf8fa1a1">Syng julen inn gudstjene</a> </p>`
+  - **HTML:** `<p class="info-text-front"> <a href="/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=d2fc4ebb-d220-46ef-9f62-8ddddf8fa1a1&amp;OccurenceId=d2fc4ebb-d220-46ef-9f62-8ddddf8fa1a1">Vi synger julen inn</a> </p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
@@ -126,7 +126,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
-  - **HTML:** `<span class="calendar-location-front">Listaheimen,Vanse kirke</span>`
+  - **HTML:** `<span class="calendar-location-front">Listaheimen</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(2) > .event-time-front`

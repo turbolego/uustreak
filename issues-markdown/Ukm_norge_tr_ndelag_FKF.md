@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ukm norge trøndelag FKF
 
-**Timestamp:** 2026-12-10T14:03:52.601Z
+**Timestamp:** 2026-12-11T18:36:03.866Z
 **URL:** [https://www.ukm.no/](https://www.ukm.no/)
 **Total Violations:** 2
 

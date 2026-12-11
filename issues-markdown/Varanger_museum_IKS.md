@@ -1,6 +1,6 @@
 # WCAG Violations Report for Varanger museum IKS
 
-**Timestamp:** 2026-12-10T14:10:45.165Z
+**Timestamp:** 2026-12-11T18:40:41.511Z
 **URL:** [https://www.varangermuseum.no/](https://www.varangermuseum.no/)
 **Total Violations:** 5
 
@@ -105,12 +105,12 @@
   - **HTML:** `<div class="slide cycle-slide cycle-slide-active" style="position: absolute; top: 0px; left: 0px; z-index: 99; visibility: visible; opacity: 1; display: block;">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#DB37E243-7CC7-4AA6-8A93-F78C2B1047A9`
-  - **HTML:** `<button draggable="false" aria-label="Vis gatekart" title="Vis gatekart" type="button" role="menuitemradio" aria-checked="true" aria-haspopup="true" style="background: padding-..." id="DB37E243-7CC7-4AA6-8...">`
+- **Target:** `#F11F48EF-786D-4A10-A500-1174E3D9D9EF`
+  - **HTML:** `<button draggable="false" aria-label="Vis gatekart" title="Vis gatekart" type="button" role="menuitemradio" aria-checked="true" aria-haspopup="true" style="background: padding-..." id="F11F48EF-786D-4A10-A...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#D666C3B4-84B5-4AED-95DA-A7220135B01E`
-  - **HTML:** `<button draggable="false" aria-label="Vis satellittbilder" title="Vis satellittbilder" type="button" role="menuitemradio" aria-checked="false" aria-haspopup="true" style="background: padding-..." id="D666C3B4-84B5-4AED-9...">`
+- **Target:** `#\35 AB4F9FA-A19E-4C12-A45A-7B456FF2FD91`
+  - **HTML:** `<button draggable="false" aria-label="Vis satellittbilder" title="Vis satellittbilder" type="button" role="menuitemradio" aria-checked="false" aria-haspopup="true" style="background: padding-..." id="5AB4F9FA-A19E-4C12-A...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.gm-style > div:nth-child(14)`

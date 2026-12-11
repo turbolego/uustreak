@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lierne nasjonalparksenter IKS
 
-**Timestamp:** 2026-12-10T13:40:37.072Z
+**Timestamp:** 2026-12-11T18:34:11.896Z
 **URL:** [https://nasjonalparken.no/](https://nasjonalparken.no/)
 **Total Violations:** 13
 
@@ -50,7 +50,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe[title="Vinteropplevelser i Lierne"], #movie_player`
-  - **HTML:** `<div class="html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode" tabindex="" id="movie_player" data-version="/s/player/98ec7f09/player_embed_es6_tcl.vflset/nb_NO/base.js…`
+  - **HTML:** `<div class="html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode" tabindex="" id="movie_player" data-version="/s/player/b6fad11a/player_embed_es6_tcl.vflset/nb_NO/base.js…`
   - **Failure summary:** Fix all of the following: aria-label attribute cannot be used on "div" elements with no valid role attribute.
 
 
@@ -65,28 +65,28 @@
 
 #### Affected Elements:
 
-- **Target:** `ul[data-accordion="34xhgt-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="34xhgt-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
+- **Target:** `ul[data-accordion="rdksrh-accordion"]`
+  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="rdksrh-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
   - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
 
-- **Target:** `ul[data-accordion="p91ekf-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="p91ekf-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
+- **Target:** `ul[data-accordion="nz4gut-accordion"]`
+  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="nz4gut-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
   - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
 
-- **Target:** `ul[data-accordion="s2r0jc-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="s2r0jc-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
+- **Target:** `ul[data-accordion="75jsrq-accordion"]`
+  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="75jsrq-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
   - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
 
-- **Target:** `ul[data-accordion="zaum8n-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="zaum8n-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
+- **Target:** `ul[data-accordion="vyx13j-accordion"]`
+  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="vyx13j-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
   - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
 
-- **Target:** `ul[data-accordion="a6q40n-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="a6q40n-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
+- **Target:** `ul[data-accordion="70pd9q-accordion"]`
+  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="70pd9q-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
   - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
 
-- **Target:** `ul[data-accordion="w7nivw-accordion"]`
-  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="w7nivw-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
+- **Target:** `ul[data-accordion="1xl2q2-accordion"]`
+  - **HTML:** `<ul class="accordion fact-accordion" data-accordion="1xl2q2-accordion" data-allow-all-closed="true" data-multi-expand="true" role="tablist">`
   - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
 
 
@@ -101,28 +101,28 @@
 
 #### Affected Elements:
 
-- **Target:** `#\31 oflo3-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="1oflo3-accordion" role="tab" id="1oflo3-accordion-label" aria-expanded="false" aria-selected="false">Blåfjella-Skjækerfjella/ Låarte-Skæhkere nasjonalpark</a>`
+- **Target:** `#smpbss-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="smpbss-accordion" role="tab" id="smpbss-accordion-label" aria-expanded="false" aria-selected="false">Blåfjella-Skjækerfjella/ Låarte-Skæhkere nasjonalpark</a>`
   - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
 
-- **Target:** `#tj6ag1-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="tj6ag1-accordion" role="tab" id="tj6ag1-accordion-label" aria-expanded="false" aria-selected="false">Lierne/Lirje nasjonalpark</a>`
+- **Target:** `#\30 3ctp3-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="03ctp3-accordion" role="tab" id="03ctp3-accordion-label" aria-expanded="false" aria-selected="false">Lierne/Lirje nasjonalpark</a>`
   - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
 
-- **Target:** `#hpyq4f-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="hpyq4f-accordion" role="tab" id="hpyq4f-accordion-label" aria-expanded="false" aria-selected="false">Innfallsport Lierne og Grong</a>`
+- **Target:** `#mo73uz-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="mo73uz-accordion" role="tab" id="mo73uz-accordion-label" aria-expanded="false" aria-selected="false">Innfallsport Lierne og Grong</a>`
   - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
 
-- **Target:** `#\39 li1qc-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="9li1qc-accordion" role="tab" id="9li1qc-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Snåsa</a>`
+- **Target:** `#kokbgy-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="kokbgy-accordion" role="tab" id="kokbgy-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Snåsa</a>`
   - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
 
-- **Target:** `#\39 76uwn-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="976uwn-accordion" role="tab" id="976uwn-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Steinkjer</a>`
+- **Target:** `#z5qet8-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="z5qet8-accordion" role="tab" id="z5qet8-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Steinkjer</a>`
   - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
 
-- **Target:** `#z95lzm-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="z95lzm-accordion" role="tab" id="z95lzm-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Verdal</a>`
+- **Target:** `#tstpvt-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="tstpvt-accordion" role="tab" id="tstpvt-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Verdal</a>`
   - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
 
 
@@ -229,16 +229,16 @@
   - **HTML:** `<a class="site-logo" href="https://nasjonalparken.no/" rel="home">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `iframe[name="f967ea2a4441bcd38"], #u_0_1_CJ`
-  - **HTML:** `<a href="https://www.facebook.com/liernenasjonalparksenter?ref=embed_page" target="_blank" id="u_0_1_CJ"></a>`
+- **Target:** `iframe[name="f3ea70dc9986da8e0"], #u_0_1_oP`
+  - **HTML:** `<a href="https://www.facebook.com/liernenasjonalparksenter?ref=embed_page" target="_blank" id="u_0_1_oP"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `iframe[name="ff91be109d0ac7fd7"], #u_0_1_Vj`
-  - **HTML:** `<a href="https://www.facebook.com/blafjellaskjakerfjella?ref=embed_page" target="_blank" id="u_0_1_Vj"></a>`
+- **Target:** `iframe[name="f150f928e0f0b6686"], #u_0_1_nK`
+  - **HTML:** `<a href="https://www.facebook.com/blafjellaskjakerfjella?ref=embed_page" target="_blank" id="u_0_1_nK"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `iframe[name="fa0560abb904d4f72"], #u_0_1_5D`
-  - **HTML:** `<a href="https://www.facebook.com/liernenasjonalpark?ref=embed_page" target="_blank" id="u_0_1_5D"></a>`
+- **Target:** `iframe[name="f916ef7488d03ec45"], #u_0_1_LY`
+  - **HTML:** `<a href="https://www.facebook.com/liernenasjonalpark?ref=embed_page" target="_blank" id="u_0_1_LY"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 
@@ -253,27 +253,27 @@
 
 #### Affected Elements:
 
-- **Target:** `ul[data-accordion="34xhgt-accordion"] > .accordion-item[data-accordion-item=""]`
+- **Target:** `ul[data-accordion="rdksrh-accordion"] > .accordion-item[data-accordion-item=""]`
   - **HTML:** `<li class="accordion-item" data-accordion-item="">`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
-- **Target:** `ul[data-accordion="p91ekf-accordion"] > .accordion-item[data-accordion-item=""]`
+- **Target:** `ul[data-accordion="nz4gut-accordion"] > .accordion-item[data-accordion-item=""]`
   - **HTML:** `<li class="accordion-item" data-accordion-item="">`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
-- **Target:** `ul[data-accordion="s2r0jc-accordion"] > .accordion-item[data-accordion-item=""]`
+- **Target:** `ul[data-accordion="75jsrq-accordion"] > .accordion-item[data-accordion-item=""]`
   - **HTML:** `<li class="accordion-item" data-accordion-item="">`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
-- **Target:** `ul[data-accordion="zaum8n-accordion"] > .accordion-item[data-accordion-item=""]`
+- **Target:** `ul[data-accordion="vyx13j-accordion"] > .accordion-item[data-accordion-item=""]`
   - **HTML:** `<li class="accordion-item" data-accordion-item="">`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
-- **Target:** `ul[data-accordion="a6q40n-accordion"] > .accordion-item[data-accordion-item=""]`
+- **Target:** `ul[data-accordion="70pd9q-accordion"] > .accordion-item[data-accordion-item=""]`
   - **HTML:** `<li class="accordion-item" data-accordion-item="">`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
-- **Target:** `ul[data-accordion="w7nivw-accordion"] > .accordion-item[data-accordion-item=""]`
+- **Target:** `ul[data-accordion="1xl2q2-accordion"] > .accordion-item[data-accordion-item=""]`
   - **HTML:** `<li class="accordion-item" data-accordion-item="">`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
@@ -309,16 +309,16 @@
   - **HTML:** `<div class="more-posts"> Se <a title="Aktuelt" href="/aktuelt">aktuelt</a> eller følg oss på <a href="#" title="Følg oss på Facebook">Facebook</a> for flere oppdateringer. </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-equalizer="1yntvs-equalizer"]`
-  - **HTML:** `<div class="page_row fullwidth-row" data-equalizer="1yntvs-equalizer" data-equalize-on="large" data-resize="ze3j9t-eq">`
+- **Target:** `div[data-equalizer="yekcqt-equalizer"]`
+  - **HTML:** `<div class="page_row fullwidth-row" data-equalizer="yekcqt-equalizer" data-equalize-on="large" data-resize="1pfxvz-eq">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-equalizer="fj2ypq-equalizer"]`
-  - **HTML:** `<div class="page_row fullwidth-row" data-equalizer="fj2ypq-equalizer" data-equalize-on="large" data-resize="r8xb1k-eq">`
+- **Target:** `div[data-equalizer="38my1u-equalizer"]`
+  - **HTML:** `<div class="page_row fullwidth-row" data-equalizer="38my1u-equalizer" data-equalize-on="large" data-resize="jwpcyi-eq">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[title="Les mer 'Naturopplevelser'"] > .page_row_image.large-6[data-equalizer-watch=""]`
-  - **HTML:** `<div class="page_row_image small-12 medium-12 large-6 columns" style="background-image: url("https://nasjonalparken.no/wp-content/uploads/2018/11/christer-rognerud-skjkerfjell-02-18-952x576.jpg"); height: 852px;" data-equalizer-watch="">`
+  - **HTML:** `<div class="page_row_image small-12 medium-12 large-6 columns" style="background-image: url("https://nasjonalparken.no/wp-content/uploads/2018/11/christer-rognerud-skjkerfjell-02-18-952x576.jpg"); height: 853px;" data-equalizer-watch="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[title="Les mer 'Naturopplevelser'"] > .page_row_content.large-6[data-equalizer-watch=""] > .entry-title`
@@ -345,36 +345,36 @@
   - **HTML:** `<div class="quick-actions-wrapper">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[data-equalizer="y95wso-equalizer"]`
-  - **HTML:** `<div class="page_row fullwidth-row" data-equalizer="y95wso-equalizer" data-equalize-on="large" data-resize="py39pt-eq">`
+- **Target:** `div[data-equalizer="uo49a1-equalizer"]`
+  - **HTML:** `<div class="page_row fullwidth-row" data-equalizer="uo49a1-equalizer" data-equalize-on="large" data-resize="fe1tvk-eq">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.facts > h3`
   - **HTML:** `<h3>Besøksinfo Lierne Nasjonalparksenter</h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#\31 oflo3-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="1oflo3-accordion" role="tab" id="1oflo3-accordion-label" aria-expanded="false" aria-selected="false">Blåfjella-Skjækerfjella/ Låarte-Skæhkere nasjonalpark</a>`
+- **Target:** `#smpbss-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="smpbss-accordion" role="tab" id="smpbss-accordion-label" aria-expanded="false" aria-selected="false">Blåfjella-Skjækerfjella/ Låarte-Skæhkere nasjonalpark</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#tj6ag1-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="tj6ag1-accordion" role="tab" id="tj6ag1-accordion-label" aria-expanded="false" aria-selected="false">Lierne/Lirje nasjonalpark</a>`
+- **Target:** `#\30 3ctp3-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="03ctp3-accordion" role="tab" id="03ctp3-accordion-label" aria-expanded="false" aria-selected="false">Lierne/Lirje nasjonalpark</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#hpyq4f-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="hpyq4f-accordion" role="tab" id="hpyq4f-accordion-label" aria-expanded="false" aria-selected="false">Innfallsport Lierne og Grong</a>`
+- **Target:** `#mo73uz-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="mo73uz-accordion" role="tab" id="mo73uz-accordion-label" aria-expanded="false" aria-selected="false">Innfallsport Lierne og Grong</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#\39 li1qc-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="9li1qc-accordion" role="tab" id="9li1qc-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Snåsa</a>`
+- **Target:** `#kokbgy-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="kokbgy-accordion" role="tab" id="kokbgy-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Snåsa</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#\39 76uwn-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="976uwn-accordion" role="tab" id="976uwn-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Steinkjer</a>`
+- **Target:** `#z5qet8-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="z5qet8-accordion" role="tab" id="z5qet8-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Steinkjer</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#z95lzm-accordion-label`
-  - **HTML:** `<a href="#" class="accordion-title" aria-controls="z95lzm-accordion" role="tab" id="z95lzm-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Verdal</a>`
+- **Target:** `#tstpvt-accordion-label`
+  - **HTML:** `<a href="#" class="accordion-title" aria-controls="tstpvt-accordion" role="tab" id="tstpvt-accordion-label" aria-expanded="false" aria-selected="false">Innfallsporten i Verdal</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.information`

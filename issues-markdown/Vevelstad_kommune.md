@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vevelstad kommune
 
-**Timestamp:** 2026-12-10T14:05:21.283Z
+**Timestamp:** 2026-12-11T18:43:54.275Z
 **URL:** [https://www.vevelstad.kommune.no/](https://www.vevelstad.kommune.no/)
 **Total Violations:** 4
 
@@ -45,7 +45,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 4
+- **Count:** 5
 
 #### Affected Elements:
 
@@ -62,6 +62,10 @@
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.event:nth-child(2) > .event-image-container > a`
+  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=386&amp;lang=1&amp;MId1=35"><div class="event-image" style="background-image: url(&quot;handlers/bv.ashx/idcc26973-5804-4f06-b116-05fdaeff673c/w640/k3657f8292813/ordforerkjede-vevelstad-kommune.JPG&…`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+- **Target:** `.event:nth-child(3) > .event-image-container > a`
   - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=382&amp;lang=1&amp;MId1=35"><div class="event-image" style="background-image: url(&quot;handlers/bv.ashx/idcc26973-5804-4f06-b116-05fdaeff673c/w640/k3657f8292813/ordforerkjede-vevelstad-kommune.JPG&…`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 

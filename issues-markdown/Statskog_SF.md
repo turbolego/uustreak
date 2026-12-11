@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statskog SF
 
-**Timestamp:** 2026-12-10T13:59:07.601Z
+**Timestamp:** 2026-12-11T18:17:11.060Z
 **URL:** [https://www.statskog.no/](https://www.statskog.no/)
 **Total Violations:** 1
 

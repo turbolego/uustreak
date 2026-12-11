@@ -1,6 +1,6 @@
 # WCAG Violations Report for Agder kollektivtrafikk AS
 
-**Timestamp:** 2026-12-10T13:16:21.423Z
+**Timestamp:** 2026-12-11T17:37:02.569Z
 **URL:** [https://www.akt.no/](https://www.akt.no/)
 **Total Violations:** 4
 

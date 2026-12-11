@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jobzone Norge AS
 
-**Timestamp:** 2026-12-10T13:33:11.174Z
+**Timestamp:** 2026-12-11T18:21:56.659Z
 **URL:** [https://jobzone.no/](https://jobzone.no/)
 **Total Violations:** 6
 
@@ -49,20 +49,20 @@
   - **HTML:** `<span class="rusty-red">Les mer om å jobbe hos oss</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #00a298, background color: #ffffff, font size: 13.2pt (17.6px), font weight: bold). Expected contrast ratio of 4.5:1
 
+- **Target:** `.buttons-href-button[href="/ledige-stillinger/74455"]`
+  - **HTML:** `<a class="buttons-href-button" href="/ledige-stillinger/74455">Les mer og søk</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `.buttons-href-button[href="/ledige-stillinger/74454"]`
+  - **HTML:** `<a class="buttons-href-button" href="/ledige-stillinger/74454">Les mer og søk</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
 - **Target:** `.buttons-href-button[href="/ledige-stillinger/74449"]`
   - **HTML:** `<a class="buttons-href-button" href="/ledige-stillinger/74449">Les mer og søk</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `.buttons-href-button[href="/ledige-stillinger/74450"]`
   - **HTML:** `<a class="buttons-href-button" href="/ledige-stillinger/74450">Les mer og søk</a>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `.buttons-href-button[href="/ledige-stillinger/74451"]`
-  - **HTML:** `<a class="buttons-href-button" href="/ledige-stillinger/74451">Les mer og søk</a>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `.buttons-href-button[href="/ledige-stillinger/74446"]`
-  - **HTML:** `<a class="buttons-href-button" href="/ledige-stillinger/74446">Les mer og søk</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `.button-component`
@@ -213,19 +213,19 @@
   - **HTML:** `<img class="rotate" src="/Static/icons/arrow-down.svg">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
+- **Target:** `div[data-position-id="74455"] > img`
+  - **HTML:** `<img src="/Static/icons/favourite_empty.svg">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
+- **Target:** `div[data-position-id="74454"] > img`
+  - **HTML:** `<img src="/Static/icons/favourite_empty.svg">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
 - **Target:** `div[data-position-id="74449"] > img`
   - **HTML:** `<img src="/Static/icons/favourite_empty.svg">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `div[data-position-id="74450"] > img`
-  - **HTML:** `<img src="/Static/icons/favourite_empty.svg">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `div[data-position-id="74451"] > img`
-  - **HTML:** `<img src="/Static/icons/favourite_empty.svg">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `div[data-position-id="74446"] > img`
   - **HTML:** `<img src="/Static/icons/favourite_empty.svg">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
@@ -350,51 +350,51 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(1) > .position-card.card > .position-card-top > .position-card-top-content`
-  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74449">Are you an experienced Bricklayer ?</a><p class="pos-title">Murer</p></div>`
+  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74455">NEBOSH på CV-en? Da vil vi gjerne høre fra deg</a><p class="pos-title">HMS koordinator</p></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(1) > .position-card.card > .position-card-top > div:nth-child(2) > .position-card-top-favor`
-  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74449" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
+  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74455" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(1) > .position-card.card > .position-card-bot`
-  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Trondheim</p><p>Antall stillinger: 8</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-stillinger/74449">Les mer og s…`
+  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Kristiansand</p><p>Antall stillinger: 5</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-stillinger/74455">Les mer o…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(2) > .position-card.card > .position-card-top > .position-card-top-content`
-  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74450">Are you an experienced Bricklayer?</a><p class="pos-title">Murer</p></div>`
+  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74454">Er du glad i å lage mat og trives med å ha ansvar? Da kan dette være jobben for deg!</a><p class="pos-title">Kokk</p></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(2) > .position-card.card > .position-card-top > div:nth-child(2) > .position-card-top-favor`
-  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74450" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
+  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74454" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(2) > .position-card.card > .position-card-bot`
-  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Trondheim</p><p>Antall stillinger: 8</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-stillinger/74450">Les mer og s…`
+  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Molde</p><p>Søknads​frist: Snarest</p><p>Antall stillinger: 1</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-still…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(3) > .position-card.card > .position-card-top > .position-card-top-content`
-  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74451">Erfaren på regnskap og lønn? Vi har en fleksibel 40 % stilling!</a><p class="pos-title">Regnskapsmedarbeider - deltid </p></…`
+  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74449">Are you an experienced Bricklayer ?</a><p class="pos-title">Murer</p></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(3) > .position-card.card > .position-card-top > div:nth-child(2) > .position-card-top-favor`
-  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74451" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
+  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74449" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(3) > .position-card.card > .position-card-bot`
-  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Bergen</p><p>Antall stillinger: 1</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-stillinger/74451">Les mer og søk<…`
+  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Trondheim</p><p>Antall stillinger: 8</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-stillinger/74449">Les mer og s…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(4) > .position-card.card > .position-card-top > .position-card-top-content`
-  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74446">Er du typen som fikser ting, skaper gode relasjoner og holder hodet kaldt når det koker?</a><p class="pos-title">Operations …`
+  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74450">Are you an experienced Bricklayer?</a><p class="pos-title">Murer</p></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(4) > .position-card.card > .position-card-top > div:nth-child(2) > .position-card-top-favor`
-  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74446" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
+  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74450" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.position-list-card-wrapper:nth-child(4) > .position-card.card > .position-card-bot`
-  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Oslo</p><p>Søknads​frist: 6 Januar </p><p>Antall stillinger: 1</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-stil…`
+  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Trondheim</p><p>Antall stillinger: 8</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-stillinger/74450">Les mer og s…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.candidate-container > div > div:nth-child(3)`

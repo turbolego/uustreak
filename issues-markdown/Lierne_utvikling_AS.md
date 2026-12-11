@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lierne utvikling AS
 
-**Timestamp:** 2026-12-10T13:46:12.268Z
+**Timestamp:** 2026-12-11T18:34:24.411Z
 **URL:** [https://lierneutvikling.no/](https://lierneutvikling.no/)
 **Total Violations:** 4
 

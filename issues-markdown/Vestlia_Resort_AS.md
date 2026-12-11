@@ -1,8 +1,8 @@
 # WCAG Violations Report for Vestlia Resort AS
 
-**Timestamp:** 2026-12-10T14:11:30.920Z
+**Timestamp:** 2026-12-11T18:43:08.228Z
 **URL:** [https://vestlia.no/](https://vestlia.no/)
-**Total Violations:** 7
+**Total Violations:** 6
 
 ## Violation Details
 
@@ -26,7 +26,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.61 (foreground color: #ffffff, background color: #a87f50, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#widgetContainer, button[aria-controls="radix-P0-2"] > .min-w-0.pr-3.flex-col > .flex-row.gap-2.justify-between > .text-bv_smallFontSize.text-ellipsis.text-bv_inputColor`
-  - **HTML:** `<p class="overflow-hidden text-ellipsis whitespace-nowrap text-bv_smallFontSize text-bv_inputColor">10 Dec 2026</p>`
+  - **HTML:** `<p class="overflow-hidden text-ellipsis whitespace-nowrap text-bv_smallFontSize text-bv_inputColor">11 Dec 2026</p>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #b68e58, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#widgetContainer, button[aria-controls="radix-P0-3"] > .min-w-0.pr-3.flex-col > .flex-row.gap-2.justify-between > .text-bv_smallFontSize.text-ellipsis.text-bv_inputColor`
@@ -146,22 +146,6 @@
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 
-### Links must have discernible text
-
-- **Impact:** serious
-- **Description:** Ensure links have discernible text
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
-- **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `.awb-oc-menu-item-link`
-  - **HTML:** `<a href="#awb-oc__10025" class="awb-menu__main-a awb-menu__main-a_regular awb-oc-menu-item-link awb-menu__main-a_icon-only fusion-flex-link">`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-
 ### All page content should be contained by landmarks
 
 - **Impact:** moderate
@@ -209,15 +193,15 @@
   - **HTML:** `<div class="fusion-fullwidth ful..." style="--link_hover_color: ...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div:nth-child(24)`
-  - **HTML:** `<div style="position: fixed; wid...">`
+- **Target:** `iframe[title="reCAPTCHA"], .rc-anchor-invisible-text`
+  - **HTML:** `<div class="rc-anchor-invisible-text"><span>beskyttet av <strong>reCAPTCHA</strong></span><div class="rc-anchor-pt"></div></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div:nth-child(25)`
-  - **HTML:** `<div style="position: fixed; lef...">`
+  - **HTML:** `<div style="position: fixed; wid...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `iframe[title="reCAPTCHA"], .rc-anchor-invisible-text`
-  - **HTML:** `<div class="rc-anchor-invisible-text"><span>beskyttet av <strong>reCAPTCHA</strong></span><div class="rc-anchor-pt"></div></div>`
+- **Target:** `div:nth-child(26)`
+  - **HTML:** `<div style="position: fixed; lef...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

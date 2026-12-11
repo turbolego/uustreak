@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helse stavanger HF
 
-**Timestamp:** 2026-12-10T13:32:10.417Z
+**Timestamp:** 2026-12-11T18:14:08.687Z
 **URL:** [https://www.helse-stavanger.no/](https://www.helse-stavanger.no/)
 **Total Violations:** 1
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vik kommune
 
-**Timestamp:** 2026-12-10T14:13:20.248Z
+**Timestamp:** 2026-12-11T18:44:27.043Z
 **URL:** [https://www.vik.kommune.no/](https://www.vik.kommune.no/)
 **Total Violations:** 4
 

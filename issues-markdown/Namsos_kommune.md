@@ -1,6 +1,6 @@
 # WCAG Violations Report for Namsos kommune
 
-**Timestamp:** 2026-12-10T13:38:35.039Z
+**Timestamp:** 2026-12-11T17:41:12.457Z
 **URL:** [https://namsos.kommune.no/](https://namsos.kommune.no/)
 **Total Violations:** 3
 
@@ -110,27 +110,27 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `li:nth-child(1) > .kortMnd`
-  - **HTML:** `<div class="kortMnd"> <span class="datoKortDag">08</span><span class="datoKortMnd">des</span> </div>`
+  - **HTML:** `<div class="kortMnd"> <span class="datoKortDag">11</span><span class="datoKortMnd">des</span> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl01_hlLink`
-  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl01_hlLink" class="MargLink" href="/aktuelt/kristoffer-skal-vise-vei-i-kunstlandskapet.39444.aspx">`
+  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl01_hlLink" class="MargLink" href="/aktuelt/sanitetsforeningene-er-arets-ildsjel.39450.aspx"> <span class="tittel">Sanitetsforeningene er årets ildsjel…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `li:nth-child(2) > .kortMnd`
-  - **HTML:** `<div class="kortMnd"> <span class="datoKortDag">04</span><span class="datoKortMnd">des</span> </div>`
+  - **HTML:** `<div class="kortMnd"> <span class="datoKortDag">11</span><span class="datoKortMnd">des</span> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl02_hlLink`
-  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl02_hlLink" class="MargLink" href="/aktuelt/desembernytt-for-lag-og-foreninger.39411.aspx"> <span class="tittel">Desembernytt for lag og foreninger</sp…`
+  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl02_hlLink" class="MargLink" href="/aktuelt/ekstra-vaksinedager-i-desember.39449.aspx"> <span class="tittel">Ekstra vaksinedager i desember</span> </a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `li:nth-child(3) > .kortMnd`
-  - **HTML:** `<div class="kortMnd"> <span class="datoKortDag">03</span><span class="datoKortMnd">des</span> </div>`
+  - **HTML:** `<div class="kortMnd"> <span class="datoKortDag">10</span><span class="datoKortMnd">des</span> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl03_hlLink`
-  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl03_hlLink" class="MargLink" href="/aktuelt/desemberstatus-for-nytt-helsehus-i-sentrum.39410.aspx">`
+  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl03_hlLink" class="MargLink" href="/aktuelt/aidn-nytt-pasientjournalsystem.39447.aspx"> <span class="tittel">Aidn - nytt pasientjournalsystem</span> </…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.webPartBunnLink`

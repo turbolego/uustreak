@@ -1,6 +1,6 @@
 # WCAG Violations Report for Røros kommune
 
-**Timestamp:** 2026-12-10T13:45:18.099Z
+**Timestamp:** 2026-12-11T18:07:02.596Z
 **URL:** [https://www.roros.kommune.no/](https://www.roros.kommune.no/)
 **Total Violations:** 4
 
@@ -33,16 +33,16 @@
 
 #### Affected Elements:
 
-- **Target:** `hsk-event-list, .jul-i-galleriet-kunst-and-kaos-VgK1J > footer > a[target="_self"]`
-  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/jul-i-galleriet-kunst-and-kaos-VgK1J" target="_self" aria-label="See details for Jul i galleriet - Kunst &amp; Kaos"> Se detaljer </a>`
+- **Target:** `hsk-event-list, .julenissens-verksted-fAPufK > footer > a[target="_self"]`
+  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/julenissens-verksted-fAPufK" target="_self" aria-label="See details for Julenissens verksted"> Se detaljer </a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `hsk-event-list, .influensavaksine-koronavaksine-og-pneumokokkvaksine-2026-pXuXm > footer > a[target="_self"]`
-  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/influensavaksine-koronavaksine-og-pneumokokkvaksine-2026-pXuXm" target="_self" aria-label="See details for Influensavaksine, koronavaksine og pneumokokkvaksine – 2…`
+- **Target:** `hsk-event-list, .violent-night-2-0WdYNb > footer > a[target="_self"]`
+  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/violent-night-2-0WdYNb" target="_self" aria-label="See details for Violent Night 2"> Se detaljer </a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `hsk-event-list, .omvisninger-i-smelthytta-HRXJU > footer > a[target="_self"]`
-  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/omvisninger-i-smelthytta-HRXJU" target="_self" aria-label="See details for Omvisninger i Smelthytta"> Se detaljer </a>`
+- **Target:** `hsk-event-list, .siri-svale-band-d4M1TL > footer > a[target="_self"]`
+  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/siri-svale-band-d4M1TL" target="_self" aria-label="See details for Siri Svale Band"> Se detaljer </a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

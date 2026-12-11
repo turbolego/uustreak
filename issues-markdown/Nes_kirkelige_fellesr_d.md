@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nes kirkelige fellesråd
 
-**Timestamp:** 2026-12-10T13:48:21.466Z
+**Timestamp:** 2026-12-11T17:41:44.471Z
 **URL:** [https://kirkenines.no/](https://kirkenines.no/)
 **Total Violations:** 4
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `html`
-  - **HTML:** `<html lang="nb-NO" dir="ltr" class="wf-opensans-i8-active wf-opensans-i4-active wf-opensans-i7-active wf-opensans-i3-active wf-opensans-i6-active wf-opensans-n6-active wf-opensans-n7-active wf-opensans-n8-active wf-opensans-n3-active wf-op…`
+  - **HTML:** `<html lang="nb-NO" dir="ltr" class="wf-opensans-n7-active wf-opensans-n8-active wf-opensans-n6-active wf-opensans-n4-active wf-opensans-n3-active wf-opensans-i8-active wf-opensans-i4-active wf-opensans-i3-active wf-opensans-i6-active wf-op…`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 
@@ -89,7 +89,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 46
+- **Count:** 43
 
 #### Affected Elements:
 
@@ -130,126 +130,98 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front:nth-child(2) > .calendar-data-front`
-  - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Torsdag</div> <div class="calendar-date-front">10.12</div> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
-  - **HTML:** `<div class="event-time-front">kl.19.00</div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
-  - **HTML:** `<p class="info-text-front"> <a href="/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=0f990bb9-d1e9-4a03-8027-83d40400b187&amp;OccurenceId=0f990bb9-d1e9-4a03-8027-83d40400b187">"Vi synger jula inn" - julekonsert med Godt &amp; Blanda…`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
-  - **HTML:** `<span class="calendar-location-front">Fenstad kirkestue</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(2) > .event-time-front`
-  - **HTML:** `<div class="event-time-front">kl.19.00</div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .info-text-front`
-  - **HTML:** `<p class="info-text-front"> <a href="/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=1c7f3b7d-c6aa-4c3d-b542-879f0fe24834&amp;OccurenceId=1ed78cc8-e379-4faa-8d83-a8169e199d43">Korøvelse Årnes kirkekor i Årnes kirke</a> </p>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
-  - **HTML:** `<span class="calendar-location-front">Årnes kirke</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-data-front`
   - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Fredag</div> <div class="calendar-date-front">11.12</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-time-front`
+- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-time-front`
   - **HTML:** `<div class="event-time-front">kl.19.00</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
+- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
   - **HTML:** `<p class="info-text-front"> <a href="/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=3267f5d8-d5ac-43a3-8f36-c1361ee8394a&amp;OccurenceId=3267f5d8-d5ac-43a3-8f36-c1361ee8394a">Julekonsert Swamptown i Udenes kirke</a> </p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
   - **HTML:** `<span class="calendar-location-front">Udenes kirke</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-data-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-data-front`
   - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Lørdag</div> <div class="calendar-date-front">12.12</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
   - **HTML:** `<div class="event-time-front">kl.16.00</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
   - **HTML:** `<p class="info-text-front"> <a href="/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=699b7d26-573b-468c-bda8-e232c3876b7c&amp;OccurenceId=699b7d26-573b-468c-bda8-e232c3876b7c">Julekonsert Swamptown i Fenstad</a> </p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
   - **HTML:** `<span class="calendar-location-front">Fenstad kirke</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(2) > .event-time-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(2) > .event-time-front`
   - **HTML:** `<div class="event-time-front">kl.17.00</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .info-text-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .info-text-front`
   - **HTML:** `<p class="info-text-front">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
   - **HTML:** `<span class="calendar-location-front">Ingeborgrud kirke</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(3) > .event-time-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(3) > .event-time-front`
   - **HTML:** `<div class="event-time-front">kl.20.00</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(3) > .event-info-front > .info-text-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(3) > .event-info-front > .info-text-front`
   - **HTML:** `<p class="info-text-front">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(3) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front:nth-child(3) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
   - **HTML:** `<span class="calendar-location-front">Ingeborgrud kirke</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-data-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-data-front`
   - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Søndag</div> <div class="calendar-date-front">13.12</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-time-front`
   - **HTML:** `<div class="event-time-front">kl.11.00</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .info-text-front`
   - **HTML:** `<p class="info-text-front"> <a href="/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=2025efb2-399d-4374-92b2-d2f45516a2ab&amp;OccurenceId=2025efb2-399d-4374-92b2-d2f45516a2ab">Gudstjeneste </a> </p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(1) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
   - **HTML:** `<span class="calendar-location-front">Udenes kirke</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(2) > .event-time-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(2) > .event-time-front`
   - **HTML:** `<div class="event-time-front">kl.11.00</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .info-text-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .info-text-front`
   - **HTML:** `<p class="info-text-front"> <a href="/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=42570101-8eaf-43b7-aa2d-0b951ea8079e&amp;OccurenceId=42570101-8eaf-43b7-aa2d-0b951ea8079e">Gudstjeneste </a> </p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(2) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
   - **HTML:** `<span class="calendar-location-front">Årnes kirke</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(3) > .event-time-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(3) > .event-time-front`
   - **HTML:** `<div class="event-time-front">kl.13.00</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(3) > .event-info-front > .info-text-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(3) > .event-info-front > .info-text-front`
   - **HTML:** `<p class="info-text-front"> <a href="/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=1c38e3f6-30f6-4286-b2f4-4f4080232235&amp;OccurenceId=1c38e3f6-30f6-4286-b2f4-4f4080232235">Gudstjeneste </a> </p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front:nth-child(3) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front:nth-child(3) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
   - **HTML:** `<span class="calendar-location-front">Auli kirke</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -274,6 +246,22 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event-front:nth-child(5) > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+  - **HTML:** `<span class="calendar-location-front">Årnes kirke</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-data-front`
+  - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Tirsdag</div> <div class="calendar-date-front">15.12</div> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-time-front`
+  - **HTML:** `<div class="event-time-front">kl.19.00</div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
+  - **HTML:** `<p class="info-text-front"> <a href="/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=7c36d6a6-20cc-4394-a1f7-dddc9609d1ad&amp;OccurenceId=7c36d6a6-20cc-4394-a1f7-dddc9609d1ad">Kveldsmesse for undring, trøst og håp</a> </p>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
   - **HTML:** `<span class="calendar-location-front">Årnes kirke</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

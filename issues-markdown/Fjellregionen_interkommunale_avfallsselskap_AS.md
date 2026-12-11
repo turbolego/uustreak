@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fjellregionen interkommunale avfallsselskap AS
 
-**Timestamp:** 2026-12-10T13:26:53.766Z
+**Timestamp:** 2026-12-11T18:03:58.960Z
 **URL:** [https://www.fias.no/](https://www.fias.no/)
 **Total Violations:** 2
 

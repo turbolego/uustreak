@@ -1,10 +1,26 @@
 # WCAG Violations Report for Bladet Vesterålen AS
 
-**Timestamp:** 2026-12-10T13:24:30.474Z
+**Timestamp:** 2026-12-11T17:46:57.712Z
 **URL:** [https://www.blv.no/](https://www.blv.no/)
-**Total Violations:** 7
+**Total Violations:** 10
 
 ## Violation Details
+
+### ARIA commands must have an accessible name
+
+- **Impact:** serious
+- **Description:** Ensure every ARIA button, link and menuitem has an accessible name
+- **Source:** Embedded code from Annonser
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright
+- **Tags:** cat.aria, wcag2a, wcag412, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.blv\.no\/toppbanner_0, #cbb`
+  - **HTML:** `<div id="cbb" class="cbb" tabindex="0" role="button">`
+  - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
+
 
 ### Elements must meet minimum color contrast ratio thresholds
 
@@ -54,6 +70,22 @@
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
+### Elements must have their visible text as part of their accessible name
+
+- **Impact:** serious
+- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
+- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `.swiper-slide-active > .tivoli-job-ad.fokus[target="_blank"]`
+  - **HTML:** `<a href="https://www.blv.no/vis/stillingledig/4586924?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Lærlinger i energimontørfaget" target="_blank">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
 - **Impact:** moderate
@@ -66,7 +98,7 @@
 #### Affected Elements:
 
 - **Target:** `brick-carousel-v3[data-slides="20"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
-  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-dc225eca-b4b2-4c20-aabf-34796f4ef322">`
+  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-94db1628-e8c0-41f8-8e31-9e2674dabe22">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 
@@ -77,13 +109,41 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
+
+- **Target:** `#www\.blv\.no\/toppbanner_1 > a[target="_blank"]`
+  - **HTML:** `<a href="https://adclick.g.do..." target="_blank" style="display: block; heig...">`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `a[data-k5a-section="commercial"]`
   - **HTML:** `<a href="https://annonse.blv...." data-k5a-section="commercial" data-k5a-subsection="øvrig affiliate" data-k5a-type="article" data-k5a-title=" " data-k5a-image="//g.acdn.no/api/lumi..." itemprop="url" style="" class="teaser_body brick-c-..…`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+
+### Page should contain a level-one heading
+
+- **Impact:** moderate
+- **Description:** Ensure that the page, or at least one of its frames contains a level-one heading
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 3
+
+#### Affected Elements:
+
+- **Target:** `html`
+  - **HTML:** `<html lang="nb-NO" data-sitekey="blaves" data-paywall="false" data-pagemodel="rodimus" data-isfrontpage="true">`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.blv\.no\/toppbanner_0, html`
+  - **HTML:** `<html>`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
+
+- **Target:** `#eaframe, html`
+  - **HTML:** `<html xmlns="https://www.w3.org/1999/xhtml" style="margin:0;padding:0;">`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
 
 
 ### Elements marked as presentational should be consistently ignored
@@ -117,7 +177,7 @@
   - **HTML:** `<amedia-username orderpage="//www.blv.no/tilbud" subscription-platform="amedia" publication="www.blv.no" subscription-text="Bli abonnent" subscription-link="true" links="" locale="nb-NO" theme="alfa">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#toppbanner-1`
-  - **HTML:** `<bazaar-ad data-component-layou...="commercial" position="toppbanner" class="am-bazaar-ad lp_topp..." labeled="true" display-config="" aria-labelledby="toppbanner-1-label" ad-index="1" id="toppbanner-1" data-id="toppbanner-1" tag-id="www.b…`
+- **Target:** `#toppbanner-1-label`
+  - **HTML:** `<span class="am-bazaar-ad--label" id="toppbanner-1-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

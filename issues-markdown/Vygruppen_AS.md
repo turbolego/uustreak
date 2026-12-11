@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vygruppen AS
 
-**Timestamp:** 2026-12-10T14:12:22.316Z
+**Timestamp:** 2026-12-11T18:46:25.013Z
 **URL:** [https://www.vy.no/](https://www.vy.no/)
 **Total Violations:** 4
 
@@ -34,35 +34,35 @@
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(1)`
-  - **HTML:** `<a href="https://www.instagram.com/reel/DgvE_IOOwYm/" role="listitem" class="group css-1gaoxdw" target="_blank">`
+  - **HTML:** `<a href="https://www.instagram.com/reel/Dgxqs0YNKsN/" role="listitem" class="group css-1gaoxdw" target="_blank">`
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(2)`
-  - **HTML:** `<a href="https://www.instagram.com/reel/DgnXRvWNjGj/" role="listitem" class="group css-1gaoxdw" target="_blank">`
+  - **HTML:** `<a href="https://www.instagram.com/reel/DgvE_IOOwYm/" role="listitem" class="group css-1gaoxdw" target="_blank">`
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(3)`
-  - **HTML:** `<a href="https://www.instagram.com/p/DgfXVeCDX07/" role="listitem" class="group css-1gaoxdw" target="_blank">`
+  - **HTML:** `<a href="https://www.instagram.com/reel/DgnXRvWNjGj/" role="listitem" class="group css-1gaoxdw" target="_blank">`
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(4)`
-  - **HTML:** `<a href="https://www.instagram.com/p/DgYHbpFDXYc/" role="listitem" class="group css-1gaoxdw" target="_blank">`
+  - **HTML:** `<a href="https://www.instagram.com/p/DgfXVeCDX07/" role="listitem" class="group css-1gaoxdw" target="_blank">`
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(5)`
-  - **HTML:** `<a href="https://www.instagram.com/reel/DgVNfLBNMOB/" role="listitem" class="group css-1gaoxdw" target="_blank">`
+  - **HTML:** `<a href="https://www.instagram.com/p/DgYHbpFDXYc/" role="listitem" class="group css-1gaoxdw" target="_blank">`
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(6)`
-  - **HTML:** `<a href="https://www.instagram.com/p/Df7seG3jRAU/" role="listitem" class="group css-1gaoxdw" target="_blank">`
+  - **HTML:** `<a href="https://www.instagram.com/reel/DgVNfLBNMOB/" role="listitem" class="group css-1gaoxdw" target="_blank">`
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(7)`
-  - **HTML:** `<a href="https://www.instagram.com/reel/DfxawTJtd0F/" role="listitem" class="group css-1gaoxdw" target="_blank">`
+  - **HTML:** `<a href="https://www.instagram.com/p/Df7seG3jRAU/" role="listitem" class="group css-1gaoxdw" target="_blank">`
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 - **Target:** `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(8)`
-  - **HTML:** `<a href="https://www.instagram.com/p/Dfm1cRLDZXk/" role="listitem" class="group css-1gaoxdw" target="_blank">`
+  - **HTML:** `<a href="https://www.instagram.com/reel/DfxawTJtd0F/" role="listitem" class="group css-1gaoxdw" target="_blank">`
   - **Failure summary:** Fix any of the following: ARIA role listitem is not allowed for given element
 
 

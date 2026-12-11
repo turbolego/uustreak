@@ -1,8 +1,8 @@
 # WCAG Violations Report for Solstrand Hotel & Bad AS
 
-**Timestamp:** 2026-12-10T14:00:26.544Z
+**Timestamp:** 2026-12-11T18:13:22.645Z
 **URL:** [https://solstrand.com/](https://solstrand.com/)
-**Total Violations:** 7
+**Total Violations:** 8
 
 ## Violation Details
 
@@ -20,6 +20,22 @@
 - **Target:** `#declineButton`
   - **HTML:** `<button tabindex="0" onclick="CookieInformation.declineAllCategories()" aria-label="Avvis alle" id="declineButton" class="coi-banner__decline" role="alert" aria-atomic="true" style="display: flex;">Avvis alle</button>`
   - **Failure summary:** Fix any of the following: ARIA role alert is not allowed for given element
+
+
+### Headings should not be empty
+
+- **Impact:** minor
+- **Description:** Ensure headings have discernible text
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=playwright
+- **Tags:** cat.name-role-value, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `div:nth-child(2) > h4:nth-child(1)`
+  - **HTML:** `<h4></h4>`
+  - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
 
 
 ### Heading levels should only increase by one

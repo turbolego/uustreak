@@ -1,26 +1,10 @@
 # WCAG Violations Report for Atea Norge
 
-**Timestamp:** 2026-12-10T13:18:37.023Z
+**Timestamp:** 2026-12-11T17:41:15.675Z
 **URL:** [https://www.atea.no/](https://www.atea.no/)
-**Total Violations:** 8
+**Total Violations:** 6
 
 ## Violation Details
-
-### Elements must only use supported ARIA attributes
-
-- **Impact:** critical
-- **Description:** Ensure an element's role supports its ARIA attributes
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright
-- **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#widget2, .ytmVideoInfoVideoTitle`
-  - **HTML:** `<a class="ytmVideoInfoVideoTitle" aria-level="2" href="https://www.youtube.com/watch?v=JNEQt62stg8"><span class="ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap" style="">Vi står skulder ved skulder med IT-folka<…`
-  - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-level="2"
-
 
 ### ARIA role should be appropriate for the element
 
@@ -50,7 +34,7 @@
 #### Affected Elements:
 
 - **Target:** `#menuTarget, .nav__primary--icon`
-  - **HTML:** `<span _ngcontent-ng-c4232304864="" role="button" tabindex="0" class="nav__primary--icon online ng-star-inserted">`
+  - **HTML:** `<span _ngcontent-ng-c4232304864="" role="button" tabindex="0" class="nav__primary--icon offline ng-star-inserted">`
   - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
 
 
@@ -66,24 +50,8 @@
 #### Affected Elements:
 
 - **Target:** `#widget2, #movie_player`
-  - **HTML:** `<div class="html5-video-player y..." tabindex="" id="movie_player" data-version="/s/player/98ec7f09/p..." aria-label="YouTube-videospiller">`
+  - **HTML:** `<div class="html5-video-player y..." tabindex="" id="movie_player" data-version="/s/player/b6fad11a/p..." aria-label="YouTube-videospiller">`
   - **Failure summary:** Fix all of the following: aria-label attribute cannot be used on "div" elements with no valid role attribute.
-
-
-### Buttons must have discernible text
-
-- **Impact:** critical
-- **Description:** Ensure buttons have discernible text
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright
-- **Tags:** cat.name-role-value, wcag2a, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#widget2, .ytmVideoInfoChannelAvatar`
-  - **HTML:** `<button class="ytmVideoInfoLink ytmVideoInfoChannelAvatar"><img class="ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill" alt="thumbnail-image" style="backg…`
-  - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
 
 ### Frames with focusable content must not have tabindex=-1

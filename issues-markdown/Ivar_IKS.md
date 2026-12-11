@@ -1,8 +1,8 @@
 # WCAG Violations Report for Ivar IKS
 
-**Timestamp:** 2026-12-10T13:37:09.880Z
+**Timestamp:** 2026-12-11T18:21:16.709Z
 **URL:** [https://www.ivar.no/](https://www.ivar.no/)
-**Total Violations:** 6
+**Total Violations:** 5
 
 ## Violation Details
 
@@ -13,7 +13,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=playwright
 - **Tags:** cat.aria, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
-- **Count:** 3
+- **Count:** 5
 
 #### Affected Elements:
 
@@ -27,6 +27,14 @@
 
 - **Target:** `#tabItem-gjenvinning-tab`
   - **HTML:** `<button class="nav-link" id="tabItem-gjenvinning-tab" data-toggle="tab" data-target="#tabItem-gjenvinning" type="button" role="tab" aria-controls="tabItem-gjenvinning" aria-selected="false">`
+  - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
+
+- **Target:** `#tabItem-r-elsk-tab`
+  - **HTML:** `<button class="nav-link" id="tabItem-r-elsk-tab" data-toggle="tab" data-target="#tabItem-r-elsk" type="button" role="tab" aria-controls="tabItem-r-elsk" aria-selected="false">`
+  - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
+
+- **Target:** `#tabItem-ryfylke-tab`
+  - **HTML:** `<button class="nav-link" id="tabItem-ryfylke-tab" data-toggle="tab" data-target="#tabItem-ryfylke" type="button" role="tab" aria-controls="tabItem-ryfylke" aria-selected="false">`
   - **Failure summary:** Fix any of the following: Required ARIA parent role not present: tablist
 
 
@@ -44,22 +52,6 @@
 - **Target:** `article[data-articleid="1120"] > a[target="_self"] > div > h3[itemprop="headline"]`
   - **HTML:** `<h3 itemprop="headline">Åpningstider jul og nyttår 2026</h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
-
-
-### Elements must have their visible text as part of their accessible name
-
-- **Impact:** serious
-- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
-- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#element_53f2cfaf_2`
-  - **HTML:** `<a href="#placeholder-collapse-top-1" id="element_53f2cfaf_2" data-toggle="collapse" class="search toggler collapsed" aria-label="Åpne søkefelt" aria-expanded="false">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination

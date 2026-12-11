@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kolumbus AS
 
-**Timestamp:** 2026-12-10T13:43:49.210Z
+**Timestamp:** 2026-12-11T18:24:34.604Z
 **URL:** [https://www.kolumbus.no/](https://www.kolumbus.no/)
 **Total Violations:** 7
 
@@ -54,7 +54,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.67 (foreground color: #ffffff, background color: #3cb454, font size: 15.0pt (20.02px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `a[title="Om personvern i Kolumbus"]`
-  - **HTML:** `<a title="Om personvern i Kolumbus" href="/hjelp-og-kontakt/reisevilkar/personvern/">Personvern</a>`
+  - **HTML:** `<a title="Om personvern i Kolumbus" href="/hjelp-og-kontakt/vilkar/personvern/">Personvern</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.5 (foreground color: #3cb454, background color: #f8f7f7, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `a[rel="noopener"] > strong`

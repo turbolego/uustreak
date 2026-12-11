@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jotunheimen og Valdresruten Bilselskap AS
 
-**Timestamp:** 2026-12-10T13:42:45.798Z
+**Timestamp:** 2026-12-11T18:22:24.175Z
 **URL:** [https://jvb.no/](https://jvb.no/)
 **Total Violations:** 6
 
@@ -13,17 +13,21 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 14
+- **Count:** 15
 
 #### Affected Elements:
 
+- **Target:** `.et_pb_slide_title > a[href$="jvbtur.no"]`
+  - **HTML:** `<a href="https://jvbtur.no">REIS KOMFORTABELT MED JVB TUR</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 between the foreground and shadow color (foreground color: #5a5b64, text-shadow color: #181e33, font size: 39.8pt (53px), font weight: normal). Expected contrast rat…
+
 - **Target:** `.et_pb_slide_1 > .et_pb_container.clearfix > .et_pb_slider_container_inner > .et_pb_slide_description > .et_pb_slide_content > p > span`
   - **HTML:** `<span>Bli med på innholdsrike bussreiser i Norge og Europa. Vi sørger for trygg transport, gode opplevelser og hyggelig reisefølge hele veien.</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.97 between the foreground and shadow color (foreground color: #807c7d, text-shadow color: #181f34, font size: 13.5pt (18px), font weight: normal). Expected contrast rat…
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.42 between the foreground and shadow color (foreground color: #5a5b64, text-shadow color: #181f34, font size: 13.5pt (18px), font weight: normal). Expected contrast rat…
 
 - **Target:** `.et_pb_more_button.et_pb_button[href$="jvbtur.no"]`
   - **HTML:** `<a class="et_pb_button et_pb_more_button" href="https://jvbtur.no">Se våre turer</a>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.81 (foreground color: #807c7d, background color: #1b223a, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.33 (foreground color: #5a5b64, background color: #1b223a, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.more-link`
   - **HTML:** `<a href="https://jvb.no/vil-du-lede-og-videreutvikle-jvb-travel/" class="more-link">les mer</a>`

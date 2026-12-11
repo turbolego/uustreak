@@ -1,26 +1,10 @@
 # WCAG Violations Report for Sokndal kommune
 
-**Timestamp:** 2026-12-10T13:57:45.885Z
+**Timestamp:** 2026-12-11T18:12:54.980Z
 **URL:** [https://www.sokndal.kommune.no/](https://www.sokndal.kommune.no/)
-**Total Violations:** 5
+**Total Violations:** 4
 
 ## Violation Details
-
-### Heading levels should only increase by one
-
-- **Impact:** moderate
-- **Description:** Ensure the order of headings is semantically correct
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
-- **Tags:** cat.semantics, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `.area-message-list-item__title > h3`
-  - **HTML:** `<h3><span>Kommunestyret strømmes direkte fra klokken 09:00</span></h3>`
-  - **Failure summary:** Fix any of the following: Heading order invalid
-
 
 ### Alternative text of images should not be repeated as text
 
@@ -93,13 +77,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 15
+- **Count:** 14
 
 #### Affected Elements:
-
-- **Target:** `.alert-box`
-  - **HTML:** `<div class="alert-box">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl01_WebpartId_44_WebpartId_44_txtSearch`
   - **HTML:** `<input name="ctl00$ctl00$ctl00$in..." type="text" id="ctl00_ctl00_ctl00_in..." class="js-liten-trigger-sea..." aria-label="Søketekst" placeholder="Hva kan vi hjelpe de..." data-handled="true">`
@@ -114,27 +94,27 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(1) > .event-date`
-  - **HTML:** `<div class="event-date"> <div class="event-date-day">10</div> <div class="event-date-month">des</div> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(1) > .event-text > a`
-  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2521&amp;lang=1&amp;MId1=7"><h3 class="event-title">Juletrefest på BBM</h3></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(2) > .event-date`
-  - **HTML:** `<div class="event-date"> <div class="event-date-day">10</div> <div class="event-date-month">des</div> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(2) > .event-text > a`
-  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2562&amp;lang=1&amp;MId1=7"><h3 class="event-title">Høytlesing for barn </h3></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(3) > .event-date`
   - **HTML:** `<div class="event-date"> <div class="event-date-day">11</div> <div class="event-date-month">des</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
+- **Target:** `.event:nth-child(1) > .event-text > a`
+  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2417&amp;lang=1&amp;MId1=7"><h3 class="event-title">Country Christmas konsert</h3></a>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.event:nth-child(2) > .event-date`
+  - **HTML:** `<div class="event-date"> <div class="event-date-day">12</div> <div class="event-date-month">des</div> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.event:nth-child(2) > .event-text > a`
+  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2556&amp;lang=1&amp;MId1=7"><h3 class="event-title">Lossi i Jøssingfjord </h3></a>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.event:nth-child(3) > .event-date`
+  - **HTML:** `<div class="event-date"> <div class="event-date-day">13</div> <div class="event-date-month">des</div> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
 - **Target:** `.event:nth-child(3) > .event-text > a`
-  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2458&amp;lang=1&amp;MId1=7"><h3 class="event-title">Lossitog og arrangement på Gamle skolen </h3></a>`
+  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2524&amp;lang=1&amp;MId1=7"><h3 class="event-title">Vi synger julen inn </h3></a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_82`

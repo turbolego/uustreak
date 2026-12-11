@@ -1,6 +1,6 @@
 # WCAG Violations Report for Den Nationale Scene AS
 
-**Timestamp:** 2026-12-10T13:32:44.878Z
+**Timestamp:** 2026-12-11T17:55:02.607Z
 **URL:** [https://dns.no/](https://dns.no/)
 **Total Violations:** 6
 
@@ -138,27 +138,27 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(2)`
-  - **HTML:** `<td><div time="1796131953770" data-tooltip="" class="day toMonth valid ">1</div></td>`
+  - **HTML:** `<td><div time="1796147692940" data-tooltip="" class="day toMonth valid ">1</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(3)`
-  - **HTML:** `<td><div time="1796218353770" data-tooltip="" class="day toMonth valid ">2</div></td>`
+  - **HTML:** `<td><div time="1796234092940" data-tooltip="" class="day toMonth valid ">2</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(4)`
-  - **HTML:** `<td><div time="1796304753770" data-tooltip="" class="day toMonth valid ">3</div></td>`
+  - **HTML:** `<td><div time="1796320492940" data-tooltip="" class="day toMonth valid ">3</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(5)`
-  - **HTML:** `<td><div time="1796391153770" data-tooltip="" class="day toMonth valid ">4</div></td>`
+  - **HTML:** `<td><div time="1796406892940" data-tooltip="" class="day toMonth valid ">4</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(6)`
-  - **HTML:** `<td><div time="1796477553770" data-tooltip="" class="day toMonth valid ">5</div></td>`
+  - **HTML:** `<td><div time="1796493292940" data-tooltip="" class="day toMonth valid ">5</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(7)`
-  - **HTML:** `<td><div time="1796563953770" data-tooltip="" class="day toMonth valid ">6</div></td>`
+  - **HTML:** `<td><div time="1796579692940" data-tooltip="" class="day toMonth valid ">6</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(2)`
@@ -174,19 +174,19 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(5) > td:nth-child(1)`
-  - **HTML:** `<td><div time="1798464753770" data-tooltip="" class="day toMonth valid ">28</div></td>`
+  - **HTML:** `<td><div time="1798480492940" data-tooltip="" class="day toMonth valid ">28</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(5) > td:nth-child(2)`
-  - **HTML:** `<td><div time="1798551153770" data-tooltip="" class="day toMonth valid ">29</div></td>`
+  - **HTML:** `<td><div time="1798566892940" data-tooltip="" class="day toMonth valid ">29</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(5) > td:nth-child(3)`
-  - **HTML:** `<td><div time="1798637553770" data-tooltip="" class="day toMonth valid ">30</div></td>`
+  - **HTML:** `<td><div time="1798653292940" data-tooltip="" class="day toMonth valid ">30</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(5) > td:nth-child(4)`
-  - **HTML:** `<td><div time="1798723953770" data-tooltip="" class="day toMonth valid ">31</div></td>`
+  - **HTML:** `<td><div time="1798739692940" data-tooltip="" class="day toMonth valid ">31</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month2 > thead > .caption > .month-name[colspan="5"]`
@@ -202,15 +202,15 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month2 > tbody > tr:nth-child(1) > td:nth-child(5)`
-  - **HTML:** `<td><div time="1798810353770" data-tooltip="" class="day toMonth valid ">1</div></td>`
+  - **HTML:** `<td><div time="1798826092940" data-tooltip="" class="day toMonth valid ">1</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month2 > tbody > tr:nth-child(1) > td:nth-child(6)`
-  - **HTML:** `<td><div time="1798896753770" data-tooltip="" class="day toMonth valid ">2</div></td>`
+  - **HTML:** `<td><div time="1798912492940" data-tooltip="" class="day toMonth valid ">2</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month2 > tbody > tr:nth-child(1) > td:nth-child(7)`
-  - **HTML:** `<td><div time="1798983153770" data-tooltip="" class="day toMonth valid ">3</div></td>`
+  - **HTML:** `<td><div time="1798998892940" data-tooltip="" class="day toMonth valid ">3</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month2 > tbody > tr:nth-child(2)`

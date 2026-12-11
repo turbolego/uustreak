@@ -1,6 +1,6 @@
 # WCAG Violations Report for Øystre slidre kommune
 
-**Timestamp:** 2026-12-10T13:43:34.389Z
+**Timestamp:** 2026-12-11T18:55:09.338Z
 **URL:** [https://www.oystre-slidre.kommune.no/](https://www.oystre-slidre.kommune.no/)
 **Total Violations:** 5
 
@@ -33,20 +33,20 @@
 
 #### Affected Elements:
 
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(1) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Øystre Slidre Folkebibliotek</td>`
+- **Target:** `iframe[data-load-src$="true"], tr:nth-child(4) > .g-color-primary`
+  - **HTML:** `<td class="g-color-primary">Øystre Slidre Frivilligsentral</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(2) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Frisklivssentralen i Øystre Slidre</td>`
+  - **HTML:** `<td class="g-color-primary">Treffpunkt Heggenes</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(3) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Frisklivssentralen i Øystre Slidre</td>`
+  - **HTML:** `<td class="g-color-primary">Øystre Slidre Folkebibliotek</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(4) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Nettverket E-Sportsenter</td>`
+  - **HTML:** `<td class="g-color-primary">Frisklivssentralen i Øystre Slidre</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 
@@ -134,7 +134,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(1) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16365&amp;lang=11&amp;MId1=8">Sakkunnig skattetakstnemnd</a></h3>`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16405&amp;lang=11&amp;MId1=8">Sakkunnig skattetakstnemnd</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(1) > .event-text > .event-location`
@@ -146,7 +146,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(2) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16350&amp;lang=11&amp;MId1=8">Kommunestyret</a></h3>`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16390&amp;lang=11&amp;MId1=8">Kommunestyret</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(2) > .event-text > .event-location`

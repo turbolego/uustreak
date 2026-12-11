@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helgelandssykehuset HF
 
-**Timestamp:** 2026-12-10T13:33:47.835Z
+**Timestamp:** 2026-12-11T18:12:49.393Z
 **URL:** [https://www.helgelandssykehuset.no/](https://www.helgelandssykehuset.no/)
 **Total Violations:** 1
 
@@ -13,7 +13,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 4
+- **Count:** 6
 
 #### Affected Elements:
 
@@ -31,5 +31,13 @@
 
 - **Target:** `.skiplink`
   - **HTML:** `<a href="#main" class="skiplink"> Hopp til innhold </a>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.infomelding__title`
+  - **HTML:** `<div class="infomelding__title infomelding__title--info">Besøksrestriksjon ved sengepostene</div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.infomelding__text`
+  - **HTML:** `<div class="infomelding__text infomelding__text--info">Helgelandssykehuset opplever for tiden et høyt smittetrykk av luftveisinfeksjoner.</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ålesund og volsdalen sokn
 
-**Timestamp:** 2026-12-10T13:17:10.509Z
+**Timestamp:** 2026-12-11T18:48:15.585Z
 **URL:** [https://aalesund.menighet.no/](https://aalesund.menighet.no/)
 **Total Violations:** 3
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `html`
-  - **HTML:** `<html lang="nb-NO" dir="ltr" class="wf-opensans-n8-active wf-opensans-n4-active wf-opensans-n7-active wf-opensans-n6-active wf-opensans-n3-active wf-opensans-i6-active wf-opensans-i4-active wf-opensans-i8-active wf-opensans-i7-active wf-op…`
+  - **HTML:** `<html lang="nb-NO" dir="ltr" class="wf-opensans-n7-active wf-opensans-n8-active wf-opensans-n3-active wf-opensans-n6-active wf-opensans-n4-active wf-opensans-i7-active wf-opensans-i3-active wf-opensans-i4-active wf-opensans-i6-active wf-op…`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 

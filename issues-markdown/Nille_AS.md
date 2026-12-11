@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nille AS
 
-**Timestamp:** 2026-12-10T13:48:38.821Z
+**Timestamp:** 2026-12-11T17:42:45.616Z
 **URL:** [https://www.nille.no/](https://www.nille.no/)
 **Total Violations:** 5
 
@@ -69,7 +69,7 @@
   - **HTML:** `<a class="" title="" aria-label="" href="/category/jul/" data-discover="true">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.swiper-slide-active > a[title=""][aria-label=""][data-discover="true"]`
+- **Target:** `.swiper-slide-prev > a[title=""][aria-label=""][data-discover="true"]`
   - **HTML:** `<a class="" title="" aria-label="" href="/produkter/kjokken/borddekking/servise-glass-og-bestikk/" data-discover="true">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 

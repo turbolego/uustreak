@@ -1,6 +1,6 @@
 # WCAG Violations Report for Røyrvik kommune
 
-**Timestamp:** 2026-12-10T13:58:43.246Z
+**Timestamp:** 2026-12-11T18:07:17.729Z
 **URL:** [https://www.royrvik.kommune.no/](https://www.royrvik.kommune.no/)
 **Total Violations:** 2
 

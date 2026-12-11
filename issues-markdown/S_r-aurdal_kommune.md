@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sør-aurdal kommune
 
-**Timestamp:** 2026-12-10T13:58:03.726Z
+**Timestamp:** 2026-12-11T18:27:00.799Z
 **URL:** [https://www.sor-aurdal.kommune.no/](https://www.sor-aurdal.kommune.no/)
 **Total Violations:** 5
 
@@ -34,7 +34,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(1) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Sør-Aurdal Frivilligsentral</td>`
+  - **HTML:** `<td class="g-color-primary">Seniorsvømming</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(2) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
@@ -42,27 +42,27 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(3) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Friskis og svettis Valdres Sør</td>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(4) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Friskis og svettis Valdres Sør</td>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(5) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Seniorsvømming</td>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(6) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Bangsmoen Husflidsutsalg.</td>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(7) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
   - **HTML:** `<td class="g-color-primary">Sør-Aurdal Frivilligsentral</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(8) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(4) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
   - **HTML:** `<td class="g-color-primary">Bangsmoen Husflidsutsalg.</td>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(5) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+  - **HTML:** `<td class="g-color-primary">Friskis og svettis Valdres Sør</td>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(6) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+  - **HTML:** `<td class="g-color-primary">Friskis og svettis Valdres Sør</td>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(7) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+  - **HTML:** `<td class="g-color-primary">Nasjonalforeningen Hedalen Helselag</td>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(8) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+  - **HTML:** `<td class="g-color-primary">Sør-Aurdal kommune</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 
@@ -109,7 +109,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 19
+- **Count:** 12
 
 #### Affected Elements:
 
@@ -141,43 +141,15 @@
   - **HTML:** `<div class="webPartBunnLink"> <a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_44_WebpartId_44_hlLinkAlle" class="MargLink" href="/nyheter/">Se alle saker</a> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_45 > h2`
-  - **HTML:** `<h2 class="webPartTittel"> <span>Kommunale råd og møter</span> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(1) > .event-date`
-  - **HTML:** `<div class="event-date"> <div class="event-date-month">des</div> <div class="event-date-day">10</div> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(1) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18066&amp;lang=1&amp;MId1=8">Kommunestyret</a></h3>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(1) > .event-text > .event-location`
-  - **HTML:** `<span class="event-location">kommunestyresalen, Tingvoll</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(2) > .event-date`
-  - **HTML:** `<div class="event-date"> <div class="event-date-month">des</div> <div class="event-date-day">10</div> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(2) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18067&amp;lang=1&amp;MId1=8">Formannskapet</a></h3>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(2) > .event-text > .event-location`
-  - **HTML:** `<span class="event-location">kommunestyresalen, Tingvoll</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calWPFooter`
-  - **HTML:** `<div class="calWPFooter"> <a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_45_WebpartId_45_webPart_lnkSearch" href="/Kalender/CalendarEvents.aspx?lang=1&amp;kategori=4&amp;dir=ComingEvents&amp;MId1=8"><span>Vis alle</span></a> </d…`
+- **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_45`
+  - **HTML:** `<div class="webPart event-list-box" id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_45">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_174 > h2`
   - **HTML:** `<h2 class="webPartTittel"> <span>Hva skjer i Sør-Aurdal?</span> </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.client-content-widget > p`
+- **Target:** `.client-content-widget > .webPartBunnLink`
   - **HTML:** `<p class="webPartBunnLink"><a href="https://sor-aurdal.foreningsportal.no/kalender" data-templateid="1" style="display: inline-block;" class="external-link external">Se hele kalenderen</a></p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

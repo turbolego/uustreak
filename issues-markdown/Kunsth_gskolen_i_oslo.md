@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kunsthøgskolen i oslo
 
-**Timestamp:** 2026-12-10T13:37:21.257Z
+**Timestamp:** 2026-12-11T18:31:50.613Z
 **URL:** [https://khio.no/](https://khio.no/)
 **Total Violations:** 4
 
@@ -37,7 +37,7 @@
   - **HTML:** `<img src="/system/images/W1siZiIsIjIwMjYvMDMvMTEvNHd1eTJyY3Rmd19EU0MwNjM0M18yLmpwZyJdLFsicCIsInRodW1iIiwiMTAyNHg2ODIjIl1d/DSC06343-2.jpg" class="imgloader loaded" loading="lazy" width="1024" height="682" title="Bachelorstudium i skuespille…`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
-- **Target:** `.kunst-og-handverk.kunst-og-handverk-page[data-index="1"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > .loaded[height="682"][width="1024"]`
+- **Target:** `.kunst-og-handverk-page.kunst-og-handverk[data-index="1"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > .loaded[height="682"][width="1024"]`
   - **HTML:** `<img src="/system/images/W1siZ..." class="imgloader loaded" loading="lazy" width="1024" height="682" title="Masterstudium i kuns..." alt="Masterstudium i kuns...">`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
@@ -73,7 +73,7 @@
   - **HTML:** `<img src="/system/images/W1siZ..." class="imgloader" loading="lazy" width="1024" height="682" title="Masterstudium i dans" alt="Masterstudium i dans">`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
-- **Target:** `.kunst-og-handverk.kunst-og-handverk-page[data-index="10"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- **Target:** `.kunst-og-handverk-page.kunst-og-handverk[data-index="10"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
   - **HTML:** `<img src="/system/images/W1siZ..." class="imgloader" loading="lazy" width="1024" height="682" title="Masterstudium i medi..." alt="Masterstudium i medi...">`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
@@ -97,15 +97,15 @@
   - **HTML:** `<img src="/system/images/W1siZ..." class="imgloader" loading="lazy" width="1024" height="682" title="Bachelorstudium i bi..." alt="Bachelorstudium i bi...">`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
-- **Target:** `.teaterhogskolen.operahogskolen[data-index="16"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- **Target:** `.operahogskolen.teaterhogskolen[data-index="16"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
   - **HTML:** `<img src="/system/images/W1siZiIsIjIwMjUvMTAvMjgvNDIyenY0NWw0ZF9EU0MwMDU0OS5qcGciXSxbInAiLCJ0aHVtYiIsIjEwMjR4NjgyIyJdXQ/DSC00549.jpg" class="imgloader" loading="lazy" width="1024" height="682" title="Praktisk-pedagogisk utdanning i sceneku…`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
-- **Target:** `.preloaded`
-  - **HTML:** `<img src="/system/images/W1siZ..." class="imgloader loaded pre..." width="1024" height="682" title="Bachelorstudium i sa..." alt="Bachelorstudium i sa...">`
+- **Target:** `img[title="Bachelorstudium i samtidsdans"]`
+  - **HTML:** `<img src="/system/images/W1siZiIsIjIwMjQvMDYvMDkvOHFxZ2wybWlic19QaG90b19ZYW5pdl9Db2hlbl85MzE5LmpwZyJdLFsicCIsInRodW1iIiwiMTAyNHg2ODIjIl1d/Photo_Yaniv_Cohen-9319.jpg" class="imgloader loaded" width="1024" height="682" title="Bachelorstudium…`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
-- **Target:** `.kunst-og-handverk.kunst-og-handverk-page[data-index="18"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
+- **Target:** `.kunst-og-handverk-page.kunst-og-handverk[data-index="18"] > .slide-image > figure > .image-wrapper.horizontal > img-loader > picture > img[height="682"][width="1024"][loading="lazy"]`
   - **HTML:** `<img src="/system/images/W1siZ..." class="imgloader" loading="lazy" width="1024" height="682" title="Bachelorstudium i me..." alt="Bachelorstudium i me...">`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 

@@ -1,26 +1,10 @@
 # WCAG Violations Report for Herøy kommune
 
-**Timestamp:** 2026-12-10T13:34:44.717Z
+**Timestamp:** 2026-12-11T18:15:27.857Z
 **URL:** [https://www.heroy.kommune.no/](https://www.heroy.kommune.no/)
-**Total Violations:** 5
+**Total Violations:** 4
 
 ## Violation Details
-
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl03_WebpartId_410_WebpartId_410_rptArtikler_ctl06_hlLink > .datoPublisert`
-  - **HTML:** `<span class="datoPublisert">01.12.2026</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.86 (foreground color: #777777, background color: #edeef2, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
-
 
 ### Headings should not be empty
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bouvet Norge
 
-**Timestamp:** 2026-12-10T13:24:47.078Z
+**Timestamp:** 2026-12-11T17:47:38.823Z
 **URL:** [https://www.bouvet.no/](https://www.bouvet.no/)
 **Total Violations:** 6
 
@@ -178,22 +178,6 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[role="grid"] > .course-calendar-wrap-row:nth-child(2) > .course-calendar-row.util-flex-row > .course-calendar-name`
-  - **HTML:** `<span class="course-calendar-name">Trender for 2027</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-15"]`
-  - **HTML:** `<time datetime="2026-12-15">15. des.</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[role="grid"] > .course-calendar-wrap-row:nth-child(2) > .course-calendar-row.util-flex-row > .course-calendar-main-category`
-  - **HTML:** `<span class="course-calendar-main-category">Frokostseminarer</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.course-calendar-wrap-row:nth-child(2) > .course-calendar-row.util-flex-row > .course-calendar-sub-category`
-  - **HTML:** `<span class="course-calendar-sub-category">Kristiansand, Kjøita 6</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[role="grid"] > .course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-name`
   - **HTML:** `<span class="course-calendar-name">Teknologi og trender som vil prege 2027</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -201,12 +185,28 @@
   - **HTML:** `<time datetime="2027-01-14">14. jan.</time>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
+- **Target:** `div[role="grid"] > .course-calendar-wrap-row:nth-child(2) > .course-calendar-row.util-flex-row > .course-calendar-main-category`
+  - **HTML:** `<span class="course-calendar-main-category">Frokostseminarer</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.course-calendar-wrap-row:nth-child(2) > .course-calendar-row.util-flex-row > .course-calendar-sub-category`
+  - **HTML:** `<span class="course-calendar-sub-category">Oslo, Bouvet, Sørkedalsveien 8</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[role="grid"] > .course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-name`
+  - **HTML:** `<span class="course-calendar-name">PST presenterer trusselbildet for 2027 </span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `time[datetime="2027-02-10"]`
+  - **HTML:** `<time datetime="2027-02-10">10. feb.</time>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
 - **Target:** `div[role="grid"] > .course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-main-category`
   - **HTML:** `<span class="course-calendar-main-category">Frokostseminarer</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-sub-category`
-  - **HTML:** `<span class="course-calendar-sub-category">Oslo, Bouvet, Sørkedalsveien 8</span>`
+  - **HTML:** `<span class="course-calendar-sub-category">Bouvets lokaler på Kjøita 6 </span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.part-container[data-portal-component-type="part"]:nth-child(10)`

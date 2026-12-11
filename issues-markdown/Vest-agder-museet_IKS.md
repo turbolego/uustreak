@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vest-agder-museet IKS
 
-**Timestamp:** 2026-12-10T14:06:09.698Z
+**Timestamp:** 2026-12-11T18:42:23.507Z
 **URL:** [https://www.vestagdermuseet.no/](https://www.vestagdermuseet.no/)
 **Total Violations:** 4
 
@@ -29,7 +29,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 7
+- **Count:** 6
 
 #### Affected Elements:
 
@@ -40,10 +40,6 @@
 - **Target:** `.VIpgJd-ZVi9od-l4eHX-hSRGPd`
   - **HTML:** `<a class="VIpgJd-ZVi9od-l4eHX-hSRGPd" href="https://translate.google.com" target="_blank"><img src="https://www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png" width="37px" height="14px" style="padding-right: 3px" a…`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 1.77 (foreground color: #444444, background color: #111c24, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `time[datetime="10-12-2026 11:00"] > .event-list-item-month`
-  - **HTML:** `<span class="event-list-item-month">des</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.45 (foreground color: #111c24, background color: #0088ce, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `a[title="D/S Hestmanden"] > p`
   - **HTML:** `<p>- et seilende kulturminne og Norsk krigsseilermuseum</p>`

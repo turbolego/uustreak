@@ -1,8 +1,8 @@
 # WCAG Violations Report for Jomfruland nasjonalpark
 
-**Timestamp:** 2026-12-10T13:37:27.116Z
+**Timestamp:** 2026-12-11T18:22:10.045Z
 **URL:** [https://jomfrulandnasjonalpark.no/](https://jomfrulandnasjonalpark.no/)
-**Total Violations:** 10
+**Total Violations:** 9
 
 ## Violation Details
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `#brxe-abktgh`
-  - **HTML:** `<div id="brxe-abktgh" class="brxe-text-basic" data-interactions="[{"id":"bseggj","tri..." data-interaction-id="595e55" data-brx-toggle-offc...="true" tabindex="0" aria-expanded="false" aria-label="Åpne">`
+  - **HTML:** `<div id="brxe-abktgh" class="brxe-text-basic" data-interactions="[{"id":"bseggj","tri..." data-interaction-id="597cc3" data-brx-toggle-offc...="true" tabindex="0" aria-expanded="false" aria-label="Åpne">`
   - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-expanded="false"
 
 
@@ -34,7 +34,7 @@
 #### Affected Elements:
 
 - **Target:** `#brxe-abktgh`
-  - **HTML:** `<div id="brxe-abktgh" class="brxe-text-basic" data-interactions="[{"id":"bseggj","tri..." data-interaction-id="595e55" data-brx-toggle-offc...="true" tabindex="0" aria-expanded="false" aria-label="Åpne">`
+  - **HTML:** `<div id="brxe-abktgh" class="brxe-text-basic" data-interactions="[{"id":"bseggj","tri..." data-interaction-id="597cc3" data-brx-toggle-offc...="true" tabindex="0" aria-expanded="false" aria-label="Åpne">`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.83 (foreground color: #ffffff, background color: #089191, font size: 14.7pt (19.572px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#brxe-elxjkq > .lang-item-4.lang-item-nb.current-lang > a[hreflang$="nb-NO"][aria-current="true"][lang="nb-NO"]`
@@ -98,26 +98,6 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
-### Links must have discernible text
-
-- **Impact:** serious
-- **Description:** Ensure links have discernible text
-- **Source:** Embedded code from Complianz
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
-- **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 2
-
-#### Affected Elements:
-
-- **Target:** `.cookie-statement.cmplz-link[data-relative_url=""]`
-  - **HTML:** `<a class="cmplz-link cookie-statement" href="https://jomfrulandnasjonalpark.no/besokssenter-jomfruland-nasjonalpark/" data-relative_url=""></a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `.privacy-statement`
-  - **HTML:** `<a class="cmplz-link privacy-statement" href="https://jomfrulandnasjonalpark.no/besokssenter-jomfruland-nasjonalpark/" data-relative_url=""></a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-
 ### Interactive controls must not be nested
 
 - **Impact:** serious
@@ -141,17 +121,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 3
+- **Count:** 1
 
 #### Affected Elements:
-
-- **Target:** `a[href$="#brx-content"]`
-  - **HTML:** `<a class="skip-link" href="#brx-content">Hopp til hovedinnhold</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[href$="#brx-footer"]`
-  - **HTML:** `<a class="skip-link" href="#brx-footer">Hopp til bunntekst</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#brx-new-tab-link-description`
   - **HTML:** `<span id="brx-new-tab-link-description" class="screen-reader-text">Åpnes i en ny fane</span>`

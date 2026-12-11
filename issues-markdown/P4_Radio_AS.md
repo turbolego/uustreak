@@ -1,6 +1,6 @@
 # WCAG Violations Report for P4 Radio AS
 
-**Timestamp:** 2026-12-10T13:57:02.226Z
+**Timestamp:** 2026-12-11T17:56:09.465Z
 **URL:** [https://www.lydenavradio.no/p4/](https://www.lydenavradio.no/p4/)
 **Total Violations:** 7
 
@@ -178,7 +178,7 @@
 #### Affected Elements:
 
 - **Target:** `img[width="100"]`
-  - **HTML:** `<img data-v-1d53f05b="" src="https://ddjh0q34m0xak.cloudfront.net/mmo/MusicLibrary/245bbbdf-87c7-4916-938c-c8539d27d68d.jpg?w=200&amp;ar=1x1" width="100" height="100" style="opacity: 1;">`
+  - **HTML:** `<img data-v-1d53f05b="" src="https://ddjh0q34m0xak.cloudfront.net/mmo/MusicLibrary/a1e66517-b4f9-439f-9116-b2a08cc2f432.jpg?w=200&amp;ar=1x1" width="100" height="100" style="opacity: 1;">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 
@@ -230,7 +230,7 @@
 #### Affected Elements:
 
 - **Target:** `.image-container[data-v-2e87abb0=""] > a[data-v-2e87abb0=""]`
-  - **HTML:** `<a href="/podkast/5/p4s-radiofrokost/episode/352549/gameshow-med-kruttoennene-hoeglund-og-bredeli" data-v-2e87abb0="">`
+  - **HTML:** `<a href="/podkast/4/misjonen-med-antonsen-og-golden/episode/352671/goldens-blaaveis-fredsprisen-budsjettet" data-v-2e87abb0="">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.content-box.compact[data-v-0039b892=""] > .image-link[data-v-0039b892=""]`

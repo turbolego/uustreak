@@ -1,8 +1,8 @@
 # WCAG Violations Report for Bergens Tidende AS
 
-**Timestamp:** 2026-12-10T13:23:44.612Z
+**Timestamp:** 2026-12-11T17:44:57.838Z
 **URL:** [https://www.bt.no/](https://www.bt.no/)
-**Total Violations:** 4
+**Total Violations:** 3
 
 ## Violation Details
 
@@ -17,7 +17,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#feed > smart-frame[data-pulse-provider-id="bt"] > iframe[allowtransparency=""][allowfullscreen=""][allow="web-share"]`
+- **Target:** `smart-frame:nth-child(22) > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"]`
   - **HTML:** `<iframe allowfullscreen="" allowtransparency="" allow="web-share" loading="lazy" sandbox="allow-scripts allow-..." scrolling="no" style="border:none;overflow..." src="https://www.bt.no/da...">`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
@@ -34,24 +34,8 @@
 #### Affected Elements:
 
 - **Target:** `iframe[title="Julebyen (annonsørinnhold)"], a`
-  - **HTML:** `<a class="ps-teaser__link" href="https://www.bt.no/brandstudio/feature/v/julebyen-bergen/jul-i-bergen-debatt/" target="_top" aria-label="Dette er de heteste juledebattene">`
+  - **HTML:** `<a class="ps-teaser__link" href="https://www.bt.no/brandstudio/feature/v/julebyen-bergen/julekalender/" target="_top" aria-label="Hvor er nissen? Åpne dagens luke">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-
-### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
-
-- **Impact:** moderate
-- **Description:** Ensure landmarks are unique
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
-- **Tags:** cat.semantics, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#application`
-  - **HTML:** `<main id="application">`
-  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 
 ### All page content should be contained by landmarks

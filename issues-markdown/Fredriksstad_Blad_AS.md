@@ -1,10 +1,26 @@
 # WCAG Violations Report for Fredriksstad Blad AS
 
-**Timestamp:** 2026-12-10T13:28:16.344Z
+**Timestamp:** 2026-12-11T18:07:00.213Z
 **URL:** [https://www.f-b.no/](https://www.f-b.no/)
-**Total Violations:** 6
+**Total Violations:** 9
 
 ## Violation Details
+
+### ARIA commands must have an accessible name
+
+- **Impact:** serious
+- **Description:** Ensure every ARIA button, link and menuitem has an accessible name
+- **Source:** Embedded code from Annonser
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright
+- **Tags:** cat.aria, wcag2a, wcag412, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.f-b\.no\/takeover_0, #cbb`
+  - **HTML:** `<div id="cbb" class="cbb" tabindex="0" role="button">`
+  - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
+
 
 ### Buttons must have discernible text
 
@@ -22,6 +38,26 @@
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
 
+### Elements must meet minimum color contrast ratio thresholds
+
+- **Impact:** serious
+- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
+- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
+- **Count:** 2
+
+#### Affected Elements:
+
+- **Target:** `.swiper-slide-active > .tivoli-job-ad.fokus[target="_blank"] > .jobad-wrapper > .ad-text > .ad-text_location`
+  - **HTML:** `<span class="ad-text_location">Østfold</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.54 (foreground color: #888888, background color: #ffffff, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.swiper-slide-next > .tivoli-job-ad.fokus[target="_blank"] > .jobad-wrapper > .ad-text > .ad-text_location`
+  - **HTML:** `<span class="ad-text_location">Fredrikstad</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.54 (foreground color: #888888, background color: #ffffff, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
+
+
 ### Frames must have an accessible name
 
 - **Impact:** serious
@@ -29,9 +65,17 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag412, section508, section508.22.i, TTv5, TT12.d, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-2.1.1
-- **Count:** 1
+- **Count:** 3
 
 #### Affected Elements:
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.f-b\.no\/takeover_0, iframe[scrolling="no"]`
+  - **HTML:** `<iframe scrolling="no" src="about:blank" style="height: 1px; width: ...">`
+  - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.f-b\.no\/takeover_0, body > iframe`
+  - **HTML:** `<iframe style="position: absolute; pointer-events: none; left: 0px; top: 0px; opacity: 0; height: 0px; width: 0px;"></iframe>`
+  - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 - **Target:** `#eaframe`
   - **HTML:** `<iframe frameborder="no" id="eaframe" name="eaframe" width="980" height="350" scrolling="no" src="javascript:window[&quot;contents&quot;]" style="width: 100%; height: 350px;"></iframe>`
@@ -45,7 +89,7 @@
 - **Source:** Embedded code from Innhold i iframe
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 24
+- **Count:** 12
 
 #### Affected Elements:
 
@@ -54,15 +98,15 @@
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `#eaframe, .ad-container.swiper-slide:nth-child(1) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-  - **HTML:** `<img class="shoutimage" src="https://cdn.easy-ads.com/subscriber/upload/data/images/2026/12/1796411188_27627.webp" loading="lazy">`
+  - **HTML:** `<img class="shoutimage" src="https://cdn.easy-ads.com/subscriber/upload/data/images/2026/12/1796889382_57793.png" loading="lazy">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#eaframe, #brokerimage-container-11378719 > .brokerimage[loading="lazy"]`
-  - **HTML:** `<img class="brokerimage" src="https://g.api.no/obscura/API/image/r1/zett/708x708r/1510165749000/80/80/8080d6f7db8939b5b1b1d5956b1d2b7c" loading="lazy">`
+- **Target:** `#eaframe, #brokerimage-container-11387168 > .brokerimage[loading="lazy"]`
+  - **HTML:** `<img class="brokerimage" src="https://cdn.easy-ads.com/subscriber/upload/data/images/2026/12/1796889397_72625.png" loading="lazy">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#eaframe, #brokerimage-container-11378719 > .brokerinfo-container > .brokerlogo`
-  - **HTML:** `<img class="brokerlogo" src="https://cdn.easy-ads.com/subscriber/upload/groups/1519112045_11776.png">`
+- **Target:** `#eaframe, #brokerimage-container-11387168 > .brokerinfo-container > .brokerlogo`
+  - **HTML:** `<img class="brokerlogo" src="https://cdn.easy-ads.com/subscriber/upload/groups/1517400455_16105.png">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `#eaframe, .ad-container.swiper-slide:nth-child(2) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
@@ -86,42 +130,6 @@
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `#eaframe, .ad-container.swiper-slide:nth-child(4) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-  - **HTML:** `<img class="shoutimage" src="https://cdn.easy-ads.com/subscriber/upload/data/images/2026/12/1796889382_57793.png" loading="lazy">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#eaframe, #brokerimage-container-11387168 > .brokerimage[loading="lazy"]`
-  - **HTML:** `<img class="brokerimage" src="https://cdn.easy-ads.com/subscriber/upload/data/images/2026/12/1796889397_72625.png" loading="lazy">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#eaframe, #brokerimage-container-11387168 > .brokerinfo-container > .brokerlogo`
-  - **HTML:** `<img class="brokerlogo" src="https://cdn.easy-ads.com/subscriber/upload/groups/1517400455_16105.png">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#eaframe, .ad-container.swiper-slide:nth-child(5) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-  - **HTML:** `<img class="shoutimage" src="https://cdn.easy-ads.com/subscriber/upload/data/images/2026/12/1796400325_91988.webp" loading="lazy">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#eaframe, #brokerimage-container-11378155 > .brokerimage[loading="lazy"]`
-  - **HTML:** `<img class="brokerimage" src="https://g.api.no/obscura/API/image/r1/zett/708x708r/1510165749000/a0/aa/a0aa9bf5042d8e982c7112510e28ec8e" loading="lazy">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#eaframe, #brokerimage-container-11378155 > .brokerinfo-container > .brokerlogo`
-  - **HTML:** `<img class="brokerlogo" src="https://cdn.easy-ads.com/subscriber/upload/groups/1519112045_11776.png">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#eaframe, .ad-container.swiper-slide:nth-child(6) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-  - **HTML:** `<img class="shoutimage" src="https://cdn.easy-ads.com/subscriber/upload/data/2026/12/1796871656_53073.webp" loading="lazy">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#eaframe, #brokerimage-container-11378194 > .brokerimage[loading="lazy"]`
-  - **HTML:** `<img class="brokerimage" src="https://g.api.no/obscura/API/image/r1/zett/708x708r/1510165749000/cb/ba/cbba5f759ffe7eed7db22466a67a5c06" loading="lazy">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#eaframe, #brokerimage-container-11378194 > .brokerinfo-container > .brokerlogo`
-  - **HTML:** `<img class="brokerlogo" src="https://cdn.easy-ads.com/subscriber/upload/groups/1517400455_16105.png">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#eaframe, .ad-container.swiper-slide:nth-child(7) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
   - **HTML:** `<img class="shoutimage" src="https://cdn.easy-ads.com/subscriber/upload/data/images/2026/12/1796655698_61813.webp" loading="lazy">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
@@ -133,17 +141,45 @@
   - **HTML:** `<img class="brokerlogo" src="https://cdn.easy-ads.com/subscriber/upload/groups/1517400455_16105.png">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#eaframe, .ad-container.swiper-slide:nth-child(8) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-  - **HTML:** `<img class="shoutimage" src="https://cdn.easy-ads.com/subscriber/upload/data/images/2026/12/1796411195_77761.webp" loading="lazy">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#eaframe, #brokerimage-container-11378720 > .brokerimage[loading="lazy"]`
-  - **HTML:** `<img class="brokerimage" src="https://g.api.no/obscura/API/image/r1/zett/708x708r/1510165749000/f6/a2/f6a27e1ba5ff622cab805dfbbc0948d1" loading="lazy">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+### Elements must have their visible text as part of their accessible name
 
-- **Target:** `#eaframe, #brokerimage-container-11378720 > .brokerinfo-container > .brokerlogo`
-  - **HTML:** `<img class="brokerlogo" src="https://cdn.easy-ads.com/subscriber/upload/groups/1517400455_16105.png">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+- **Impact:** serious
+- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
+- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
+- **Count:** 7
+
+#### Affected Elements:
+
+- **Target:** `a[aria-labelledby="titleId-4e1512ndyui"]`
+  - **HTML:** `<a href="/vis/reels/reels?selected=80-59-140148" class="brick-c-mlprt reels-teaser" aria-labelledby="titleId-4e1512ndyui" data-adp-clicklabel="brick-teaser-reels" data-adp-clickvalue="open-reel">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-labelledby="titleId-ovcg5fdhvyh"]`
+  - **HTML:** `<a href="/vis/reels/reels?selected=80-59-139689" class="brick-c-mlprt reels-teaser" aria-labelledby="titleId-ovcg5fdhvyh" data-adp-clicklabel="brick-teaser-reels" data-adp-clickvalue="open-reel">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-labelledby="titleId-sma2kmgotnr"]`
+  - **HTML:** `<a href="/vis/reels/reels?selected=80-59-137361" class="brick-c-mlprt reels-teaser" aria-labelledby="titleId-sma2kmgotnr" data-adp-clicklabel="brick-teaser-reels" data-adp-clickvalue="open-reel">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-labelledby="titleId-6qmy9nfku4r"]`
+  - **HTML:** `<a href="/vis/reels/reels?selected=80-59-136059" class="brick-c-mlprt reels-teaser" aria-labelledby="titleId-6qmy9nfku4r" data-adp-clicklabel="brick-teaser-reels" data-adp-clickvalue="open-reel">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-labelledby="titleId-jjedxz5ug8f"]`
+  - **HTML:** `<a href="/vis/reels/reels?selected=80-59-135507" class="brick-c-mlprt reels-teaser" aria-labelledby="titleId-jjedxz5ug8f" data-adp-clicklabel="brick-teaser-reels" data-adp-clickvalue="open-reel">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `.swiper-slide-active > .tivoli-job-ad.fokus[target="_blank"]`
+  - **HTML:** `<a href="https://www.f-b.no/vis/stillingledig/4586803?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Vil du bli løyvehaver i Østfold Taxitjenester AS?" target="_blank">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `.swiper-slide-next > .tivoli-job-ad.fokus[target="_blank"]`
+  - **HTML:** `<a href="https://www.f-b.no/vis/stillingledig/4586868?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Vil du jobbe med salg av markedsføring i Amedias lokalaviser i hele landet?" target="_blank">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
@@ -157,8 +193,8 @@
 
 #### Affected Elements:
 
-- **Target:** `brick-carousel-v3[data-slides="20"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
-  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-e17888e6-8486-4afc-b69b-bf58b0e157b2">`
+- **Target:** `brick-carousel-v3[data-slides="6"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
+  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-6a6a37bb-14ab-4676-98ea-65987ad93b01">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 
@@ -185,9 +221,29 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 2
+- **Count:** 7
 
 #### Affected Elements:
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.f-b\.no\/takeover_0, iframe[scrolling="no"], #a`
+  - **HTML:** `<div class="element kind-image" role="img" aria-label="Bunad-med-handlevogn_compressed" tabindex="0" id="a" style="z-index: 0; transform: matrix(1, 0, 0, 1, 0, 0); pointer-events: auto; opacity: 1;">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.f-b\.no\/takeover_0, iframe[scrolling="no"], #d`
+  - **HTML:** `<div class="element kind-image" role="img" aria-label="NordbyFirkantet logo" tabindex="0" id="d" style="z-index: 3; transform: matrix(1.12073, 0, 0, 1.12073, 116, 274); pointer-events: auto; opacity: 1;">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.f-b\.no\/takeover_0, iframe[scrolling="no"], #l`
+  - **HTML:** `<div class="element kind-image" role="img" aria-label="Livekategori" tabindex="0" id="l" style="z-index: 11; transform: matrix3d(0.954132, -0.299386, 0, 0, 0.299386, 0.954132, 0, 0, -0.570204, -0.131833, 1, -0.0016077, 354.667, 82, 0, 1); …`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.f-b\.no\/takeover_0, iframe[scrolling="no"], #e`
+  - **HTML:** `<div class="element kind-image" role="img" aria-label="Bilde-url" tabindex="0" id="e" style="z-index: 4; transform: matrix(1, 0, 0, 1, 437.333, 103.333); pointer-events: auto; opacity: 1;">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.takeover-close`
+  - **HTML:** `<div class="takeover-close">Lukk annonsen</div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `amedia-username`
   - **HTML:** `<amedia-username orderpage="//www.f-b.no/tilbud" subscription-platform="amedia" publication="www.f-b.no" subscription-text="Bli abonnent" subscription-link="true" links="" locale="nb-NO" theme="alfa">`

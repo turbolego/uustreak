@@ -1,8 +1,8 @@
 # WCAG Violations Report for The Thief Hotel AS
 
-**Timestamp:** 2026-12-10T14:09:56.332Z
+**Timestamp:** 2026-12-11T18:29:09.914Z
 **URL:** [https://thethief.com/](https://thethief.com/)
-**Total Violations:** 5
+**Total Violations:** 4
 
 ## Violation Details
 
@@ -42,22 +42,6 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.33 (foreground color: #fdfdfd, background color: #de393f, font size: 14.4pt (19.2px), font weight: normal). Expected contrast ratio of 4.5:1
 
 
-### Heading levels should only increase by one
-
-- **Impact:** moderate
-- **Description:** Ensure the order of headings is semantically correct
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
-- **Tags:** cat.semantics, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#heading-572 > .block-module__inner.block-block__inner > h4`
-  - **HTML:** `<h4 class=""> Book </h4>`
-  - **Failure summary:** Fix any of the following: Heading order invalid
-
-
 ### Elements must have their visible text as part of their accessible name
 
 - **Impact:** serious
@@ -89,7 +73,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#image-145 > .block-module__inner[target="_blank"][rel="noopener"]`
+- **Target:** `#image-145 > a[target="_blank"][rel="noopener"]`
   - **HTML:** `<a href="https://travellermade.com/hotel-partners-europe/the-thief-norway/" target="_blank" rel="noopener" class="block-block__inner block-module__inner">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 

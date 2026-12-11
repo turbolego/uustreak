@@ -1,6 +1,6 @@
 # WCAG Violations Report for Trones skole
 
-**Timestamp:** 2026-12-10T14:09:09.622Z
+**Timestamp:** 2026-12-11T18:34:51.781Z
 **URL:** [https://www.minskole.no/trones](https://www.minskole.no/trones)
 **Total Violations:** 7
 
@@ -13,16 +13,20 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 4
+- **Count:** 5
 
 #### Affected Elements:
 
 - **Target:** `#weatherHolder > div:nth-child(2) > div > div:nth-child(3)`
-  - **HTML:** `<div style="float: right; height: 50px; text-align:left; margin-right: 20px; font-size: 18px; line-height: 50px; color: Red">4°</div>`
+  - **HTML:** `<div style="float: right; height: 50px; text-align:left; margin-right: 20px; font-size: 18px; line-height: 50px; color: Red">2°</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.44 (foreground color: #ff0000, background color: #eeeeee, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#weatherHolder > div:nth-child(3) > div > div:nth-child(3)`
-  - **HTML:** `<div style="float: right; height: 50px; text-align:left; margin-right: 20px; font-size: 18px; line-height: 50px; color: Red">1°</div>`
+  - **HTML:** `<div style="float: right; height: 50px; text-align:left; margin-right: 20px; font-size: 18px; line-height: 50px; color: Red">2°</div>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.44 (foreground color: #ff0000, background color: #eeeeee, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `#weatherHolder > div:nth-child(4) > div > div:nth-child(3)`
+  - **HTML:** `<div style="float: right; height: 50px; text-align:left; margin-right: 20px; font-size: 18px; line-height: 50px; color: Red">2°</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.44 (foreground color: #ff0000, background color: #eeeeee, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#ContentPlaceHolder1_btnAppendNews`

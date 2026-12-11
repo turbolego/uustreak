@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vitus Apotek Norsk Medisinaldepot AS
 
-**Timestamp:** 2026-12-10T14:07:10.946Z
+**Timestamp:** 2026-12-11T18:45:53.975Z
 **URL:** [https://www.vitusapotek.no/](https://www.vitusapotek.no/)
 **Total Violations:** 6
 
@@ -42,7 +42,7 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.campaign-banner--left.campaign-banner.banner:nth-child(2) > .campaign-banner__content-wrapper.banner__content-wrapper`
-  - **HTML:** `<a class="campaign-banner__content-wrapper banner__content-wrapper" aria-label="VI+ medlemstilbud. Bli festklar med IDUN Minerals 40% på hele serien. Se utvalget" href="/kampanjetilbud/40-pa-idun-minerals-w47-2026">`
+  - **HTML:** `<a class="campaign-banner__content-wrapper banner__content-wrapper" aria-label="40% på Footner eksfolierende sokker Kun denne helgen!. Kjøp her" href="/fotpleie/fotfil/footner-exfoliating-socks-1-par-868591">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.campaign-banner--centered.campaign-banner.banner:nth-child(1) > .campaign-banner__content-wrapper.banner__content-wrapper`

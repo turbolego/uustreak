@@ -1,6 +1,6 @@
 # WCAG Violations Report for Aftenposten AS
 
-**Timestamp:** 2026-12-10T13:16:39.552Z
+**Timestamp:** 2026-12-11T17:36:34.250Z
 **URL:** [https://www.aftenposten.no/](https://www.aftenposten.no/)
 **Total Violations:** 2
 
@@ -33,7 +33,7 @@
 
 #### Affected Elements:
 
-- **Target:** `svg[viewBox="0 0 95 29"]`
-  - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 95 29" role="img" class="_logo_8op6k_541" style="flex-shrink: 0; height: var(--graphic-size, var(--space-l)); width: auto;">`
+- **Target:** `._overlay_8op6k_488 > ._logo_8op6k_541[viewBox="0 0 21 18"][role="img"]`
+  - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 21 18" role="img" class="_logo_8op6k_541" style="flex-shrink: 0; height: var(--graphic-size, var(--space-l)); width: auto;">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
