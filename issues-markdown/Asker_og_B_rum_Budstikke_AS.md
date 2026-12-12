@@ -1,6 +1,6 @@
 # WCAG Violations Report for Asker og Bærum Budstikke AS
 
-**Timestamp:** 2026-12-11T17:40:16.214Z
+**Timestamp:** 2026-12-12T16:31:05.749Z
 **URL:** [https://www.budstikka.no/](https://www.budstikka.no/)
 **Total Violations:** 9
 
@@ -94,7 +94,7 @@
 #### Affected Elements:
 
 - **Target:** `brick-carousel-v3[data-slides="6"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
-  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-0575f638-a833-4a60-875b-72b4fbe4f1a8">`
+  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-86f4f0d4-5e65-4fca-b1c5-b7a8291a2a2c">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 

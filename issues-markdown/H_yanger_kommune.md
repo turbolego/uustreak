@@ -1,6 +1,6 @@
 # WCAG Violations Report for Høyanger kommune
 
-**Timestamp:** 2026-12-11T18:18:34.152Z
+**Timestamp:** 2026-12-12T17:09:00.743Z
 **URL:** [https://www.hoyanger.kommune.no/](https://www.hoyanger.kommune.no/)
 **Total Violations:** 2
 

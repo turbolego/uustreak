@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stor-elvdal kommune
 
-**Timestamp:** 2026-12-11T18:21:21.702Z
+**Timestamp:** 2026-12-12T17:01:58.397Z
 **URL:** [https://www.stor-elvdal.kommune.no/](https://www.stor-elvdal.kommune.no/)
 **Total Violations:** 8
 
@@ -114,7 +114,7 @@
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(1) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/ordfoerers-adventskalender-11desember"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/ordfoerers-adventskalender-12desember"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(2) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
@@ -185,7 +185,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 21
+- **Count:** 35
 
 #### Affected Elements:
 
@@ -215,6 +215,62 @@
 
 - **Target:** `.webPartBunnLink`
   - **HTML:** `<div class="webPartBunnLink"> <a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl03_WebpartId_522_WebpartId_522_rptItems_ctl01_ucDisplayControl_hlLinkAlle" class="MargLink" href="/aktuelt/">Se alle aktuelle saker</a> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, div:nth-child(4) > div > div:nth-child(1) > .sc-92d550d1-0.cvszcc > .sc-92d550d1-1.kIMNTn`
+  - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Dansefest med Contrazt Duo</span><div class="sc-92d550d1-7 dpwVBp"><strong>Søndag 27. desember, kl. 19:30</strong></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, div:nth-child(4) > div > div:nth-child(1) > .sc-92d550d1-0.cvszcc > .sc-92d550d1-2.dSiEdz > img[alt="Bildet er uten bildeforklaring"][loading="lazy"][width="400"]`
+  - **HTML:** `<img alt="Bildet er uten bilde..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, div:nth-child(2) > .sc-92d550d1-0.cvszcc > .sc-92d550d1-1.kIMNTn`
+  - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Julefest med KILTS med QUIZ attått</span><div class="sc-92d550d1-7 dpwVBp"><strong>Tirsdag 29. desember, kl. 18:00</strong></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, div:nth-child(2) > .sc-92d550d1-0.cvszcc > .sc-92d550d1-2.dSiEdz > img[alt="Bildet er uten bildeforklaring"][loading="lazy"][width="400"]`
+  - **HTML:** `<img alt="Bildet er uten bilde..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, div:nth-child(3) > .sc-92d550d1-0.cvszcc > .sc-92d550d1-1.kIMNTn`
+  - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Teater Innlandet - Markens Grøde</span><div class="sc-92d550d1-7 dpwVBp"><strong>Torsdag 18. februar, kl. 19:00</strong></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, div:nth-child(3) > .sc-92d550d1-0.cvszcc > .sc-92d550d1-2.dSiEdz > img[loading="lazy"][width="400"][height="250"]`
+  - **HTML:** `<img alt="Promobilde for fores..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, div:nth-child(4) > .sc-92d550d1-0.cvszcc > .sc-92d550d1-1.kIMNTn`
+  - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Juletoner - Lucianatt</span><div class="sc-92d550d1-7 dpwVBp"><strong>Lørdag 12. desember, kl. 19:00</strong></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, div:nth-child(4) > .sc-92d550d1-0.cvszcc > .sc-92d550d1-2.dSiEdz > img[alt="konsertpromo"][loading="lazy"][width="400"]`
+  - **HTML:** `<img alt="konsertpromo" loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-ffbea1fe-0 > .sc-92d550d1-0.cvszcc:nth-child(1) > .sc-92d550d1-1.kIMNTn`
+  - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Juletoner - Lucianatt</span><div class="sc-92d550d1-7 dpwVBp"><strong>Lørdag 12. desember, kl. 19:00</strong></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-ffbea1fe-0 > .sc-92d550d1-0.cvszcc:nth-child(1) > .sc-92d550d1-2.dSiEdz > img[alt="konsertpromo"][loading="lazy"][width="400"]`
+  - **HTML:** `<img alt="konsertpromo" loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-1.kIMNTn`
+  - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Familiejulebord på Evenstad</span><div class="sc-92d550d1-7 dpwVBp"><strong>Søndag 13. desember, kl. 13:00</strong></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-2.dSiEdz > img[loading="lazy"][width="400"][height="250"]`
+  - **HTML:** `<img alt="Bord dekket med kald..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(3) > .sc-92d550d1-1.kIMNTn`
+  - **HTML:** `<div class="sc-92d550d1-1 kIMNTn"><span class="sc-92d550d1-6 YIriK">Velkommen til Juleverksted 13. desember! </span><div class="sc-92d550d1-7 dpwVBp"><strong>Søndag 13. desember, kl. 14:00</strong></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(3) > .sc-92d550d1-2.dSiEdz > img[alt="Bildet er uten bildeforklaring"][loading="lazy"][width="400"]`
+  - **HTML:** `<img alt="Bildet er uten bilde..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-7a6549a8-0`

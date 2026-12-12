@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nord-odal kommune
 
-**Timestamp:** 2026-12-11T17:43:02.918Z
+**Timestamp:** 2026-12-12T16:30:40.575Z
 **URL:** [https://www.nord-odal.kommune.no/](https://www.nord-odal.kommune.no/)
 **Total Violations:** 6
 

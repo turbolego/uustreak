@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hasvik kommune
 
-**Timestamp:** 2026-12-11T18:10:57.676Z
+**Timestamp:** 2026-12-12T17:01:22.520Z
 **URL:** [https://www.hasvik.kommune.no/](https://www.hasvik.kommune.no/)
 **Total Violations:** 1
 

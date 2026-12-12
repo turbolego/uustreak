@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dagbladet Finnmarken AS
 
-**Timestamp:** 2026-12-11T17:51:48.020Z
+**Timestamp:** 2026-12-12T16:42:28.952Z
 **URL:** [https://www.ifinnmark.no/](https://www.ifinnmark.no/)
 **Total Violations:** 9
 
@@ -82,7 +82,7 @@
 #### Affected Elements:
 
 - **Target:** `brick-carousel-v3[data-slides="10"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
-  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-1c7533dd-cc27-4ce0-89a5-6814ed28ed44">`
+  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-e6dddf5b-962c-4f0a-bf8a-d9934e4cb45d">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 

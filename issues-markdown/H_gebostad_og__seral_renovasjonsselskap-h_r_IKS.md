@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hægebostad og åseral renovasjonsselskap-hår IKS
 
-**Timestamp:** 2026-12-11T18:17:39.920Z
+**Timestamp:** 2026-12-12T17:08:05.279Z
 **URL:** [https://har-renovasjon.no/](https://har-renovasjon.no/)
 **Total Violations:** 6
 
@@ -21,7 +21,7 @@
   - **HTML:** `<h5 class="post-title is-large "> <a href="https://har-renovasjon.no/2026/10/30/viktig-informasjon-om-tomming-ved-arsskiftet/" class="plain">Viktig informasjon om tømming ved årsskiftet!</a> </h5>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
-- **Target:** `#text-1196679558 > h3`
+- **Target:** `#text-641634969 > h3`
   - **HTML:** `<h3 class="uppercase">Torsland avfallsplass</h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 

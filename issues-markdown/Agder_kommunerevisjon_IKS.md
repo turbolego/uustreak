@@ -1,6 +1,6 @@
 # WCAG Violations Report for Agder kommunerevisjon IKS
 
-**Timestamp:** 2026-12-11T17:37:16.987Z
+**Timestamp:** 2026-12-12T16:28:04.204Z
 **URL:** [https://agderkomrev.no/](https://agderkomrev.no/)
 **Total Violations:** 5
 

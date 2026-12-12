@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lotteri- og stiftelsestilsynet
 
-**Timestamp:** 2026-12-11T18:35:31.208Z
+**Timestamp:** 2026-12-12T17:25:55.221Z
 **URL:** [https://lottstift.no/](https://lottstift.no/)
 **Total Violations:** 1
 

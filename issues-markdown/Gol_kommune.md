@@ -1,6 +1,6 @@
 # WCAG Violations Report for Gol kommune
 
-**Timestamp:** 2026-12-11T18:08:52.238Z
+**Timestamp:** 2026-12-12T16:59:19.605Z
 **URL:** [https://gol.kommune.no/](https://gol.kommune.no/)
 **Total Violations:** 2
 
@@ -19,7 +19,7 @@
 
 - **Target:** `#corner_text`
   - **HTML:** `<span class="animated bounceOutRight" id="corner_text" aria-label="Hva kan jeg hjelpe deg med?">Kva kan eg hjelpe deg med?</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.46 (foreground color: #ffeeee, background color: #fb6f6d, font size: 14.3pt (19px), font weight: bold). Expected contrast ratio of 3:1
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.99 (foreground color: #fffbfb, background color: #fb5d5a, font size: 14.3pt (19px), font weight: bold). Expected contrast ratio of 3:1
 
 
 ### Elements must have their visible text as part of their accessible name

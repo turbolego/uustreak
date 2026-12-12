@@ -1,6 +1,6 @@
 # WCAG Violations Report for Connect Bus AS
 
-**Timestamp:** 2026-12-11T17:50:52.949Z
+**Timestamp:** 2026-12-12T16:41:36.612Z
 **URL:** [https://www.connectbus.no/](https://www.connectbus.no/)
 **Total Violations:** 4
 
@@ -17,8 +17,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#\35 84210917893`
-  - **HTML:** `<iframe width="1" height="1" src="about:blank" id="584210917893" scrolling="no" marginwidth="0" marginheight="0" noresize="0" border="0" frameborder="0" framespacing="0" background="transparent" allowtransparency="allowTransparency" style=…`
+- **Target:** `#\31 744387794040`
+  - **HTML:** `<iframe width="1" height="1" src="about:blank" id="1744387794040" scrolling="no" marginwidth="0" marginheight="0" noresize="0" border="0" frameborder="0" framespacing="0" background="transparent" allowtransparency="allowTransparency" style…`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
@@ -37,7 +37,7 @@
   - **HTML:** `<html lang="no">`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
-- **Target:** `#\35 84210917893, html`
+- **Target:** `#\31 744387794040, html`
   - **HTML:** `<html><head></head><body marginwidth="0" marginheight="0"></body></html>`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
@@ -57,7 +57,7 @@
   - **HTML:** `<html lang="no">`
   - **Failure summary:** Fix all of the following: Page must have a level-one heading
 
-- **Target:** `#\35 84210917893, html`
+- **Target:** `#\31 744387794040, html`
   - **HTML:** `<html><head></head><body marginwidth="0" marginheight="0"></body></html>`
   - **Failure summary:** Fix all of the following: Page must have a level-one heading
 

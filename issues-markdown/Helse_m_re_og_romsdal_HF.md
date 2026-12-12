@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helse møre og romsdal HF
 
-**Timestamp:** 2026-12-11T18:13:42.025Z
+**Timestamp:** 2026-12-12T17:04:06.891Z
 **URL:** [https://www.helse-mr.no/](https://www.helse-mr.no/)
 **Total Violations:** 1
 

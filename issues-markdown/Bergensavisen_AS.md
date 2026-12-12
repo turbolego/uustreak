@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergensavisen AS
 
-**Timestamp:** 2026-12-11T17:45:15.506Z
+**Timestamp:** 2026-12-12T16:36:03.840Z
 **URL:** [https://www.ba.no/](https://www.ba.no/)
 **Total Violations:** 8
 
@@ -66,15 +66,15 @@
 #### Affected Elements:
 
 - **Target:** `.swiper-slide-active > .tivoli-job-ad.fokus[target="_blank"]`
-  - **HTML:** `<a href="https://www.ba.no/vis/stillingledig/4586538?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Rektor på Farnes skule 100% fast stilling" target="_blank">`
+  - **HTML:** `<a href="https://www.ba.no/vis/stillingledig/4586342?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Prosjektingeniør" target="_blank">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.swiper-slide-next > .tivoli-job-ad.fokus[target="_blank"]`
-  - **HTML:** `<a href="https://www.ba.no/vis/stillingledig/4586506?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Måletekniker – Feltmåling av industriutslipp" target="_blank">`
+  - **HTML:** `<a href="https://www.ba.no/vis/stillingledig/4586538?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Rektor på Farnes skule 100% fast stilling" target="_blank">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `div[data-swiper-slide-index="3"] > .tivoli-job-ad.fokus[target="_blank"]`
-  - **HTML:** `<a href="https://www.ba.no/vis/stillingledig/4586342?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Prosjektingeniør" target="_blank">`
+  - **HTML:** `<a href="https://www.ba.no/vis/stillingledig/4586506?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Måletekniker – Feltmåling av industriutslipp" target="_blank">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

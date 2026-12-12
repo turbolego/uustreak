@@ -1,6 +1,6 @@
 # WCAG Violations Report for Røros kommune
 
-**Timestamp:** 2026-12-11T18:07:02.596Z
+**Timestamp:** 2026-12-12T16:46:59.189Z
 **URL:** [https://www.roros.kommune.no/](https://www.roros.kommune.no/)
 **Total Violations:** 4
 
@@ -33,16 +33,16 @@
 
 #### Affected Elements:
 
-- **Target:** `hsk-event-list, .julenissens-verksted-fAPufK > footer > a[target="_self"]`
-  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/julenissens-verksted-fAPufK" target="_self" aria-label="See details for Julenissens verksted"> Se detaljer </a>`
+- **Target:** `hsk-event-list, .omvisning-i-olavsgruva-PV4Dr > footer > a[target="_self"]`
+  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/omvisning-i-olavsgruva-PV4Dr" target="_self" aria-label="See details for Omvisning i Olavsgruva"> Se detaljer </a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `hsk-event-list, .violent-night-2-0WdYNb > footer > a[target="_self"]`
-  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/violent-night-2-0WdYNb" target="_self" aria-label="See details for Violent Night 2"> Se detaljer </a>`
+- **Target:** `hsk-event-list, .vaimmuluce-hjertelys-storstuggu-roros-1Or8Q > footer > a[target="_self"]`
+  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/vaimmuluce-hjertelys-storstuggu-roros-1Or8Q" target="_self" aria-label="See details for VáimmuLuce – HjerteLys // Storstuggu Røros"> Se detaljer </a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `hsk-event-list, .siri-svale-band-d4M1TL > footer > a[target="_self"]`
-  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/siri-svale-band-d4M1TL" target="_self" aria-label="See details for Siri Svale Band"> Se detaljer </a>`
+- **Target:** `hsk-event-list, .folkemusikkpub-med-westberg-and-the-polsgroovers-oM5Hdy > footer > a[target="_self"]`
+  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/folkemusikkpub-med-westberg-and-the-polsgroovers-oM5Hdy" target="_self" aria-label="See details for Folkemusikkpub med Westberg and the Polsgroovers"> Se detaljer …`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

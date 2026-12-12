@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norsk luftfartsmuseum STI
 
-**Timestamp:** 2026-12-11T17:52:05.894Z
+**Timestamp:** 2026-12-12T16:35:57.755Z
 **URL:** [https://www.luftfartsmuseum.no/](https://www.luftfartsmuseum.no/)
 **Total Violations:** 4
 

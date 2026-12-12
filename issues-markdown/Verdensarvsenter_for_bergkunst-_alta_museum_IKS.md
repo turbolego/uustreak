@@ -1,6 +1,6 @@
 # WCAG Violations Report for Verdensarvsenter for bergkunst- alta museum IKS
 
-**Timestamp:** 2026-12-11T18:42:08.219Z
+**Timestamp:** 2026-12-12T17:20:34.018Z
 **URL:** [https://www.altamuseum.no/](https://www.altamuseum.no/)
 **Total Violations:** 1
 

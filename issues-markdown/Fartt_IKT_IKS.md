@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fartt IKT IKS
 
-**Timestamp:** 2026-12-11T18:01:47.581Z
+**Timestamp:** 2026-12-12T16:52:20.325Z
 **URL:** [https://www.fartt.no/](https://www.fartt.no/)
 **Total Violations:** 2
 

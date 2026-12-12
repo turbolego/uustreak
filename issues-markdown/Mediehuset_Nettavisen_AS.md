@@ -1,6 +1,6 @@
 # WCAG Violations Report for Mediehuset Nettavisen AS
 
-**Timestamp:** 2026-12-11T17:35:49.377Z
+**Timestamp:** 2026-12-12T16:26:44.449Z
 **URL:** [https://www.nettavisen.no/](https://www.nettavisen.no/)
 **Total Violations:** 9
 
@@ -66,11 +66,11 @@
 #### Affected Elements:
 
 - **Target:** `#google_ads_iframe_\/56257416\/www\.nettavisen\.no\/toppbanner_0, iframe, .bg`
-  - **HTML:** `<img class="bg out" src="bg.png" style="translate: none; rotate: none; scale: none; transform-origin: 0% 50%; transform: translate(0px, 0px); opacity: 0;">`
+  - **HTML:** `<img class="bg out" src="bg.png" style="translate: none; rotate: none; scale: none; transform-origin: 0% 50%; transform: translate(0px, 0px); opacity: 1;">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `#google_ads_iframe_\/56257416\/www\.nettavisen\.no\/toppbanner_0, iframe, .tx1`
-  - **HTML:** `<img class="tx1 out" src="tx1.png" style="translate: none; rotate: none; scale: none; transform-origin: 0% 50%; transform: translate(0px, 0px); opacity: 0; left: 0px;">`
+  - **HTML:** `<img class="tx1 out" src="tx1.png" style="translate: none; rotate: none; scale: none; transform-origin: 0% 50%; transform: translate(0px, 0px); opacity: 1; left: 0px;">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `#google_ads_iframe_\/56257416\/www\.nettavisen\.no\/toppbanner_0, iframe, .tx2`
@@ -78,7 +78,7 @@
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `#google_ads_iframe_\/56257416\/www\.nettavisen\.no\/toppbanner_0, iframe, .tx3`
-  - **HTML:** `<img class="tx3 out" src="tx3.png" style="translate: none; rotate: none; scale: none; transform-origin: 0% 50%; transform: translate(0px, 0px); opacity: 0; left: 0px;">`
+  - **HTML:** `<img class="tx3 out" src="tx3.png" style="translate: none; rotate: none; scale: none; transform-origin: 0% 50%; transform: translate(0px, 0px); opacity: 1; left: 0px;">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 
@@ -145,7 +145,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#google_ads_iframe_\/56257416\/www\.nettavisen\.no\/toppbanner_0, #adform-adbox-2hmz5juii94 > div > a`
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nettavisen\.no\/toppbanner_0, #adform-adbox-3uik9ph1jd4 > div > a`
   - **HTML:** `<a href="https://adclick.g.do..." target="_blank" style="width:100%;height:10...">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 

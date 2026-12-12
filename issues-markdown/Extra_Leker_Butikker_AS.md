@@ -1,6 +1,6 @@
 # WCAG Violations Report for Extra Leker Butikker AS
 
-**Timestamp:** 2026-12-11T18:00:13.205Z
+**Timestamp:** 2026-12-12T16:50:43.168Z
 **URL:** [https://www.extra-leker.no/](https://www.extra-leker.no/)
 **Total Violations:** 9
 
@@ -429,8 +429,8 @@
   - **HTML:** `<li class="level0 nav-2 category-item level-top parent menu-type-subcategories has-6subcategories ui-menu-item">`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
-- **Target:** `#ui-id-1 > .nav-3.menu-type-subcategories.has-6subcategories`
-  - **HTML:** `<li class="level0 nav-3 category-item level-top parent menu-type-subcategories has-6subcategories ui-menu-item">`
+- **Target:** `.nav-3.has-active.menu-type-subcategories`
+  - **HTML:** `<li class="level0 nav-3 category-item has-active level-top parent menu-type-subcategories has-6subcategories ui-menu-item">`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
 - **Target:** `#ui-id-1 > .nav-4.level0.level-top`

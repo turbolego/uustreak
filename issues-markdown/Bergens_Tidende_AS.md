@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergens Tidende AS
 
-**Timestamp:** 2026-12-11T17:44:57.838Z
+**Timestamp:** 2026-12-12T16:35:46.416Z
 **URL:** [https://www.bt.no/](https://www.bt.no/)
 **Total Violations:** 3
 
@@ -34,7 +34,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe[title="Julebyen (annonsørinnhold)"], a`
-  - **HTML:** `<a class="ps-teaser__link" href="https://www.bt.no/brandstudio/feature/v/julebyen-bergen/julekalender/" target="_top" aria-label="Hvor er nissen? Åpne dagens luke">`
+  - **HTML:** `<a class="ps-teaser__link" href="https://www.bt.no/brandstudio/feature/v/julebyen-bergen/2026/" target="_top" aria-label="Julen nærmer seg: Bergen har mye å by på">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nesodden kommune
 
-**Timestamp:** 2026-12-11T17:42:01.456Z
+**Timestamp:** 2026-12-12T16:29:47.739Z
 **URL:** [https://www.nesodden.kommune.no/](https://www.nesodden.kommune.no/)
 **Total Violations:** 3
 

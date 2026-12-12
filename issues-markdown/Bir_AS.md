@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bir AS
 
-**Timestamp:** 2026-12-11T17:46:04.723Z
+**Timestamp:** 2026-12-12T16:36:47.425Z
 **URL:** [https://bir.no/](https://bir.no/)
 **Total Violations:** 1
 

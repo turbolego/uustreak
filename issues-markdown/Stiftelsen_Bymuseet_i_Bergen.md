@@ -1,10 +1,26 @@
 # WCAG Violations Report for Stiftelsen Bymuseet i Bergen
 
-**Timestamp:** 2026-12-11T18:18:34.830Z
+**Timestamp:** 2026-12-12T16:59:33.429Z
 **URL:** [https://bymuseet.no/](https://bymuseet.no/)
-**Total Violations:** 8
+**Total Violations:** 9
 
 ## Violation Details
+
+### ARIA role should be appropriate for the element
+
+- **Impact:** minor
+- **Description:** Ensure role attribute has an appropriate value for the element
+- **Source:** Embedded code from Innhold i iframe
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright
+- **Tags:** cat.aria, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#vimeo-video-banner, body`
+  - **HTML:** `<body role="presentation" class="vp-center">`
+  - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
+
 
 ### Elements must meet minimum color contrast ratio thresholds
 
@@ -86,7 +102,7 @@
 #### Affected Elements:
 
 - **Target:** `#vimeo-video-banner`
-  - **HTML:** `<iframe id="vimeo-video-banner" style="border: 0;" src="https://player.vimeo.com/video/1203445087?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;quality=480p" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen=""></if…`
+  - **HTML:** `<iframe id="vimeo-video-banner" style="border: 0;" src="https://player.vimeo.com/video/1203445087?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;quality=480p" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" data…`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 - **Target:** `#slick-slide00 > .vimeo-wrapper > iframe`
@@ -166,51 +182,51 @@
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.swiper-slide-active > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/p/DgutuFFq5zt/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/p/Dg0AFD4Mszq/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.swiper-slide-next > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/p/DgmwQBNBYob/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/p/DgutuFFq5zt/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-feed-item-index="2"] > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/reel/DgfWYA8idGu/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/p/DgmwQBNBYob/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-feed-item-index="3"] > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/reel/DgZvU1lhRuK/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/reel/DgfWYA8idGu/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-feed-item-index="4"] > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/p/DgUWclRt3Hs/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/reel/DgZvU1lhRuK/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-feed-item-index="5"] > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/p/DgQfPXxF9eB/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/p/DgUWclRt3Hs/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-feed-item-index="6"] > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/p/DgA7m8lB6bO/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/p/DgQfPXxF9eB/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-feed-item-index="7"] > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/p/Df7Wi8nM589/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/p/DgA7m8lB6bO/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-feed-item-index="8"] > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/p/Df4pXtilLCb/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/p/Df7Wi8nM589/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-feed-item-index="9"] > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/reel/Df2n72-IJNs/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/p/Df4pXtilLCb/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-feed-item-index="10"] > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/p/DfrxVo5q8Ly/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/reel/Df2n72-IJNs/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-feed-item-index="11"] > .instagram-gallery-item__wrap > .instagram-gallery-item__media-wrap > .instagram-gallery-item__icon--link.qligg-icon-instagram[rel="noreferrer"]`
-  - **HTML:** `<a href="https://www.instagram.com/p/Dfrb2bGNq6j/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
+  - **HTML:** `<a href="https://www.instagram.com/p/DfrxVo5q8Ly/" target="_blank" rel="noreferrer" class="instagram-gallery-item__icon qligg-icon-instagram instagram-gallery-item__icon--link"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.col-sm-6 > .d-inline-block.logo-holder[href$="bymuseet.no"]`
@@ -249,13 +265,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 15
+- **Count:** 14
 
 #### Affected Elements:
-
-- **Target:** `#vimeo-video-banner, #horizon`
-  - **HTML:** `<div id="horizon"> <div id="sun"> <h1>Sorry</h1> <p>We’re having a little trouble.</p> </div> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.front-page-content-block`
   - **HTML:** `<section class="front-page-content-block">`

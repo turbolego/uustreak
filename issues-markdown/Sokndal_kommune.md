@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sokndal kommune
 
-**Timestamp:** 2026-12-11T18:12:54.980Z
+**Timestamp:** 2026-12-12T16:51:50.103Z
 **URL:** [https://www.sokndal.kommune.no/](https://www.sokndal.kommune.no/)
 **Total Violations:** 4
 
@@ -94,27 +94,27 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(1) > .event-date`
-  - **HTML:** `<div class="event-date"> <div class="event-date-day">11</div> <div class="event-date-month">des</div> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(1) > .event-text > a`
-  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2417&amp;lang=1&amp;MId1=7"><h3 class="event-title">Country Christmas konsert</h3></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(2) > .event-date`
-  - **HTML:** `<div class="event-date"> <div class="event-date-day">12</div> <div class="event-date-month">des</div> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(2) > .event-text > a`
-  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2556&amp;lang=1&amp;MId1=7"><h3 class="event-title">Lossi i Jøssingfjord </h3></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.event:nth-child(3) > .event-date`
   - **HTML:** `<div class="event-date"> <div class="event-date-day">13</div> <div class="event-date-month">des</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.event:nth-child(3) > .event-text > a`
+- **Target:** `.event:nth-child(1) > .event-text > a`
   - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2524&amp;lang=1&amp;MId1=7"><h3 class="event-title">Vi synger julen inn </h3></a>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.event:nth-child(2) > .event-date`
+  - **HTML:** `<div class="event-date"> <div class="event-date-day">14</div> <div class="event-date-month">des</div> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.event:nth-child(2) > .event-text > a`
+  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2461&amp;lang=1&amp;MId1=7"><h3 class="event-title">Julebingo i kultursalen </h3></a>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.event:nth-child(3) > .event-date`
+  - **HTML:** `<div class="event-date"> <div class="event-date-day">15</div> <div class="event-date-month">des</div> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.event:nth-child(3) > .event-text > a`
+  - **HTML:** `<a href="/Kalender/CalendarEvent.aspx?Id=2252&amp;lang=1&amp;MId1=7"><h3 class="event-title">Formiddagstreff</h3></a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_82`

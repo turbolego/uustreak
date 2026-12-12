@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ålgård sokn
 
-**Timestamp:** 2026-12-11T18:48:31.432Z
+**Timestamp:** 2026-12-12T17:26:08.332Z
 **URL:** [https://algard.kirken.no/](https://algard.kirken.no/)
 **Total Violations:** 3
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `html`
-  - **HTML:** `<html lang="nb-NO" dir="ltr" class="wf-opensans-i6-active wf-opensans-i7-active wf-opensans-i3-active wf-opensans-i4-active wf-opensans-i8-active wf-opensans-n4-active wf-opensans-n7-active wf-opensans-n8-active wf-opensans-n3-active wf-op…`
+  - **HTML:** `<html lang="nb-NO" dir="ltr" class="wf-opensans-n7-active wf-opensans-n3-active wf-opensans-n6-active wf-opensans-n4-active wf-opensans-n8-active wf-opensans-i3-active wf-opensans-i7-active wf-opensans-i4-active wf-opensans-i6-active wf-op…`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 
@@ -142,7 +142,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front:nth-child(2) > .calendar-data-front`
-  - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Fredag</div> <div class="calendar-date-front">11.12</div> </div>`
+  - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Søndag</div> <div class="calendar-date-front">13.12</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-time-front`
@@ -150,47 +150,47 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
-  - **HTML:** `<p class="info-text-front"> <a href="/Omoss/Kalender/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=6c7e0efe-0249-44cb-88b3-d6675b9854a7&amp;OccurenceId=472475d3-a28e-45aa-bf64-005aefd48bd6">Kafé Stoppen</a> </p>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
-  - **HTML:** `<span class="calendar-location-front">Kafe Ålgård</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-data-front`
-  - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Søndag</div> <div class="calendar-date-front">13.12</div> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-time-front`
-  - **HTML:** `<div class="event-time-front">kl.11.00</div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
   - **HTML:** `<p class="info-text-front"> <a href="/Omoss/Kalender/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=f3625199-7531-4002-b2ea-ff5e94027bed&amp;OccurenceId=f3625199-7531-4002-b2ea-ff5e94027bed">Vi synger julen inn - felles gudstjeneste…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- **Target:** `.calendar-item-front:nth-child(2) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
   - **HTML:** `<span class="calendar-location-front">Ålgård kirke</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-data-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-data-front`
   - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Tirsdag</div> <div class="calendar-date-front">15.12</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-time-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-time-front`
   - **HTML:** `<div class="event-time-front">kl.17.00</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
   - **HTML:** `<p class="info-text-front"> <a href="/Omoss/Kalender/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=8eae0584-20d0-48d3-9f2e-22096157b855&amp;OccurenceId=8eae0584-20d0-48d3-9f2e-22096157b855">Global kafé</a> </p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+- **Target:** `.calendar-item-front-alt:nth-child(3) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
   - **HTML:** `<span class="calendar-location-front">Kjøkken Ålgård,Kafe Ålgård</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-data-front`
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-data-front`
   - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Onsdag</div> <div class="calendar-date-front">16.12</div> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-time-front`
+  - **HTML:** `<div class="event-time-front">kl.11.00</div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
+  - **HTML:** `<p class="info-text-front"> <a href="/Omoss/Kalender/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=456f2199-8749-458a-ada4-d3a018b2b1cf&amp;OccurenceId=456f2199-8749-458a-ada4-d3a018b2b1cf">Babysang</a> </p>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.calendar-item-front:nth-child(4) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
+  - **HTML:** `<span class="calendar-location-front">Ungdomskjelleren</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-data-front`
+  - **HTML:** `<div class="calendar-data-front"> <div class="calendar-day-front">Fredag</div> <div class="calendar-date-front">18.12</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-time-front`
@@ -198,10 +198,10 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-info-front > .info-text-front`
-  - **HTML:** `<p class="info-text-front"> <a href="/Omoss/Kalender/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=456f2199-8749-458a-ada4-d3a018b2b1cf&amp;OccurenceId=456f2199-8749-458a-ada4-d3a018b2b1cf">Babysang</a> </p>`
+  - **HTML:** `<p class="info-text-front"> <a href="/Omoss/Kalender/Kalenderdetaljer?Publish=Polo&amp;Att=Nei&amp;EventId=6c7e0efe-0249-44cb-88b3-d6675b9854a7&amp;OccurenceId=37bbba7c-f83c-4c74-801a-e6c2592b36cd">Kafé Stoppen</a> </p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.calendar-item-front-alt:nth-child(5) > .calendar-event-front > .event-front > .event-info-front > .calendar-kategori-front > a > .calendar-location-front`
-  - **HTML:** `<span class="calendar-location-front">Ungdomskjelleren</span>`
+  - **HTML:** `<span class="calendar-location-front">Kafe Ålgård</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

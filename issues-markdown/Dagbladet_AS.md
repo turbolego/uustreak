@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dagbladet AS
 
-**Timestamp:** 2026-12-11T17:51:29.251Z
+**Timestamp:** 2026-12-12T16:42:12.933Z
 **URL:** [https://www.dagbladet.no/](https://www.dagbladet.no/)
 **Total Violations:** 6
 
@@ -33,8 +33,8 @@
 
 #### Affected Elements:
 
-- **Target:** `.bg-black.color_mobile_bg-black.content > a[rel=""][itemprop="url"] > .kicker.below.hasTextColor > .kicker-content`
-  - **HTML:** `<div class="kicker-content">FROLAND:</div>`
+- **Target:** `.hasTextColor > .kicker-content`
+  - **HTML:** `<div class="kicker-content">SKYTING I USA:</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.28 (foreground color: #eb0000, background color: #1f0000, font size: 13.5pt (18px), font weight: bold). Expected contrast ratio of 4.5:1
 
 
@@ -50,7 +50,7 @@
 #### Affected Elements:
 
 - **Target:** `.row_header_text`
-  - **HTML:** `<h5 class="row_header_text large-12 small-12 align-left mobile_text_align_align-left"><span class="lab-row-header-title">THOMAS QUICK ER DØD:</span></h5>`
+  - **HTML:** `<h5 class="row_header_text large-12 small-12 "><span class="lab-row-header-title">EKSPLOSJONER I SERBIA:</span></h5>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 
@@ -65,11 +65,11 @@
 
 #### Affected Elements:
 
-- **Target:** `article[data-tag="kronikk,debatt,meninger"] > .bg-white.color_mobile_bg-white.content > a[rel=""][itemprop="url"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"]`
-  - **HTML:** `<img itemprop="image" src="https://image.dagbladet.no/?imageId=85543680&amp;y=3.98&amp;cropw=64.8&amp;whRatio=0.67&amp;x=11.23&amp;bbRatio=1&amp;croph=54.05&amp;width=90&amp;height=90">`
+- **Target:** `article[data-instance="85544179"] > .bg-white.color_mobile_bg-white.hasContentPadding > a[rel=""][itemprop="url"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"]`
+  - **HTML:** `<img itemprop="image" src="https://image.dagbladet.no/?imageId=85544187&amp;y=16.08&amp;cropw=100&amp;whRatio=0.67&amp;bbRatio=1&amp;croph=49.88&amp;width=90&amp;height=90">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `article[data-site-alias="borsen"] > .bg-white.color_mobile_bg-white.content > a[rel=""][itemprop="url"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"]`
+- **Target:** `article[data-instance="85534749"] > .bg-white.color_mobile_bg-white.hasContentPadding > a[rel=""][itemprop="url"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"]`
   - **HTML:** `<img itemprop="image" src="https://image.dagbladet.no/?imageId=84628061&amp;width=90&amp;height=90">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 

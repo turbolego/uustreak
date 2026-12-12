@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bladet Vesterålen AS
 
-**Timestamp:** 2026-12-11T17:46:57.712Z
+**Timestamp:** 2026-12-12T16:37:42.659Z
 **URL:** [https://www.blv.no/](https://www.blv.no/)
 **Total Violations:** 10
 
@@ -98,7 +98,7 @@
 #### Affected Elements:
 
 - **Target:** `brick-carousel-v3[data-slides="20"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
-  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-94db1628-e8c0-41f8-8e31-9e2674dabe22">`
+  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-5b55071e-3104-4db6-a852-19c48f657eff">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 

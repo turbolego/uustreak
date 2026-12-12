@@ -1,6 +1,6 @@
 # WCAG Violations Report for Færder nasjonalparksenter IKS
 
-**Timestamp:** 2026-12-11T18:08:13.874Z
+**Timestamp:** 2026-12-12T16:58:41.197Z
 **URL:** [https://ferdernasjonalpark.no/](https://ferdernasjonalpark.no/)
 **Total Violations:** 7
 
@@ -41,11 +41,11 @@
 
 #### Affected Elements:
 
-- **Target:** `#gt-wrapper-75907326 > a[title="English"][data-gt-lang="en"][aria-label="English"]`
+- **Target:** `#gt-wrapper-10178551 > a[title="English"][data-gt-lang="en"][aria-label="English"]`
   - **HTML:** `<a href="#" title="English" data-gt-lang="en" aria-label="English" class="glink nturl notranslate">EN</a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#gt-wrapper-75907326 > .gt-current-lang[title="Norwegian"][data-gt-lang="no"]`
+- **Target:** `#gt-wrapper-10178551 > .gt-current-lang[title="Norwegian"][data-gt-lang="no"]`
   - **HTML:** `<a href="#" title="Norwegian" data-gt-lang="no" aria-label="Norwegian" class="glink nturl notranslate gt-current-lang">NO</a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 

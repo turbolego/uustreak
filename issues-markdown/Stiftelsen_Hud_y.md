@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stiftelsen Hudøy
 
-**Timestamp:** 2026-12-11T18:19:41.924Z
+**Timestamp:** 2026-12-12T17:00:32.528Z
 **URL:** [https://hudoy.no/](https://hudoy.no/)
 **Total Violations:** 5
 
@@ -30,7 +30,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 1.86 (foreground color: #000000, background color: #00414f, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.av-countdown-time`
-  - **HTML:** `<span class="av-countdown-time " data-upate-width="days" style="">191</span>`
+  - **HTML:** `<span class="av-countdown-time " data-upate-width="days" style="">190</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.41 (foreground color: #c84246, background color: #fff4ce, font size: 16.5pt (22px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.av-countdown-time-label`
@@ -50,7 +50,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe`
-  - **HTML:** `<iframe src="//player.vimeo.com/video/1035582714?portrait=0&amp;byline=0&amp;title=0&amp;badge=0&amp;loop=1&amp;autopause=0&amp;api=1&amp;rel=0&amp;player_id=player_330_738710406_1279478245&amp;color=00414f"></iframe>`
+  - **HTML:** `<iframe src="//player.vimeo.com/video/1035582714?portrait=0&amp;byline=0&amp;title=0&amp;badge=0&amp;loop=1&amp;autopause=0&amp;api=1&amp;rel=0&amp;player_id=player_330_47743887_58277473&amp;color=00414f"></iframe>`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 

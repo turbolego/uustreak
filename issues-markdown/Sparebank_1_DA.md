@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sparebank 1 DA
 
-**Timestamp:** 2026-12-11T18:13:53.788Z
+**Timestamp:** 2026-12-12T16:52:48.751Z
 **URL:** [https://www.sparebank1.no/nb/bank/privat.html](https://www.sparebank1.no/nb/bank/privat.html)
 **Total Violations:** 3
 
@@ -34,7 +34,7 @@
 #### Affected Elements:
 
 - **Target:** `.background`
-  - **HTML:** `<a class="background mod-image campaign-bg__img campaign-img--track" href="https://www.sparebank1.no/nb/bank/privat/daglig-bruk/mobilbank.html?icid=forside;;mobilbank;;hovedbanner;;felles-norges-beste-2026;;privat">`
+  - **HTML:** `<a class="background mod-image campaign-bg__img campaign-img--track" href="https://www.sparebank1.no/nb/bank/privat/sparing/spare-pa-konto/bsu/fyll-opp-bsu-for-nyttar.html?icid=forside;;bsu;;hovedbanner;;sb1u_fellesjul-jenteoghund2;;privat…`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 

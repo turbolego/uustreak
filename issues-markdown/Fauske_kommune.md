@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fauske kommune
 
-**Timestamp:** 2026-12-11T18:02:01.598Z
+**Timestamp:** 2026-12-12T16:52:33.775Z
 **URL:** [https://www.fauske.kommune.no/](https://www.fauske.kommune.no/)
 **Total Violations:** 2
 

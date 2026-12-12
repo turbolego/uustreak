@@ -1,8 +1,8 @@
 # WCAG Violations Report for TietoEVRY
 
-**Timestamp:** 2026-12-11T18:29:41.798Z
+**Timestamp:** 2026-12-12T17:09:05.869Z
 **URL:** [https://www.tieto.com/no/](https://www.tieto.com/no/)
-**Total Violations:** 3
+**Total Violations:** 2
 
 ## Violation Details
 
@@ -68,20 +68,4 @@
 - **Target:** `.md\:gap-6.gap-4.h-full > .md\:gap-6.gap-4`
   - **HTML:** `<nav class="flex h-full items-center gap-4 md:gap-6">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
-
-
-### All page content should be contained by landmarks
-
-- **Impact:** moderate
-- **Description:** Ensure all page content is contained by landmarks
-- **Source:** Embedded code from OneTrust
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
-- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#onetrust-banner-sdk`
-  - **HTML:** `<div id="onetrust-banner-sdk" class="otCenterRounded default vertical-align-content" tabindex="0" aria-label="We use cookies">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

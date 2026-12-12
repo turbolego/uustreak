@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jomfruland nasjonalpark
 
-**Timestamp:** 2026-12-11T18:22:10.045Z
+**Timestamp:** 2026-12-12T17:12:33.065Z
 **URL:** [https://jomfrulandnasjonalpark.no/](https://jomfrulandnasjonalpark.no/)
 **Total Violations:** 9
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `#brxe-abktgh`
-  - **HTML:** `<div id="brxe-abktgh" class="brxe-text-basic" data-interactions="[{"id":"bseggj","tri..." data-interaction-id="597cc3" data-brx-toggle-offc...="true" tabindex="0" aria-expanded="false" aria-label="Åpne">`
+  - **HTML:** `<div id="brxe-abktgh" class="brxe-text-basic" data-interactions="[{"id":"bseggj","tri..." data-interaction-id="a81b4e" data-brx-toggle-offc...="true" tabindex="0" aria-expanded="false" aria-label="Åpne">`
   - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-expanded="false"
 
 
@@ -34,7 +34,7 @@
 #### Affected Elements:
 
 - **Target:** `#brxe-abktgh`
-  - **HTML:** `<div id="brxe-abktgh" class="brxe-text-basic" data-interactions="[{"id":"bseggj","tri..." data-interaction-id="597cc3" data-brx-toggle-offc...="true" tabindex="0" aria-expanded="false" aria-label="Åpne">`
+  - **HTML:** `<div id="brxe-abktgh" class="brxe-text-basic" data-interactions="[{"id":"bseggj","tri..." data-interaction-id="a81b4e" data-brx-toggle-offc...="true" tabindex="0" aria-expanded="false" aria-label="Åpne">`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.83 (foreground color: #ffffff, background color: #089191, font size: 14.7pt (19.572px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#brxe-elxjkq > .lang-item-4.lang-item-nb.current-lang > a[hreflang$="nb-NO"][aria-current="true"][lang="nb-NO"]`

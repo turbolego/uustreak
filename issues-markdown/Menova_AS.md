@@ -1,6 +1,6 @@
 # WCAG Violations Report for Menova AS
 
-**Timestamp:** 2026-12-10T13:39:06.673Z
+**Timestamp:** 2026-12-12T16:26:55.993Z
 **URL:** [https://menova.menova.no/](https://menova.menova.no/)
 **Total Violations:** 5
 
@@ -74,7 +74,7 @@
 #### Affected Elements:
 
 - **Target:** `.et_pb_lightbox_image`
-  - **HTML:** `<a href="https://menova-static.menova.no/wp-content/uploads/2026/10/vekstgaven_nett.png?media=1796300221" class="et_pb_lightbox_image" title="" role="link">`
+  - **HTML:** `<a href="https://menova.menova.no/wp-content/uploads/2026/10/vekstgaven_nett.png" class="et_pb_lightbox_image" title="" role="link">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.et_pb_image_9 > a[target="_blank"][role="link"]`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nibio - norsk institutt for bioøkonomi
 
-**Timestamp:** 2026-12-11T17:42:16.197Z
+**Timestamp:** 2026-12-12T16:30:01.117Z
 **URL:** [https://nibio.no/](https://nibio.no/)
 **Total Violations:** 3
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `h5`
-  - **HTML:** `<h5>Gammel kunnskap kan være nøkkelen til å bevare seterlandskapet</h5>`
+  - **HTML:** `<h5>Finner lite rester av plantevernmidler i norskprodusert mat</h5>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 - **Target:** `article:nth-child(1) > a > .date-wrapper > h4`

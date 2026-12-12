@@ -1,6 +1,6 @@
 # WCAG Violations Report for Øystre slidre kommune
 
-**Timestamp:** 2026-12-11T18:55:09.338Z
+**Timestamp:** 2026-12-12T17:29:41.449Z
 **URL:** [https://www.oystre-slidre.kommune.no/](https://www.oystre-slidre.kommune.no/)
 **Total Violations:** 5
 
@@ -26,27 +26,59 @@
 
 - **Impact:** serious
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Source:** Embedded code from Innhold i iframe
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 4
+- **Count:** 12
 
 #### Affected Elements:
 
+- **Target:** `h3 > span`
+  - **HTML:** `<span>Kokepåbod på vatn frå Ole vassverk</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 13.2pt (17.6px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.area-message-list-item__content > p:nth-child(1)`
+  - **HTML:** `<p>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `p:nth-child(1) > strong`
+  - **HTML:** `<strong>kokepåbod </strong>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="12829"]`
+  - **HTML:** `<a class="InnholdLinkTekst link-webpage external-link external" href="https://www.fhi.no/sm/drikkevann/rad/kokevarsel/" data-id="12829">Her er lenke frå FHI om kva du bør gjere når du får beskjed om å koke vatnet.</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.il-heading`
+  - **HTML:** `<h3 class="il-heading il-heading--h3">Boil Water Advisory for Ole Waterworks</h3>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `p:nth-child(4)`
+  - **HTML:** `<p style="margin-left:0px;">`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `p:nth-child(4) > strong`
+  - **HTML:** `<strong>boil water advisory</strong>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="12830"]`
+  - **HTML:** `<a class="InnholdLinkTekst link-webpage external-link external" href="https://www.fhi.no/en/in/drinking-water/rad/hva-bor-du-gjore-nar-du-far-kokevarsel-fra-vannverket/" data-id="12830">`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
 - **Target:** `iframe[data-load-src$="true"], tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Øystre Slidre Frivilligsentral</td>`
+  - **HTML:** `<td class="g-color-primary">Gapahuken filmklubb</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(2) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Treffpunkt Heggenes</td>`
+  - **HTML:** `<td class="g-color-primary">Hegge stavkyrkje - Hegge sokn</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(3) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Øystre Slidre Folkebibliotek</td>`
+  - **HTML:** `<td class="g-color-primary">Frisklivssentralen i Øystre Slidre</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(4) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Frisklivssentralen i Øystre Slidre</td>`
+  - **HTML:** `<td class="g-color-primary">Øystre Slidre Folkebibliotek</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 
@@ -93,9 +125,13 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 19
+- **Count:** 20
 
 #### Affected Elements:
+
+- **Target:** `#alert-box`
+  - **HTML:** `<div id="alert-box">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_41 > h2`
   - **HTML:** `<h2 class="webPartTittel"> <span>Søk</span> </h2>`
@@ -133,8 +169,8 @@
   - **HTML:** `<div class="event-date"> <div class="event-date-month">des</div> <div class="event-date-day">15</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.event:nth-child(1) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16405&amp;lang=11&amp;MId1=8">Sakkunnig skattetakstnemnd</a></h3>`
+- **Target:** `.event:nth-child(1) > .event-text > .event-title`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16445&amp;lang=11&amp;MId1=8">Sakkunnig skattetakstnemnd</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(1) > .event-text > .event-location`
@@ -145,8 +181,8 @@
   - **HTML:** `<div class="event-date"> <div class="event-date-month">des</div> <div class="event-date-day">17</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.event:nth-child(2) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16390&amp;lang=11&amp;MId1=8">Kommunestyret</a></h3>`
+- **Target:** `.event:nth-child(2) > .event-text > .event-title`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16430&amp;lang=11&amp;MId1=8">Kommunestyret</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(2) > .event-text > .event-location`
