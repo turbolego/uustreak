@@ -1,0 +1,38 @@
+{
+  "project": "OBOS Eiendomsmeglere AS",
+  "timestamp": "2026-12-12T16:37:36.726Z",
+  "url": "https://www.obos.no/",
+  "total_violations": 1,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<div class=\"mt-4 justify-end md:mt-6 flex justify-end gap-x-2\" data-slot=\"carousel-controls\" aria-hidden=\"true\">",
+          "target": [
+            ".mt-4"
+          ],
+          "failureSummary": "Fix all of the following:\n  Focusable content should be disabled, be removed from the DOM, or not be hidden with aria-hidden"
+        }
+      ]
+    }
+  ]
+}
