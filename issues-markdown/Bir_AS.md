@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bir AS
 
-**Timestamp:** 2026-12-12T16:36:47.425Z
+**Timestamp:** 2026-12-13T12:14:22.796Z
 **URL:** [https://bir.no/](https://bir.no/)
 **Total Violations:** 1
 
@@ -10,14 +10,10 @@
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `#alert-line`
-  - **HTML:** `<div id="alert-line">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
+- `#alert-line`
