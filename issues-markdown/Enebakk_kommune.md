@@ -1,6 +1,6 @@
 # WCAG Violations Report for Enebakk kommune
 
-**Timestamp:** 2026-12-13T12:28:47.947Z
+**Timestamp:** 2026-12-14T21:42:35.216Z
 **URL:** [https://www.enebakk.kommune.no/](https://www.enebakk.kommune.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kristiansund kommune
 
-**Timestamp:** 2026-12-13T12:58:21.384Z
+**Timestamp:** 2026-12-14T21:55:19.562Z
 **URL:** [https://www.kristiansund.kommune.no/](https://www.kristiansund.kommune.no/)
 **Total Violations:** 1
 

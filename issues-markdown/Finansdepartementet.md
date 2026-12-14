@@ -1,6 +1,6 @@
 # WCAG Violations Report for Finansdepartementet
 
-**Timestamp:** 2026-12-13T12:31:58.484Z
+**Timestamp:** 2026-12-14T21:45:03.421Z
 **URL:** [https://finanspolitikkutvalget.no/](https://finanspolitikkutvalget.no/)
 **Total Violations:** 1
 

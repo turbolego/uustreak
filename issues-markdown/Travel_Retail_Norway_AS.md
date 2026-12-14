@@ -1,6 +1,6 @@
 # WCAG Violations Report for Travel Retail Norway AS
 
-**Timestamp:** 2026-12-13T13:51:19.721Z
+**Timestamp:** 2026-12-14T22:20:31.739Z
 **URL:** [https://www.tax-free.no/no/](https://www.tax-free.no/no/)
 **Total Violations:** 9
 
@@ -50,7 +50,7 @@
 - **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 38
+- **Count:** 40
 
 #### Affected Elements:
 
@@ -60,6 +60,7 @@
 - `#scrollable_viewport_20 > trn-product-card:nth-child(1) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
 - `#scrollable_viewport_20 > trn-product-card:nth-child(2) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
 - `#scrollable_viewport_20 > trn-product-card:nth-child(3) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
+- `#scrollable_viewport_20 > trn-product-card:nth-child(4) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
 - `#scrollable_viewport_20 > trn-product-card:nth-child(5) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
 - `#scrollable_viewport_20 > trn-product-card:nth-child(6) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
 - `#scrollable_viewport_20 > trn-product-card:nth-child(7) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
@@ -74,6 +75,7 @@
 - `#scrollable_viewport_22 > trn-product-card:nth-child(8) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
 - `#scrollable_viewport_22 > trn-product-card:nth-child(9) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
 - `#scrollable_viewport_24 > trn-product-card:nth-child(1) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
+- `#scrollable_viewport_24 > trn-product-card:nth-child(2) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
 - `#scrollable_viewport_24 > trn-product-card:nth-child(3) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
 - `#scrollable_viewport_24 > trn-product-card:nth-child(4) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
 - `#scrollable_viewport_24 > trn-product-card:nth-child(5) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`

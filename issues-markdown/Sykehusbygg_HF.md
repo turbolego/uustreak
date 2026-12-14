@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sykehusbygg HF
 
-**Timestamp:** 2026-12-13T13:38:51.257Z
+**Timestamp:** 2026-12-14T22:18:09.005Z
 **URL:** [https://www.sykehusbygg.no/](https://www.sykehusbygg.no/)
 **Total Violations:** 1
 

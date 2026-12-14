@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sporveien AS
 
-**Timestamp:** 2026-12-13T13:15:08.173Z
+**Timestamp:** 2026-12-14T22:12:47.239Z
 **URL:** [https://www.sporveien.no/](https://www.sporveien.no/)
 **Total Violations:** 4
 

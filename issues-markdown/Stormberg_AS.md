@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stormberg AS
 
-**Timestamp:** 2026-12-13T13:30:40.229Z
+**Timestamp:** 2026-12-14T22:14:43.392Z
 **URL:** [https://www.stormberg.com/no](https://www.stormberg.com/no)
 **Total Violations:** 7
 
@@ -30,35 +30,35 @@
 #### Affected Elements:
 
 - `.h2.e0.e1 > div > div`
-- `a[href$="dagskupp"]`
-- `a[aria-label="Nordtoppen vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Nordtoppen vinterjakke"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `li:nth-child(2) > .ic.id[aria-label="Nordlys termodress"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `li:nth-child(2) > .ic.id[aria-label="Nordlys termodress"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `a[aria-label="Nordlia thermo vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Nordlia thermo vinterjakke"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `a[aria-label="Hardanger ullgenser"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Hardanger ullgenser"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `li:nth-child(5) > .ic.id[aria-label="Nordlys termodress"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `li:nth-child(5) > .ic.id[aria-label="Nordlys termodress"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `a[aria-label="Nordvik ull tøffel"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Nordvik ull tøffel"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `a[aria-label="Tøyen boot"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Tøyen boot"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Grefsen vanntett vinterstøvel"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Grefsen vanntett vinterstøvel"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `a[aria-label="Røros IceTrack vanntett tursko"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `a[aria-label="Røros IceTrack vanntett tursko"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `li:nth-child(3) > .ic.id[aria-label="Majorstua vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `li:nth-child(3) > .ic.id[aria-label="Majorstua vinterjakke"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `li:nth-child(4) > .ic.id[aria-label="Majorstua vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `li:nth-child(4) > .ic.id[aria-label="Majorstua vinterjakke"] > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `div:nth-child(8) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.ip.iq`
-- `div:nth-child(8) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jd.i0.bd`
-- `a[aria-label="Voss 2-lags ullongs"] > .ih.bc.bd > .io.im.y > .gz.ip.iq`
+- `.h4.am.ap`
+- `li:nth-child(1) > .ic.id[aria-label="Hardanger ullgenser"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `li:nth-child(1) > .ic.id[aria-label="Hardanger ullgenser"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `li:nth-child(2) > .ic.id[aria-label="Hardanger ullgenser"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `li:nth-child(2) > .ic.id[aria-label="Hardanger ullgenser"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `li:nth-child(3) > .ic.id[aria-label="Hardanger ullgenser"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `li:nth-child(3) > .ic.id[aria-label="Hardanger ullgenser"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `a[aria-label="Nordlys termodress"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `a[aria-label="Nordlys termodress"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `a[aria-label="Nordlia thermo vinterjakke"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `a[aria-label="Nordlia thermo vinterjakke"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `a[aria-label="Nordvik ull tøffel"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `a[aria-label="Nordvik ull tøffel"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `a[aria-label="Snøfonn fôret boots"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `a[aria-label="Snøfonn fôret boots"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `a[aria-label="Grefsen vanntett vinterstøvel"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `a[aria-label="Grefsen vanntett vinterstøvel"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `li:nth-child(2) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `li:nth-child(2) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `li:nth-child(3) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `li:nth-child(3) > .ic.id[aria-label="Røros IceTrack vanntett tursko"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `div:nth-child(8) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `div:nth-child(8) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `a[aria-label="Snøfonn høy fôret boots"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
+- `a[aria-label="Snøfonn høy fôret boots"] > .c0.c1.hz > div > .h3 > .jf.i0.bd`
+- `a[aria-label="Voss 2-lags ulltrøye barn 8-14"] > .ih.bc.bd > .iv.im.y > .gz.iw.io`
 
 ### Headings should not be empty
 
@@ -86,13 +86,13 @@
 - `div:nth-child(2) > .aq.am.ap > .au.as[width="11"]`
 - `div:nth-child(3) > .aq.am.ap > .au.as[width="11"]`
 - `.hs > .hx.hw.au`
-- `.jv.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jw.ht.hu > .hx.a2.hw`
-- `.jv.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jw.ht.hu > .hx.a2.hw`
-- `.jv.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jw.ht.hu > .hx.a2.hw`
-- `.jy.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jw.ht.hu > .hx.a2.hw`
-- `.jy.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jw.ht.hu > .hx.a2.hw`
-- `a[href$="tilbehor"] > .jw.ht.hu > .hx.a2.hw`
-- `.jy.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jw.ht.hu > .hx.a2.hw`
+- `.ju.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
+- `.ju.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
+- `.ju.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
+- `.jy.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
+- `.jy.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
+- `a[href$="tilbehor"] > .jv.ht.hu > .hx.a2.hw`
+- `.jy.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
 
 ### Elements must have their visible text as part of their accessible name
 
@@ -105,26 +105,26 @@
 #### Affected Elements:
 
 - `button[title="Tom handlekurv"]`
-- `a[aria-label="Nordtoppen vinterjakke"]`
-- `li:nth-child(2) > .ic.id[aria-label="Nordlys termodress"]`
+- `li:nth-child(1) > .ic.id[aria-label="Hardanger ullgenser"]`
+- `li:nth-child(2) > .ic.id[aria-label="Hardanger ullgenser"]`
+- `li:nth-child(3) > .ic.id[aria-label="Hardanger ullgenser"]`
+- `a[aria-label="Nordlys termodress"]`
 - `a[aria-label="Nordlia thermo vinterjakke"]`
-- `a[aria-label="Hardanger ullgenser"]`
-- `li:nth-child(5) > .ic.id[aria-label="Nordlys termodress"]`
 - `a[aria-label="Nordvik ull tøffel"]`
 - `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie`
-- `a[aria-label="Tøyen boot"]`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie`
 - `a[aria-label="Nordlia ull tøffel"]`
+- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie`
+- `a[aria-label="Snøfonn fôret boots"]`
 - `a[aria-label="Grefsen vanntett vinterstøvel"]`
-- `a[aria-label="Røros IceTrack vanntett tursko"]`
-- `li:nth-child(3) > .ic.id[aria-label="Majorstua vinterjakke"]`
-- `li:nth-child(4) > .ic.id[aria-label="Majorstua vinterjakke"]`
-- `div:nth-child(8) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie`
+- `li:nth-child(2) > .ic.id[aria-label="Røros IceTrack vanntett tursko"]`
+- `li:nth-child(3) > .ic.id[aria-label="Røros IceTrack vanntett tursko"]`
+- `div:nth-child(8) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie`
+- `a[aria-label="Snøfonn høy fôret boots"]`
 - `li:nth-child(1) > .ic.id[aria-label="Hemsedal 2-lags ullsett"]`
 - `li:nth-child(2) > .ic.id[aria-label="Hemsedal 2-lags ullsett"]`
 - `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie`
-- `a[aria-label="Voss 2-lags ullongs"]`
-- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie`
+- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie`
+- `a[aria-label="Voss 2-lags ulltrøye barn 8-14"]`
 
 ### Links must have discernible text
 
@@ -137,9 +137,9 @@
 #### Affected Elements:
 
 - `a[href$="vintersalg"]`
-- `.jv.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-- `.jv.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-- `.jv.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.ju.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.ju.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.ju.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
 - `.jy.be.fm:nth-child(1) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
 - `.jy.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
 - `a[href$="tilbehor"]`

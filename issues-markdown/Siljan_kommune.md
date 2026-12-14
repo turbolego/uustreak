@@ -1,6 +1,6 @@
 # WCAG Violations Report for Siljan kommune
 
-**Timestamp:** 2026-12-13T13:08:00.395Z
+**Timestamp:** 2026-12-14T22:09:38.852Z
 **URL:** [https://siljan.kommune.no/](https://siljan.kommune.no/)
 **Total Violations:** 6
 

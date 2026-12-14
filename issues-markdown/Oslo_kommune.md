@@ -1,6 +1,6 @@
 # WCAG Violations Report for Oslo kommune
 
-**Timestamp:** 2026-12-13T12:37:42.928Z
+**Timestamp:** 2026-12-14T22:04:55.164Z
 **URL:** [https://www.oslo.kommune.no/](https://www.oslo.kommune.no/)
 **Total Violations:** 1
 

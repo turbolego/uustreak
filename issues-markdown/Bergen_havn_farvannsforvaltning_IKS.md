@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergen havn farvannsforvaltning IKS
 
-**Timestamp:** 2026-12-13T12:12:37.117Z
+**Timestamp:** 2026-12-14T21:34:50.898Z
 **URL:** [https://www.bergenhavn.no/](https://www.bergenhavn.no/)
 **Total Violations:** 4
 

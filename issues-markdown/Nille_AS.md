@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nille AS
 
-**Timestamp:** 2026-12-13T12:20:25.635Z
+**Timestamp:** 2026-12-14T22:01:12.292Z
 **URL:** [https://www.nille.no/](https://www.nille.no/)
 **Total Violations:** 5
 
@@ -53,7 +53,7 @@
 #### Affected Elements:
 
 - `a[href$="jul/"][title=""][aria-label=""]`
-- `.swiper-slide-prev > a[title=""][aria-label=""][data-discover="true"]`
+- `.swiper-slide-active > a[title=""][aria-label=""][data-discover="true"]`
 - `a[href$="baking/"]`
 
 ### All page content should be contained by landmarks

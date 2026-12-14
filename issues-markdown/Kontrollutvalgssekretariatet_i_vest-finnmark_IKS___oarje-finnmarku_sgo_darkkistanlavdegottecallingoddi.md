@@ -1,8 +1,8 @@
 # WCAG Violations Report for Kontrollutvalgssekretariatet i vest-finnmark IKS – oarje-finnmarku sgo darkkistanlavdegottecallingoddi
 
-**Timestamp:** 2026-12-13T12:56:41.507Z
+**Timestamp:** 2026-12-14T21:56:30.174Z
 **URL:** [https://kusek.no/](https://kusek.no/)
-**Total Violations:** 2
+**Total Violations:** 1
 
 ## Violation Details
 
@@ -17,15 +17,3 @@
 #### Affected Elements:
 
 - `.menu_breakpoint`
-
-### All page content should be contained by landmarks
-
-- **Impact:** moderate
-- **Description:** Ensure all page content is contained by landmarks
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
-- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- `#brx-new-tab-link-description`

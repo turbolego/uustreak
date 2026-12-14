@@ -1,6 +1,6 @@
 # WCAG Violations Report for Skien kommune
 
-**Timestamp:** 2026-12-13T13:09:40.742Z
+**Timestamp:** 2026-12-14T22:10:26.728Z
 **URL:** [https://skien.kommune.no/](https://skien.kommune.no/)
 **Total Violations:** 2
 

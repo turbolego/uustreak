@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norges institusjon for menneskerettigheter
 
-**Timestamp:** 2026-12-13T12:33:23.888Z
+**Timestamp:** 2026-12-14T22:02:53.935Z
 **URL:** [https://www.nhri.no/](https://www.nhri.no/)
 **Total Violations:** 2
 

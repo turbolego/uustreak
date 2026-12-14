@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sokndal kommune
 
-**Timestamp:** 2026-12-13T13:13:53.028Z
+**Timestamp:** 2026-12-14T22:12:02.746Z
 **URL:** [https://www.sokndal.kommune.no/](https://www.sokndal.kommune.no/)
 **Total Violations:** 4
 

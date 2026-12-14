@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sygnir AS
 
-**Timestamp:** 2026-12-13T13:38:26.963Z
+**Timestamp:** 2026-12-14T22:18:06.859Z
 **URL:** [https://www.sygnir.no/](https://www.sygnir.no/)
 **Total Violations:** 3
 

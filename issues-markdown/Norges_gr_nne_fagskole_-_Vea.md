@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norges grønne fagskole - Vea
 
-**Timestamp:** 2026-12-13T12:32:54.378Z
+**Timestamp:** 2026-12-14T22:02:59.137Z
 **URL:** [https://www.vea-fs.no/](https://www.vea-fs.no/)
 **Total Violations:** 8
 
@@ -109,5 +109,5 @@
 - `.e-loop-item-51468`
 - `.e-loop-item-51303`
 - `.e-loop-item-51219`
-- `.e-loop-item-51254`
 - `.e-loop-item-51226`
+- `.e-loop-item-51205`

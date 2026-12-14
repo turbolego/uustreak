@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dagens Næringsliv AS
 
-**Timestamp:** 2026-12-13T12:20:46.684Z
+**Timestamp:** 2026-12-14T21:40:03.876Z
 **URL:** [https://www.dn.no/](https://www.dn.no/)
 **Total Violations:** 11
 
@@ -24,57 +24,61 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 47
+- **Count:** 51
 
 #### Affected Elements:
 
-- `a[data-id="2-1-2087131"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2080648"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2080648"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="2-1-2079667"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2079667"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="2-1-2088113"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2086968"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2087041"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2087041"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(1) > .item-difference-holder.item-difference-holder-increased[data-v-71337a8f=""] > .item-difference.item-percentage.investor-bar__item-difference-increased`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(2) > .item-difference-holder.item-difference-holder-increased[data-v-71337a8f=""] > .item-difference.item-percentage.investor-bar__item-difference-increased`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(3) > .item-difference-holder.item-difference-holder-increased[data-v-71337a8f=""] > .item-difference.item-percentage.investor-bar__item-difference-increased`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(4) > .item-difference-holder.item-difference-holder-increased[data-v-71337a8f=""] > .item-difference.item-percentage.investor-bar__item-difference-increased`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(5) > .item-difference-holder.item-difference-holder-increased[data-v-71337a8f=""] > .item-difference.item-percentage.investor-bar__item-difference-increased`
+- `.dn-image-format-16x9 > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2088648"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2088350"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2088566"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="6-1-FmYOmUer"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
+- `a[data-id="2-1-2084893"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `a[data-id="2-1-2084893"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="2-1-2088766"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2088508"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `.dn-image-format-2x1 > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2084415"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2076426"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
 - `a[data-id="2-1-2076426"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="2-1-2088093"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2069004"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2069004"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="2-1-2086740"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2087470"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2087470"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="6-1-l21M8hKE"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
-- `a[data-id="2-1-2087972"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `.dn-image-format-3x2 > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2078209"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2078209"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="2-1-2051706"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2051706"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="6-1-PPkviWCw"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
+- `a[data-id="2-1-2075884"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `a[data-id="2-1-2075884"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="2-1-2087852"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(3) > article > .kicker > span`
 - `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(4) > article > .kicker > span`
 - `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(5) > article > .kicker > span`
 - `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(6) > article > .kicker > span`
-- `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(7) > article > .kicker > span`
-- `a[data-id="2-1-2088041"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2088080"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2072053"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2072053"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="2-1-2087890"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2078752"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2078752"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="2-1-2079386"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2079386"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="2-1-2087613"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2087938"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2080423"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `a[data-id="2-1-2080423"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="2-1-2083083"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `.dn-image-format-4x3 > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-- `.dn-image-format-4x3 > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-- `a[data-id="6-1-LUfLI0E6"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
+- `a[data-id="2-1-2069004"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `a[data-id="2-1-2069004"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="2-1-2051706"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `a[data-id="2-1-2051706"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="2-1-2087470"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `a[data-id="2-1-2087470"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="2-1-2081171"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `a[data-id="2-1-2081171"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="2-1-2087870"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2088230"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2088226"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2088165"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2088151"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2086051"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `a[data-id="2-1-2086051"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="6-1-FtItOvDM"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
+- `a[data-id="2-1-2088128"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `.dn-image-format-3x2 > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `.dn-image-format-3x2 > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="2-1-2080648"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `a[data-id="2-1-2080648"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="2-1-2078209"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `a[data-id="2-1-2078209"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="2-1-2085558"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+- `a[data-id="2-1-2085558"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="6-1-l21M8hKE"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
 
 ### Elements must have their visible text as part of their accessible name
 
@@ -166,98 +170,83 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 93
+- **Count:** 78
 
 #### Affected Elements:
 
 - `a[href$="investor"][data-v-71337a8f=""] > span[data-v-71337a8f=""]`
-- `.item.item-decreased[data-v-71337a8f=""]:nth-child(1) > .item-holder[data-v-71337a8f=""]`
-- `.item.item-decreased[data-v-71337a8f=""]:nth-child(1) > .item-difference-holder.item-difference-holder-decreased[data-v-71337a8f=""] > .item-difference.item-percentage.item-difference-decreased`
-- `.item.item-decreased[data-v-71337a8f=""]:nth-child(2) > .item-holder[data-v-71337a8f=""]`
-- `.item.item-decreased[data-v-71337a8f=""]:nth-child(2) > .item-difference-holder.item-difference-holder-decreased[data-v-71337a8f=""] > .item-difference.item-percentage.item-difference-decreased`
-- `.item.item-decreased[data-v-71337a8f=""]:nth-child(3) > .item-holder[data-v-71337a8f=""]`
-- `.item.item-decreased[data-v-71337a8f=""]:nth-child(3) > .item-difference-holder.item-difference-holder-decreased[data-v-71337a8f=""] > .item-difference.item-percentage.item-difference-decreased`
-- `.item.item-decreased[data-v-71337a8f=""]:nth-child(4) > .item-holder[data-v-71337a8f=""]`
-- `.item.item-decreased[data-v-71337a8f=""]:nth-child(4) > .item-difference-holder.item-difference-holder-decreased[data-v-71337a8f=""] > .item-difference.item-percentage.item-difference-decreased`
-- `.item.item-decreased[data-v-71337a8f=""]:nth-child(5) > .item-holder[data-v-71337a8f=""]`
-- `.item.item-decreased[data-v-71337a8f=""]:nth-child(5) > .item-difference-holder.item-difference-holder-decreased[data-v-71337a8f=""] > .item-difference.item-percentage.item-difference-decreased`
-- `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(2) > .layout-abb.dn-grid.dn-grid-layout`
-- `a[data-id="2-1-2087749"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-- `a[data-id="2-1-2087749"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-- `a[data-id="2-1-2087749"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="2-1-2087749"] > article[data-teaser_type="cpp-article-dn"] > .meta`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(1) > .item-holder[data-v-71337a8f=""]`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(1) > .item-difference-holder.item-difference-holder-increased[data-v-71337a8f=""] > .item-difference.item-percentage.investor-bar__item-difference-increased`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(2) > .item-holder[data-v-71337a8f=""]`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(2) > .item-difference-holder.item-difference-holder-increased[data-v-71337a8f=""] > .item-difference.item-percentage.investor-bar__item-difference-increased`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(3) > .item-holder[data-v-71337a8f=""]`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(3) > .item-difference-holder.item-difference-holder-increased[data-v-71337a8f=""] > .item-difference.item-percentage.investor-bar__item-difference-increased`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(4) > .item-holder[data-v-71337a8f=""]`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(4) > .item-difference-holder.item-difference-holder-increased[data-v-71337a8f=""] > .item-difference.item-percentage.investor-bar__item-difference-increased`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(5) > .item-holder[data-v-71337a8f=""]`
+- `.item.item-increased[data-v-71337a8f=""]:nth-child(5) > .item-difference-holder.item-difference-holder-increased[data-v-71337a8f=""] > .item-difference.item-percentage.investor-bar__item-difference-increased`
+- `.dn-edition-collection-top > .layout-b.dn-grid.dn-grid-layout:nth-child(2)`
+- `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(3) > .layout-abb.dn-grid.dn-grid-layout`
+- `a[data-id="2-1-nlc_181444"]`
+- `a[data-id="2-1-2087549"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
+- `a[data-id="2-1-2087549"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
+- `a[data-id="2-1-2087549"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+- `a[data-id="2-1-2087549"] > article[data-teaser_type="cpp-article-dn"] > .meta`
+- `a[data-id="2-1-2088350"]`
+- `a[data-id="2-1-2088566"]`
+- `a[data-id="2-1-2088368"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
+- `a[data-id="2-1-2088368"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
+- `a[data-id="2-1-2088368"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+- `a[data-id="2-1-2088368"] > article[data-teaser_type="cpp-article-dn"] > .meta`
+- `a[data-id="6-1-FmYOmUer"] > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
+- `a[data-id="6-1-FmYOmUer"] > article[data-teaser_type="cpp-video-common"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+- `a[data-id="6-1-FmYOmUer"] > article[data-teaser_type="cpp-video-common"] > .meta`
+- `a[data-id="6-1-FmYOmUer"] > article[data-teaser_type="cpp-video-common"] > .badge > span`
+- `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(6)`
+- `a[data-id="2-1-2084893"]`
+- `a[data-id="2-1-2088766"]`
+- `a[data-id="2-1-2088525"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
+- `a[data-id="2-1-2088525"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
+- `a[data-id="2-1-2088525"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+- `a[data-id="2-1-2088525"] > article[data-teaser_type="cpp-article-dn"] > .meta`
+- `.dn-edition-collection-top > .layout-bb.dn-grid.dn-grid-layout`
+- `a[data-id="2-1-nlc_181429"]`
+- `a[data-id="2-1-2087725"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
+- `a[data-id="2-1-2087725"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
+- `a[data-id="2-1-2087725"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+- `a[data-id="2-1-2087725"] > article[data-teaser_type="cpp-article-dn"] > .meta`
+- `a[data-id="2-1-2084415"]`
+- `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(11) > .layout-b.dn-grid.dn-grid-layout`
+- `div[grouptype="Audience Engagement 1"] > .layout-abb.dn-grid.dn-grid-layout`
+- `a[data-id="6-1-mNiK9z0u"] > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
+- `a[data-id="6-1-mNiK9z0u"] > article[data-teaser_type="cpp-video-common"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+- `a[data-id="6-1-mNiK9z0u"] > article[data-teaser_type="cpp-video-common"] > .badge > span`
+- `a[href$="dnjobb.no/"] > span`
+- `.dn-job-button`
+- `.dn-job-carousel`
 - `div[disallowadsbelow="true"]`
+- `dn-video-carousel,.carousel__header`
+- `div[grouptype="Audience Engagement 2"]`
+- `a[data-id="2-1-2087685"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
+- `a[data-id="2-1-2087685"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
+- `a[data-id="2-1-2087685"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+- `a[data-id="2-1-2087685"] > article[data-teaser_type="cpp-article-dn"] > .meta`
+- `a[data-id="2-1-2087870"]`
+- `a[data-id="2-1-2088230"]`
+- `.layout-b.dn-grid.dn-grid-layout:nth-child(21)`
+- `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(22)`
 - `a[data-id="6-1-FtItOvDM"] > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
 - `a[data-id="6-1-FtItOvDM"] > article[data-teaser_type="cpp-video-common"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+- `a[data-id="6-1-FtItOvDM"] > article[data-teaser_type="cpp-video-common"] > .meta`
 - `a[data-id="6-1-FtItOvDM"] > article[data-teaser_type="cpp-video-common"] > .badge > span`
-- `a[data-id="2-1-2088113"]`
-- `a[data-id="2-1-2086968"]`
-- `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(5) > .layout-bb.dn-grid.dn-grid-layout`
-- `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(7) > .layout-abb.dn-grid.dn-grid-layout`
-- `a[data-id="2-1-2087638"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-- `a[data-id="2-1-2087638"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-- `a[data-id="2-1-2087638"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="2-1-2087638"] > article[data-teaser_type="cpp-article-dn"] > .meta`
-- `.brand-secondary[allowads="false"][disallowadsbelow="false"]`
-- `a[data-id="2-1-2086740"]`
-- `a[data-id="2-1-2087470"]`
+- `a[data-id="2-1-2088128"]`
+- `.dn-image-format-3x2`
+- `div[grouptype="Audience Engagement 3"] > .layout-bba.dn-grid.dn-grid-layout`
 - `a[data-id="6-1-l21M8hKE"] > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
 - `a[data-id="6-1-l21M8hKE"] > article[data-teaser_type="cpp-video-common"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
 - `a[data-id="6-1-l21M8hKE"] > article[data-teaser_type="cpp-video-common"] > .meta`
 - `a[data-id="6-1-l21M8hKE"] > article[data-teaser_type="cpp-video-common"] > .badge > span`
-- `a[data-id="2-1-2087187"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-- `a[data-id="2-1-2087187"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-- `a[data-id="2-1-2087187"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="2-1-2087187"] > article[data-teaser_type="cpp-article-dn"] > .meta`
-- `a[data-id="2-1-2087852"]`
-- `a[data-id="2-1-2087972"]`
-- `.dn-teaser-card-b\+ > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
-- `.dn-teaser-card-b\+ > article[data-teaser_type="cpp-video-common"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `.dn-teaser-card-b\+ > article[data-teaser_type="cpp-video-common"] > .badge > span`
-- `div[grouptype="Audience Engagement 1"] > .layout-abb.dn-grid.dn-grid-layout`
-- `a[data-id="6-1-PPkviWCw"] > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
-- `a[data-id="6-1-PPkviWCw"] > article[data-teaser_type="cpp-video-common"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="6-1-PPkviWCw"] > article[data-teaser_type="cpp-video-common"] > .meta`
-- `a[data-id="6-1-PPkviWCw"] > article[data-teaser_type="cpp-video-common"] > .badge > span`
-- `a[href$="dnjobb.no/"] > span`
-- `.dn-job-button`
-- `.dn-job-carousel`
-- `.dn-edition-collection-top > .layout-bba.dn-grid.dn-grid-layout`
-- `dn-video-carousel,.carousel__header`
-- `a[data-id="2-1-2087890"]`
-- `a[data-id="2-1-2087208"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-- `a[data-id="2-1-2087208"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-- `a[data-id="2-1-2087208"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="2-1-2087208"] > article[data-teaser_type="cpp-article-dn"] > .meta`
-- `a[data-id="2-1-2087651"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-- `a[data-id="2-1-2087651"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-- `a[data-id="2-1-2087651"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="2-1-2087651"] > article[data-teaser_type="cpp-article-dn"] > .meta`
-- `a[data-id="2-1-2078752"]`
-- `a[data-id="2-1-2079386"]`
-- `a[data-id="2-1-2085079"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-- `a[data-id="2-1-2085079"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-- `a[data-id="2-1-2085079"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="2-1-2085079"] > article[data-teaser_type="cpp-article-dn"] > .meta`
-- `a[data-id="2-1-2085856"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-- `a[data-id="2-1-2085856"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-- `a[data-id="2-1-2085856"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="2-1-2085856"] > article[data-teaser_type="cpp-article-dn"] > .meta`
-- `a[data-id="2-1-2087613"]`
-- `a[data-id="2-1-2087655"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-- `a[data-id="2-1-2087655"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-- `a[data-id="2-1-2087655"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="2-1-2087655"] > article[data-teaser_type="cpp-article-dn"] > .meta`
-- `a[data-id="2-1-2087938"]`
-- `.layout-ab.dn-grid.dn-grid-layout:nth-child(1)`
-- `.dn-image-format-4x3`
-- `a[data-id="6-1-LUfLI0E6"] > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
-- `article[data-teaser_type="cpp-video-common"] > .kicker`
-- `a[data-id="6-1-LUfLI0E6"] > article[data-teaser_type="cpp-video-common"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="6-1-LUfLI0E6"] > article[data-teaser_type="cpp-video-common"] > .meta`
-- `a[data-id="6-1-LUfLI0E6"] > article[data-teaser_type="cpp-video-common"] > .badge > span`
 - `.readmore > span`
-- `#sub-footer,.sticky-footer__content`
 - `.ot-bnr-logo`
 - `#onetrust-policy-title`
 - `.ot-b-addl-desc`

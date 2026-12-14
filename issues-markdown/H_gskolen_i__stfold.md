@@ -1,6 +1,6 @@
 # WCAG Violations Report for Høgskolen i østfold
 
-**Timestamp:** 2026-12-13T12:48:13.299Z
+**Timestamp:** 2026-12-14T21:50:26.196Z
 **URL:** [https://www.hiof.no/](https://www.hiof.no/)
 **Total Violations:** 2
 

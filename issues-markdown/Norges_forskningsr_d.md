@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norges forskningsråd
 
-**Timestamp:** 2026-12-13T12:32:41.440Z
+**Timestamp:** 2026-12-14T22:03:37.428Z
 **URL:** [https://www.forskningsradet.no/](https://www.forskningsradet.no/)
 **Total Violations:** 7
 
@@ -28,7 +28,7 @@
 
 #### Affected Elements:
 
-- `.message-global--container.message-global--container--is-open:nth-child(1) > .message-global.content-container.content-container--theme-wide > .message-global--open-button[aria-label="Skjul"][type="button"]`
+- `.message-global--theme-red > .message-global.content-container.content-container--theme-wide > .message-global--open-button[aria-label="Skjul"][type="button"]`
 
 ### Heading levels should only increase by one
 
@@ -52,7 +52,7 @@
 
 #### Affected Elements:
 
-- `.message-global--container.message-global--container--is-open:nth-child(1) > .message-global.content-container.content-container--theme-wide > .message-global--open-button[aria-label="Skjul"][type="button"]`
+- `.message-global--theme-red > .message-global.content-container.content-container--theme-wide > .message-global--open-button[aria-label="Skjul"][type="button"]`
 
 ### Document should not have more than one banner landmark
 
@@ -89,5 +89,5 @@
 
 #### Affected Elements:
 
-- `.message-global--container.message-global--container--is-open:nth-child(1) > .message-global.content-container.content-container--theme-wide > .message-global--collapse.message-global--collapse--use-intrinsic-height > .message-global--collapse-inner > .html-string`
-- `.message-global--container.message-global--container--is-open:nth-child(1) > .message-global.content-container.content-container--theme-wide > .message-global--collapse.message-global--collapse--use-intrinsic-height > .message-global--collapse-inner > .message-global--navigation > .message-global--navigation-of`
+- `.message-global--theme-red > .message-global.content-container.content-container--theme-wide > .message-global--collapse.message-global--collapse--use-intrinsic-height > .message-global--collapse-inner > .html-string`
+- `.message-global--theme-red > .message-global.content-container.content-container--theme-wide > .message-global--collapse.message-global--collapse--use-intrinsic-height > .message-global--collapse-inner > .message-global--navigation > .message-global--navigation-of`

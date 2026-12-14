@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jobzone Norge AS
 
-**Timestamp:** 2026-12-13T12:52:16.186Z
+**Timestamp:** 2026-12-14T21:52:41.509Z
 **URL:** [https://jobzone.no/](https://jobzone.no/)
 **Total Violations:** 6
 
@@ -24,10 +24,10 @@
 - `.candidate-image > div > div > .container-fluid.frontpage > div:nth-child(1) > span`
 - `.company-tab`
 - `.candidate-container > div > div:nth-child(1) > .block-wrapper.is-tablet.columns > .is-half-tablet.column:nth-child(2) > .box.is-mobile > .left-arrow.link.rusty-red > .rusty-red`
-- `.buttons-href-button[href="/ledige-stillinger/74457"]`
-- `.buttons-href-button[href="/ledige-stillinger/74456"]`
-- `.buttons-href-button[href="/ledige-stillinger/74455"]`
-- `.buttons-href-button[href="/ledige-stillinger/74454"]`
+- `.buttons-href-button[href="/ledige-stillinger/74452"]`
+- `.buttons-href-button[href="/ledige-stillinger/74458"]`
+- `.buttons-href-button[href="/ledige-stillinger/74399"]`
+- `.buttons-href-button[href="/ledige-stillinger/74459"]`
 - `.button-component`
 - `.information > section > .main-menu-wrapper > .top-menu:nth-child(1) > .jobseeker.is-marginless.is-multiline > h5`
 - `.information > section > .main-menu-wrapper > .top-menu:nth-child(1) > .company.is-marginless.colums > h5`
@@ -81,10 +81,10 @@
 - `.page-link.colums:nth-child(3) > a[href$="avdelinger/"] > .is-mobile.columns > .page-link-arrow.is-narrow.column > .rotate[src$="arrow-down.svg"]`
 - `.candidate-container > div > div:nth-child(1) > .block-wrapper.is-tablet.columns > .is-half-tablet.column:nth-child(1) > .job-search-helper > .page-link.colums:nth-child(4) > a > .is-mobile.columns > .page-link-icon.is-narrow.column > img`
 - `.candidate-container > div > div:nth-child(1) > .block-wrapper.is-tablet.columns > .is-half-tablet.column:nth-child(1) > .job-search-helper > .page-link.colums:nth-child(4) > a > .is-mobile.columns > .page-link-arrow.is-narrow.column > .rotate[src$="arrow-down.svg"]`
-- `div[data-position-id="74457"] > img`
-- `div[data-position-id="74456"] > img`
-- `div[data-position-id="74455"] > img`
-- `div[data-position-id="74454"] > img`
+- `div[data-position-id="74452"] > img`
+- `div[data-position-id="74458"] > img`
+- `div[data-position-id="74399"] > img`
+- `div[data-position-id="74459"] > img`
 - `img[src$="House.svg"]`
 - `.is-6.is-12-mobile.column:nth-child(2) > img[src$="Article.svg"][type="image/svg+xml"]`
 - `.information > section > .main-menu-wrapper > .about-us.top-menu.is-marginless > .is-6.is-12-mobile.column:nth-child(3) > img[type="image/svg+xml"]`

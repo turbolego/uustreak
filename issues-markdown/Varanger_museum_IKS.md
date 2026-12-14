@@ -1,6 +1,6 @@
 # WCAG Violations Report for Varanger museum IKS
 
-**Timestamp:** 2026-12-13T14:02:53.211Z
+**Timestamp:** 2026-12-14T22:23:16.940Z
 **URL:** [https://www.varangermuseum.no/](https://www.varangermuseum.no/)
 **Total Violations:** 5
 
@@ -70,8 +70,8 @@
 - `#slider > .idium-section-header.screenreader-container`
 - `a[href$="#skip-slider"]`
 - `.cycle-slide-active`
-- `#\31 5DAA21E-FA91-4CEB-A87E-6D792B1F2E92`
-- `#\32 19CBBE5-E4C1-4B9D-A6D7-0935A7A9288B`
+- `#\39 D554B15-C94B-47B7-8BDF-DC5DBB13BA59`
+- `#\31 50E29E0-5954-444E-A2AD-0A891CB97A76`
 - `.gm-style > div:nth-child(14)`
 - `.gmnoprint:nth-child(2) > .gm-style-cc[draggable="false"] > div:nth-child(2) > span`
 - `.gm-style-cc.gmnoprint[draggable="false"]`

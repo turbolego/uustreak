@@ -1,6 +1,6 @@
 # WCAG Violations Report for Scandic Hotels AS
 
-**Timestamp:** 2026-12-13T13:07:20.323Z
+**Timestamp:** 2026-12-14T22:09:11.831Z
 **URL:** [https://www.scandichotels.com/no](https://www.scandichotels.com/no)
 **Total Violations:** 5
 
@@ -41,8 +41,8 @@
 
 #### Affected Elements:
 
-- `#react-aria8393553355-_r_95_`
-- `#react-aria8393553355-_r_97_`
+- `#react-aria7409106681-_r_95_`
+- `#react-aria7409106681-_r_97_`
 
 ### Interactive controls must not be nested
 

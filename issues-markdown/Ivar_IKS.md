@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ivar IKS
 
-**Timestamp:** 2026-12-13T12:51:33.041Z
+**Timestamp:** 2026-12-14T21:54:19.904Z
 **URL:** [https://www.ivar.no/](https://www.ivar.no/)
 **Total Violations:** 5
 

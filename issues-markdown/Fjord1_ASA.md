@@ -1,24 +1,10 @@
 # WCAG Violations Report for Fjord1 ASA
 
-**Timestamp:** 2026-12-13T12:33:35.984Z
+**Timestamp:** 2026-12-14T21:46:20.685Z
 **URL:** [https://www.fjord1.no/](https://www.fjord1.no/)
-**Total Violations:** 3
+**Total Violations:** 2
 
 ## Violation Details
-
-### ARIA input fields must have an accessible name
-
-- **Impact:** serious
-- **Description:** Ensure every ARIA input field has an accessible name
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=playwright
-- **Tags:** cat.aria, wcag2a, wcag412, TTv5, TT5.c, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.1.1
-- **Count:** 3
-
-#### Affected Elements:
-
-- `#lh-book-card,#\:r1\:`
-- `#lh-book-card,#\:r3\:`
-- `#lh-book-card,#\:r5\:`
 
 ### Interactive controls must not be nested
 
@@ -38,7 +24,7 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 20
+- **Count:** 24
 
 #### Affected Elements:
 
@@ -46,17 +32,21 @@
 - `.bm-urgent_message`
 - `.whitespace-bottom-medium > .container > .justify-content-xl-center.row > .col.col-xl-10 > .inner-container > .bm-title.bm-vt-title.bm-block`
 - `.bm-rich_text`
-- `#lh-book-card,.css-pagp4d > .css-kv1gm8.MuiInputBase-root.MuiOutlinedInput-root > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`
-- `#lh-book-card,#\:r1\:`
-- `#lh-book-card,.lh-origin-field > .css-kv1gm8.MuiInputBase-root.MuiOutlinedInput-root > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`
-- `#lh-book-card,#\:r3\:`
-- `#lh-book-card,.lh-destination-field > .css-kv1gm8.MuiInputBase-root.MuiOutlinedInput-root > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`
-- `#lh-book-card,#\:r5\:`
+- `#lh-book-card,#\:r6\:-label`
+- `#lh-book-card,.css-pagp4d > .css-ncvzr7.MuiInputBase-root.MuiOutlinedInput-root > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`
+- `#lh-book-card,#\:r6\:`
 - `#lh-book-card,#\:r7\:-label`
-- `#lh-book-card,.MuiInputBase-adornedEnd > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`
+- `#lh-book-card,.lh-origin-field > .css-ncvzr7.MuiInputBase-root.MuiOutlinedInput-root > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`
 - `#lh-book-card,#\:r7\:`
-- `#lh-book-card,.css-ul6kpk > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`
+- `#lh-book-card,#\:r8\:-label`
+- `#lh-book-card,.lh-destination-field > .css-ncvzr7.MuiInputBase-root.MuiOutlinedInput-root > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`
+- `#lh-book-card,#\:r8\:`
+- `#lh-book-card,#\:r9\:-label`
+- `#lh-book-card,.MuiInputBase-adornedEnd > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`
 - `#lh-book-card,#\:r9\:`
+- `#lh-book-card,#\:rb\:-label`
+- `#lh-book-card,.css-1w14nu7 > .MuiInputAdornment-positionStart.css-xzo7b7.MuiInputAdornment-root > .notranslate`
+- `#lh-book-card,#\:rb\:`
 - `.bm-button`
 - `.bm-trafficmessages`
 - `.bm-column.bm-vt-column.bg-color-secondary`

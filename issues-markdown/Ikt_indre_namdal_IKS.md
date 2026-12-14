@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ikt indre namdal IKS
 
-**Timestamp:** 2026-12-13T12:49:09.469Z
+**Timestamp:** 2026-12-14T21:52:00.642Z
 **URL:** [https://iktin.no/](https://iktin.no/)
 **Total Violations:** 2
 
@@ -32,7 +32,7 @@
 - `#ctl00_ctl00_ctl00_innhold_MidtSone_ucSearchField_txtSearch`
 - `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_111 > .webPartInnhold > .vListe > .toplevel:nth-child(1)`
 - `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_111 > .webPartInnhold > .vListe > .toplevel:nth-child(2)`
-- `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_111 > .webPartInnhold > .vListe > .filetype-exe.toplevel`
+- `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_111 > .webPartInnhold > .vListe > .toplevel:nth-child(3)`
 - `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_111 > .webPartInnhold > .vListe > .toplevel:nth-child(4)`
 - `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_111 > .webPartInnhold > .vListe > .toplevel:nth-child(5)`
 - `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_111 > .webPartInnhold > .vListe > .toplevel:nth-child(6)`

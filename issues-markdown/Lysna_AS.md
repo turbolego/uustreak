@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lysna AS
 
-**Timestamp:** 2026-12-13T13:07:10.481Z
+**Timestamp:** 2026-12-14T21:58:16.310Z
 **URL:** [https://lysna.no/](https://lysna.no/)
 **Total Violations:** 3
 

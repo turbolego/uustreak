@@ -1,32 +1,10 @@
 # WCAG Violations Report for Dagsavisen AS
 
-**Timestamp:** 2026-12-13T12:21:31.144Z
+**Timestamp:** 2026-12-14T21:40:49.425Z
 **URL:** [https://www.dagsavisen.no/](https://www.dagsavisen.no/)
-**Total Violations:** 9
+**Total Violations:** 8
 
 ## Violation Details
-
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 11
-
-#### Affected Elements:
-
-- `.placement-top > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(6) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(12) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(18) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(24) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(30) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(36) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(42) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(48) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(54) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(60) > .google-ad.display-label.large-abs-12 > .ad-label`
 
 ### Headings should not be empty
 
@@ -46,13 +24,14 @@
 - **Description:** Ensure <iframe> and <frame> elements have an accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag412, section508, section508.22.i, TTv5, TT12.d, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-2.1.1
-- **Count:** 5
+- **Count:** 6
 
 #### Affected Elements:
 
+- `#markup_10683339 > .fullwidthTarget.content > iframe[data-testid="embed-iframe"][width="100%"][height="152"]`
 - `#offer_00c7379d983c39c932ac-0`
 - `#offer_59dc168a95d88c084eeb-0`
-- `iframe[data-testid="embed-iframe"]`
+- `#markup_10511451 > .fullwidthTarget.content > iframe[data-testid="embed-iframe"][width="100%"][height="152"]`
 - `#offer_59dc168a95d88c084eeb-1`
 - `#offer_00c7379d983c39c932ac-1`
 
@@ -62,12 +41,11 @@
 - **Description:** Ensure the order of headings is semantically correct
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
-- `.has-row-header.bg-white.color_mobile_bg-white:nth-child(13) > h5`
-- `.has-row-header.bg-white.color_mobile_bg-white:nth-child(58) > h5`
+- `h5`
 
 ### Images must have alternative text
 
@@ -104,11 +82,10 @@
 - **Description:** Ensure links have discernible text
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 6
+- **Count:** 5
 
 #### Affected Elements:
 
-- `#google_ads_iframe_\/38586112\/dagsavisen\/toppbanner_0, #aw0`
 - `#offer_00c7379d983c39c932ac-0, a`
 - `#offer_59dc168a95d88c084eeb-0, a`
 - `#offer_59dc168a95d88c084eeb-1, a`
@@ -121,72 +98,76 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 185
+- **Count:** 154
 
 #### Affected Elements:
 
 - `h1`
 - `.placement-top > .google-ad.display-label.large-abs-12 > .ad-label`
-- `#notice-10681253 > .content > h2`
-- `#notice-10681253 > .content > .meta`
-- `#notice-10681252 > .content > h2`
-- `#notice-10681252 > .content > .meta`
-- `div[title="Haugan ute etter korsbåndskade"] > h2`
-- `time[datetime="2026-12-13T07:08:50.000Z"]`
-- `#notice-10681072 > .content > h2`
-- `time[datetime="2026-12-13T07:06:17.000Z"]`
-- `div[title="Brann i omsorgsbolig slukket"] > h2`
-- `time[datetime="2026-12-13T07:04:36.000Z"]`
-- `#notice-10680993 > .content > h2`
-- `#notice-10680993 > .content > .meta`
-- `#notice-10680970 > .content > h2`
-- `#notice-10680970 > .content > .meta`
-- `#notice-10680918 > .content > h2`
-- `#notice-10680918 > .content > .meta`
-- `#notice-10680816 > .content > h2`
-- `time[datetime="2026-12-12T10:53:39.000Z"]`
-- `div[title="Snø og glatt på Lucia-dagen"] > h2`
-- `time[datetime="2026-12-12T09:12:24.000Z"]`
-- `div[title="Trump invitert til Ukraina"] > h2`
-- `time[datetime="2026-12-12T09:10:09.000Z"]`
-- `div[title="USA: Avverget nedstenging "] > h2`
-- `time[datetime="2026-12-12T09:08:20.000Z"]`
-- `#notice-10680625 > .content > h2`
-- `time[datetime="2026-12-11T16:59:26.000Z"]`
-- `#notice-10680622 > .content > h2`
-- `time[datetime="2026-12-11T16:33:34.000Z"]`
-- `#notice-10680621 > .content > h2`
-- `time[datetime="2026-12-11T16:32:55.000Z"]`
-- `#notice-10680527 > .content > h2`
-- `time[datetime="2026-12-11T15:09:28.000Z"]`
-- `#notice-10680492 > .content > h2`
-- `time[datetime="2026-12-11T15:05:29.000Z"]`
-- `#notice-10680392 > .content > h2`
-- `time[datetime="2026-12-11T14:40:55.000Z"]`
-- `div[title="OUS har fått ultralydhjelp"] > h2`
-- `time[datetime="2026-12-11T14:18:59.000Z"]`
-- `div[title="Barnehagestreiken trappes opp"] > h2`
-- `time[datetime="2026-12-11T13:59:20.000Z"]`
+- `#notice-10683632 > .content > h2`
+- `time[datetime="2026-12-14T20:52:52.000Z"]`
+- `div[title="Datainnbrudd hos Kondomeriet"] > h2`
+- `time[datetime="2026-12-14T19:54:04.000Z"]`
+- `div[title="Syria sier de har tatt IS-topp"] > h2`
+- `time[datetime="2026-12-14T19:16:29.000Z"]`
+- `div[title="Støre med Trump-ros på G20"] > h2`
+- `time[datetime="2026-12-14T19:15:56.000Z"]`
+- `div[title="Støre møtte Lavrov"] > h2`
+- `time[datetime="2026-12-14T18:04:36.000Z"]`
+- `div[title="Ny sanksjonspakke mot Russland"] > h2`
+- `time[datetime="2026-12-14T15:09:28.000Z"]`
+- `#notice-10682940 > .content > h2`
+- `time[datetime="2026-12-14T14:12:17.000Z"]`
+- `#notice-10682652 > .content > h2`
+- `time[datetime="2026-12-14T14:10:55.000Z"]`
+- `#notice-10682539 > .content > h2`
+- `time[datetime="2026-12-14T12:57:08.000Z"]`
+- `#notice-10682262 > .content > h2`
+- `time[datetime="2026-12-14T13:16:05.000Z"]`
+- `#notice-10682240 > .content > h2`
+- `time[datetime="2026-12-14T11:00:09.000Z"]`
+- `#notice-10682135 > .content > h2`
+- `#notice-10682135 > .content > .meta`
+- `#notice-10681938 > .content > h2`
+- `time[datetime="2026-12-14T09:17:12.000Z"]`
+- `#notice-10681647 > .content > h2`
+- `time[datetime="2026-12-14T07:09:25.000Z"]`
+- `div[title="Teknisk trøbbel for Meta"] > h2`
+- `time[datetime="2026-12-14T07:09:08.000Z"]`
+- `div[title="Omkom i brann i Larvik"] > h2`
+- `time[datetime="2026-12-14T14:09:58.000Z"]`
+- `#notice-10681557 > .content > h2`
+- `time[datetime="2026-12-13T21:56:34.000Z"]`
+- `#notice-10681556 > .content > h2`
+- `time[datetime="2026-12-13T21:55:31.000Z"]`
+- `#notice-10681491 > .content > h2`
+- `#notice-10681491 > .content > .meta`
+- `div[title="Xi har ankommet Miami"] > h2`
+- `div[title="Xi har ankommet Miami"] > .meta`
 - `.row.large-12.small-12:nth-child(2)`
 - `.row.large-12.small-12:nth-child(3)`
 - `.row.large-12.small-12:nth-child(4)`
-- `.row.large-12.small-12:nth-child(5)`
-- `.row.large-12.small-12:nth-child(6) > .google-ad.display-label.large-abs-12 > .ad-label`
+- `article[data-instance="10682751"]`
+- `article[data-instance="10682698"]`
+- `#markup_10683339 > .fullwidthTarget.content > iframe[data-testid="embed-iframe"][width="100%"][height="152"], .EpisodeOrShowWidget_coverArtContainer__65Ei9`
+- `#markup_10683339 > .fullwidthTarget.content > iframe[data-testid="embed-iframe"][width="100%"][height="152"], h1`
+- `#markup_10683339 > .fullwidthTarget.content > iframe[data-testid="embed-iframe"][width="100%"][height="152"], .encore-text-body-small.encore-internal-color-text-subdued.e-101111-text`
+- `#markup_10683339 > .fullwidthTarget.content > iframe[data-testid="embed-iframe"][width="100%"][height="152"], a[dir="auto"]`
+- `#markup_10683339 > .fullwidthTarget.content > iframe[data-testid="embed-iframe"][width="100%"][height="152"], label`
+- `.row.large-12.small-12:nth-child(5) > .columns.large-4.large-abs-4`
 - `.row.large-12.small-12:nth-child(7)`
-- `.bg-white.color_mobile_bg-white.hasContentPadding:nth-child(8)`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(8)`
 - `#offer_00c7379d983c39c932ac-0, div[ng-show="!terminalError"]`
 - `.row.large-12.small-12:nth-child(10)`
 - `.row.large-12.small-12:nth-child(11)`
-- `.row.large-12.small-12:nth-child(12) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.has-row-header.bg-white.color_mobile_bg-white:nth-child(13)`
+- `.has-row-header`
 - `#offer_59dc168a95d88c084eeb-0, div[ng-show="!terminalError"]`
 - `.row.large-12.small-12:nth-child(15)`
 - `.color_mobile_bg-quaternary`
 - `.border-bg-quinary-light.mobile_border-bg-quinary-light.hasBorder > ul`
 - `.border-bg-quinary-light.mobile_border-bg-quinary-light.border-side-top > .columns.large-4.large-abs-4`
 - `#markup_9880678`
-- `.row.large-12.small-12:nth-child(18) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.lab-scrollbox-headline.t28.font-InterTight`
+- `.t28.lab-scrollbox-headline.font-InterTight`
 - `#markup_10664035 > .fullwidthTarget.content > unite-player,#status-container`
 - `article[data-instance="10664034"] > .content > .floatingTextSubset.media > .floatingText`
 - `#markup_10664024 > .fullwidthTarget.content > unite-player,#status-container`
@@ -218,97 +199,62 @@
 - `#markup_10614259 > .fullwidthTarget.content > unite-player,#status-container`
 - `article[data-instance="10614258"] > .content > .floatingTextSubset.media > .floatingText`
 - `#markup_10614261 > .fullwidthTarget.content > unite-player,#status-container`
-- `article[data-instance="10614260"] > .mobile_text_align_align-center.align-center.content > .floatingTextSubset.media > .floatingText`
+- `article[data-instance="10614260"] > .align-center.mobile_text_align_align-center.content > .floatingTextSubset.media > .floatingText`
 - `#markup_10614263 > .fullwidthTarget.content > unite-player,#status-container`
-- `article[data-instance="10614262"] > .mobile_text_align_align-center.align-center.content > .floatingTextSubset.media > .floatingText`
+- `article[data-instance="10614262"] > .align-center.mobile_text_align_align-center.content > .floatingTextSubset.media > .floatingText`
 - `#markup_10614265 > .fullwidthTarget.content > unite-player,#status-container`
-- `.color_mobile_no_bg_color.mobile_text_align_align-center.align-center > .floatingTextSubset.media > .floatingText`
+- `.color_mobile_no_bg_color.align-center.mobile_text_align_align-center > .floatingTextSubset.media > .floatingText`
 - `#markup_10614267 > .fullwidthTarget.content > unite-player,#status-container`
-- `article[data-instance="10614266"] > .mobile_text_align_align-center.align-center.content > .floatingTextSubset.media > .floatingText`
+- `article[data-instance="10614266"] > .align-center.mobile_text_align_align-center.content > .floatingTextSubset.media > .floatingText`
 - `#markup_10614269 > .fullwidthTarget.content > unite-player,#status-container`
-- `article[data-instance="10614268"] > .mobile_text_align_align-center.align-center.content > .floatingTextSubset.media > .floatingText`
+- `article[data-instance="10614268"] > .align-center.mobile_text_align_align-center.content > .floatingTextSubset.media > .floatingText`
 - `#markup_10614271 > .fullwidthTarget.content > unite-player,#status-container`
-- `article[data-instance="10614270"] > .mobile_text_align_align-center.align-center.content > .floatingTextSubset.media > .floatingText`
+- `article[data-instance="10614270"] > .align-center.mobile_text_align_align-center.content > .floatingTextSubset.media > .floatingText`
 - `.row.large-12.small-12:nth-child(20)`
 - `.articlescroller-header.t25.tm18`
 - `#articlescroller_10188193 > .inner.fullwidthTarget.content > .articles.count_4.scroll-container`
-- `.row.large-12.small-12:nth-child(22)`
+- `.bg-white.color_mobile_bg-white.hasContentPadding:nth-child(22)`
 - `.bg-quinary.color_mobile_bg-quinary.hasContentPadding > .lab-scrollbox-headline.t25.font-InterTight`
 - `.bg-quinary.color_mobile_bg-quinary.hasContentPadding > .scroll-container.swipehelper.snap-container-x`
-- `.row.large-12.small-12:nth-child(24) > .google-ad.display-label.large-abs-12 > .ad-label`
 - `.mobile_no_border_color.color_mobile_no_bg_color.row:nth-child(25)`
 - `.lab-scrollbox-headline.t25.tm18`
 - `#article_list_10184114 > .content > .scroll-container.swipehelper.snap-container-x`
-- `.articlescroller-header.t34.font-InterTight`
+- `.t34.articlescroller-header.font-InterTight`
 - `#articlescroller_10643235 > .inner.fullwidthTarget.content > .articles.count_4.scroll-container`
 - `.row.large-12.small-12:nth-child(28)`
-- `.row.large-12.small-12:nth-child(29)`
-- `.row.large-12.small-12:nth-child(30) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(31)`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(29)`
+- `.row.large-12.small-12:nth-child(31)`
 - `.row.large-12.small-12:nth-child(32)`
 - `.row.large-12.small-12:nth-child(33)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(34)`
+- `.row.large-12.small-12:nth-child(34)`
 - `.row.large-12.small-12:nth-child(35)`
-- `.row.large-12.small-12:nth-child(36) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.bg-white.color_mobile_bg-white.hasContentPadding:nth-child(37)`
+- `.row.large-12.small-12:nth-child(37)`
 - `.row.large-12.small-12:nth-child(38)`
 - `.row.large-12.small-12:nth-child(39)`
 - `#offer_59dc168a95d88c084eeb-1, div[ng-show="!terminalError"]`
 - `.row.large-12.small-12:nth-child(41)`
-- `.row.large-12.small-12:nth-child(42) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.row.large-12.small-12:nth-child(43)`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(43)`
 - `.row.large-12.small-12:nth-child(44)`
 - `.row.large-12.small-12:nth-child(45)`
 - `.row.large-12.small-12:nth-child(46)`
 - `.row.large-12.small-12:nth-child(47)`
-- `.row.large-12.small-12:nth-child(48) > .google-ad.display-label.large-abs-12 > .ad-label`
 - `.row.large-12.small-12:nth-child(49)`
 - `.row.large-12.small-12:nth-child(50)`
 - `.row.large-12.small-12:nth-child(51)`
-- `.row.large-12.small-12:nth-child(52)`
+- `.color_mobile_no_bg_color.row.large-12:nth-child(52)`
 - `.row.large-12.small-12:nth-child(53)`
-- `.row.large-12.small-12:nth-child(54) > .google-ad.display-label.large-abs-12 > .ad-label`
-- `.color_mobile_no_bg_color.row.large-12:nth-child(55)`
+- `.row.large-12.small-12:nth-child(55)`
 - `#article_list_10372156 > .content > .lab-scrollbox-headline.t25.font-InterTight`
 - `#article_list_10372156 > .content > .scroll-container.swipehelper.snap-container-x`
-- `.row.large-12.small-12:nth-child(57)`
-- `.has-row-header.bg-white.color_mobile_bg-white:nth-child(58)`
+- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(57)`
+- `.row.large-12.small-12:nth-child(58)`
 - `.row.large-12.small-12:nth-child(59)`
-- `.row.large-12.small-12:nth-child(60) > .google-ad.display-label.large-abs-12 > .ad-label`
 - `.row.large-12.small-12:nth-child(61)`
-- `.row.large-12.small-12:nth-child(62)`
-- `.row.large-12.small-12:nth-child(63)`
-- `.row.large-12.small-12:nth-child(64)`
-- `.color_mobile_no_bg_color.row.large-12:nth-child(65)`
-- `.row.large-12.small-12:nth-child(66)`
-- `.row.large-12.small-12:nth-child(67)`
-- `.color_mobile_no_bg_color.row.large-12:nth-child(68)`
-- `.row.large-12.small-12:nth-child(69)`
-- `.row.large-12.small-12:nth-child(70)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(71)`
-- `.row.large-12.small-12:nth-child(72)`
-- `.row.large-12.small-12:nth-child(73)`
-- `.row.large-12.small-12:nth-child(74)`
-- `.row.large-12.small-12:nth-child(75)`
-- `.row.large-12.small-12:nth-child(76)`
+- `#offer_00c7379d983c39c932ac-1, div[ng-show="!terminalError"]`
 - `.lab-scrollbox-headline.italic.m-italic`
 - `#article_list_10291490 > .content > .scroll-container.swipehelper.snap-container-x`
 - `.tm20`
 - `#articlescroller_9904930 > .inner.fullwidthTarget.content > .articles.count_4.scroll-container`
-- `.row.large-12.small-12:nth-child(79)`
-- `.row.large-12.small-12:nth-child(80)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(81)`
-- `.row.large-12.small-12:nth-child(82)`
-- `.row.large-12.small-12:nth-child(83)`
-- `.row.large-12.small-12:nth-child(84)`
-- `.row.large-12.small-12:nth-child(85)`
-- `.row.large-12.small-12:nth-child(86)`
-- `.row.large-12.small-12:nth-child(87)`
-- `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(88)`
-- `.row.large-12.small-12:nth-child(89)`
-- `.bg-secondary.color_mobile_bg-secondary.hasContentPadding`
-- `.row.large-12.small-12:nth-child(91)`
-- `#offer_00c7379d983c39c932ac-1, div[ng-show="!terminalError"]`
 - `.powered-by`
 
 ### Scrollable region must have keyboard access

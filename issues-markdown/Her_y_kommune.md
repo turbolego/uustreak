@@ -1,10 +1,22 @@
 # WCAG Violations Report for Herøy kommune
 
-**Timestamp:** 2026-12-13T12:45:26.998Z
+**Timestamp:** 2026-12-14T21:51:03.210Z
 **URL:** [https://www.heroy.kommune.no/](https://www.heroy.kommune.no/)
-**Total Violations:** 4
+**Total Violations:** 5
 
 ## Violation Details
+
+### Elements must meet minimum color contrast ratio thresholds
+
+- **Impact:** serious
+- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
+- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl03_WebpartId_410_WebpartId_410_rptArtikler_ctl01_hlLink > .datoPublisert`
 
 ### Headings should not be empty
 
@@ -48,14 +60,13 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 7
+- **Count:** 6
 
 #### Affected Elements:
 
 - `#ctl00_ctl00_ctl00_innhold_ctl08_WebpartId_404_WebpartId_404_txtSearch`
 - `#ctl00_ctl00_ctl00_innhold_ctl08_WebpartId_405`
-- `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_407 > .webPartInnhold > .container.articles-in-category > ul`
 - `#Sone5001`
 - `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl03_WebpartId_410 > .webPartTittel`
-- `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl03_WebpartId_410 > .webPartInnhold > .container.articles-in-category > ul`
+- `.container.articles-in-category > ul`
 - `.webPartBunnLink`

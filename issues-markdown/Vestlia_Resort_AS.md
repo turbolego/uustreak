@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vestlia Resort AS
 
-**Timestamp:** 2026-12-13T14:08:24.598Z
+**Timestamp:** 2026-12-14T22:24:23.735Z
 **URL:** [https://vestlia.no/](https://vestlia.no/)
 **Total Violations:** 6
 
@@ -87,7 +87,7 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 11
+- **Count:** 12
 
 #### Affected Elements:
 
@@ -98,7 +98,8 @@
 - `.fusion-builder-column-29`
 - `.fusion-builder-column-30`
 - `.fusion-builder-row-16`
+- `.fusion-builder-row-17`
 - `.fusion-builder-row-18`
 - `.fusion-builder-row-19`
-- `div:nth-child(21)`
-- `div:nth-child(22)`
+- `div:nth-child(24)`
+- `div:nth-child(25)`

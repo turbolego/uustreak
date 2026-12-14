@@ -1,6 +1,6 @@
 # WCAG Violations Report for Den Nationale Scene AS
 
-**Timestamp:** 2026-12-13T12:23:52.765Z
+**Timestamp:** 2026-12-14T21:40:59.994Z
 **URL:** [https://dns.no/](https://dns.no/)
 **Total Violations:** 6
 
