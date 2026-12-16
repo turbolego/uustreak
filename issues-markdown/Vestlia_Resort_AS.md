@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vestlia Resort AS
 
-**Timestamp:** 2026-12-15T21:59:30.615Z
+**Timestamp:** 2026-12-16T12:35:29.414Z
 **URL:** [https://vestlia.no/](https://vestlia.no/)
 **Total Violations:** 6
 
@@ -10,198 +10,96 @@
 
 - **Impact:** serious
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
 - **Count:** 12
 
 #### Affected Elements:
 
-- **Target:** `#CybotCookiebotDialogNavDeclaration`
-  - **HTML:** `<a id="CybotCookiebotDialogNavDeclaration" class="CybotCookiebotDialogNavItemLink CybotCookiebotDialogActive" href="#" data-target="CybotCookiebotDialogBody" tabindex="0" role="tab" aria-selected="true" aria-controls="CybotCookiebotDialogB…`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.61 (foreground color: #a87f50, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll`
-  - **HTML:** `<button id="CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll" class="CybotCookiebotDialogBodyButton" tabindex="0" lang="en">Allow all</button>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.61 (foreground color: #ffffff, background color: #a87f50, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `#widgetContainer, button[aria-controls="radix-P0-2"] > .min-w-0.pr-3.flex-col > .flex-row.gap-2.justify-between > .text-bv_smallFontSize.text-ellipsis.text-bv_inputColor`
-  - **HTML:** `<p class="overflow-hidden text-ellipsis whitespace-nowrap text-bv_smallFontSize text-bv_inputColor">15 Dec 2026</p>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #b68e58, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `#widgetContainer, button[aria-controls="radix-P0-3"] > .min-w-0.pr-3.flex-col > .flex-row.gap-2.justify-between > .text-bv_smallFontSize.text-ellipsis.text-bv_inputColor`
-  - **HTML:** `<p class="overflow-hidden text-ellipsis whitespace-nowrap text-bv_smallFontSize text-bv_inputColor">1 accommodation, 2 guests</p>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #b68e58, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `#widgetContainer, .relative.z-\[1\]`
-  - **HTML:** `<span class="relative z-[1]">Search</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #ffffff, background color: #b68e58, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `.button-6 > .fusion-button-text.awb-button__text.awb-button__text--default`
-  - **HTML:** `<span class="fusion-button-text awb-button__text awb-button__text--default">LES MER </span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #ffffff, background color: #b68e58, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `.fusion-title-8 > h2`
-  - **HTML:** `<h2 class="fusion-title-heading title-heading-center" style="margin:0;">Vestlia Resort</h2>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #a07b4d, background color: #f4c3b6, font size: 30.0pt (40px), font weight: normal). Expected contrast ratio of 3:1
-
-- **Target:** `.fusion-title-13 > h2`
-  - **HTML:** `<h2 class="fusion-title-heading title-heading-center" style="margin:0;">Book en Penthouse</h2>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #a07b4d, background color: #f4c3b6, font size: 30.0pt (40px), font weight: normal). Expected contrast ratio of 3:1
-
-- **Target:** `.button-11 > .fusion-button-text.awb-button__text.awb-button__text--default`
-  - **HTML:** `<span class="fusion-button-text awb-button__text awb-button__text--default">Les mer</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #ffffff, background color: #b68e58, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `.fusion-title-15 > h2`
-  - **HTML:** `<h2 class="fusion-title-heading title-heading-center" style="margin:0;">Drømmebryllup på fjellet</h2>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #a07b4d, background color: #f4c3b6, font size: 30.0pt (40px), font weight: normal). Expected contrast ratio of 3:1
-
-- **Target:** `.button-12 > .fusion-button-text.awb-button__text.awb-button__text--default`
-  - **HTML:** `<span class="fusion-button-text awb-button__text awb-button__text--default">Les mer</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #ffffff, background color: #b68e58, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `.button-14 > .fusion-button-text.awb-button__text.awb-button__text--default`
-  - **HTML:** `<span class="fusion-button-text awb-button__text awb-button__text--default">Les mer</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #ffffff, background color: #b68e58, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1
-
+- `#CybotCookiebotDialogNavDeclaration`
+- `#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll`
+- `#widgetContainer,button[aria-controls="radix-P0-2"] > .min-w-0.pr-3.flex-col > .flex-row.gap-2.justify-between > .text-bv_smallFontSize.text-ellipsis.text-bv_inputColor`
+- `#widgetContainer,button[aria-controls="radix-P0-3"] > .min-w-0.pr-3.flex-col > .flex-row.gap-2.justify-between > .text-bv_smallFontSize.text-ellipsis.text-bv_inputColor`
+- `#widgetContainer,.relative.z-\[1\]`
+- `.button-6 > .fusion-button-text.awb-button__text.awb-button__text--default`
+- `.fusion-title-8 > h2`
+- `.fusion-title-13 > h2`
+- `.button-11 > .fusion-button-text.awb-button__text.awb-button__text--default`
+- `.fusion-title-15 > h2`
+- `.button-12 > .fusion-button-text.awb-button__text.awb-button__text--default`
+- `.button-14 > .fusion-button-text.awb-button__text.awb-button__text--default`
 
 ### Heading levels should only increase by one
 
 - **Impact:** moderate
 - **Description:** Ensure the order of headings is semantically correct
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 5
 
 #### Affected Elements:
 
-- **Target:** `.fusion-title-4 > h5`
-  - **HTML:** `<h5 class="fusion-title-heading title-heading-center" style="margin:0;">Book et opphold</h5>`
-  - **Failure summary:** Fix any of the following: Heading order invalid
-
-- **Target:** `.fusion-title-6 > h6`
-  - **HTML:** `<h6 class="fusion-title-heading title-heading-center" style="margin:0;letter-spacing:2.8px;text-transform:uppercase;">Opplev ekte julestemning</h6>`
-  - **Failure summary:** Fix any of the following: Heading order invalid
-
-- **Target:** `.fusion-title-9 > h6`
-  - **HTML:** `<h6 class="fusion-title-heading title-heading-center" style="margin:0;text-transform:uppercase;">VINTEREN PÅ VESTLIA</h6>`
-  - **Failure summary:** Fix any of the following: Heading order invalid
-
-- **Target:** `.fusion-title-12 > h6`
-  - **HTML:** `<h6 class="fusion-title-heading title-heading-center" style="margin:0;text-transform:uppercase;">Ta med vennegjengen</h6>`
-  - **Failure summary:** Fix any of the following: Heading order invalid
-
-- **Target:** `.fusion-title-14 > h6`
-  - **HTML:** `<h6 class="fusion-title-heading title-heading-center" style="margin:0;text-transform:uppercase;">Arranger ditt</h6>`
-  - **Failure summary:** Fix any of the following: Heading order invalid
-
+- `.fusion-title-4 > h5`
+- `.fusion-title-6 > h6`
+- `.fusion-title-9 > h6`
+- `.fusion-title-12 > h6`
+- `.fusion-title-14 > h6`
 
 ### Main landmark should not be contained in another landmark
 
 - **Impact:** moderate
 - **Description:** Ensure the main landmark is at top level
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `div[formid="79"] > .q-page-container.full-width > .q-page`
-  - **HTML:** `<main class="q-page column items-center" style="">`
-  - **Failure summary:** Fix any of the following: The main landmark is contained in another landmark.
-
+- `div[formid="79"] > .q-page-container.full-width > .q-page`
 
 ### Document should not have more than one main landmark
 
 - **Impact:** moderate
 - **Description:** Ensure the document has at most one main landmark
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `#main`
-  - **HTML:** `<main id="main" class="clearfix width-100">`
-  - **Failure summary:** Fix any of the following: Document has more than one main landmark
-
+- `#main`
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
 - **Impact:** moderate
 - **Description:** Ensure landmarks are unique
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `#main`
-  - **HTML:** `<main id="main" class="clearfix width-100">`
-  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
-
+- `#main`
 
 ### All page content should be contained by landmarks
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 12
 
 #### Affected Elements:
 
-- **Target:** `.skip-link`
-  - **HTML:** `<a class="skip-link screen-reader-text" href="#content">Skip to content</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.fusion-builder-column-1`
-  - **HTML:** `<div class="fusion-layout-column..." style="--awb-padding-top:10...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.fusion-flex-justify-content-center.fusion-content-layout-column.fusion-column-wrapper > .sm-text-align-center.fusion-image-element`
-  - **HTML:** `<div class="fusion-image-element..." style="--awb-margin-bottom:...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.fusion-builder-column-28`
-  - **HTML:** `<div class="fusion-layout-column..." style="--awb-bg-size:cover;...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.fusion-builder-column-29`
-  - **HTML:** `<div class="fusion-layout-column..." style="--awb-bg-size:cover;...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.fusion-builder-column-30`
-  - **HTML:** `<div class="fusion-layout-column..." style="--awb-bg-size:cover;...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.fusion-builder-row-16`
-  - **HTML:** `<div class="fusion-fullwidth ful..." style="--awb-border-radius-...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.fusion-builder-row-17`
-  - **HTML:** `<div class="fusion-fullwidth ful..." style="--awb-border-radius-...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.fusion-builder-row-18`
-  - **HTML:** `<div class="fusion-fullwidth ful..." style="--awb-border-sizes-t...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.fusion-builder-row-19`
-  - **HTML:** `<div class="fusion-fullwidth ful..." style="--link_hover_color: ...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div:nth-child(24)`
-  - **HTML:** `<div style="position: fixed; wid...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div:nth-child(25)`
-  - **HTML:** `<div style="position: fixed; lef...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
+- `.skip-link`
+- `.fusion-builder-column-1`
+- `.fusion-flex-justify-content-center.fusion-content-layout-column.fusion-column-wrapper > .sm-text-align-center.fusion-image-element`
+- `.fusion-builder-column-28`
+- `.fusion-builder-column-29`
+- `.fusion-builder-column-30`
+- `.fusion-builder-row-16`
+- `.fusion-builder-row-17`
+- `.fusion-builder-row-18`
+- `.fusion-builder-row-19`
+- `div:nth-child(24)`
+- `div:nth-child(25)`
