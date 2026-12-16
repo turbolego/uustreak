@@ -10,10 +10,14 @@
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- `.group-has-\[\.system-notification-header\]\/top-header\:hidden`
+- **Target:** `.group-has-\[\.system-notification-header\]\/top-header\:hidden`
+  - **HTML:** `<div data-cms-top-header="true" class="group-has-[.system-notification-header]/top-header:hidden">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
