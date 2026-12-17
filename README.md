@@ -10,6 +10,45 @@ Løsningen kjører Playwright med AXE på GitHub Actions.
 
 Lansert på ODIN konferansen i 2025 i forbindelse med presentasjonen ["Levende Tilgjengelighetserklæring"](https://event.dataforeningen.no/odin2025/program/) med [Tobias Müller Andersen](https://www.linkedin.com/in/turbolego/) og [Lilly Arstad Helmersen](https://www.linkedin.com/in/lillyahelmersen/)
 
+## Score fra UUtilsynets forenkla kontroll 2025
+
+[Forenkla kontroll av nettstader](https://www.uutilsynet.no/tilsyn/om-forenkla-kontroll-av-nettstader/3065)
+er UUtilsynets årlige automatiserte kontroll av et utvalg nettsteder i offentlig
+sektor. Kolonnen «Score forenkla kontroll 2025» i WCAG-brudd topplista viser
+poengsummen hvert nettsted fikk i [kontrollen for 2025](https://kontroll.uutilsynet.no/base/resultat/rapport/fc39bbee4e58d76a),
+rundet ned til nærmeste hele prosent, slik UUtilsynet viser den. Poengsummen
+lenker direkte til virksomhetens rapport hos UUtilsynet.
+
+Poengsummene hentes fra [2025-datasettet](forenkla_kontroll_2025.json) og
+knyttes til eksisterende nettsteder i [projects.json](projects.json).
+Poengsummen endres ikke når du velger en annen dato i topplista: Den viser
+resultatet fra UUtilsynets kontroll i 2025, ikke fra UUStreaks egne målinger.
+En tankestrek betyr at nettstedet ikke har en tilgjengelig poengsum.
+
+## WCAG-skill for KI-agenter
+
+[wcag-skill på ClawHub](https://clawhub.ai/turbolego/skills/wcag-skill) er en
+relatert ferdighet for KI-agenter som bygger, tester og retter nettinnhold etter
+WCAG 2.2. Den kombinerer verktøy for automatiserte tilgjengelighetstester med en
+evidensmatrise og manuelle kontroller. Automatiserte testresultater alene er ikke
+bevis på at alle WCAG-krav er oppfylt.
+
+* [Finn wcag-skill på ClawHub](https://clawhub.ai/turbolego/skills/wcag-skill)
+* [Les dokumentasjon og kildekode på GitHub](https://github.com/turbolego/wcag-skill)
+
+## Maskinlesbar informasjon på nettstedet
+
+Sidene i [sitemap.xml](sitemap.xml) har egne metabeskrivelser og schema.org
+`WebPage`-metadata med `dateModified`. Datoen gjelder sidens innhold og metadata,
+ikke tidspunktet for den nyeste tilgjengelighetstesten. Oppdater datoen når
+sideteksten endres; rapportdatoene vises separat i dashboardet.
+
+Forsiden har en «Grafer og verktøy»-nedtrekksmeny med lenker til grafer,
+axe-core-testeren og GitHub Discussions. Menyen bruker HTML `details`/`summary`
+og kan åpnes med tastatur uten JavaScript.
+Statiske seksjoner beskriver arbeidet, bidrag, kontakt, prosjektets
+bakgrunn og nyhetsomtale, med vanlige lenker som fungerer uten JavaScript.
+
 ## Feil fra eksterne leverandører og embedded kode
 
 En nettside består ofte av mer enn koden virksomheten utvikler og forvalter
@@ -53,6 +92,60 @@ produksjon, slik at feil fra både egen kode og eksterne avhengigheter blir
 oppdaget raskt.
 
 Alle testene genereres fra scratch hver gang med [generate_specs.py](https://github.com/turbolego/uustreak/blob/main/generate_specs.py) fra listen med nettsider i [projects.json](https://github.com/turbolego/uustreak/blob/main/projects.json) slik at man alltid tester likt. Testene kjøres med incognito modus med chromium med firefox og webkit som fallbacks.
+
+## Headless-testing
+
+Chromium bruker Playwright-kanalen `chromium`, som kjører den fulle nettleseren
+i både headed og ny headless-modus, i stedet for den separate headless shell.
+Se [Playwrights dokumentasjon om ny headless-modus](https://playwright.dev/docs/browsers#chromium-new-headless-mode).
+CI kjører headless, inkludert Firefox- og WebKit-fallbackene. Lokalt kjøres
+testene headed som før. Bruk `CI=true npx playwright test` for headless lokalt,
+eller `npx playwright test --headed` for å overstyre CI-modusen ved feilsøking.
+Linux trenger en skjerm eller Xvfb for headed-modus, men ikke for headless.
+Vanlig `npx playwright install chromium firefox webkit` installerer nødvendige
+nettlesere; ikke bruk `--only-shell` når kanalen er `chromium`.
+
+Sammenlign headless shell, full Chromium headless og full Chromium headed med:
+
+```sh
+npm run test:browser-modes -- https://www.komplett.no/
+```
+
+Kommandoen krever Node.js 26 (som arbeidsflyten bruker), installerte
+Chromium-nettlesere og tilgang til en skjerm for headed-delen. Den bruker samme
+Chromium-flagg, kontekstinnstillinger og axe-regler som hovedtesten, med en ny
+incognito-kontekst per modus. Cookie-samtykke beholdes urørt. JSON-resultatet
+viser HTTP-status, sidetittel, innholdsmål, regel-ID-er og berørte elementer.
+Exit-koden er 1 hvis headed og full headless ikke laster eller gir ulike
+sammenligningsresultater. Feil i shell-modusen rapporteres, men er ikke alene
+grunn til exit-kode 1. Dynamisk innhold kan gi forskjeller mellom kjøringer.
+
+I en lokal macOS-test 29. oktober 2026 ga shell-modusen
+`ERR_HTTP2_PROTOCOL_ERROR` på Komplett, mens full Chromium headless og headed
+begge lastet med HTTP 200 og fant de samme fire axe-bruddene på de samme
+elementene. NRK lastet i alle tre moduser og ga null brudd.
+Kjør konfigurasjons- og CLI-regresjonstestene med
+`node --test js/browser-modes.test.js`.
+
+Dette er ikke en garanti for identiske resultater
+på alle nettsteder: nettverk, bot-beskyttelse, nettlesermotor, samtykke og
+dynamisk innhold kan påvirke innholdet og axe-resultatene. En annen
+nettlesermotor, mobilvisning eller deaktivert JavaScript er ikke en
+likeverdig erstatning for en desktop-test i Chromium.
+
+## Vedlikehold av self-hosted runner
+
+Deploy-jobbene kjører ikke `brew cleanup` og sletter ikke Homebrew-cachen.
+Homebrew-installasjonen deles med andre jobber på runneren; oppgradering av
+pakker og opprydding må utføres separat av runnerens eier. Meldingen
+«Skipping …: most recent version … not installed» fra `brew cleanup` betyr
+at Homebrew hopper over opprydding av en pakke der nyeste versjon ikke er
+installert, ikke at deploy-jobben mangler pakken.
+Diskplasskontrollen før deploy er fortsatt aktiv.
+
+I den self-hosted arbeidsflyten er `invalid-urls-files` et valgfritt artifact.
+Når ingen slike filer lastes opp, fortsetter deploy uten dem. Faktiske feil
+ved listing eller nedlasting av artifacts skal fortsatt stoppe jobben.
 
 ## Prestasjonssporing
 
@@ -127,5 +220,38 @@ Listen med de 278 nettsidene fra statusmålingen til uutilsynet i 2018 er brukt 
 * privat-omsorg.no er lagt ned og erstattet med bpa-nord.no
 * bergenclinics.no slått sammen med helse-bergen.no - [Bergensklinikkene er historie – Helse Bergen overtar](https://www.rusfeltet.no/arkiv/bergensklinikkene-er-historie-helse-bergen-overtar)
 * Nettsidene for Alta Ungdomsskole ble flyttet fra alta.ungdomsskole.no til underside av alta.kommune.no
+
+# Oppdagelse for KI-agenter
+
+[Skills-indeksen](.well-known/agent-skills/index.json) følger Agent Skills
+Discovery-utkastet v0.2.0 og peker til et commit-låst arkiv av wcag-skill, inkludert
+referanser og skript. `digest` er SHA-256 av de nedlastede arkivbytene. Ved
+oppdatering må både commit-URL og digest oppdateres sammen etter at arkivet er
+lastet ned og kontrollert. En oppføring er ikke tillatelse til å kjøre skriptene.
+Indeksen kopieres til Pages sammen med resten av `.well-known/`.
+
+[robots.txt](robots.txt) erklærer `ai-train=yes`, `search=yes` og `ai-input=yes`
+med Content Signals, i tråd med prosjektets eksisterende åpne crawler-policy.
+Dette er preferanser, ikke tilgangskontroll; ikke alle roboter støtter direktivet.
+Forsidens HTML har også `describedby`-lenker til LLM-oversikten, KI-katalogen og
+skills-indeksen.
+
+GitHub Pages støtter ikke egendefinerte HTTP-responshoder eller innholdsforhandling
+basert på `Accept`. HTML-lenkene erstatter derfor ikke RFC 8288 `Link`-responshoder,
+og `llms.txt` er ikke Markdown-innholdsforhandling. Disse funksjonene krever en
+separat proxy/CDN eller annen hosting. En slik proxy kan for eksempel legge til:
+
+```http
+Link: </llms.txt>; rel="describedby"; type="text/plain", </.well-known/ai-catalog.json>; rel="describedby"; type="application/json", </.well-known/agent-skills/index.json>; rel="describedby"; type="application/json"
+```
+
+UUStreak publiserer statiske JSON-rapporter, ikke en beskyttet API-, OAuth-, MCP-
+eller A2A-tjeneste. Det publiseres derfor ikke fiktive API-kataloger, helsesjekker,
+autentiseringsmetadata eller serverkort for å tilfredsstille generiske skannere.
+DNS-AID krever reelle agentendepunkter og DNS-endringer hos domeneleverandøren.
+WebMCP-verktøy er heller ikke registrert; vanlige lenker og HTML-kontroller er ikke
+WebMCP-verktøy.
+
+Kjør regresjonstestene med `node --test js/agent-discovery.test.js`.
 
 ![UUStreak - WCAG Accessibility Leaderboard](assets/uustreak.png)

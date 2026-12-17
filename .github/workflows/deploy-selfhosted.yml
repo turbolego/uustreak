@@ -84,7 +84,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
           registry-url: 'https://registry.npmjs.org'
 
       - name: Cache Playwright browser directory
@@ -371,7 +371,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
 
       - name: Verify project structure
         run: |
@@ -707,7 +707,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
 
       - name: Download all test artifacts
         uses: actions/download-artifact@v8
@@ -929,7 +929,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
 
       - name: Fetch gh-pages index files (sparse)
         run: |
@@ -994,14 +994,7 @@ jobs:
           rm -rf "$HOME/Library/Caches/pip" "$HOME/.cache/pip" 2>/dev/null || true
           # Remove stale publish worktree from prior runs (sparse seed is managed by its own step)
           rm -rf "$GITHUB_WORKSPACE/gh-pages-publish" 2>/dev/null || true
-          # Homebrew caches (macOS)
-          if command -v brew >/dev/null 2>&1; then
-            brew cleanup -s || true
-            BREW_CACHE=$(brew --cache 2>/dev/null || true)
-            if [ -n "$BREW_CACHE" ]; then
-              rm -rf "$BREW_CACHE" 2>/dev/null || true
-            fi
-          fi
+          # Homebrew is shared runner state; leave package/cache maintenance to the runner owner.
           echo "=== Disk usage after pre-clean ==="
           df -h || true
           # Fail fast if less than 5 GB free (in 1 KB blocks).
@@ -1036,9 +1029,10 @@ jobs:
       - name: Download invalid URLs files
         uses: actions/download-artifact@v8
         with:
-          name: invalid-urls-files
+          # The setup job intentionally creates no artifact when there are no invalid URLs.
+          pattern: invalid-urls-files
           path: invalid-urls-artifacts
-        continue-on-error: true
+          merge-multiple: true
 
       - name: Download merged summary artifacts
         uses: actions/download-artifact@v8
@@ -1265,9 +1259,11 @@ jobs:
           find site-output -maxdepth 1 -type f \( \
             -name "*.html" -o -name "*.ico" -o -name "site.webmanifest" \
             -o -name "styles.css" -o -name "projects.json" -o -name "results.json" \
+            -o -name "forenkla_kontroll_2025.json" \
             -o -name "test-results.json" -o -name "README.md" \
+            -o -name "robots.txt" -o -name "sitemap.xml" -o -name "llms.txt" \
           \) -exec cp -f {} "$PUBLISH_DIR/" \;
-          for dir in assets js; do
+          for dir in assets js .well-known; do
             if [ -d "site-output/$dir" ]; then
               rm -rf "$PUBLISH_DIR/$dir"
               cp -R "site-output/$dir" "$PUBLISH_DIR/$dir"
@@ -1366,6 +1362,17 @@ jobs:
             echo "❌ report-list.json missing from publish root"
             exit 1
           fi
+          for required_file in CNAME robots.txt sitemap.xml llms.txt .well-known/ai-catalog.json; do
+            if [ ! -f "$PUBLISH_DIR/$required_file" ]; then
+              echo "❌ Required discovery file missing from publish root: $required_file"
+              exit 1
+            fi
+          done
+          if [ "$(tr -d '\r\n' < "$PUBLISH_DIR/CNAME")" != "uustreak.no" ]; then
+            echo "❌ CNAME must contain uustreak.no"
+            exit 1
+          fi
+          jq -e . "$PUBLISH_DIR/.well-known/ai-catalog.json" > /dev/null
           echo "✓ Incremental copy complete"
 
           if [ -n "$(git -C "$PUBLISH_DIR" status --porcelain)" ]; then

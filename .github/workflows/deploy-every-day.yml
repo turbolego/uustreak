@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
       - name: Cache Node.js modules
         uses: actions/cache@v6
         with:
@@ -101,7 +101,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
       - name: Cache Node.js modules
         uses: actions/cache@v6
         with:
@@ -240,7 +240,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
           
       - name: Download all test artifacts
         uses: actions/download-artifact@v8
@@ -317,7 +317,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
       - name: Configure Git for authentication
         run: |
           git config --global credential.helper ""
@@ -641,6 +641,17 @@ jobs:
             echo "❌ report-list.json missing from publish root"
             exit 1
           fi
+          for required_file in CNAME robots.txt sitemap.xml llms.txt .well-known/ai-catalog.json; do
+            if [ ! -f "$PUBLISH_DIR/$required_file" ]; then
+              echo "❌ Required discovery file missing from publish root: $required_file"
+              exit 1
+            fi
+          done
+          if [ "$(tr -d '\r\n' < "$PUBLISH_DIR/CNAME")" != "uustreak.no" ]; then
+            echo "❌ CNAME must contain uustreak.no"
+            exit 1
+          fi
+          jq -e . "$PUBLISH_DIR/.well-known/ai-catalog.json" > /dev/null
           echo "✓ Incremental copy complete"
 
           if [ -n "$(git -C "$PUBLISH_DIR" status --porcelain)" ]; then

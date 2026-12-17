@@ -46,7 +46,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
       - name: Cache Node.js modules
         uses: actions/cache@v6
         with:
@@ -99,7 +99,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
       - name: Cache Node.js modules
         uses: actions/cache@v6
         with:
@@ -202,7 +202,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
           
       - name: Download all test artifacts
         uses: actions/download-artifact@v8
@@ -284,14 +284,7 @@ jobs:
           rm -rf "$HOME/.cache/ms-playwright" 2>/dev/null || true
           # pip caches (Linux/macOS)
           rm -rf "$HOME/Library/Caches/pip" "$HOME/.cache/pip" 2>/dev/null || true
-          # Homebrew caches (macOS, no-op on Ubuntu)
-          if command -v brew >/dev/null 2>&1; then
-            brew cleanup -s || true
-            BREW_CACHE=$(brew --cache 2>/dev/null || true)
-            if [ -n "$BREW_CACHE" ]; then
-              rm -rf "$BREW_CACHE" 2>/dev/null || true
-            fi
-          fi
+          # Homebrew is shared runner state; leave package/cache maintenance to the runner owner.
           echo "=== Disk usage after pre-clean ==="
           df -h || true
           # Fail fast if less than 2 GB free (in 1 KB blocks)
@@ -696,8 +689,27 @@ jobs:
           # Copy assets folder (includes favicons and images)
           cp -r assets gh-pages-branch/
           
-          # Copy projects.json with achievements data
-          cp projects.json gh-pages-branch/
+          # Copy project achievements and the 2025 score dataset
+          cp projects.json forenkla_kontroll_2025.json gh-pages-branch/
+          
+          # Copy discovery and metadata files
+          cp CNAME gh-pages-branch/
+          cp robots.txt gh-pages-branch/
+          cp sitemap.xml gh-pages-branch/
+          cp llms.txt gh-pages-branch/
+          cp -r .well-known gh-pages-branch/
+
+          for required_file in CNAME robots.txt sitemap.xml llms.txt .well-known/ai-catalog.json; do
+            if [ ! -s "gh-pages-branch/$required_file" ]; then
+              echo "❌ Required Pages file missing or empty: $required_file"
+              exit 1
+            fi
+          done
+          if [ "$(tr -d '\r\n' < gh-pages-branch/CNAME)" != "uustreak.no" ]; then
+            echo "❌ CNAME must contain uustreak.no"
+            exit 1
+          fi
+          jq -e . gh-pages-branch/.well-known/ai-catalog.json > /dev/null
           
           echo "Static files copied to gh-pages branch"
       - name: Deploy to GitHub Pages
