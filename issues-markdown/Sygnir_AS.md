@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sygnir AS
 
-**Timestamp:** 2026-12-16T12:29:19.869Z
+**Timestamp:** 2026-12-17T08:37:52.436Z
 **URL:** [https://www.sygnir.no/](https://www.sygnir.no/)
 **Total Violations:** 3
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `#block-07a3e532ac71c6358675 > .sqs-block-content > .sqs-text-block-container > .sqs-html-content[data-sqsp-text-block-content=""] > h2`
-  - **HTML:** `<h2 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.65s; transition-delay: 0.0835443s;" data-rte-preserve-empty="true" class="preScale"></h2>`
+  - **HTML:** `<h2 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.65s; transition-delay: 0.125581s;" data-rte-preserve-empty="true" class="preScale"></h2>`
   - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
 
 

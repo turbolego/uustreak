@@ -1,6 +1,6 @@
 # WCAG Violations Report for Manpower AS
 
-**Timestamp:** 2026-12-16T12:05:48.498Z
+**Timestamp:** 2026-12-17T08:01:14.437Z
 **URL:** [https://www.manpower.no/nb](https://www.manpower.no/nb)
 **Total Violations:** 6
 
@@ -109,32 +109,32 @@
   - **HTML:** `<a href="#" tabindex="0" aria-label="User Login" aria-expanded="false"><span><div class="user-icon"></div><div class="login__text">Logg inn/Registrer deg</div></span></a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[href$="fagomrader"]`
-  - **HTML:** `<a class="" aria-label="services-read-more" tabindex="0" target="_blank" href="/nb/jobbsoker/fagomrader"><div class="cta-text " aria-label="services-read-more">LES MER</div></a>`
+- **Target:** `a[href$="fagomrader"][aria-label="READ MORE"][target="_blank"]`
+  - **HTML:** `<a class="" aria-label="READ MORE" tabindex="0" target="_blank" href="/nb/jobbsoker/fagomrader"><div class="cta-text " aria-label="READ MORE">LES MER</div></a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[href$="mypath"][aria-label="services-read-more"][target="_blank"]`
-  - **HTML:** `<a class="" aria-label="services-read-more" tabindex="0" target="_blank" href="/nb/jobbsoker/mypath"><div class="cta-text " aria-label="services-read-more">LES MER</div></a>`
+- **Target:** `a[href$="mypath"][aria-label="READ MORE"][target="_blank"]`
+  - **HTML:** `<a class="" aria-label="READ MORE" tabindex="0" target="_blank" href="/nb/jobbsoker/mypath"><div class="cta-text " aria-label="READ MORE">LES MER</div></a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[href$="jobb-i-manpower"][aria-label="services-read-more"][target="_blank"]`
-  - **HTML:** `<a class="" aria-label="services-read-more" tabindex="0" target="_blank" href="/nb/jobbsoker/jobb-i-manpower"><div class="cta-text " aria-label="services-read-more">LES MER</div></a>`
+- **Target:** `a[href$="jobb-i-manpower"][aria-label="READ MORE"][target="_blank"]`
+  - **HTML:** `<a class="" aria-label="READ MORE" tabindex="0" target="_blank" href="/nb/jobbsoker/jobb-i-manpower"><div class="cta-text " aria-label="READ MORE">LES MER</div></a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[href$="bemanning"][aria-label="services-read-more"][target="_blank"]`
-  - **HTML:** `<a class="" aria-label="services-read-more" tabindex="0" target="_blank" href="/nb/bedrift/bemanning"><div class="cta-text " aria-label="services-read-more">LES MER</div></a>`
+- **Target:** `a[href$="bemanning"][aria-label="READ MORE"][target="_blank"]`
+  - **HTML:** `<a class="" aria-label="READ MORE" tabindex="0" target="_blank" href="/nb/bedrift/bemanning"><div class="cta-text " aria-label="READ MORE">LES MER</div></a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.textLink > a[href$="fast-rekruttering"]`
-  - **HTML:** `<a class="" aria-label="services-read-more" tabindex="0" target="_blank" href="/nb/bedrift/fast-rekruttering"><div class="cta-text " aria-label="services-read-more">LES MER</div></a>`
+- **Target:** `a[href$="fast-rekruttering"][aria-label="READ MORE"][target="_blank"]`
+  - **HTML:** `<a class="" aria-label="READ MORE" tabindex="0" target="_blank" href="/nb/bedrift/fast-rekruttering"><div class="cta-text " aria-label="READ MORE">LES MER</div></a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.cardInfoContainer.col-md-6.col-lg-3:nth-child(3) > .manpower_light.card > .card-wrapper > div:nth-child(2) > .align-bottom > .textLink > a[aria-label="services-read-more"][target="_blank"]`
-  - **HTML:** `<a class="" aria-label="services-read-more" tabindex="0" target="_blank" href="/nb/bedrift/midlertidig-rekruttering"><div class="cta-text " aria-label="services-read-more">LES MER</div></a>`
+- **Target:** `.cardInfoContainer.col-md-6.col-lg-3:nth-child(3) > .manpower_light.card > .card-wrapper > div:nth-child(2) > .align-bottom > .textLink > a[aria-label="READ MORE"][target="_blank"]`
+  - **HTML:** `<a class="" aria-label="READ MORE" tabindex="0" target="_blank" href="/nb/bedrift/midlertidig-rekruttering"><div class="cta-text " aria-label="READ MORE">LES MER</div></a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.textLink > a[href$="academy"]`
-  - **HTML:** `<a class="" aria-label="services-read-more" tabindex="0" target="_blank" href="/nb/bedrift/academy"><div class="cta-text " aria-label="services-read-more">LES MER</div></a>`
+- **Target:** `a[href$="academy"][aria-label="READ MORE"][target="_blank"]`
+  - **HTML:** `<a class="" aria-label="READ MORE" tabindex="0" target="_blank" href="/nb/bedrift/academy"><div class="cta-text " aria-label="READ MORE">LES MER</div></a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `button[aria-label="Slide1"]`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Herøy kommune
 
-**Timestamp:** 2026-12-16T11:59:14.677Z
+**Timestamp:** 2026-12-17T08:43:46.496Z
 **URL:** [https://www.heroy.kommune.no/](https://www.heroy.kommune.no/)
 **Total Violations:** 5
 

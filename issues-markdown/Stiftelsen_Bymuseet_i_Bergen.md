@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stiftelsen Bymuseet i Bergen
 
-**Timestamp:** 2026-12-16T12:25:31.988Z
+**Timestamp:** 2026-12-17T08:31:54.210Z
 **URL:** [https://bymuseet.no/](https://bymuseet.no/)
 **Total Violations:** 10
 
@@ -21,7 +21,7 @@
   - **HTML:** `<body role="presentation" class="vp-center">`
   - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
 
-- **Target:** `#slick-slide00 > .vimeo-wrapper > iframe, body`
+- **Target:** `.vimeo-wrapper > iframe[data-ready="true"], body`
   - **HTML:** `<body role="presentation" class="vp-center">`
   - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
 
@@ -113,7 +113,7 @@
   - **HTML:** `<iframe id="vimeo-video-banner" style="border: 0;" src="https://player.vimeo.com/video/1203445087?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;quality=480p" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" data…`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
-- **Target:** `#slick-slide00 > .vimeo-wrapper > iframe`
+- **Target:** `.vimeo-wrapper > iframe[data-ready="true"]`
   - **HTML:** `<iframe style="border: 0;" src="https://player.vimeo.com/video/1101177840?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;playsinline=1&amp;quality=720p" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" data-ready…`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
@@ -169,7 +169,7 @@
   - **HTML:** `<html lang="en">`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
-- **Target:** `#slick-slide00 > .vimeo-wrapper > iframe, html`
+- **Target:** `.vimeo-wrapper > iframe[data-ready="true"], html`
   - **HTML:** `<html lang="en">`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
@@ -285,7 +285,7 @@
   - **HTML:** `<html lang="en">`
   - **Failure summary:** Fix all of the following: Page must have a level-one heading
 
-- **Target:** `#slick-slide00 > .vimeo-wrapper > iframe, html`
+- **Target:** `.vimeo-wrapper > iframe[data-ready="true"], html`
   - **HTML:** `<html lang="en">`
   - **Failure summary:** Fix all of the following: Page must have a level-one heading
 

@@ -1,8 +1,8 @@
 # WCAG Violations Report for Ivar IKS
 
-**Timestamp:** 2026-12-16T12:03:08.034Z
+**Timestamp:** 2026-12-17T08:49:56.456Z
 **URL:** [https://www.ivar.no/](https://www.ivar.no/)
-**Total Violations:** 5
+**Total Violations:** 6
 
 ## Violation Details
 
@@ -52,6 +52,22 @@
 - **Target:** `article[data-articleid="1120"] > a[target="_self"] > div > h3[itemprop="headline"]`
   - **HTML:** `<h3 itemprop="headline">Åpningstider jul og nyttår 2026</h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
+
+
+### Elements must have their visible text as part of their accessible name
+
+- **Impact:** serious
+- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
+- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#element_6db767f4_2`
+  - **HTML:** `<a href="#placeholder-collapse-top-1" id="element_6db767f4_2" data-toggle="collapse" class="search toggler collapsed" aria-label="Åpne søkefelt" aria-expanded="false">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination

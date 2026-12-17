@@ -1,6 +1,6 @@
 # WCAG Violations Report for Gjerstad kommune
 
-**Timestamp:** 2026-12-16T11:53:12.307Z
+**Timestamp:** 2026-12-17T08:36:40.744Z
 **URL:** [https://www.gjerstad.kommune.no/](https://www.gjerstad.kommune.no/)
 **Total Violations:** 2
 

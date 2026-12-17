@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helgeland havn IKS
 
-**Timestamp:** 2026-12-16T11:56:27.163Z
+**Timestamp:** 2026-12-17T08:40:48.503Z
 **URL:** [https://www.helgelandhavn.no/](https://www.helgelandhavn.no/)
 **Total Violations:** 6
 
@@ -109,6 +109,14 @@
 
 #### Affected Elements:
 
+- **Target:** `.image-post`
+  - **HTML:** `<li class="feed-item j-facebook j-facebook-bg image-post 139871870039450 j-username is-not-youTube" data-id="512903852" data-source="facebook" tabindex="0" style="margin-bottom: 20px; zoom: 1; opacity: 1;">`
+  - **Failure summary:** Fix any of the following: List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role="list".
+
+- **Target:** `li[data-id="512872450"]`
+  - **HTML:** `<li class="feed-item j-facebook j-facebook-bg j-gallery 139871870039450 j-username is-not-youTube" data-id="512872450" data-source="facebook" tabindex="0" style="margin-bottom: 20px; zoom: 1; opacity: 1;">`
+  - **Failure summary:** Fix any of the following: List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role="list".
+
 - **Target:** `li[data-id="512872448"]`
   - **HTML:** `<li class="feed-item j-facebook j-facebook-bg j-gallery 139871870039450 j-username is-not-youTube" data-id="512872448" data-source="facebook" tabindex="0" style="margin-bottom: 20px; zoom: 1; opacity: 1;">`
   - **Failure summary:** Fix any of the following: List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role="list".
@@ -123,13 +131,5 @@
 
 - **Target:** `li[data-id="512872452"]`
   - **HTML:** `<li class="feed-item j-facebook j-facebook-bg j-gallery 139871870039450 j-username is-not-youTube" data-id="512872452" data-source="facebook" tabindex="0" style="margin-bottom: 20px; zoom: 1; opacity: 1;">`
-  - **Failure summary:** Fix any of the following: List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role="list".
-
-- **Target:** `li[data-id="512872450"]`
-  - **HTML:** `<li class="feed-item j-facebook j-facebook-bg j-gallery 139871870039450 j-username is-not-youTube" data-id="512872450" data-source="facebook" tabindex="0" style="margin-bottom: 20px; zoom: 1; opacity: 1;">`
-  - **Failure summary:** Fix any of the following: List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role="list".
-
-- **Target:** `li[data-id="512872453"]`
-  - **HTML:** `<li class="feed-item j-facebook j-facebook-bg j-gallery 139871870039450 j-username is-not-youTube" data-id="512872453" data-source="facebook" tabindex="0" style="margin-bottom: 20px; zoom: 1; opacity: 1;">`
   - **Failure summary:** Fix any of the following: List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role="list".
 

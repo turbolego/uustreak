@@ -1,6 +1,6 @@
 # WCAG Violations Report for Retrans midt AS
 
-**Timestamp:** 2026-12-16T12:14:11.979Z
+**Timestamp:** 2026-12-17T08:18:38.245Z
 **URL:** [https://www.retrans.no/](https://www.retrans.no/)
 **Total Violations:** 3
 

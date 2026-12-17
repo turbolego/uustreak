@@ -1,6 +1,6 @@
 # WCAG Violations Report for Aukra kommune
 
-**Timestamp:** 2026-12-16T11:40:30.133Z
+**Timestamp:** 2026-12-17T08:07:59.036Z
 **URL:** [https://www.aukra.kommune.no/](https://www.aukra.kommune.no/)
 **Total Violations:** 1
 

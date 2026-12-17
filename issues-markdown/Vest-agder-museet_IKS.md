@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vest-agder-museet IKS
 
-**Timestamp:** 2026-12-16T12:36:52.726Z
+**Timestamp:** 2026-12-17T08:51:34.023Z
 **URL:** [https://www.vestagdermuseet.no/](https://www.vestagdermuseet.no/)
 **Total Violations:** 4
 

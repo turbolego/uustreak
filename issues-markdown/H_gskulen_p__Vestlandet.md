@@ -1,6 +1,6 @@
 # WCAG Violations Report for Høgskulen på Vestlandet
 
-**Timestamp:** 2026-12-16T11:59:42.233Z
+**Timestamp:** 2026-12-17T08:46:48.135Z
 **URL:** [https://www.hvl.no/](https://www.hvl.no/)
 **Total Violations:** 3
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `li:nth-child(1) > .teaser-new.teaser-new--img-small > .teaser-new__body > .teaser-new__body-inner > .teaser-new__header > h4`
-  - **HTML:** `<h4 class="teaser-new__heading"> <a href="/aktuelt/nokut-rapport/">Høgskulen på Vestlandet oppfyller ikkje alle universitetskrava</a> </h4>`
+  - **HTML:** `<h4 class="teaser-new__heading"> <a href="/aktuelt/desse-fire-far-millionstotte-til-a-utvikle-forskinga-si/">Desse fire får millionstøtte til å utvikle forskinga si</a> </h4>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 

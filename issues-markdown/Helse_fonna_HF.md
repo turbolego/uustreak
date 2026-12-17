@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helse fonna HF
 
-**Timestamp:** 2026-12-16T11:57:10.252Z
+**Timestamp:** 2026-12-17T08:41:28.809Z
 **URL:** [https://www.helse-fonna.no/](https://www.helse-fonna.no/)
 **Total Violations:** 1
 

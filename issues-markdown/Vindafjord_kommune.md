@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vindafjord kommune
 
-**Timestamp:** 2026-12-16T12:37:31.140Z
+**Timestamp:** 2026-12-17T08:53:49.093Z
 **URL:** [https://www.vindafjord.kommune.no/](https://www.vindafjord.kommune.no/)
 **Total Violations:** 3
 

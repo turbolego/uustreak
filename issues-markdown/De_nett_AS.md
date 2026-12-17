@@ -1,6 +1,6 @@
 # WCAG Violations Report for De nett AS
 
-**Timestamp:** 2026-12-16T11:44:57.270Z
+**Timestamp:** 2026-12-17T08:21:13.719Z
 **URL:** [https://denett.no/](https://denett.no/)
 **Total Violations:** 2
 
@@ -30,15 +30,15 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.article-card._s6._l4:nth-child(1) > .article-card-in`
-  - **HTML:** `<a aria-label="Gå til https://denett.no/artikkel/norgespris-i-2027-du-ma-bestille-pa-nytt" href="https://denett.no/artikkel/norgespris-i-2027-du-ma-bestille-pa-nytt" class="article-card-in">`
+  - **HTML:** `<a aria-label="Gå til https://denett.no/nettleietariffer-for-2027" href="https://denett.no/nettleietariffer-for-2027" class="article-card-in">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.article-card._s6._l4:nth-child(2) > .article-card-in`
-  - **HTML:** `<a aria-label="Gå til https://denett.no/artikkel/egenberedskapsuka-2026-er-du-forberedt-pa-a-klare-deg-i-en-uke" href="https://denett.no/artikkel/egenberedskapsuka-2026-er-du-forberedt-pa-a-klare-deg-i-en-uke" class="article-card-in">`
+  - **HTML:** `<a aria-label="Gå til https://denett.no/artikkel/norgespris-i-2027-du-ma-bestille-pa-nytt" href="https://denett.no/artikkel/norgespris-i-2027-du-ma-bestille-pa-nytt" class="article-card-in">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.article-card._s6._l4:nth-child(3) > .article-card-in`
-  - **HTML:** `<a aria-label="Gå til https://denett.no/kompensasjon-ved-langvarige-strømbrudd" href="https://denett.no/kompensasjon-ved-langvarige-strømbrudd" class="article-card-in">`
+  - **HTML:** `<a aria-label="Gå til https://denett.no/artikkel/egenberedskapsuka-2026-er-du-forberedt-pa-a-klare-deg-i-en-uke" href="https://denett.no/artikkel/egenberedskapsuka-2026-er-du-forberedt-pa-a-klare-deg-i-en-uke" class="article-card-in">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `._xl4.ql:nth-child(3) > a[target="_blank"]`

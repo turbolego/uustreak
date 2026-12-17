@@ -1,6 +1,6 @@
 # WCAG Violations Report for Haugaland kontrollutvalgssekretariat IKS
 
-**Timestamp:** 2026-12-16T11:56:24.120Z
+**Timestamp:** 2026-12-17T08:39:36.674Z
 **URL:** [https://kontrollutvalgene.no/](https://kontrollutvalgene.no/)
 **Total Violations:** 1
 

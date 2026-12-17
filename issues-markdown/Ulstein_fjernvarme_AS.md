@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ulstein fjernvarme AS
 
-**Timestamp:** 2026-12-16T12:34:43.947Z
+**Timestamp:** 2026-12-17T08:46:40.189Z
 **URL:** [https://ulsteinfjernvarme.no/](https://ulsteinfjernvarme.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nord-odal kommune
 
-**Timestamp:** 2026-12-16T12:13:15.397Z
+**Timestamp:** 2026-12-17T08:05:59.266Z
 **URL:** [https://www.nord-odal.kommune.no/](https://www.nord-odal.kommune.no/)
 **Total Violations:** 6
 
@@ -33,8 +33,8 @@
 
 #### Affected Elements:
 
-- **Target:** `article[data-articleid="511622"] > a[target="_self"] > .card-body > h3[itemprop="headline"]`
-  - **HTML:** `<h3 itemprop="headline">Følg kommunestyremøtet 16.12 direkte</h3>`
+- **Target:** `article[data-articleid="508039"] > a[target="_self"] > .card-body > h3[itemprop="headline"]`
+  - **HTML:** `<h3 itemprop="headline">Åpningstider julen 2026</h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Trondheim havn IKS
 
-**Timestamp:** 2026-12-16T12:33:57.730Z
+**Timestamp:** 2026-12-17T08:44:08.485Z
 **URL:** [https://trondheimhavn.no/](https://trondheimhavn.no/)
 **Total Violations:** 2
 

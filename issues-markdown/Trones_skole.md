@@ -1,6 +1,6 @@
 # WCAG Violations Report for Trones skole
 
-**Timestamp:** 2026-12-16T12:32:40.457Z
+**Timestamp:** 2026-12-17T08:44:35.469Z
 **URL:** [https://www.minskole.no/trones](https://www.minskole.no/trones)
 **Total Violations:** 7
 
@@ -22,11 +22,11 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.44 (foreground color: #ff0000, background color: #eeeeee, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#weatherHolder > div:nth-child(3) > div > div:nth-child(3)`
-  - **HTML:** `<div style="float: right; height: 50px; text-align:left; margin-right: 20px; font-size: 18px; line-height: 50px; color: Red">6°</div>`
+  - **HTML:** `<div style="float: right; height: 50px; text-align:left; margin-right: 20px; font-size: 18px; line-height: 50px; color: Red">7°</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.44 (foreground color: #ff0000, background color: #eeeeee, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#weatherHolder > div:nth-child(4) > div > div:nth-child(3)`
-  - **HTML:** `<div style="float: right; height: 50px; text-align:left; margin-right: 20px; font-size: 18px; line-height: 50px; color: Red">7°</div>`
+  - **HTML:** `<div style="float: right; height: 50px; text-align:left; margin-right: 20px; font-size: 18px; line-height: 50px; color: Red">6°</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.44 (foreground color: #ff0000, background color: #eeeeee, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#ContentPlaceHolder1_btnAppendNews`

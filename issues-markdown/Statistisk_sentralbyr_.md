@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statistisk sentralbyrå
 
-**Timestamp:** 2026-12-16T12:19:46.193Z
+**Timestamp:** 2026-12-17T08:29:20.978Z
 **URL:** [https://www.ssb.no/](https://www.ssb.no/)
 **Total Violations:** 2
 
@@ -41,7 +41,7 @@
   - **HTML:** `<a class="ssb-picture-card vertical w-100 group" href="https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer/artikler/nok-et-hoyt-handelsoverskudd" aria-label="Handelsoverskudd på 121 milliarder" aria-descri…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="SSBs historie"]`
-  - **HTML:** `<a class="ssb-picture-card vertical w-100 group" href="https://www.ssb.no/omssb/ssbs-virksomhet/statistisk-sentralbyra-feirer-150-ar/tidslinje" aria-label="SSBs historie" aria-describedby="2-text">`
+- **Target:** `a[aria-label="Tall om tallene"]`
+  - **HTML:** `<a class="ssb-picture-card vertical w-100 group" href="/omssb/ssbs-virksomhet/statistisk-sentralbyra-feirer-150-ar/tall-om-tallene" aria-label="Tall om tallene" aria-describedby="2-text">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 

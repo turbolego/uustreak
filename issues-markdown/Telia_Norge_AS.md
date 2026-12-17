@@ -1,6 +1,6 @@
 # WCAG Violations Report for Telia Norge AS
 
-**Timestamp:** 2026-12-16T12:30:45.145Z
+**Timestamp:** 2026-12-17T08:41:32.216Z
 **URL:** [https://www.telia.no/](https://www.telia.no/)
 **Total Violations:** 4
 
@@ -33,11 +33,7 @@
 
 #### Affected Elements:
 
-- **Target:** `.slide:nth-child(1) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
-  - **HTML:** `<img class="_teddy-image_gy5sn_4">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `.slide:nth-child(4) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
+- **Target:** `.slide:nth-child(2) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
   - **HTML:** `<img class="_teddy-image_gy5sn_4">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
@@ -45,7 +41,7 @@
   - **HTML:** `<img class="_teddy-image_gy5sn_4">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `.slide:nth-child(6) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
+- **Target:** `.slide:nth-child(6) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
   - **HTML:** `<img class="_teddy-image_gy5sn_4">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
@@ -57,15 +53,15 @@
   - **HTML:** `<img class="_teddy-image_gy5sn_4">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
+- **Target:** `.slide:nth-child(9) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
+  - **HTML:** `<img class="_teddy-image_gy5sn_4">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
 - **Target:** `div:nth-child(1) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
   - **HTML:** `<img class="_teddy-image_gy5sn_4">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `.slide:nth-child(10) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
-  - **HTML:** `<img class="_teddy-image_gy5sn_4">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `.slide:nth-child(11) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(1) > .null.secondary-image > ._teddy-image_gy5sn_4`
+- **Target:** `.slide:nth-child(11) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .bottom-left.secondary-image > ._teddy-image_gy5sn_4`
   - **HTML:** `<img class="_teddy-image_gy5sn_4">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
@@ -73,7 +69,11 @@
   - **HTML:** `<img class="_teddy-image_gy5sn_4">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `.slide:nth-child(14) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
+- **Target:** `.slide:nth-child(13) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(1) > .null.secondary-image > ._teddy-image_gy5sn_4`
+  - **HTML:** `<img class="_teddy-image_gy5sn_4">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
+- **Target:** `.slide:nth-child(15) > .product-card-link > ._teddy-card--border_st0b8_61._teddy-card--product_st0b8_419.product-card > div:nth-child(2) > .null.secondary-image > ._teddy-image_gy5sn_4`
   - **HTML:** `<img class="_teddy-image_gy5sn_4">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Røros kommune
 
-**Timestamp:** 2026-12-16T12:16:23.009Z
+**Timestamp:** 2026-12-17T08:20:57.095Z
 **URL:** [https://www.roros.kommune.no/](https://www.roros.kommune.no/)
 **Total Violations:** 4
 
@@ -33,16 +33,16 @@
 
 #### Affected Elements:
 
-- **Target:** `hsk-event-list, .jul-i-galleriet-kunst-and-kaos-VgK1J > footer > a[target="_self"]`
-  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/jul-i-galleriet-kunst-and-kaos-VgK1J" target="_self" aria-label="See details for Jul i galleriet - Kunst &amp; Kaos"> Se detaljer </a>`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
 - **Target:** `hsk-event-list, .hundekjoring-i-nydelig-roros-natur-lGOj8 > footer > a[target="_self"]`
   - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/hundekjoring-i-nydelig-roros-natur-lGOj8" target="_self" aria-label="See details for Hundekjøring i nydelig Røros-natur"> Se detaljer </a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `hsk-event-list, .familiekveld-pa-skoytebanen-Sok3N > footer > a[target="_self"]`
-  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/familiekveld-pa-skoytebanen-Sok3N" target="_self" aria-label="See details for Familiekveld på skøytebanen"> Se detaljer </a>`
+- **Target:** `hsk-event-list, .guidet-byvandring-OVUEo > footer > a[target="_self"]`
+  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/guidet-byvandring-OVUEo" target="_self" aria-label="See details for Guidet byvandring"> Se detaljer </a>`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `hsk-event-list, .jul-i-galleriet-kunst-and-kaos-VgK1J > footer > a[target="_self"]`
+  - **HTML:** `<a _ngcontent-ng-c1042105423="" href="https://hvaskjeriroros.no/arrangement/jul-i-galleriet-kunst-and-kaos-VgK1J" target="_self" aria-label="See details for Jul i galleriet - Kunst &amp; Kaos"> Se detaljer </a>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

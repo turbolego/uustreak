@@ -1,6 +1,6 @@
 # WCAG Violations Report for Valle kommune
 
-**Timestamp:** 2026-12-16T12:31:37.947Z
+**Timestamp:** 2026-12-17T08:49:43.654Z
 **URL:** [https://www.valle.kommune.no/](https://www.valle.kommune.no/)
 **Total Violations:** 2
 

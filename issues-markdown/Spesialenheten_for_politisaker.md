@@ -1,8 +1,8 @@
 # WCAG Violations Report for Spesialenheten for politisaker
 
-**Timestamp:** 2026-12-16T12:18:44.386Z
+**Timestamp:** 2026-12-17T08:27:33.212Z
 **URL:** [https://www.spesialenheten.no/](https://www.spesialenheten.no/)
-**Total Violations:** 2
+**Total Violations:** 3
 
 ## Violation Details
 
@@ -24,6 +24,22 @@
 - **Target:** `a[href$="www.kilde.no"]`
   - **HTML:** `<a rel="noreferrer noopener" href="https://www.kilde.no" target="_blank">Kilde</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.08 (foreground color: #009bb4, background color: #f7f7f7, font size: 10.8pt (14.336px), font weight: normal). Expected contrast ratio of 4.5:1
+
+
+### Heading levels should only increase by one
+
+- **Impact:** moderate
+- **Description:** Ensure the order of headings is semantically correct
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `.mai-column.is-column:nth-child(1) > h4`
+  - **HTML:** `<h4 class="wp-block-heading">Spesialenheten for politisaker</h4>`
+  - **Failure summary:** Fix any of the following: Heading order invalid
 
 
 ### Page should contain a level-one heading

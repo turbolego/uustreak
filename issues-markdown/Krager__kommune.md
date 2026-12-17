@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kragerø kommune
 
-**Timestamp:** 2026-12-16T12:01:41.551Z
+**Timestamp:** 2026-12-17T08:55:15.548Z
 **URL:** [https://www.kragero.kommune.no/](https://www.kragero.kommune.no/)
 **Total Violations:** 3
 

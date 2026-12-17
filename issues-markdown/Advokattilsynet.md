@@ -1,6 +1,6 @@
 # WCAG Violations Report for Advokattilsynet
 
-**Timestamp:** 2026-12-16T11:36:29.853Z
+**Timestamp:** 2026-12-17T08:02:32.998Z
 **URL:** [https://tilsynet.no/](https://tilsynet.no/)
 **Total Violations:** 1
 

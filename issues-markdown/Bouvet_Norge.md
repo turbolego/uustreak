@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bouvet Norge
 
-**Timestamp:** 2026-12-16T11:44:36.718Z
+**Timestamp:** 2026-12-17T08:14:32.336Z
 **URL:** [https://www.bouvet.no/](https://www.bouvet.no/)
 **Total Violations:** 6
 
@@ -226,27 +226,27 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(2) > .course-calendar-row.util-flex-row > .course-calendar-name`
-  - **HTML:** `<span class="course-calendar-name">DP-604 Implementing a data science and machine learning solution for AI with Microsoft Fabric</span>`
+  - **HTML:** `<span class="course-calendar-name">Excel Smart og avansert</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(2) > .course-calendar-row.util-flex-row > .course-calendar-date`
-  - **HTML:** `<span class="course-calendar-date">17. des.</span>`
+  - **HTML:** `<span class="course-calendar-date">5. jan.</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-name`
-  - **HTML:** `<span class="course-calendar-name">DP-900 Microsoft Azure Data Fundamentals</span>`
+  - **HTML:** `<span class="course-calendar-name">MS-4018: Draft, analyze, and present with Microsoft 365 Copilot</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-date`
-  - **HTML:** `<span class="course-calendar-date">17. des.</span>`
+  - **HTML:** `<span class="course-calendar-date">6. jan.</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-name`
-  - **HTML:** `<span class="course-calendar-name">Lean Grønt Belte med sertifisering</span>`
+  - **HTML:** `<span class="course-calendar-name">ISTQB Certified Tester – Testing with Generative AI (CT-GenAI)</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-date`
-  - **HTML:** `<span class="course-calendar-date">17. des.</span>`
+  - **HTML:** `<span class="course-calendar-date">11. jan.</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.layout-container[data-portal-component-type="layout"]:nth-child(12)`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Namsos kommune
 
-**Timestamp:** 2026-12-16T12:07:38.383Z
+**Timestamp:** 2026-12-17T08:04:14.576Z
 **URL:** [https://namsos.kommune.no/](https://namsos.kommune.no/)
 **Total Violations:** 3
 
@@ -110,19 +110,19 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `li:nth-child(1) > .kortMnd`
-  - **HTML:** `<div class="kortMnd"> <span class="datoKortDag">15</span><span class="datoKortMnd">des</span> </div>`
+  - **HTML:** `<div class="kortMnd"> <span class="datoKortDag">16</span><span class="datoKortMnd">des</span> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl01_hlLink`
-  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl01_hlLink" class="MargLink" href="/aktuelt/direkteoverforing-av-kommunestyremote-17-desember.37024.aspx">`
+  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl01_hlLink" class="MargLink" href="/aktuelt/grunnen-pa-linjegodstomta-egnet-for-helsehus.39462.aspx">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `li:nth-child(2) > .kortMnd`
-  - **HTML:** `<div class="kortMnd"> <span class="datoKortDag">11</span><span class="datoKortMnd">des</span> </div>`
+  - **HTML:** `<div class="kortMnd"> <span class="datoKortDag">15</span><span class="datoKortMnd">des</span> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl02_hlLink`
-  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl02_hlLink" class="MargLink" href="/aktuelt/sanitetsforeningene-er-arets-ildsjel.39450.aspx"> <span class="tittel">Sanitetsforeningene er årets ildsjel…`
+  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl02_hlLink" class="MargLink" href="/aktuelt/direkteoverforing-av-kommunestyremote-17-desember.37024.aspx">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `li:nth-child(3) > .kortMnd`
@@ -130,7 +130,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl03_hlLink`
-  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl03_hlLink" class="MargLink" href="/aktuelt/ekstra-vaksinedager-i-desember.39449.aspx"> <span class="tittel">Ekstra vaksinedager i desember</span> </a>`
+  - **HTML:** `<a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_56_WebpartId_56_rptArtikler_ctl03_hlLink" class="MargLink" href="/aktuelt/sanitetsforeningene-er-arets-ildsjel.39450.aspx"> <span class="tittel">Sanitetsforeningene er årets ildsjel…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.webPartBunnLink`

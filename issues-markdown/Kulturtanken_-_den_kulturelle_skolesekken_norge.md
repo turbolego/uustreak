@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kulturtanken - den kulturelle skolesekken norge
 
-**Timestamp:** 2026-12-16T12:06:30.572Z
+**Timestamp:** 2026-12-17T09:00:28.538Z
 **URL:** [https://www.kulturtanken.no/](https://www.kulturtanken.no/)
 **Total Violations:** 2
 

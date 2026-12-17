@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bykle kommune
 
-**Timestamp:** 2026-12-16T11:44:27.947Z
+**Timestamp:** 2026-12-17T08:15:44.568Z
 **URL:** [https://www.bykle.kommune.no/](https://www.bykle.kommune.no/)
 **Total Violations:** 2
 

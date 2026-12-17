@@ -1,8 +1,8 @@
 # WCAG Violations Report for Den Nationale Scene AS
 
-**Timestamp:** 2026-12-16T11:45:32.778Z
+**Timestamp:** 2026-12-17T08:22:18.539Z
 **URL:** [https://dns.no/](https://dns.no/)
-**Total Violations:** 6
+**Total Violations:** 7
 
 ## Violation Details
 
@@ -40,6 +40,22 @@
 - **Target:** `.month2 > thead > .caption > th:nth-child(1)`
   - **HTML:** `<th><span class="prev">&lt;</span> </th>`
   - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers Element's default semantics were not overridden with role="none" or role="presentation"
+
+
+### Images must have alternative text
+
+- **Impact:** critical
+- **Description:** Ensure <img> elements have alternative text or a role of none or presentation
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
+- **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `.dns-logo`
+  - **HTML:** `<img decoding="async" class="dns-logo" src="https://dnsstorageaccount01.blob.core.windows.net/marked01/_assets/dns-logo.webp">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 
 ### Elements must have their visible text as part of their accessible name
@@ -89,7 +105,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 93
+- **Count:** 92
 
 #### Affected Elements:
 
@@ -138,27 +154,27 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(2)`
-  - **HTML:** `<td><div time="1796125515015" data-tooltip="" class="day toMonth valid ">1</div></td>`
+  - **HTML:** `<td><div time="1796113328735" data-tooltip="" class="day toMonth valid ">1</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(3)`
-  - **HTML:** `<td><div time="1796211915015" data-tooltip="" class="day toMonth valid ">2</div></td>`
+  - **HTML:** `<td><div time="1796199728735" data-tooltip="" class="day toMonth valid ">2</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(4)`
-  - **HTML:** `<td><div time="1796298315015" data-tooltip="" class="day toMonth valid ">3</div></td>`
+  - **HTML:** `<td><div time="1796286128735" data-tooltip="" class="day toMonth valid ">3</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(5)`
-  - **HTML:** `<td><div time="1796384715015" data-tooltip="" class="day toMonth valid ">4</div></td>`
+  - **HTML:** `<td><div time="1796372528735" data-tooltip="" class="day toMonth valid ">4</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(6)`
-  - **HTML:** `<td><div time="1796471115015" data-tooltip="" class="day toMonth valid ">5</div></td>`
+  - **HTML:** `<td><div time="1796458928735" data-tooltip="" class="day toMonth valid ">5</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(7)`
-  - **HTML:** `<td><div time="1796557515015" data-tooltip="" class="day toMonth valid ">6</div></td>`
+  - **HTML:** `<td><div time="1796545328735" data-tooltip="" class="day toMonth valid ">6</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(2)`
@@ -174,19 +190,19 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(5) > td:nth-child(1)`
-  - **HTML:** `<td><div time="1798458315015" data-tooltip="" class="day toMonth valid ">28</div></td>`
+  - **HTML:** `<td><div time="1798446128735" data-tooltip="" class="day toMonth valid ">28</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(5) > td:nth-child(2)`
-  - **HTML:** `<td><div time="1798544715015" data-tooltip="" class="day toMonth valid ">29</div></td>`
+  - **HTML:** `<td><div time="1798532528735" data-tooltip="" class="day toMonth valid ">29</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(5) > td:nth-child(3)`
-  - **HTML:** `<td><div time="1798631115015" data-tooltip="" class="day toMonth valid ">30</div></td>`
+  - **HTML:** `<td><div time="1798618928735" data-tooltip="" class="day toMonth valid ">30</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(5) > td:nth-child(4)`
-  - **HTML:** `<td><div time="1798717515015" data-tooltip="" class="day toMonth valid ">31</div></td>`
+  - **HTML:** `<td><div time="1798705328735" data-tooltip="" class="day toMonth valid ">31</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month2 > thead > .caption > .month-name[colspan="5"]`
@@ -202,15 +218,15 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month2 > tbody > tr:nth-child(1) > td:nth-child(5)`
-  - **HTML:** `<td><div time="1798803915015" data-tooltip="" class="day toMonth valid ">1</div></td>`
+  - **HTML:** `<td><div time="1798791728735" data-tooltip="" class="day toMonth valid ">1</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month2 > tbody > tr:nth-child(1) > td:nth-child(6)`
-  - **HTML:** `<td><div time="1798890315015" data-tooltip="" class="day toMonth valid ">2</div></td>`
+  - **HTML:** `<td><div time="1798878128735" data-tooltip="" class="day toMonth valid ">2</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month2 > tbody > tr:nth-child(1) > td:nth-child(7)`
-  - **HTML:** `<td><div time="1798976715015" data-tooltip="" class="day toMonth valid ">3</div></td>`
+  - **HTML:** `<td><div time="1798964528735" data-tooltip="" class="day toMonth valid ">3</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month2 > tbody > tr:nth-child(2)`
@@ -393,16 +409,12 @@
   - **HTML:** `<div class="wpb_text_column wpb_content_element all-events"> <div class="wpb_wrapper"> <p><a class="tabable" tabindex="9" href="https://dns.no/forestillinger/">Se alle forestillinger <i class="fal fa-long-arrow-right"></i></a></p> </div> <…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_custom_1797336770284`
-  - **HTML:** `<div class="vc_row wpb_row vc_row-fluid lille-dns vc_custom_1797336770284 vc_row-o-content-middle vc_row-flex ult-vc-hide-row vc_row-has-fill" data-rtl="false" style="position: relative;" data-row-effect-mobile-disable="true">`
+- **Target:** `.lilledns-banner-sondre`
+  - **HTML:** `<div class="lilledns-banner-sondre">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_col-sm-8`
-  - **HTML:** `<div class="wpb_column vc_column_container vc_col-sm-8 vc_hidden-sm vc_hidden-xs">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.nyhetsbrev`
-  - **HTML:** `<div class="nyhetsbrev nyhetsbrev-sondre"> <h2>Nyhets­brev</h2> <p>Få informasjon om fore­stillinger og billetter før alle andre!</p> <a href="https://dns.no/planlegg-besoket/hold-deg-oppdatert/"> Meld deg på! </a> </div>`
+- **Target:** `.banner-ad-sondre`
+  - **HTML:** `<div class="banner-ad-sondre">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.vc_custom_1701252272509`
@@ -421,39 +433,39 @@
   - **HTML:** `<div class="vc_custom_heading vc_gitem-post-data vc_gitem-post-data-source-post_excerpt"><p style="text-align: left"></p><p>Teaterbygningen på Engen skal moderniseres og rustes opp – les mer på prosjektets hjemmeside.</p> <p></p></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_custom_1758734014855 > .vc_grid.vc_grid-gutter.vc_pageable-wrapper > .vc_pageable-slide-wrapper.vc_clearfix[data-vc-grid-content="true"] > .vc_grid-item.vc_grid-item-zone-c-bottom.vc_visible-item:nth-child(1) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-animated-block.vc_gitem-animate.vc_gitem-animate-fadeIn > .vc_gitem-zone-b.vc_custom_1538040546699.vc-gitem-zone-height-mode-auto`
+- **Target:** `.vc_col-sm-4.vc_grid-item.vc_grid-item-zone-c-bottom:nth-child(1) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-animated-block.vc_gitem-animate.vc_gitem-animate-fadeIn > .vc_gitem-zone-b.vc_custom_1538040546699.vc-gitem-zone-height-mode-auto`
   - **HTML:** `<div class="vc_gitem-zone vc_gitem-zone-b vc_custom_1538040546699 vc-gitem-zone-height-mode-auto vc_gitem-is-link">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_custom_1758734014855 > .vc_grid.vc_grid-gutter.vc_pageable-wrapper > .vc_pageable-slide-wrapper.vc_clearfix[data-vc-grid-content="true"] > .vc_grid-item.vc_grid-item-zone-c-bottom.vc_visible-item:nth-child(1) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_title.vc_custom_heading.vc_gitem-post-data`
+- **Target:** `.vc_col-sm-4.vc_grid-item.vc_grid-item-zone-c-bottom:nth-child(1) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_title.vc_custom_heading.vc_gitem-post-data`
   - **HTML:** `<div class="vc_custom_heading vc_gitem-post-data vc_gitem-post-data-source-post_title"><h3 style="text-align: left"><a href="https://dns.no/mennesket-og-ilden/" class="vc_gitem-link" title="Mennesket og ilden">Mennesket og ilden</a></h3></…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_custom_1758734014855 > .vc_grid.vc_grid-gutter.vc_pageable-wrapper > .vc_pageable-slide-wrapper.vc_clearfix[data-vc-grid-content="true"] > .vc_grid-item.vc_grid-item-zone-c-bottom.vc_visible-item:nth-child(1) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_excerpt.vc_custom_heading.vc_gitem-post-data`
+- **Target:** `.vc_col-sm-4.vc_grid-item.vc_grid-item-zone-c-bottom:nth-child(1) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_excerpt.vc_custom_heading.vc_gitem-post-data`
   - **HTML:** `<div class="vc_custom_heading vc_gitem-post-data vc_gitem-post-data-source-post_excerpt">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_grid-item.vc_grid-item-zone-c-bottom.vc_visible-item:nth-child(2) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-animated-block.vc_gitem-animate.vc_gitem-animate-fadeIn > .vc_gitem-zone-b.vc_custom_1538040546699.vc-gitem-zone-height-mode-auto`
+- **Target:** `.vc_col-sm-4.vc_grid-item.vc_grid-item-zone-c-bottom:nth-child(2) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-animated-block.vc_gitem-animate.vc_gitem-animate-fadeIn > .vc_gitem-zone-b.vc_custom_1538040546699.vc-gitem-zone-height-mode-auto`
   - **HTML:** `<div class="vc_gitem-zone vc_gitem-zone-b vc_custom_1538040546699 vc-gitem-zone-height-mode-auto vc_gitem-is-link">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_grid-item.vc_grid-item-zone-c-bottom.vc_visible-item:nth-child(2) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_title.vc_custom_heading.vc_gitem-post-data`
+- **Target:** `.vc_col-sm-4.vc_grid-item.vc_grid-item-zone-c-bottom:nth-child(2) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_title.vc_custom_heading.vc_gitem-post-data`
   - **HTML:** `<div class="vc_custom_heading vc_gitem-post-data vc_gitem-post-data-source-post_title">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_grid-item.vc_grid-item-zone-c-bottom.vc_visible-item:nth-child(2) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_excerpt.vc_custom_heading.vc_gitem-post-data`
+- **Target:** `.vc_col-sm-4.vc_grid-item.vc_grid-item-zone-c-bottom:nth-child(2) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_excerpt.vc_custom_heading.vc_gitem-post-data`
   - **HTML:** `<div class="vc_custom_heading vc_gitem-post-data vc_gitem-post-data-source-post_excerpt"><p style="text-align: left"></p><p>Moderniseringen av Den Nationale Scene (DNS) har avdekket behov for omfattende rehabilitering av det fredede teater…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_grid-item.vc_grid-item-zone-c-bottom.vc_visible-item:nth-child(3) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-animated-block.vc_gitem-animate.vc_gitem-animate-fadeIn > .vc_gitem-zone-b.vc_custom_1538040546699.vc-gitem-zone-height-mode-auto`
+- **Target:** `.vc_col-sm-4.vc_grid-item.vc_grid-item-zone-c-bottom:nth-child(3) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-animated-block.vc_gitem-animate.vc_gitem-animate-fadeIn > .vc_gitem-zone-b.vc_custom_1538040546699.vc-gitem-zone-height-mode-auto`
   - **HTML:** `<div class="vc_gitem-zone vc_gitem-zone-b vc_custom_1538040546699 vc-gitem-zone-height-mode-auto vc_gitem-is-link">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_grid-item.vc_grid-item-zone-c-bottom.vc_visible-item:nth-child(3) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_title.vc_custom_heading.vc_gitem-post-data`
+- **Target:** `.vc_col-sm-4.vc_grid-item.vc_grid-item-zone-c-bottom:nth-child(3) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_title.vc_custom_heading.vc_gitem-post-data`
   - **HTML:** `<div class="vc_custom_heading vc_gitem-post-data vc_gitem-post-data-source-post_title"><h3 style="text-align: left"><a href="https://dns.no/de-fant-humoren-i-svartedauden/" class="vc_gitem-link" title="De fant humoren i svartedauden">De fa…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.vc_grid-item.vc_grid-item-zone-c-bottom.vc_visible-item:nth-child(3) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_excerpt.vc_custom_heading.vc_gitem-post-data`
+- **Target:** `.vc_col-sm-4.vc_grid-item.vc_grid-item-zone-c-bottom:nth-child(3) > .vc_grid-item-mini.vc_clearfix > .vc_gitem-zone-c.vc_gitem-zone > .vc_gitem-zone-mini > .vc_gitem-row-position-top.vc_gitem_row.vc_row > .vc_gitem-col.vc_gitem-col-align-.vc_col-sm-12 > .vc_gitem-post-data-source-post_excerpt.vc_custom_heading.vc_gitem-post-data`
   - **HTML:** `<div class="vc_custom_heading vc_gitem-post-data vc_gitem-post-data-source-post_excerpt">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

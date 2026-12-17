@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kirkemusikk Fredrikstad
 
-**Timestamp:** 2026-12-16T12:00:20.743Z
+**Timestamp:** 2026-12-17T08:53:00.117Z
 **URL:** [https://www.kirkemusikkfredrikstad.no/](https://www.kirkemusikkfredrikstad.no/)
 **Total Violations:** 3
 
@@ -18,11 +18,11 @@
 #### Affected Elements:
 
 - **Target:** `h4`
-  - **HTML:** `<h4 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.9s; transition-delay: 0.325s;" data-rte-preserve-empty="true" class="preFade"></h4>`
+  - **HTML:** `<h4 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.9s; transition-delay: 0.421622s;" data-rte-preserve-empty="true" class="preFade"></h4>`
   - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
 
 - **Target:** `.sqs-block-content.preFade > .sqs-text-block-container > .sqs-html-content[data-sqsp-text-block-content=""] > h3`
-  - **HTML:** `<h3 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.9s; transition-delay: 0.525s;" data-rte-preserve-empty="true" class="preFade"></h3>`
+  - **HTML:** `<h3 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.9s; transition-delay: 0.551351s;" data-rte-preserve-empty="true" class="preFade"></h3>`
   - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
 
 
@@ -38,7 +38,7 @@
 #### Affected Elements:
 
 - **Target:** `h4`
-  - **HTML:** `<h4 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.9s; transition-delay: 0.325s;" data-rte-preserve-empty="true" class="preFade"></h4>`
+  - **HTML:** `<h4 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.9s; transition-delay: 0.421622s;" data-rte-preserve-empty="true" class="preFade"></h4>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 

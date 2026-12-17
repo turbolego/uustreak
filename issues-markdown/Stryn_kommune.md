@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stryn kommune
 
-**Timestamp:** 2026-12-16T12:28:25.684Z
+**Timestamp:** 2026-12-17T08:36:00.099Z
 **URL:** [https://www.stryn.kommune.no/](https://www.stryn.kommune.no/)
 **Total Violations:** 2
 

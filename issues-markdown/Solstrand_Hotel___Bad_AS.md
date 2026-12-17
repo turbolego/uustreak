@@ -1,6 +1,6 @@
 # WCAG Violations Report for Solstrand Hotel & Bad AS
 
-**Timestamp:** 2026-12-16T12:22:29.592Z
+**Timestamp:** 2026-12-17T08:26:49.461Z
 **URL:** [https://solstrand.com/](https://solstrand.com/)
 **Total Violations:** 8
 

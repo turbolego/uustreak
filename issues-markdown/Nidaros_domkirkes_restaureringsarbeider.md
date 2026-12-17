@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nidaros domkirkes restaureringsarbeider
 
-**Timestamp:** 2026-12-16T12:10:54.233Z
+**Timestamp:** 2026-12-17T08:05:28.647Z
 **URL:** [https://www.pilegrimsleden.no/](https://www.pilegrimsleden.no/)
 **Total Violations:** 3
 

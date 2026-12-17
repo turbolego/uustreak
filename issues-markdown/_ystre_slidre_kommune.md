@@ -1,6 +1,6 @@
 # WCAG Violations Report for Øystre slidre kommune
 
-**Timestamp:** 2026-12-16T12:14:03.065Z
+**Timestamp:** 2026-12-17T09:01:02.412Z
 **URL:** [https://www.oystre-slidre.kommune.no/](https://www.oystre-slidre.kommune.no/)
 **Total Violations:** 5
 
@@ -26,31 +26,15 @@
 
 - **Impact:** serious
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Source:** Page content
+- **Source:** Embedded code from Innhold i iframe
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 8
+- **Count:** 4
 
 #### Affected Elements:
 
-- **Target:** `h3 > span`
-  - **HTML:** `<span>Vatnet frå Ole vassverk er no friskmeldt</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 13.2pt (17.6px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `.area-message-list-item__content > p:nth-child(1)`
-  - **HTML:** `<p>Det var ein feil på vassforsyningsanlegget på Beitostølen laurdag ettermiddag, som medførte at kommunen sendte ut kokevarsel til berørte abonnentar. Feilen er no retta, og vannprøver viser no at vatnet er “friskmeldt”. (oppdatert 16. de…`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `p:nth-child(2) > strong`
-  - **HTML:** `<strong>The water from Ole waterworks is now declared safe</strong>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `.area-message-list-item__content > p:nth-child(3)`
-  - **HTML:** `<p style="margin-left:0px;">`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.39 (foreground color: #8a6d3b, background color: #fff3d6, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(1) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Frisklivssentralen i Øystre Slidre</td>`
+  - **HTML:** `<td class="g-color-primary">Øystre Slidre Folkebibliotek</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(2) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
@@ -58,11 +42,11 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(3) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Frisklivssentralen i Øystre Slidre</td>`
+  - **HTML:** `<td class="g-color-primary">Nettverket E-Sportsenter</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `iframe[data-load-src$="true"], tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Øystre Slidre Frivilligsentral</td>`
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(4) > article > a > .g-pa-10 > table > tbody > tr:nth-child(5) > .g-color-primary`
+  - **HTML:** `<td class="g-color-primary">Øystre Slidre Idrettslag</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 
@@ -109,13 +93,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 20
+- **Count:** 19
 
 #### Affected Elements:
-
-- **Target:** `#alert-box`
-  - **HTML:** `<div id="alert-box">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_41 > h2`
   - **HTML:** `<h2 class="webPartTittel"> <span>Søk</span> </h2>`
@@ -153,8 +133,8 @@
   - **HTML:** `<div class="event-date"> <div class="event-date-month">des</div> <div class="event-date-day">17</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.event:nth-child(1) > .event-text > .event-title`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16598&amp;lang=11&amp;MId1=8">Kommunestyret</a></h3>`
+- **Target:** `.event:nth-child(1) > .event-text > h3`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16619&amp;lang=11&amp;MId1=8">Kommunestyret</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(1) > .event-text > .event-location`
@@ -165,8 +145,8 @@
   - **HTML:** `<div class="event-date"> <div class="event-date-month">jan</div> <div class="event-date-day">20</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.event:nth-child(2) > .event-text > .event-title`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16578&amp;lang=11&amp;MId1=8">Eldreråd</a></h3>`
+- **Target:** `.event:nth-child(2) > .event-text > h3`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=16614&amp;lang=11&amp;MId1=8">Eldreråd</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(2) > .event-text > .event-location`

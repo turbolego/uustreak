@@ -1,8 +1,8 @@
 # WCAG Violations Report for Extra Leker Butikker AS
 
-**Timestamp:** 2026-12-16T11:48:56.416Z
+**Timestamp:** 2026-12-17T08:27:33.617Z
 **URL:** [https://www.extra-leker.no/](https://www.extra-leker.no/)
-**Total Violations:** 7
+**Total Violations:** 9
 
 ## Violation Details
 
@@ -13,13 +13,65 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright
 - **Tags:** cat.aria, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
 
 - **Target:** `.section-items`
   - **HTML:** `<div class="section-items nav-sections-items mage-tabs-disabled" role="tablist">`
   - **Failure summary:** Fix any of the following: Element has children which are not allowed: [role=tabpanel]
+
+- **Target:** `#ui-id-1`
+  - **HTML:** `<ul id="ui-id-1" class="ui-menu ui-widget ui-widget-content ui-corner-all" role="menu" tabindex="0">`
+  - **Failure summary:** Fix any of the following: Element has children which are not allowed: li
+
+
+### Certain ARIA roles must be contained by particular parents
+
+- **Impact:** critical
+- **Description:** Ensure elements with an ARIA role that require parent roles are contained by them
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=playwright
+- **Tags:** cat.aria, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
+- **Count:** 9
+
+#### Affected Elements:
+
+- **Target:** `#ui-id-2`
+  - **HTML:** `<a href="https://www.extra-leker.no/" class="level-top ui-menu-item-wrapper" id="ui-id-2" tabindex="-1" role="menuitem"><span class="icon-text"><span>Hjem</span></span></a>`
+  - **Failure summary:** Fix any of the following: Required ARIA parents role not present: menu, menubar, group
+
+- **Target:** `#ui-id-3`
+  - **HTML:** `<a class="level-top ui-menu-item-wrapper" aria-haspopup="true" id="ui-id-3" tabindex="-1" role="menuitem"><span class="ui-menu-icon ui-icon ui-icon-caret-1-e"></span><span class="icon-text"><span>Kategorier</span></span></a>`
+  - **Failure summary:** Fix any of the following: Required ARIA parents role not present: menu, menubar, group
+
+- **Target:** `#ui-id-57`
+  - **HTML:** `<a href="https://www.extra-leker.no/leker" class="level-top ui-menu-item-wrapper" aria-haspopup="true" id="ui-id-57" tabindex="-1" role="menuitem"><span class="ui-menu-icon ui-icon ui-icon-caret-1-e"></span><span class="icon-text"><span>Le…`
+  - **Failure summary:** Fix any of the following: Required ARIA parents role not present: menu, menubar, group
+
+- **Target:** `#ui-id-121`
+  - **HTML:** `<a href="https://www.extra-leker.no/leker-pa-tilbud" class="level-top ui-menu-item-wrapper" id="ui-id-121" tabindex="-1" role="menuitem"><span class="icon-text"><span>Tilbud</span></span></a>`
+  - **Failure summary:** Fix any of the following: Required ARIA parents role not present: menu, menubar, group
+
+- **Target:** `#ui-id-122`
+  - **HTML:** `<a href="https://www.extra-leker.no/lego-shop" class="level-top ui-menu-item-wrapper" id="ui-id-122" tabindex="-1" role="menuitem"><span class="icon-text"><span>LEGO </span></span></a>`
+  - **Failure summary:** Fix any of the following: Required ARIA parents role not present: menu, menubar, group
+
+- **Target:** `#ui-id-123`
+  - **HTML:** `<a href="https://www.extra-leker.no/gavetips" class="level-top ui-menu-item-wrapper" id="ui-id-123" tabindex="-1" role="menuitem"><span class="icon-text"><span>Gavetips</span></span></a>`
+  - **Failure summary:** Fix any of the following: Required ARIA parents role not present: menu, menubar, group
+
+- **Target:** `#ui-id-124`
+  - **HTML:** `<a href="https://www.extra-leker.no/nye-varer" class="level-top ui-menu-item-wrapper" id="ui-id-124" tabindex="-1" role="menuitem"><span class="icon-text"><span>Nyheter</span></span></a>`
+  - **Failure summary:** Fix any of the following: Required ARIA parents role not present: menu, menubar, group
+
+- **Target:** `#ui-id-125`
+  - **HTML:** `<a href="https://www.extra-leker.no/catalog/category/view/s/juletilbud/id/1088/" class="level-top ui-menu-item-wrapper" id="ui-id-125" tabindex="-1" role="menuitem"><span class="icon-text"><span>Juletilbud</span></span></a>`
+  - **Failure summary:** Fix any of the following: Required ARIA parents role not present: menu, menubar, group
+
+- **Target:** `#ui-id-126`
+  - **HTML:** `<a href="https://www.extra-leker.no/merker-leketoy/" class="level-top ambrands-link ui-menu-item-wrapper" title="Merker" id="ui-id-126" tabindex="-1" role="menuitem"> Merker </a>`
+  - **Failure summary:** Fix any of the following: Required ARIA parents role not present: menu, menubar, group
 
 
 ### Elements must meet minimum color contrast ratio thresholds
@@ -356,6 +408,54 @@
 - **Target:** `span[data-clerk-content-id="3"] > .widget.block-products-list.block > .products-grid.products.wrapper > .target`
   - **HTML:** `<ol id="{}" class="target clerk-slider products list items product-items">`
   - **Failure summary:** Fix all of the following: List element has direct children that are not allowed: div
+
+
+### <li> elements must be contained in a <ul> or <ol>
+
+- **Impact:** serious
+- **Description:** Ensure <li> elements are used semantically
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/listitem?application=playwright
+- **Tags:** cat.structure, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
+- **Count:** 9
+
+#### Affected Elements:
+
+- **Target:** `.nav-1.menu-item-home.active`
+  - **HTML:** `<li class="level0 nav-1 first level-top menu-item-home ui-menu-item active"><a href="https://www.extra-leker.no/" class="level-top ui-menu-item-wrapper" id="ui-id-2" tabindex="-1" role="menuitem"><span class="icon-text"><span>Hjem</span></…`
+  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
+
+- **Target:** `#ui-id-1 > .nav-2.menu-type-subcategories.has-6subcategories`
+  - **HTML:** `<li class="level0 nav-2 category-item level-top parent menu-type-subcategories has-6subcategories ui-menu-item">`
+  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
+
+- **Target:** `#ui-id-1 > .nav-3.menu-type-subcategories.has-6subcategories`
+  - **HTML:** `<li class="level0 nav-3 category-item level-top parent menu-type-subcategories has-6subcategories ui-menu-item">`
+  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
+
+- **Target:** `#ui-id-1 > .nav-4.level0.level-top`
+  - **HTML:** `<li class="level0 nav-4 category-item level-top ui-menu-item"><a href="https://www.extra-leker.no/leker-pa-tilbud" class="level-top ui-menu-item-wrapper" id="ui-id-121" tabindex="-1" role="menuitem"><span class="icon-text"><span>Tilbud</sp…`
+  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
+
+- **Target:** `#ui-id-1 > .nav-5.level0.level-top`
+  - **HTML:** `<li class="level0 nav-5 category-item level-top ui-menu-item"><a href="https://www.extra-leker.no/lego-shop" class="level-top ui-menu-item-wrapper" id="ui-id-122" tabindex="-1" role="menuitem"><span class="icon-text"><span>LEGO </span></sp…`
+  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
+
+- **Target:** `#ui-id-1 > .nav-6.level0.level-top`
+  - **HTML:** `<li class="level0 nav-6 category-item level-top ui-menu-item"><a href="https://www.extra-leker.no/gavetips" class="level-top ui-menu-item-wrapper" id="ui-id-123" tabindex="-1" role="menuitem"><span class="icon-text"><span>Gavetips</span></…`
+  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
+
+- **Target:** `#ui-id-1 > .nav-7.level0.level-top`
+  - **HTML:** `<li class="level0 nav-7 category-item level-top ui-menu-item"><a href="https://www.extra-leker.no/nye-varer" class="level-top ui-menu-item-wrapper" id="ui-id-124" tabindex="-1" role="menuitem"><span class="icon-text"><span>Nyheter</span></…`
+  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
+
+- **Target:** `#ui-id-1 > .nav-8.level0.level-top`
+  - **HTML:** `<li class="level0 nav-8 category-item last level-top ui-menu-item"><a href="https://www.extra-leker.no/catalog/category/view/s/juletilbud/id/1088/" class="level-top ui-menu-item-wrapper" id="ui-id-125" tabindex="-1" role="menuitem"><span c…`
+  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
+
+- **Target:** `#ui-id-1 > .ambrands-menu-item.level0[data-ambrands-js="brands-menu-link"]`
+  - **HTML:** `<li class="level0 ambrands-menu-item ui-menu-item" data-ambrands-js="brands-menu-link">`
+  - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
 
 ### All page content should be contained by landmarks

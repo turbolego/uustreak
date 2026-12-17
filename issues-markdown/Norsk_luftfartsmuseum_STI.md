@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norsk luftfartsmuseum STI
 
-**Timestamp:** 2026-12-16T12:10:24.296Z
+**Timestamp:** 2026-12-17T08:11:50.785Z
 **URL:** [https://www.luftfartsmuseum.no/](https://www.luftfartsmuseum.no/)
 **Total Violations:** 4
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `h4`
-  - **HTML:** `<h4 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.6s; transition-delay: 0.484848s;" class="preFade">Norsk Luftfartsmuseum</h4>`
+  - **HTML:** `<h4 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.6s; transition-delay: 0.5s;" class="preFade">Norsk Luftfartsmuseum</h4>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 

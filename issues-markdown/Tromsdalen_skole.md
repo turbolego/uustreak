@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tromsdalen skole
 
-**Timestamp:** 2026-12-16T12:27:07.352Z
+**Timestamp:** 2026-12-17T08:43:26.709Z
 **URL:** [https://tromsdalen.tromsoskolen.no/](https://tromsdalen.tromsoskolen.no/)
 **Total Violations:** 9
 
@@ -217,7 +217,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 15
+- **Count:** 14
 
 #### Affected Elements:
 
@@ -275,9 +275,5 @@
 
 - **Target:** `a[target="_blank"]:nth-child(9)`
   - **HTML:** `<a href="http://tromsoskolen.no/index.php?artID=674&amp;navB=1" target="_blank"><img alt="" src="https://tromsoskolen.no/files/2018/08/m-kontrakt_elev-pc.png" style="width: 160px; height: 89px;"></a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `iframe[name="f7e1bb13b2c9be3cd"], #u_0_1_st`
-  - **HTML:** `<a href="https://www.facebook.com/people/FAU-Tromsdalen-skole-informasjonsside/100064823536942/?ref=embed_page" target="_blank" id="u_0_1_st"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for If Skadeforsikring NUF
 
-**Timestamp:** 2026-12-16T11:57:46.571Z
+**Timestamp:** 2026-12-17T08:47:18.023Z
 **URL:** [https://www.if.no/privat](https://www.if.no/privat)
 **Total Violations:** 3
 
@@ -37,7 +37,7 @@
   - **HTML:** `<img class="if size-100p object-..." loading="lazy" alt="Vi forsikrer bedrift..." src="https://v.imgi.no/yy..." srcset="https://v.imgi.no/yy..." sizes="(max-width: 450px) 4..." role="presentation">`
   - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
 
-- **Target:** `#\36 e1e2b80e95a44c6bf2e6a143d9f74af > .split.small > .gap-0.section-content.op > .image > .size-100p.object-cover[loading="lazy"]`
+- **Target:** `#e356f135312743b1bf3219a3e1406593 > .split.small > .gap-0.section-content.op > .image > .size-100p.object-cover[loading="lazy"]`
   - **HTML:** `<img class="if size-100p object-..." loading="lazy" alt="Stressparadokset: vi..." src="https://v.imgi.no/6q..." srcset="https://v.imgi.no/6q..." sizes="(max-width: 450px) 4..." role="presentation">`
   - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
 
@@ -53,7 +53,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#\34 ebd0ff000bb4a159969044cc2b6040c > .weight-medium`
+- **Target:** `#\38 80f2806f87e4743a260f880cbd6eafe > .weight-medium`
   - **HTML:** `<h4 class="if typography ui medium weight-medium">Jeg vil ...</h4>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
@@ -69,7 +69,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#\34 ebd0ff000bb4a159969044cc2b6040c`
-  - **HTML:** `<nav class="if flex-column gap-16" id="4ebd0ff000bb4a159969044cc2b6040c">`
+- **Target:** `#\38 80f2806f87e4743a260f880cbd6eafe`
+  - **HTML:** `<nav class="if flex-column gap-16" id="880f2806f87e4743a260f880cbd6eafe">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sikt - kunnskapssektorens tjenesteleverandør
 
-**Timestamp:** 2026-12-16T12:22:44.619Z
+**Timestamp:** 2026-12-17T08:23:35.696Z
 **URL:** [https://www.sikt.no/](https://www.sikt.no/)
 **Total Violations:** 3
 
@@ -34,15 +34,15 @@
 #### Affected Elements:
 
 - **Target:** `.news-article:nth-child(1) > .news-article__link > .news-article__image > img[width="785"][height="528"][loading="lazy"]`
-  - **HTML:** `<img alt="Ny funksjon i PolSys..." loading="lazy" width="785" height="528" decoding="async" data-nimg="1" sizes="(max-width: 599px) 1..." srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent; ...">`
+  - **HTML:** `<img alt="Undersøkelse av kund..." loading="lazy" width="785" height="528" decoding="async" data-nimg="1" sizes="(max-width: 599px) 1..." srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent; ...">`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
 - **Target:** `.news-article:nth-child(2) > .news-article__link > .news-article__image > img[width="785"][height="528"][loading="lazy"]`
-  - **HTML:** `<img alt="FS 30 år: Ett system..." loading="lazy" width="785" height="528" decoding="async" data-nimg="1" sizes="(max-width: 599px) 1..." srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent; ...">`
+  - **HTML:** `<img alt="Slik sikrer Lillestr..." loading="lazy" width="785" height="528" decoding="async" data-nimg="1" sizes="(max-width: 599px) 1..." srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent; ...">`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
 - **Target:** `.news-article:nth-child(3) > .news-article__link > .news-article__image > img[width="785"][height="528"][loading="lazy"]`
-  - **HTML:** `<img alt="Ny økonomiløsning fo..." loading="lazy" width="785" height="528" decoding="async" data-nimg="1" sizes="(max-width: 599px) 1..." srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent; ...">`
+  - **HTML:** `<img alt="Ny funksjon i PolSys..." loading="lazy" width="785" height="528" decoding="async" data-nimg="1" sizes="(max-width: 599px) 1..." srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent; ...">`
   - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
 

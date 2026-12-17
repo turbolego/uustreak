@@ -1,6 +1,6 @@
 # WCAG Violations Report for SEB - Skandinaviska Enskilda Banken NUF
 
-**Timestamp:** 2026-12-16T12:20:27.272Z
+**Timestamp:** 2026-12-17T08:21:34.100Z
 **URL:** [https://sebgroup.com/](https://sebgroup.com/)
 **Total Violations:** 1
 
@@ -18,6 +18,6 @@
 #### Affected Elements:
 
 - **Target:** `pwng-mobile-menu`
-  - **HTML:** `<pwng-mobile-menu role="dialog" _nghost-ng-c2477184813="" class="ng-tns-c2477184813-3 ng-tns-c3777577788-0 ng-star-inserted">`
+  - **HTML:** `<pwng-mobile-menu role="dialog" _nghost-ng-c2477184813="" class="ng-tns-c2477184813-1 ng-tns-c3777577788-0 ng-star-inserted">`
   - **Failure summary:** Fix any of the following: aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
 

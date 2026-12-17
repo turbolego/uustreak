@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fevik skole
 
-**Timestamp:** 2026-12-16T11:50:10.981Z
+**Timestamp:** 2026-12-17T08:29:59.565Z
 **URL:** [https://www.grimstad.kommune.no/tjenester/barn-unge-og-familie/skole/skoler/fevik-skole/](https://www.grimstad.kommune.no/tjenester/barn-unge-og-familie/skole/skoler/fevik-skole/)
 **Total Violations:** 2
 

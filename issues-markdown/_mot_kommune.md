@@ -1,6 +1,6 @@
 # WCAG Violations Report for Åmot kommune
 
-**Timestamp:** 2026-12-16T11:38:38.858Z
+**Timestamp:** 2026-12-17T08:57:53.036Z
 **URL:** [https://www.amot.kommune.no/](https://www.amot.kommune.no/)
 **Total Violations:** 5
 
@@ -77,13 +77,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 10
+- **Count:** 9
 
 #### Affected Elements:
-
-- **Target:** `.global-area-message`
-  - **HTML:** `<div class="global-area-message">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.ac-banner-field--search-box > .ac-banner-field-header`
   - **HTML:** `<div class="ac-banner-field-header"><h2 class="ac-banner-field-title"><span class="ac-banner-field-title-text">Hva kan vi hjelpe med?</span></h2></div>`

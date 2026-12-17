@@ -1,6 +1,6 @@
 # WCAG Violations Report for Innherred renovasjon IKS
 
-**Timestamp:** 2026-12-16T12:00:11.474Z
+**Timestamp:** 2026-12-17T08:48:29.781Z
 **URL:** [https://innherredrenovasjon.no/](https://innherredrenovasjon.no/)
 **Total Violations:** 7
 
@@ -29,9 +29,13 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright
 - **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
-- **Count:** 7
+- **Count:** 8
 
 #### Affected Elements:
+
+- **Target:** `.fl-module-smart-operating-message`
+  - **HTML:** `<div class="fl-module fl-module-smart-operating-message fl-node-x0be7zloqha5" data-node="x0be7zloqha5" aria-label="Smart Driftsmelding"> <div class="fl-module-content fl-node-content"> <div class="smart-operating-messages-wrapper" data-lay…`
+  - **Failure summary:** Fix all of the following: aria-label attribute cannot be used on "div" elements with no valid role attribute.
 
 - **Target:** `.fl-node-6ou4gkv5tc37`
   - **HTML:** `<div class="fl-module fl-module-rich-text fl-node-6ou4gkv5tc37" data-node="6ou4gkv5tc37" aria-label="Tekstbehandler"> <div class="fl-module-content fl-node-content"> <div class="fl-rich-text"> <p>&nbsp;</p> <p>&nbsp;</p> </div> </div> </di…`

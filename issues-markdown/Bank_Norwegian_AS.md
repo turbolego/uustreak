@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bank Norwegian AS
 
-**Timestamp:** 2026-12-16T11:40:59.801Z
+**Timestamp:** 2026-12-17T08:09:22.735Z
 **URL:** [https://www.banknorwegian.no/](https://www.banknorwegian.no/)
 **Total Violations:** 2
 
@@ -34,6 +34,6 @@
 #### Affected Elements:
 
 - **Target:** `#approveAllCookies`
-  - **HTML:** `<button class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorSuccess bnmui-ch6kmo" tabindex="0" type="button" id="approveAllCookies" title="Aksepter alle" data-uit="accept-all">`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.86 (foreground color: #ffffff, background color: #45ae22, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+  - **HTML:** `<button class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorSuccess bnmui-15phhwt" tabindex="0" type="button" id="approveAllCookies" title="Aksepter alle" data-uit="accept-all">`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.86 (foreground color: #ffffff, background color: #45ae22, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 

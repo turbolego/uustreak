@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hotel Alexandra AS
 
-**Timestamp:** 2026-12-16T11:58:41.720Z
+**Timestamp:** 2026-12-17T08:44:28.974Z
 **URL:** [https://www.alexandra.no/no/framside.aspx](https://www.alexandra.no/no/framside.aspx)
 **Total Violations:** 10
 
@@ -230,7 +230,7 @@
 #### Affected Elements:
 
 - **Target:** `.desktop`
-  - **HTML:** `<div class="js-banner banner banner-- desktop" style="background-image: url('/media/198643/82.jpg?w=1440&h=520&mode=crop&anchor=middlecenter')">`
+  - **HTML:** `<div class="js-banner banner banner-- desktop" style="background-image: url('/media/199077/dscf3093.jpg?w=1440&h=520&mode=crop&anchor=middlecenter')">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.col-md-first.col-sm-first.col-xs-first:nth-child(2)`

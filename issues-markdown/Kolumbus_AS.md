@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kolumbus AS
 
-**Timestamp:** 2026-12-16T12:00:57.524Z
+**Timestamp:** 2026-12-17T08:53:23.967Z
 **URL:** [https://www.kolumbus.no/](https://www.kolumbus.no/)
 **Total Violations:** 8
 
@@ -89,7 +89,7 @@
 
 #### Affected Elements:
 
-- **Target:** `.common-list-item:nth-child(4) > .hover-transform`
+- **Target:** `.common-list-item:nth-child(2) > .hover-transform`
   - **HTML:** `<a href="/reise/trafikkinfo/nye-rutetider-pa-vassoyferja/" class="hover-transform"> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 

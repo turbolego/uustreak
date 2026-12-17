@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergens Tidende AS
 
-**Timestamp:** 2026-12-16T11:43:09.176Z
+**Timestamp:** 2026-12-17T08:11:37.934Z
 **URL:** [https://www.bt.no/](https://www.bt.no/)
 **Total Violations:** 4
 
@@ -13,13 +13,33 @@
 - **Source:** Embedded code from Innhold i iframe
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 1
+- **Count:** 6
 
 #### Affected Elements:
 
-- **Target:** `iframe[title="555 direkte front"], .road-number-sign`
-  - **HTML:** `<span class="road-number-sign svelte-18eysc1">555</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.43 (foreground color: #ffffff, background color: #008a4b, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1
+- **Target:** `smart-frame:nth-child(22) > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(1) > a`
+  - **HTML:** `<a target="_top" class="svelte-a0hs2a" href="//www.bt.no/i/1vn2nq#/2025/46/4601">Bergen</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.92 (foreground color: #ffffff, background color: #1a7cfd, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `smart-frame:nth-child(22) > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(2) > a`
+  - **HTML:** `<a target="_top" class="svelte-a0hs2a" href="//www.bt.no/i/1vn2nq#/2025/46/4627">Askøy</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.92 (foreground color: #ffffff, background color: #1a7cfd, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `smart-frame:nth-child(22) > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(3) > a`
+  - **HTML:** `<a target="_top" class="svelte-a0hs2a" href="//www.bt.no/i/1vn2nq#/2025/46/4626">Øygarden</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.92 (foreground color: #ffffff, background color: #1a7cfd, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `smart-frame:nth-child(22) > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(4) > a`
+  - **HTML:** `<a target="_top" class="svelte-a0hs2a" href="//www.bt.no/i/1vn2nq#/2025/46/4624">Bjørnafjorden</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.92 (foreground color: #ffffff, background color: #1a7cfd, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `smart-frame:nth-child(22) > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(5) > a`
+  - **HTML:** `<a target="_top" class="svelte-a0hs2a" href="//www.bt.no/i/1vn2nq#/2025/46/4631">Alver</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.92 (foreground color: #ffffff, background color: #1a7cfd, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `smart-frame:nth-child(22) > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"], li:nth-child(6) > a`
+  - **HTML:** `<a target="_top" class="svelte-a0hs2a" href="//www.bt.no/i/1vn2nq#/2025/46/4621">Voss</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.92 (foreground color: #ffffff, background color: #1a7cfd, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
 
 
 ### Frames must have an accessible name
@@ -33,8 +53,8 @@
 
 #### Affected Elements:
 
-- **Target:** `smart-frame:nth-child(24) > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"]`
-  - **HTML:** `<iframe allowfullscreen="" allowtransparency="" allow="web-share" loading="lazy" sandbox="allow-scripts allow-..." scrolling="no" style="border:none;overflow..." src="https://www.bt.no/da...">`
+- **Target:** `smart-frame:nth-child(22) > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"]`
+  - **HTML:** `<iframe allowfullscreen="" allowtransparency="" allow="web-share" loading="lazy" sandbox="allow-scripts allow-..." scrolling="no" style="border-width: medium..." src="https://www.bt.no/da...">`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
@@ -50,7 +70,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe[title="Julebyen (annonsørinnhold)"], a`
-  - **HTML:** `<a class="ps-teaser__link" href="https://www.bt.no/brandstudio/feature/v/julebyen-bergen/jul-i-bergen-debatt/" target="_top" aria-label="Dette er vi uenige om hver eneste jul">`
+  - **HTML:** `<a class="ps-teaser__link" href="https://www.bt.no/brandstudio/feature/v/julebyen-bergen/2026/" target="_top" aria-label="Slik får du mest ut av førjulstiden">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
