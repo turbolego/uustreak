@@ -1,8 +1,8 @@
 # WCAG Violations Report for Dressmann AS
 
-**Timestamp:** 2026-12-16T11:47:02.065Z
+**Timestamp:** 2026-12-20T04:24:24.725Z
 **URL:** [https://dressmann.com/no/](https://dressmann.com/no/)
-**Total Violations:** 1
+**Total Violations:** 3
 
 ## Violation Details
 
@@ -10,14 +10,34 @@
 
 - **Impact:** moderate
 - **Description:** Ensure landmarks are unique
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `.css-smxovs-StyledCssSliderWrapper`
-  - **HTML:** `<nav class="css-smxovs-StyledCssSliderWrapper e14mgep41">`
-  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
+- `.css-smxovs-StyledCssSliderWrapper`
 
+### <ul> and <ol> must only directly contain <li>, <script> or <template> elements
+
+- **Impact:** serious
+- **Description:** Ensure that lists are structured correctly
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/list?application=playwright
+- **Tags:** cat.structure, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `.e1gatcwn2`
+
+### All page content should be contained by landmarks
+
+- **Impact:** moderate
+- **Description:** Ensure all page content is contained by landmarks
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
+- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `#zendesk-widget`

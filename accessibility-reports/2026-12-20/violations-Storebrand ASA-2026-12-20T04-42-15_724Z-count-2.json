@@ -1,0 +1,57 @@
+{
+  "project": "Storebrand ASA",
+  "timestamp": "2026-12-20T04:42:15.724Z",
+  "url": "https://www.storebrand.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a href=\"https://www.storebra...\" aria-label=\"Se hva som er vanlig...\" data-trackid=\"button-articlesectio...\" aria-busy=\"false\" class=\"button font-button-l...\" data-stb-button=\"pretzel-v1\" data-size=\"medium\" data-variant=\"secondary\">",
+          "target": [
+            ".card.cardInteractiveImageCard[data-stb-card=\"pretzel-v1\"]:nth-child(1) > .cardContents > .cardActions.cardContentsActions[data-stb-card-actions=\"pretzel-v1\"] > .font-button-mobile[data-variant=\"secondary\"][data-size=\"medium\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<nav class=\"_navbar_48rpq_21 _hfContainer_1y2sh_15 \">",
+          "target": [
+            "._navbar_48rpq_21"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    }
+  ]
+}

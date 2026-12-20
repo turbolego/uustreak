@@ -1,8 +1,8 @@
 # WCAG Violations Report for Næringshagen i ullensvang AS
 
-**Timestamp:** 2026-12-17T08:13:04.253Z
+**Timestamp:** 2026-12-20T04:13:19.719Z
 **URL:** [https://www.nhullensvang.no/](https://www.nhullensvang.no/)
-**Total Violations:** 1
+**Total Violations:** 2
 
 ## Violation Details
 
@@ -10,14 +10,22 @@
 
 - **Impact:** moderate
 - **Description:** Ensure the order of headings is semantically correct
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `h5`
-  - **HTML:** `<h5 class="font_6 wixui-rich-text__text" style="font-size:15px; line-height:normal;">`
-  - **Failure summary:** Fix any of the following: Heading order invalid
+- `h5`
 
+### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
+
+- **Impact:** moderate
+- **Description:** Ensure landmarks are unique
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- `#PAGES_CONTAINER`
