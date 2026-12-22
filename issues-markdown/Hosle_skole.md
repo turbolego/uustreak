@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hosle skole
 
-**Timestamp:** 2026-12-21T04:44:57.327Z
+**Timestamp:** 2026-12-22T09:14:22.708Z
 **URL:** [https://www.hosle.no/](https://www.hosle.no/)
 **Total Violations:** 6
 
@@ -69,6 +69,10 @@
 
 #### Affected Elements:
 
+- **Target:** `a[href="index.php?artID=2424&navB=1"]`
+  - **HTML:** `<a href="index.php?artID=2424&navB=1" aria-label="En fin førjulstid på Hosle skole">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
 - **Target:** `a[href="index.php?artID=2350&navB=1"]`
   - **HTML:** `<a href="index.php?artID=2350&navB=1" aria-label="7. trinn på leirskole">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
@@ -79,10 +83,6 @@
 
 - **Target:** `a[href="index.php?artID=2155&navB=1"]`
   - **HTML:** `<a href="index.php?artID=2155&navB=1" aria-label="Velkommen til skolestart 2026">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `a[href="index.php?artID=2153&navB=1"]`
-  - **HTML:** `<a href="index.php?artID=2153&navB=1" aria-label="Skolehund på Hosle">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

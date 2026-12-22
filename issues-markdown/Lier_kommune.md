@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lier kommune
 
-**Timestamp:** 2026-12-21T04:51:43.168Z
+**Timestamp:** 2026-12-22T09:39:59.026Z
 **URL:** [https://www.lier.kommune.no/?spama](https://www.lier.kommune.no/?spama)
 **Total Violations:** 5
 
@@ -49,8 +49,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#portalframe1, a[data-itemid="39886"] > .custom-event-info.col-xs-10 > h4`
-  - **HTML:** `<h4>Datahjelpen</h4>`
+- **Target:** `#portalframe1, a[data-itemid="40580"] > .custom-event-info.col-xs-10 > h4`
+  - **HTML:** `<h4>Julekonsert</h4>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Næringshagen i ullensvang AS
 
-**Timestamp:** 2026-12-21T04:55:11.889Z
+**Timestamp:** 2026-12-22T08:37:02.302Z
 **URL:** [https://www.nhullensvang.no/](https://www.nhullensvang.no/)
 **Total Violations:** 2
 

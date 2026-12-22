@@ -1,6 +1,6 @@
 # WCAG Violations Report for Østfold fylkeskommune
 
-**Timestamp:** 2026-12-21T05:01:14.389Z
+**Timestamp:** 2026-12-22T09:23:50.142Z
 **URL:** [https://ofk.no/](https://ofk.no/)
 **Total Violations:** 1
 
@@ -13,7 +13,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 10
+- **Count:** 11
 
 #### Affected Elements:
 
@@ -35,6 +35,10 @@
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_plhZoneContainer5000`
   - **HTML:** `<div id="ctl00_ctl00_ctl00_innhold_MidtSone_plhZoneContainer5000" class="zone-container wrapper-outer zone-container--white zone-container--service-menu">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_plhZoneContainer5101`
+  - **HTML:** `<div id="ctl00_ctl00_ctl00_innhold_MidtSone_plhZoneContainer5101" class="zone-container zone-container--focus-field-1 wrapper-outer zone-container--focus-field">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl08_WebpartId_10099 > .webPartTittel`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helgelandssykehuset HF
 
-**Timestamp:** 2026-12-21T04:46:48.779Z
+**Timestamp:** 2026-12-22T09:11:21.456Z
 **URL:** [https://www.helgelandssykehuset.no/](https://www.helgelandssykehuset.no/)
 **Total Violations:** 1
 

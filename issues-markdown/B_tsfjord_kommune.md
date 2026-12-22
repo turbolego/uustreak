@@ -1,6 +1,6 @@
 # WCAG Violations Report for Båtsfjord kommune
 
-**Timestamp:** 2026-12-21T04:28:09.701Z
+**Timestamp:** 2026-12-22T08:43:12.508Z
 **URL:** [https://www.batsfjord.kommune.no/](https://www.batsfjord.kommune.no/)
 **Total Violations:** 1
 

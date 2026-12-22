@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sykehuset østfold HF
 
-**Timestamp:** 2026-12-21T05:18:39.658Z
+**Timestamp:** 2026-12-22T09:03:49.606Z
 **URL:** [https://www.sykehuset-ostfold.no/](https://www.sykehuset-ostfold.no/)
 **Total Violations:** 1
 

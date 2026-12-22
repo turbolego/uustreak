@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vegamot AS
 
-**Timestamp:** 2026-12-21T05:19:11.752Z
+**Timestamp:** 2026-12-22T09:15:12.734Z
 **URL:** [https://www.vegamot.no/](https://www.vegamot.no/)
 **Total Violations:** 3
 
@@ -37,8 +37,8 @@
   - **HTML:** `<div id="coiOverlay" role="banner" aria-hidden="false" style="display: flex;">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
-- **Target:** `#c-navigation-menu-6b285e118eeda`
-  - **HTML:** `<nav class="c-navigation-menu c-header__nav" id="c-navigation-menu-6b285e118eeda">`
+- **Target:** `#c-navigation-menu-6b29afa09c7bd`
+  - **HTML:** `<nav class="c-navigation-menu c-header__nav" id="c-navigation-menu-6b29afa09c7bd">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 

@@ -1,10 +1,66 @@
 # WCAG Violations Report for Dagsavisen AS
 
-**Timestamp:** 2026-12-21T04:36:49.602Z
+**Timestamp:** 2026-12-22T08:46:41.641Z
 **URL:** [https://www.dagsavisen.no/](https://www.dagsavisen.no/)
 **Total Violations:** 8
 
 ## Violation Details
+
+### Elements must meet minimum color contrast ratio thresholds
+
+- **Impact:** serious
+- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
+- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
+- **Count:** 11
+
+#### Affected Elements:
+
+- **Target:** `.placement-top > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.row.large-12.small-12:nth-child(6) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.row.large-12.small-12:nth-child(12) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.row.large-12.small-12:nth-child(18) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.row.large-12.small-12:nth-child(24) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.row.large-12.small-12:nth-child(30) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.row.large-12.small-12:nth-child(36) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.row.large-12.small-12:nth-child(42) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.row.large-12.small-12:nth-child(48) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.row.large-12.small-12:nth-child(54) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.row.large-12.small-12:nth-child(60) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.55 (foreground color: #808080, background color: #f4f3ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+
 
 ### Headings should not be empty
 
@@ -33,28 +89,28 @@
 
 #### Affected Elements:
 
-- **Target:** `#offer_500ec9bd220bdc06f187-0`
-  - **HTML:** `<iframe id="offer_500ec9bd220bdc..." name="iewA4DOOC8GHuqbO" scrolling="no" allowtransparency="true" allow="payment" allowfullscreen="true" src="https://buy.piano.io..." frameborder="0" style="overflow: hidden; ba...">`
+- **Target:** `#offer_aff27b1ec2cf21cba864-0`
+  - **HTML:** `<iframe id="offer_aff27b1ec2cf21..." name="hFc0BH3QlYqV5pFB" scrolling="no" allowtransparency="true" allow="payment" allowfullscreen="true" src="https://buy.piano.io..." frameborder="0" style="overflow: hidden; ba...">`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
-- **Target:** `#markup_10693107 > .fullwidthTarget.content > iframe[data-testid="embed-iframe"][width="100%"][height="152"]`
+- **Target:** `#offer_aff27b1ec2cf21cba864-2`
+  - **HTML:** `<iframe id="offer_aff27b1ec2cf21..." name="1b30iMeqBFMJAfyG" scrolling="no" allowtransparency="true" allow="payment" allowfullscreen="true" src="https://buy.piano.io..." frameborder="0" style="overflow: hidden; ba...">`
+  - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
+
+- **Target:** `iframe[data-testid="embed-iframe"]`
   - **HTML:** `<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify..." width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-..." loading="lazy">`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
-- **Target:** `#offer_59dc168a95d88c084eeb-0`
-  - **HTML:** `<iframe id="offer_59dc168a95d88c..." name="yoypZwmtNpdJsuyc" scrolling="no" allowtransparency="true" allow="payment" allowfullscreen="true" src="https://buy.piano.io..." frameborder="0" style="overflow: hidden; ba...">`
+- **Target:** `#offer_aff27b1ec2cf21cba864-3`
+  - **HTML:** `<iframe id="offer_aff27b1ec2cf21..." name="4SKHHg60U785D0l8" scrolling="no" allowtransparency="true" allow="payment" allowfullscreen="true" src="https://buy.piano.io..." frameborder="0" style="overflow: hidden; ba...">`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
-- **Target:** `#offer_59dc168a95d88c084eeb-1`
-  - **HTML:** `<iframe id="offer_59dc168a95d88c..." name="Q5SlroaPtPczzzGD" scrolling="no" allowtransparency="true" allow="payment" allowfullscreen="true" src="https://buy.piano.io..." frameborder="0" style="overflow: hidden; ba...">`
+- **Target:** `#offer_aff27b1ec2cf21cba864-1`
+  - **HTML:** `<iframe id="offer_aff27b1ec2cf21..." name="CwalFvsr9LG7fSZm" scrolling="no" allowtransparency="true" allow="payment" allowfullscreen="true" src="https://buy.piano.io..." frameborder="0" style="overflow: hidden; ba...">`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
-- **Target:** `#markup_10683339 > .fullwidthTarget.content > iframe[data-testid="embed-iframe"][width="100%"][height="152"]`
-  - **HTML:** `<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify..." width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-..." loading="lazy">`
-  - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
-
-- **Target:** `#offer_500ec9bd220bdc06f187-1`
-  - **HTML:** `<iframe id="offer_500ec9bd220bdc..." name="aOa271V60FKy3X0a" scrolling="no" allowtransparency="true" allow="payment" allowfullscreen="true" src="https://buy.piano.io..." frameborder="0" style="overflow: hidden; ba...">`
+- **Target:** `#offer_d56847f096b2ab1c682e-0`
+  - **HTML:** `<iframe id="offer_d56847f096b2ab..." name="pE8HFco4Cfxjkl79" scrolling="no" allowtransparency="true" allow="payment" allowfullscreen="true" src="https://buy.piano.io..." frameborder="0" style="overflow: hidden; ba...">`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
@@ -69,41 +125,13 @@
 
 #### Affected Elements:
 
-- **Target:** `.has-row-header.bg-white.color_mobile_bg-white:nth-child(13) > h5`
+- **Target:** `.has-row-header.bg-white.color_mobile_bg-white:nth-child(31) > h5`
   - **HTML:** `<h5 class="row_header_text large-12 small-12 t25 font-weight-bold m-font-weight-bold font-InterTight "><span class="lab-row-header-title">Meninger</span></h5>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
-- **Target:** `.has-row-header.bg-white.color_mobile_bg-white:nth-child(59) > h5`
+- **Target:** `.has-row-header.bg-white.color_mobile_bg-white:nth-child(44) > h5`
   - **HTML:** `<h5 class="row_header_text large-12 small-12 "><span class="lab-row-header-title">Munkerud-saken</span></h5>`
   - **Failure summary:** Fix any of the following: Heading order invalid
-
-
-### Images must have alternative text
-
-- **Impact:** critical
-- **Description:** Ensure <img> elements have alternative text or a role of none or presentation
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
-- **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 4
-
-#### Affected Elements:
-
-- **Target:** `#offer_500ec9bd220bdc06f187-0, img`
-  - **HTML:** `<img class="picture_pic" src="https://mentormedier.labrador.media/_img/img.webp?imageId=10682821&amp;compression=50&amp;width=2000">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#offer_59dc168a95d88c084eeb-0, img`
-  - **HTML:** `<img class="picture_pic" src="https://mentormedier.labrador.media/_img/img.webp?imageId=10355539&amp;compression=50&amp;width=2000">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#offer_59dc168a95d88c084eeb-1, img`
-  - **HTML:** `<img class="picture_pic" src="https://mentormedier.labrador.media/_img/img.webp?imageId=10355539&amp;compression=50&amp;width=2000">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `#offer_500ec9bd220bdc06f187-1, img`
-  - **HTML:** `<img class="picture_pic" src="https://mentormedier.labrador.media/_img/img.webp?imageId=10682821&amp;compression=50&amp;width=2000">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
@@ -137,24 +165,12 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 5
+- **Count:** 2
 
 #### Affected Elements:
 
-- **Target:** `#offer_500ec9bd220bdc06f187-0, a`
-  - **HTML:** `<a href="https://form.typefor..." external-event="paywall" external-event-track...="Banner - Clicked" external-event-categ...="Banner" external-event-label="Årets profet - deskt..." external-event-data="{"aid":"tOpq1vicpu",..." external-ev…`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `#offer_59dc168a95d88c084eeb-0, a`
-  - **HTML:** `<a href="https://nyhetsbrev.d..." external-event="paywall" external-event-track...="Banner - Clicked" external-event-categ...="Banner" external-event-label="Meld deg på ukentlig..." external-event-data="{"aid":"tOpq1vicpu",..." external-ev…`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `#offer_59dc168a95d88c084eeb-1, a`
-  - **HTML:** `<a href="https://nyhetsbrev.d..." external-event="paywall" external-event-track...="Banner - Clicked" external-event-categ...="Banner" external-event-label="Meld deg på ukentlig..." external-event-data="{"aid":"tOpq1vicpu",..." external-ev…`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `#offer_500ec9bd220bdc06f187-1, a`
-  - **HTML:** `<a href="https://form.typefor..." external-event="paywall" external-event-track...="Banner - Clicked" external-event-categ...="Banner" external-event-label="Årets profet - deskt..." external-event-data="{"aid":"tOpq1vicpu",..." external-ev…`
+- **Target:** `#google_ads_iframe_\/38586112\/dagsavisen\/toppbanner_0, #aw0`
+  - **HTML:** `<a id="aw0" target="_blank" href="https://googleads.g...." onfocus="ss('aw0')" onmousedown="st('aw0')" onmouseover="ss('aw0')" onclick="ha('aw0')">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.singleline.font-PTSans.tm17 > a[href$="dagsavisen"][target="_blank"]`
@@ -169,7 +185,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 171
+- **Count:** 170
 
 #### Affected Elements:
 
@@ -181,12 +197,148 @@
   - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
+- **Target:** `div[title="Kraftig elbilvekst i EU"] > h2`
+  - **HTML:** `<h2> <a href="/notice/10697117">Kraftig elbilvekst i EU</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Kraftig elbilvekst i EU"] > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-22T08:34:17.000Z" title="22.12.2026 09:34">2 minutter siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10696951 > .content > h2`
+  - **HTML:** `<h2> <a href="/notice/10696951">Stabile ledighetstall i november</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10696951 > .content > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-22T07:32:52.000Z" title="22.12.2026 08:32">1 time siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10696950 > .content > h2`
+  - **HTML:** `<h2> <a href="/notice/10696950">Danmark forbyr fiske i havområder</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10696950 > .content > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-22T07:31:55.000Z" title="22.12.2026 08:31">1 time siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Vellykket Starship-oppskyting"] > h2`
+  - **HTML:** `<h2> <a href="/notice/10696893">Vellykket Starship-oppskyting</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Vellykket Starship-oppskyting"] > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-22T06:44:10.000Z" title="22.12.2026 07:44">1 time siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Falt over bord fra Stena-ferge"] > h2`
+  - **HTML:** `<h2> <a href="/notice/10696881">Falt over bord fra Stena-ferge</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Falt over bord fra Stena-ferge"] > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-22T06:42:08.000Z" title="22.12.2026 07:42">1 time siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10696841 > .content > h2`
+  - **HTML:** `<h2> <a href="/notice/10696841">Ukrainsk angrep mot bro på Krym</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10696841 > .content > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-22T06:23:35.000Z" title="22.12.2026 07:23">2 timer siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10696781 > .content > h2`
+  - **HTML:** `<h2> <a href="/notice/10696781">Barn alvorlig skadet i ulykke ved Lysaker</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `time[datetime="2026-12-21T19:33:40.000Z"]`
+  - **HTML:** `<time class="fi-clock" datetime="2026-12-21T19:33:40.000Z" title="21.12.2026 20:33">13 timer siden</time>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10696775 > .content > h2`
+  - **HTML:** `<h2> <a href="/notice/10696775">Utplasserer anti-dronevåpen i Romania</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `time[datetime="2026-12-21T18:56:24.000Z"]`
+  - **HTML:** `<time class="fi-clock" datetime="2026-12-21T18:56:24.000Z" title="21.12.2026 19:56">13 timer siden</time>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Røabadet åpner til jul"] > h2`
+  - **HTML:** `<h2> <a href="/notice/10696718">Røabadet åpner til jul</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `time[datetime="2026-12-21T16:39:15.000Z"]`
+  - **HTML:** `<time class="fi-clock" datetime="2026-12-21T16:39:15.000Z" title="21.12.2026 17:39">15 timer siden</time>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Helseministeren har blitt far"] > h2`
+  - **HTML:** `<h2> <a href="/notice/10696445">Helseministeren har blitt far</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `time[datetime="2026-12-21T14:41:03.000Z"]`
+  - **HTML:** `<time class="fi-clock" datetime="2026-12-21T14:41:03.000Z" title="21.12.2026 15:41">17 timer siden</time>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="43 omkom i gullgruve i Sudan"] > h2`
+  - **HTML:** `<h2> <a href="/notice/10696398">43 omkom i gullgruve i Sudan</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `time[datetime="2026-12-21T14:28:17.000Z"]`
+  - **HTML:** `<time class="fi-clock" datetime="2026-12-21T14:28:17.000Z" title="21.12.2026 15:28">18 timer siden</time>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10696363 > .content > h2`
+  - **HTML:** `<h2> <a href="/notice/10696363">Sju nye krefttyper på yrkessykdomslista</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `time[datetime="2026-12-21T14:15:17.000Z"]`
+  - **HTML:** `<time class="fi-clock" datetime="2026-12-21T14:15:17.000Z" title="21.12.2026 15:15">18 timer siden</time>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Norges protest avvist"] > h2`
+  - **HTML:** `<h2> <a href="/notice/10695400">Norges protest avvist</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Norges protest avvist"] > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-21T12:55:24.000Z" title="21.12.2026 13:55">19 timer siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10694973 > .content > h2`
+  - **HTML:** `<h2> <a href="/notice/10694973">Mann døde av malaria i Innlandet</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10694973 > .content > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-21T08:37:08.000Z" title="21.12.2026 09:37">23 timer siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Senja kan innføre turistskatt"] > h2`
+  - **HTML:** `<h2> <a href="/notice/10694738">Senja kan innføre turistskatt</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[title="Senja kan innføre turistskatt"] > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-21T06:33:36.000Z" title="21.12.2026 07:33">1 dag siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10694720 > .content > h2`
+  - **HTML:** `<h2> <a href="/notice/10694720">Kraftig økning i brannerstatninger</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10694720 > .content > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-21T06:19:30.000Z" title="21.12.2026 07:19">1 dag siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10694719 > .content > h2`
+  - **HTML:** `<h2> <a href="/notice/10694719">Ikea utsatt for global datalekkasje</a> </h2>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#notice-10694719 > .content > .meta`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-21T06:19:01.000Z" title="21.12.2026 07:19">1 dag siden</time> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
 - **Target:** `#notice-10694679 > .content > h2`
   - **HTML:** `<h2> <a href="/notice/10694679">Politiet: Mulig knivstikking i Sandefjord</a> </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#notice-10694679 > .content > .meta`
-  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-20T19:59:46.000Z" title="20.12.2026 20:59">8 timer siden</time> </div>`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-20T19:59:46.000Z" title="20.12.2026 20:59">1 dag siden</time> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#notice-10694562 > .content > h2`
@@ -194,7 +346,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#notice-10694562 > .content > .meta`
-  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-20T17:03:53.000Z" title="20.12.2026 18:03">11 timer siden</time> </div>`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-20T17:03:53.000Z" title="20.12.2026 18:03">1 dag siden</time> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#notice-10694487 > .content > h2`
@@ -202,195 +354,71 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#notice-10694487 > .content > .meta`
-  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-20T15:48:14.000Z" title="20.12.2026 16:48">12 timer siden</time> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#notice-10694409 > .content > h2`
-  - **HTML:** `<h2> <a href="/notice/10694409">Kjernekraftekspert drept av bilbombe</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-20T15:03:58.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-20T15:03:58.000Z" title="20.12.2026 16:03">13 timer siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[title="Trusselsituasjon i Trondheim"] > h2`
-  - **HTML:** `<h2> <a href="/notice/10694408">Trusselsituasjon i Trondheim</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-20T14:20:06.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-20T14:20:06.000Z" title="20.12.2026 15:20">14 timer siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#notice-10694385 > .content > h2`
-  - **HTML:** `<h2> <a href="/notice/10694385"> 156 mill. til forskning på ensomhet</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-20T13:28:12.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-20T13:28:12.000Z" title="20.12.2026 14:28">15 timer siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#notice-10694381 > .content > h2`
-  - **HTML:** `<h2> <a href="/notice/10694381">Dykkerulykke: – Fremstår alvorlig</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-20T14:20:57.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-20T14:20:57.000Z" title="20.12.2026 15:20">14 timer siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[title="Ni henrettet i Jordan"] > h2`
-  - **HTML:** `<h2> <a href="/notice/10694241">Ni henrettet i Jordan</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-20T11:24:55.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-20T11:24:55.000Z" title="20.12.2026 12:24">17 timer siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[title="Flere russ i slagsmål i natt"] > h2`
-  - **HTML:** `<h2> <a href="/notice/10693996">Flere russ i slagsmål i natt</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-20T09:25:12.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-20T09:25:12.000Z" title="20.12.2026 10:25">19 timer siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[title="Nye angrep mot Krym-broen"] > h2`
-  - **HTML:** `<h2> <a href="/notice/10693944">Nye angrep mot Krym-broen</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-20T09:25:07.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-20T09:25:07.000Z" title="20.12.2026 10:25">19 timer siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#notice-10693943 > .content > h2`
-  - **HTML:** `<h2> <a href="/notice/10693943">Protester mot Israels nye regjering</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-20T09:25:39.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-20T09:25:39.000Z" title="20.12.2026 10:25">19 timer siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[title="J.D. Vance møtt med buing"] > h2`
-  - **HTML:** `<h2> <a href="/notice/10693942">J.D. Vance møtt med buing</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-20T07:17:36.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-20T07:17:36.000Z" title="20.12.2026 08:17">21 timer siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#notice-10693941 > .content > h2`
-  - **HTML:** `<h2> <a href="/notice/10693941">Melania avviser Epstein-påstand</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-20T07:15:21.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-20T07:15:21.000Z" title="20.12.2026 08:15">21 timer siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#notice-10693857 > .content > h2`
-  - **HTML:** `<h2> <a href="/notice/10693857">Nesten 400 anholdt i demonstrasjoner</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-19T18:06:20.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-19T18:06:20.000Z" title="19.12.2026 19:06">1 dag siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#notice-10693749 > .content > h2`
-  - **HTML:** `<h2> <a href="/notice/10693749">Vurderer forbud av elsparkesykler</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-19T16:09:52.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-19T16:09:52.000Z" title="19.12.2026 17:09">1 dag siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#notice-10693735 > .content > h2`
-  - **HTML:** `<h2> <a href="/notice/10693735">Fant årsak til fjernvarmelekkasjer</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-19T15:19:39.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-19T15:19:39.000Z" title="19.12.2026 16:19">1 dag siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[title="Ukraina angrep oljeraffineri"] > h2`
-  - **HTML:** `<h2> <a href="/notice/10693732">Ukraina angrep oljeraffineri</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-19T15:08:56.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-19T15:08:56.000Z" title="19.12.2026 16:08">1 dag siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[title="Romania fordømmer droneangrep"] > h2`
-  - **HTML:** `<h2> <a href="/notice/10693693">Romania fordømmer droneangrep</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-19T14:31:36.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-19T14:31:36.000Z" title="19.12.2026 15:31">1 dag siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div[title="Alvorlig skadet i Sherpatrappa"] > h2`
-  - **HTML:** `<h2> <a href="/notice/10693579">Alvorlig skadet i Sherpatrappa</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `time[datetime="2026-12-19T13:12:04.000Z"]`
-  - **HTML:** `<time class="fi-clock" datetime="2026-12-19T13:12:04.000Z" title="19.12.2026 14:12">1 dag siden</time>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#notice-10693494 > .content > h2`
-  - **HTML:** `<h2> <a href="/notice/10693494">Liberalerna åpner for SD-samarbeid</a> </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#notice-10693494 > .content > .meta`
-  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-19T12:10:02.000Z" title="19.12.2026 13:10">1 dag siden</time> </div>`
+  - **HTML:** `<div class="meta"> <time class="fi-clock" datetime="2026-12-20T15:48:14.000Z" title="20.12.2026 16:48">1 dag siden</time> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(2)`
-  - **HTML:** `<div data-element-guid="98236a79-af09-48f7-a211-aaf6969e1b99" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="31fdc578-7fdb-495f-9aba-200de40bff4a" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(3)`
-  - **HTML:** `<div data-element-guid="7bdae639-ea7d-4e90-b322-5d9118f02953" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="7299f516-43ea-425d-8bf3-4c412a8a9aa0" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#offer_500ec9bd220bdc06f187-0, div[ng-show="!terminalError"]`
-  - **HTML:** `<div ng-show="!terminalError" class="">`
+- **Target:** `#offer_aff27b1ec2cf21cba864-0, img`
+  - **HTML:** `<img src="https://i.imgur.com/0YUdGXM.png" alt="Da" class="pw-logo">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#offer_aff27b1ec2cf21cba864-0, .pw-text`
+  - **HTML:** `<div class="pw-text"> <div class="pw-subtitle">Jula varer helt til påske! Les Dagsavisen for kun</div> <div class="pw-offer">49 kr frem til påske</div> <!-- NY KNAPP --> <div class="pw-button">Aktiver juletilbud</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(5)`
-  - **HTML:** `<div data-element-guid="28fa1863-b07f-438e-b807-046d642be2dc" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="317cce8e-ae41-4f53-aa52-453274ee6418" class="row small-12 large-12" style="">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.row.large-12.small-12:nth-child(6) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(7)`
-  - **HTML:** `<div data-element-guid="d737444e-21f8-495a-a8f6-a661ebb71b03" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="f6e49bc4-1c6e-4151-9fcd-3204bc93e4a0" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(8)`
-  - **HTML:** `<div data-element-guid="158318c9-b3b6-46e6-8f12-17f38e4e0786" class="row small-12 large-12" style="">`
+- **Target:** `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(8)`
+  - **HTML:** `<div data-element-guid="59b3441f-c4fa-465a-9ed2-e8aa99a1cae7" class="row small-12 large-12 bg-quinary color_mobile_bg-quinary hasContentPadding mobile-hasContentPadding" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(9)`
-  - **HTML:** `<div data-element-guid="68361695-6359-4d1f-8fa5-0b4b76ad5811" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="6c980bfc-2a97-4885-aeb1-9df4fdb2d8c8" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-instance="10692695"]`
-  - **HTML:** `<article data-element-guid="47d849b5-6624-4533-b..." class="column paywall small..." data-site-alias="dagsavisen" data-section="kommentar" data-tag="trygve slagsvold ved..." data-instance="10692695" itemscope="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `article[data-instance="10691466"]`
-  - **HTML:** `<article data-element-guid="ecc6b527-c6ed-43f4-8f79-2621a6160ff0" class="column small-12 large-12 small-abs-12 large-abs-4 " data-site-alias="dagsavisen" data-section="nyheter" data-tag="nyheter" data-instance="10691466" itemscope="">`
+- **Target:** `.row.large-12.small-12:nth-child(10)`
+  - **HTML:** `<div data-element-guid="c1fce87d-d0d7-43e5-adb1-c342159de93d" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(11)`
-  - **HTML:** `<div data-element-guid="c2f29b1d-b1ad-4bc7-91aa-4f0263c2b15d" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="ebfb7dcf-a77e-4ce8-98b0-2c8cfd83a9d2" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.has-row-header.bg-white.color_mobile_bg-white:nth-child(13)`
-  - **HTML:** `<div data-element-guid="ca66a32a-4920-421a-9666-59a117dc0331" class="row small-12 large-12 bg-white color_mobile_bg-white hasContentPadding mobile-hasContentPadding has-row-header" style="">`
+- **Target:** `.row.large-12.small-12:nth-child(12) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#offer_59dc168a95d88c084eeb-0, div[ng-show="!terminalError"]`
-  - **HTML:** `<div ng-show="!terminalError" class="">`
+- **Target:** `.row.large-12.small-12:nth-child(13)`
+  - **HTML:** `<div data-element-guid="60a7f391-6fa5-4398-9413-35afbcec0b42" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(15)`
-  - **HTML:** `<div data-element-guid="a81faa5e-f275-4de9-ac71-e3ec6d2fbaa3" class="row small-12 large-12" style="">`
+- **Target:** `#offer_aff27b1ec2cf21cba864-2, img`
+  - **HTML:** `<img src="https://i.imgur.com/0YUdGXM.png" alt="Da" class="pw-logo">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#offer_aff27b1ec2cf21cba864-2, .pw-text`
+  - **HTML:** `<div class="pw-text"> <div class="pw-subtitle">Jula varer helt til påske! Les Dagsavisen for kun</div> <div class="pw-offer">49 kr frem til påske</div> <!-- NY KNAPP --> <div class="pw-button">Aktiver juletilbud</div> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(15)`
+  - **HTML:** `<div data-element-guid="8d18ca03-32f4-41bd-bd23-89a32f4616eb" class="row small-12 large-12 bg-quinary color_mobile_bg-quinary hasContentPadding mobile-hasContentPadding" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.color_mobile_bg-quaternary`
@@ -401,7 +429,7 @@
   - **HTML:** `<ul>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.border-bg-quinary-light.mobile_border-bg-quinary-light.border-side-top > .columns.large-4.large-abs-4`
+- **Target:** `.border-bg-quinary-light.mobile_border-bg-quinary-light.hasBorder > .columns.large-4.large-abs-4`
   - **HTML:** `<div data-element-guid="2c0c7a23-47de-452e-a521-02d604c2968c" class="columns small-12 large-4 small-abs-12 large-abs-4">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -410,10 +438,14 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(17)`
-  - **HTML:** `<div data-element-guid="66874413-9728-4958-8899-2b2db65a3703" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="98236a79-af09-48f7-a211-aaf6969e1b99" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.t28.lab-scrollbox-headline.font-InterTight`
+- **Target:** `.row.large-12.small-12:nth-child(18) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.lab-scrollbox-headline.t28.font-InterTight`
   - **HTML:** `<h2 itemprop="headline" class="headline lab-scrollbox-headline t28 font-weight-bold m-font-weight-bold font-InterTight" style="">Video</h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -614,7 +646,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(22)`
-  - **HTML:** `<div data-element-guid="8d7a426c-fdfe-4779-8b36-d2edebb558b7" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="799c85b5-09b9-4cfe-9ad2-9fc373b915bc" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.bg-quinary.color_mobile_bg-quinary.hasContentPadding > .lab-scrollbox-headline.t25.font-InterTight`
@@ -623,6 +655,10 @@
 
 - **Target:** `.bg-quinary.color_mobile_bg-quinary.hasContentPadding > .scroll-container.swipehelper.snap-container-x`
   - **HTML:** `<ul class="scroll-container swipehelper snap-container-x snap-element-start">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.row.large-12.small-12:nth-child(24) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.mobile_no_border_color.color_mobile_no_bg_color.row:nth-child(25)`
@@ -646,103 +682,123 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(28)`
-  - **HTML:** `<div data-element-guid="56f040c7-1f8a-4407-b00c-7d005e812f42" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="7bdae639-ea7d-4e90-b322-5d9118f02953" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(29)`
-  - **HTML:** `<div data-element-guid="5df84566-5eb8-4163-9739-77a237397544" class="row small-12 large-12" style="">`
+- **Target:** `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(29)`
+  - **HTML:** `<div data-element-guid="28fa1863-b07f-438e-b807-046d642be2dc" class="row small-12 large-12 bg-quinary color_mobile_bg-quinary hasContentPadding mobile-hasContentPadding" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(31)`
-  - **HTML:** `<div data-element-guid="14afb3e2-16ce-470a-8289-23cbe743c8db" class="row small-12 large-12" style="">`
+- **Target:** `.row.large-12.small-12:nth-child(30) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.has-row-header.bg-white.color_mobile_bg-white:nth-child(31)`
+  - **HTML:** `<div data-element-guid="ca66a32a-4920-421a-9666-59a117dc0331" class="row small-12 large-12 bg-white color_mobile_bg-white hasContentPadding mobile-hasContentPadding has-row-header" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(32)`
-  - **HTML:** `<div data-element-guid="b462aed7-61b8-410b-a253-b9608893e1a8" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="d737444e-21f8-495a-a8f6-a661ebb71b03" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(33)`
-  - **HTML:** `<div data-element-guid="d6569eda-ee70-48e5-95ad-b8a2a330dc46" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="158318c9-b3b6-46e6-8f12-17f38e4e0786" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.bg-white.color_mobile_bg-white.hasContentPadding:nth-child(34)`
-  - **HTML:** `<div data-element-guid="a05823b3-8b64-45bc-aebb-303ebfb56f27" class="row small-12 large-12 bg-white color_mobile_bg-white hasContentPadding mobile-hasContentPadding" style="">`
+- **Target:** `.row.large-12.small-12:nth-child(34)`
+  - **HTML:** `<div data-element-guid="68361695-6359-4d1f-8fa5-0b4b76ad5811" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(35)`
-  - **HTML:** `<div data-element-guid="337884f3-af77-4579-acc9-7afbb923bca2" class="row small-12 large-12" style="">`
+- **Target:** `article[data-instance="10692695"]`
+  - **HTML:** `<article data-element-guid="47d849b5-6624-4533-b..." class="column paywall small..." data-site-alias="dagsavisen" data-section="kommentar" data-tag="kommentar,meningsmål..." data-instance="10692695" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(37)`
-  - **HTML:** `<div data-element-guid="89acba67-1c1b-40ec-80fa-26a74b98a108" class="row small-12 large-12" style="">`
+- **Target:** `article[data-tag="nyheter"]`
+  - **HTML:** `<article data-element-guid="ecc6b527-c6ed-43f4-8f79-2621a6160ff0" class="column small-12 large-12 small-abs-12 large-abs-4 " data-site-alias="dagsavisen" data-section="nyheter" data-tag="nyheter" data-instance="10691466" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(38)`
-  - **HTML:** `<div data-element-guid="61f48744-7a12-42f3-a10f-16bbecb6df40" class="row small-12 large-12 bg-quinary color_mobile_bg-quinary hasContentPadding mobile-hasContentPadding" style="">`
+- **Target:** `.row.large-12.small-12:nth-child(36) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(39)`
-  - **HTML:** `<div data-element-guid="89495dea-e590-4815-a072-32ee0474ae55" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#offer_59dc168a95d88c084eeb-1, div[ng-show="!terminalError"]`
-  - **HTML:** `<div ng-show="!terminalError" class="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(41)`
-  - **HTML:** `<div data-element-guid="c4670b1c-0565-4cec-a59e-7f0ae51f1eb4" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(43)`
+- **Target:** `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(37)`
   - **HTML:** `<div data-element-guid="5fc863c0-40da-45cb-b46d-dd3c3d841afc" class="row small-12 large-12 bg-quinary color_mobile_bg-quinary hasContentPadding mobile-hasContentPadding" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(44)`
-  - **HTML:** `<div data-element-guid="0aaf99d6-e2dd-4322-8175-8cdd5aba034f" class="row small-12 large-12" style="">`
+- **Target:** `.row.large-12.small-12:nth-child(38)`
+  - **HTML:** `<div data-element-guid="c2f29b1d-b1ad-4bc7-91aa-4f0263c2b15d" class="row small-12 large-12" style="">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.row.large-12.small-12:nth-child(39)`
+  - **HTML:** `<div data-element-guid="a81faa5e-f275-4de9-ac71-e3ec6d2fbaa3" class="row small-12 large-12" style="">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#offer_aff27b1ec2cf21cba864-3, img`
+  - **HTML:** `<img src="https://i.imgur.com/0YUdGXM.png" alt="Da" class="pw-logo">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#offer_aff27b1ec2cf21cba864-3, .pw-text`
+  - **HTML:** `<div class="pw-text"> <div class="pw-subtitle">Jula varer helt til påske! Les Dagsavisen for kun</div> <div class="pw-offer">49 kr frem til påske</div> <!-- NY KNAPP --> <div class="pw-button">Aktiver juletilbud</div> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.row.large-12.small-12:nth-child(41)`
+  - **HTML:** `<div data-element-guid="66874413-9728-4958-8899-2b2db65a3703" class="row small-12 large-12" style="">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.row.large-12.small-12:nth-child(42) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.row.large-12.small-12:nth-child(43)`
+  - **HTML:** `<div data-element-guid="8d7a426c-fdfe-4779-8b36-d2edebb558b7" class="row small-12 large-12" style="">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.has-row-header.bg-white.color_mobile_bg-white:nth-child(44)`
+  - **HTML:** `<div data-element-guid="a20febfb-d5f3-48a9-8cdf-c88913784178" class="row small-12 large-12 bg-white color_mobile_bg-white hasContentPadding mobile-hasContentPadding has-row-header" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(45)`
-  - **HTML:** `<div data-element-guid="acc235b5-17e4-4a2e-bda4-24b7ecf760cd" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="5df84566-5eb8-4163-9739-77a237397544" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(46)`
-  - **HTML:** `<div data-element-guid="3a941597-ac7d-41b8-8169-feebaec17a01" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="56f040c7-1f8a-4407-b00c-7d005e812f42" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(47)`
-  - **HTML:** `<div data-element-guid="534e1ae3-6be0-4319-b633-b7b5ac2094db" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="14afb3e2-16ce-470a-8289-23cbe743c8db" class="row small-12 large-12" style="">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.row.large-12.small-12:nth-child(48) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(49)`
-  - **HTML:** `<div data-element-guid="62fcbf50-5194-4ca7-94fb-56067124f9ea" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="b462aed7-61b8-410b-a253-b9608893e1a8" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(50)`
-  - **HTML:** `<div data-element-guid="3c9762cd-741c-4378-a3c4-7fcdd16240f3" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="d6569eda-ee70-48e5-95ad-b8a2a330dc46" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(51)`
-  - **HTML:** `<div data-element-guid="a7a80987-e332-4298-bd68-730216ddc367" class="row small-12 large-12" style="">`
+- **Target:** `.bg-white.color_mobile_bg-white.hasContentPadding:nth-child(51)`
+  - **HTML:** `<div data-element-guid="a05823b3-8b64-45bc-aebb-303ebfb56f27" class="row small-12 large-12 bg-white color_mobile_bg-white hasContentPadding mobile-hasContentPadding" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(52)`
-  - **HTML:** `<div data-element-guid="705994a3-5c25-4b6a-a9a6-83d05115ab1c" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="337884f3-af77-4579-acc9-7afbb923bca2" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(53)`
-  - **HTML:** `<div data-element-guid="41cca767-573c-4275-8478-316830b215bf" class="row small-12 large-12" style="">`
+- **Target:** `.bg-quinary.color_mobile_bg-quinary.hasContentPadding:nth-child(53)`
+  - **HTML:** `<div data-element-guid="61f48744-7a12-42f3-a10f-16bbecb6df40" class="row small-12 large-12 bg-quinary color_mobile_bg-quinary hasContentPadding mobile-hasContentPadding" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-instance="10677282"]`
-  - **HTML:** `<article data-element-guid="76704c93-ab14-4c79-8d85-94acfca68a73" class="column paywall small-12 large-12 small-abs-12 large-abs-8 " data-site-alias="dagsavisen" data-section="nyheter" data-tag="torstein bae,sjakk,romjulssjakk,nyheter,nrk,…`
+- **Target:** `.row.large-12.small-12:nth-child(54) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-instance="10682698"]`
-  - **HTML:** `<article data-element-guid="0b1c3783-7a09-4f34-9..." class="column small-12 larg..." data-site-alias="dagsavisen" data-section="nyheter" data-tag="politisk preik,podka..." data-instance="10682698" data-image-float="floatLeft" itemscope="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(55) > .columns.large-4.large-abs-4`
-  - **HTML:** `<div data-element-guid="1d97f3eb-0ce7-49b3-8cbc-428ae9594499" class="columns small-12 large-4 small-abs-12 large-abs-4">`
+- **Target:** `.row.large-12.small-12:nth-child(55)`
+  - **HTML:** `<div data-element-guid="89495dea-e590-4815-a072-32ee0474ae55" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#article_list_10372156 > .content > .lab-scrollbox-headline.t25.font-InterTight`
@@ -754,79 +810,43 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(57)`
-  - **HTML:** `<div data-element-guid="7fce97b3-ffec-4eef-86f5-e6642a946f71" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(58)`
-  - **HTML:** `<div data-element-guid="fb19eba5-835d-4e60-b7d0-6d5b4839014c" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.has-row-header.bg-white.color_mobile_bg-white:nth-child(59)`
-  - **HTML:** `<div data-element-guid="a20febfb-d5f3-48a9-8cdf-c88913784178" class="row small-12 large-12 bg-white color_mobile_bg-white hasContentPadding mobile-hasContentPadding has-row-header" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(61)`
   - **HTML:** `<div data-element-guid="b6625db4-7628-4e5b-a52d-2088c316f0c2" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(62)`
-  - **HTML:** `<div data-element-guid="4e7f0723-663b-4f02-829a-b7eaa01af933" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(63)`
+- **Target:** `.row.large-12.small-12:nth-child(58)`
   - **HTML:** `<div data-element-guid="30a3ae8a-018b-4331-850c-97ae3ccac4db" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(64)`
-  - **HTML:** `<div data-element-guid="b42f8d16-ee85-4379-9b0e-e32dc02b2ac0" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(65)`
-  - **HTML:** `<div data-element-guid="25efdc80-1d4e-4270-af38-353848aa2012" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(66)`
-  - **HTML:** `<div data-element-guid="88e86366-58c1-470e-b2a7-abc4aa72c0a1" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(67)`
-  - **HTML:** `<div data-element-guid="7c43dda8-01c7-448d-be7a-9b6ed4520bd8" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(68)`
+- **Target:** `.row.large-12.small-12:nth-child(59)`
   - **HTML:** `<div data-element-guid="29f5eb2b-fa76-477b-8788-0979cf03d359" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(69)`
-  - **HTML:** `<div data-element-guid="179e47d9-d260-40b8-990b-cfde7c2d16c7" class="row small-12 large-12" style="">`
+- **Target:** `.row.large-12.small-12:nth-child(60) > .google-ad.display-label.large-abs-12 > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(70)`
-  - **HTML:** `<div data-element-guid="eb15d42e-7068-4914-94f0-be13ac5bbdbb" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(71)`
-  - **HTML:** `<div data-element-guid="20ac533f-ec71-4256-90d1-0d5734730554" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(72)`
-  - **HTML:** `<div data-element-guid="3947ff3f-493d-4ae3-b222-84ac4bb3cd8c" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(73)`
-  - **HTML:** `<div data-element-guid="38cfa0ba-ff6d-495c-84fc-4e071991c439" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(74)`
+- **Target:** `.row.large-12.small-12:nth-child(61)`
   - **HTML:** `<div data-element-guid="ab434687-604b-4705-810d-32d51e27f09c" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(75)`
-  - **HTML:** `<div data-element-guid="d2e64b42-6f09-4929-ad6f-8cec1a7744f1" class="row small-12 large-12" style="">`
+- **Target:** `.row.large-12.small-12:nth-child(62)`
+  - **HTML:** `<div data-element-guid="e64f12f6-1b2f-4697-9f10-09de6e737116" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(76)`
-  - **HTML:** `<div data-element-guid="7657a979-51a4-4db6-9cdb-ab4777c33dca" class="row small-12 large-12" style="">`
+- **Target:** `#offer_d56847f096b2ab1c682e-0, img`
+  - **HTML:** `<img src="https://i.imgur.com/0YUdGXM.png" alt="Da" class="pw-logo">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#offer_d56847f096b2ab1c682e-0, .pw-subtitle`
+  - **HTML:** `<div class="pw-subtitle">Jula varer frem til påske! Les Dagsavisen for kun</div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#offer_d56847f096b2ab1c682e-0, .pw-offer`
+  - **HTML:** `<div class="pw-offer">49 kr frem til påske</div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#offer_d56847f096b2ab1c682e-0, #pw-countdown`
+  - **HTML:** `<div class="pw-countdown" id="pw-countdown">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.lab-scrollbox-headline.italic.m-italic`
@@ -843,14 +863,6 @@
 
 - **Target:** `#articlescroller_9904930 > .inner.fullwidthTarget.content > .articles.count_4.scroll-container`
   - **HTML:** `<ul class="scroll-container swipehelper snap-container-x snap-element-start articles count_4">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(79)`
-  - **HTML:** `<div data-element-guid="e64f12f6-1b2f-4697-9f10-09de6e737116" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#offer_500ec9bd220bdc06f187-1, div[ng-show="!terminalError"]`
-  - **HTML:** `<div ng-show="!terminalError" class="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.powered-by`

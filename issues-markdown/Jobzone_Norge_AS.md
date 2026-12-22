@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jobzone Norge AS
 
-**Timestamp:** 2026-12-21T04:46:56.416Z
+**Timestamp:** 2026-12-22T09:28:10.106Z
 **URL:** [https://jobzone.no/](https://jobzone.no/)
 **Total Violations:** 6
 
@@ -13,7 +13,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 23
+- **Count:** 29
 
 #### Affected Elements:
 
@@ -33,6 +33,10 @@
   - **HTML:** `<a class="nav-text main-menu-button"> Meny <div class="nav-icon"> <span></span> <span></span> <span></span> </div> </a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #00a298, background color: #ffffff, font size: 13.5pt (18px), font weight: bold). Expected contrast ratio of 4.5:1
 
+- **Target:** `.nav-wrapper-item:nth-child(5) > div[data-react-component="LoginWizard"] > .login-wizard > .is-hidden-mobile > .login-wizard-nav-text.nav-text`
+  - **HTML:** `<a class="nav-text login-wizard-nav-text">Logg inn<img src="/Static/icons/User.svg"></a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #00a298, background color: #ffffff, font size: 13.5pt (18px), font weight: bold). Expected contrast ratio of 4.5:1
+
 - **Target:** `.candidate-image > div > div > .container-fluid.frontpage > div:nth-child(1) > span`
   - **HTML:** `<span>Advarsel: Vi er gjort oppmerksomme på falske jobbtilbud fra personer som utgir seg for å være fra Jobzone. Vennligst blokker og rapporter avsenderen. Alle ledige stillinger og kontaktpersoner finner du på vår nettside.</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
@@ -44,6 +48,26 @@
 - **Target:** `.candidate-container > div > div:nth-child(1) > .block-wrapper.is-tablet.columns > .is-half-tablet.column:nth-child(2) > .box.is-mobile > .left-arrow.link.rusty-red > .rusty-red`
   - **HTML:** `<span class="rusty-red">Les mer om å jobbe hos oss</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #00a298, background color: #ffffff, font size: 13.2pt (17.6px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `.buttons-href-button[href="/ledige-stillinger/74470"]`
+  - **HTML:** `<a class="buttons-href-button" href="/ledige-stillinger/74470">Les mer og søk</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `.buttons-href-button[href="/ledige-stillinger/74476"]`
+  - **HTML:** `<a class="buttons-href-button" href="/ledige-stillinger/74476">Les mer og søk</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `.buttons-href-button[href="/ledige-stillinger/74475"]`
+  - **HTML:** `<a class="buttons-href-button" href="/ledige-stillinger/74475">Les mer og søk</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `.buttons-href-button[href="/ledige-stillinger/74466"]`
+  - **HTML:** `<a class="buttons-href-button" href="/ledige-stillinger/74466">Les mer og søk</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #ffffff, background color: #00a298, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `.button-component`
+  - **HTML:** `<button class="button-component with-border is-fullwidth inverted ">Se flere ledige stillinger</button>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.17 (foreground color: #00a298, background color: #ffffff, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `.information > section > .main-menu-wrapper > .top-menu:nth-child(1) > .jobseeker.is-marginless.is-multiline > h5`
   - **HTML:** `<h5>JOBBSØKER</h5>`
@@ -133,7 +157,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 24
+- **Count:** 29
 
 #### Affected Elements:
 
@@ -147,6 +171,10 @@
 
 - **Target:** `img[src$="no.svg"]`
   - **HTML:** `<img class="languageFlag" src="/Static/icons/no.svg">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
+- **Target:** `.nav-wrapper-item:nth-child(5) > div[data-react-component="LoginWizard"] > .login-wizard > .is-hidden-mobile > .login-wizard-nav-text.nav-text > img[src$="User.svg"]`
+  - **HTML:** `<img src="/Static/icons/User.svg">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `.candidate-image > div > div > .container-fluid.frontpage > .banner-image > .image-container > img`
@@ -183,6 +211,22 @@
 
 - **Target:** `.candidate-container > div > div:nth-child(1) > .block-wrapper.is-tablet.columns > .is-half-tablet.column:nth-child(1) > .job-search-helper > .page-link.colums:nth-child(4) > a > .is-mobile.columns > .page-link-arrow.is-narrow.column > .rotate[src$="arrow-down.svg"]`
   - **HTML:** `<img class="rotate" src="/Static/icons/arrow-down.svg">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
+- **Target:** `div[data-position-id="74470"] > img`
+  - **HTML:** `<img src="/Static/icons/favourite_empty.svg">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
+- **Target:** `div[data-position-id="74476"] > img`
+  - **HTML:** `<img src="/Static/icons/favourite_empty.svg">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
+- **Target:** `div[data-position-id="74475"] > img`
+  - **HTML:** `<img src="/Static/icons/favourite_empty.svg">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
+- **Target:** `div[data-position-id="74466"] > img`
+  - **HTML:** `<img src="/Static/icons/favourite_empty.svg">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `img[src$="House.svg"]`
@@ -246,7 +290,7 @@
 #### Affected Elements:
 
 - **Target:** `html`
-  - **HTML:** `<html lang="nb" translate="no">`
+  - **HTML:** `<html lang="nb" translate="no" class=" objectfit object-fit objectfit object-fit">`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 
@@ -285,7 +329,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 3
+- **Count:** 17
 
 #### Affected Elements:
 
@@ -297,7 +341,63 @@
   - **HTML:** `<div class="tabs"> <div class="candidate-tab active" onclick="toggleFrontpageView('Candidate')">Jobbsøker</div> <div class="company-tab" onclick="toggleFrontpageView('Company')">Bedrift</div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.candidate-container`
-  - **HTML:** `<div class="container candidate-container">`
+- **Target:** `.candidate-container > div > div:nth-child(1)`
+  - **HTML:** `<div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.positions-block-header`
+  - **HTML:** `<div class="positions-block-header has-text-centered"><h1>Ledige stillinger</h1></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(1) > .position-card.card > .position-card-top > .position-card-top-content`
+  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74470">Vil du lede og videreutvikle økonomifunksjonen i Forenom Norge?</a><p class="pos-title">Head of Finance Norway</p><p class="…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(1) > .position-card.card > .position-card-top > div:nth-child(2) > .position-card-top-favor`
+  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74470" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(1) > .position-card.card > .position-card-bot`
+  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Oslo</p><p>Antall stillinger: 1</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-stillinger/74470">Les mer og søk</a…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(2) > .position-card.card > .position-card-top > .position-card-top-content`
+  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74476">Er du serviceinnstilt, tålmodig og glad i å hjelpe mennesker?</a><p class="pos-title">Kundeservicemedarbeider</p></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(2) > .position-card.card > .position-card-top > div:nth-child(2) > .position-card-top-favor`
+  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74476" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(2) > .position-card.card > .position-card-bot`
+  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Trondheim</p><p>Søknads​frist: snarest</p><p>Antall stillinger: 4</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-s…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(3) > .position-card.card > .position-card-top > .position-card-top-content`
+  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74475">Når forsvarsindustrien satser, må også logistikken fungere.</a><p class="pos-title">Lageroperatør</p><p class="pos-title">UM…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(3) > .position-card.card > .position-card-top > div:nth-child(2) > .position-card-top-favor`
+  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74475" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(3) > .position-card.card > .position-card-bot`
+  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Mandal</p><p>Søknads​frist: 18.01.2027</p><p>Antall stillinger: 1</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-s…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(4) > .position-card.card > .position-card-top > .position-card-top-content`
+  - **HTML:** `<div class="position-card-top-content"><a class="position-card-top-content-header" href="/ledige-stillinger/74466">Er du teknisk nysgjerrig og liker å løse problemer? Vi søker supportkonsulent til Sikom!</a><p class="pos-title">Supportagen…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(4) > .position-card.card > .position-card-top > div:nth-child(2) > .position-card-top-favor`
+  - **HTML:** `<div class="position-card-top-favor"><div class="favorite-mark" data-position-id="74466" data-toggle="popover" title="Legg til i favoritter"><img src="/Static/icons/favourite_empty.svg"></div></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.position-list-card-wrapper:nth-child(4) > .position-card.card > .position-card-bot`
+  - **HTML:** `<div class="position-card-bot"><div class="position-card-bot-info"><p>Avdeling: Oslo</p><p>Søknads​frist: Snarest</p><p>Antall stillinger: 1</p></div><div class="position-card-bot-button"><a class="buttons-href-button" href="/ledige-stilli…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.candidate-container > div > div:nth-child(3)`
+  - **HTML:** `<div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

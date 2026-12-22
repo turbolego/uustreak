@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vindafjord kommune
 
-**Timestamp:** 2026-12-21T05:21:34.285Z
+**Timestamp:** 2026-12-22T09:17:50.836Z
 **URL:** [https://www.vindafjord.kommune.no/](https://www.vindafjord.kommune.no/)
 **Total Violations:** 3
 
@@ -13,12 +13,12 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 16
+- **Count:** 12
 
 #### Affected Elements:
 
 - **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(1) > .event-date > .event-date-day`
-  - **HTML:** `<div class="event-date-day">21</div>`
+  - **HTML:** `<div class="event-date-day">28</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(1) > .event-date > .event-date-month`
@@ -26,26 +26,10 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(2) > .event-date > .event-date-day`
-  - **HTML:** `<div class="event-date-day">21</div>`
+  - **HTML:** `<div class="event-date-day">28</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
 - **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(2) > .event-date > .event-date-month`
-  - **HTML:** `<div class="event-date-month">des</div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
-
-- **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(3) > .event-date > .event-date-day`
-  - **HTML:** `<div class="event-date-day">28</div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
-
-- **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(3) > .event-date > .event-date-month`
-  - **HTML:** `<div class="event-date-month">des</div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
-
-- **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(4) > .event-date > .event-date-day`
-  - **HTML:** `<div class="event-date-day">28</div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
-
-- **Target:** `div[data-id="114"] > .calWebPart > .calWPContent > ul > .event:nth-child(4) > .event-date > .event-date-month`
   - **HTML:** `<div class="event-date-month">des</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
@@ -65,19 +49,19 @@
   - **HTML:** `<div class="event-date-month">feb</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
-- **Target:** `div[data-id="113"] > .calWebPart > .calWPContent > ul > .event:nth-child(3) > .event-date > .event-date-day`
+- **Target:** `.event:nth-child(3) > .event-date > .event-date-day`
   - **HTML:** `<div class="event-date-day">08</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
-- **Target:** `div[data-id="113"] > .calWebPart > .calWPContent > ul > .event:nth-child(3) > .event-date > .event-date-month`
+- **Target:** `.event:nth-child(3) > .event-date > .event-date-month`
   - **HTML:** `<div class="event-date-month">feb</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
-- **Target:** `div[data-id="113"] > .calWebPart > .calWPContent > ul > .event:nth-child(4) > .event-date > .event-date-day`
+- **Target:** `.event:nth-child(4) > .event-date > .event-date-day`
   - **HTML:** `<div class="event-date-day">09</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
-- **Target:** `div[data-id="113"] > .calWebPart > .calWPContent > ul > .event:nth-child(4) > .event-date > .event-date-month`
+- **Target:** `.event:nth-child(4) > .event-date > .event-date-month`
   - **HTML:** `<div class="event-date-month">feb</div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.97 (foreground color: #00a5b5, background color: #ffffff, font size: 21.0pt (28px), font weight: bold). Expected contrast ratio of 3:1
 
@@ -109,7 +93,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 15
+- **Count:** 14
 
 #### Affected Elements:
 
@@ -119,10 +103,6 @@
 
 - **Target:** `#ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_2908`
   - **HTML:** `<div class="webPart wp-tag-menu wp-tag-menu--dark" id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_2908">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.banner-content-right`
-  - **HTML:** `<div class="banner-content-right">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.section-frontpage-focus.section:nth-child(10)`

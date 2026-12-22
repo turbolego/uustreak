@@ -1,25 +1,41 @@
 # WCAG Violations Report for Bladet Nordlys AS
 
-**Timestamp:** 2026-12-21T04:29:22.955Z
+**Timestamp:** 2026-12-22T08:39:33.991Z
 **URL:** [https://www.nordlys.no/](https://www.nordlys.no/)
-**Total Violations:** 7
+**Total Violations:** 10
 
 ## Violation Details
 
-### Buttons must have discernible text
+### ARIA commands must have an accessible name
 
-- **Impact:** critical
-- **Description:** Ensure buttons have discernible text
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright
-- **Tags:** cat.name-role-value, wcag2a, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
+- **Impact:** serious
+- **Description:** Ensure every ARIA button, link and menuitem has an accessible name
+- **Source:** Embedded code from Annonser
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright
+- **Tags:** cat.aria, wcag2a, wcag412, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `#eaframe, button`
-  - **HTML:** `<button class="swiper-button-autoplay"></button>`
-  - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, #cbb`
+  - **HTML:** `<div id="cbb" class="cbb" tabindex="0" role="button">`
+  - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
+
+
+### Elements must meet minimum color contrast ratio thresholds
+
+- **Impact:** serious
+- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Source:** Embedded code from Innhold i iframe
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
+- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#eaframe, #topTextRight`
+  - **HTML:** `<a id="topTextRight" class="shoutlink" href="javascript:void(0)" onclick="doEAClick('/vis/eiendomtilsalgs', '', '', 'classified.property.carousel.see_all')">Eiendommer</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.88 (foreground color: #f76d53, background color: #ffffff, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1
 
 
 ### Headings should not be empty
@@ -45,12 +61,20 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag412, section508, section508.22.i, TTv5, TT12.d, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-2.1.1
-- **Count:** 1
+- **Count:** 3
 
 #### Affected Elements:
 
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, iframe[height="300"]`
+  - **HTML:** `<iframe src="https://iads.tech1.o..." height="300" width="1000" frameborder="0" scrolling="no">`
+  - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, iframe[height="1000"]`
+  - **HTML:** `<iframe src="https://iads.tech1.o..." height="1000" width="1920" scrolling="no" frameborder="0">`
+  - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
+
 - **Target:** `#eaframe`
-  - **HTML:** `<iframe frameborder="no" id="eaframe" name="eaframe" width="980" height="350" scrolling="no" src="javascript:window[&quot;contents&quot;]" style="width: 100%; height: 350px;"></iframe>`
+  - **HTML:** `<iframe frameborder="no" id="eaframe" name="eaframe" width="980" height="350" scrolling="no" src="javascript:window[&quot;contents&quot;]" style="height: 350px; width: 100%;"></iframe>`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
@@ -58,36 +82,52 @@
 
 - **Impact:** critical
 - **Description:** Ensure <img> elements have alternative text or a role of none or presentation
-- **Source:** Embedded code from Innhold i iframe
+- **Source:** Embedded code from Annonser
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 6
+- **Count:** 4
 
 #### Affected Elements:
 
-- **Target:** `#eaframe, .avis-logo`
-  - **HTML:** `<img class="avis-logo" src="//r.api.no/local/v3/publications/www.nordlys.no/gfx/small-positive.svg">`
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, iframe[height="300"], img`
+  - **HTML:** `<img src="img.php?url=2026/uke52/980x300/tirsdag-assets/01&amp;mdate=1797847616&amp;format=jpg&amp;gf=1">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#eaframe, .ad-container.swiper-slide:nth-child(1) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-  - **HTML:** `<img class="shoutimage" src="https://cdn.easy-ads.com/subscriber/upload/data/images/2026/12/1797350696_91086.webp" loading="lazy">`
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, iframe[height="1000"], #bg`
+  - **HTML:** `<img src="banners/bg.png?1777894660" id="bg">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#eaframe, #brokerimage-container-11394591 > .brokerinfo-container > .brokerlogo`
-  - **HTML:** `<img class="brokerlogo" src="https://cdn.prod.website-files.com/6512c7f760362ffc987779ee/6512d062138bb9c7c2b0c282_SP-Hvit.svg">`
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, iframe[height="1000"], #h > img`
+  - **HTML:** `<img src="img.php?url=2026/uke52/hestesko/tirsdag-assets/h1&amp;mdate=1797603855&amp;format=jpg&amp;gf=3">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#eaframe, .ad-container.swiper-slide:nth-child(2) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-  - **HTML:** `<img class="shoutimage" src="https://cdn.easy-ads.com/subscriber/upload/data/images/2026/12/1797566460_33032.webp" loading="lazy">`
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, iframe[height="1000"], #v > img`
+  - **HTML:** `<img src="img.php?url=2026/uke52/hestesko/tirsdag-assets/v1&amp;mdate=1797849988&amp;format=jpg&amp;gf=3">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#eaframe, #brokerimage-container-11398143 > .brokerimage[loading="lazy"]`
-  - **HTML:** `<img class="brokerimage" src="https://g.api.no/obscura/API/image/r1/zett/708x708r/1510165749000/d8/2f/d82f3b8f5533191341d058cfe7da7124" loading="lazy">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#eaframe, #brokerimage-container-11398143 > .brokerinfo-container > .brokerlogo`
-  - **HTML:** `<img class="brokerlogo" src="https://cdn.easy-ads.com/subscriber/upload/groups/1746168513_18377.png">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+### Elements must have their visible text as part of their accessible name
+
+- **Impact:** serious
+- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
+- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
+- **Count:** 3
+
+#### Affected Elements:
+
+- **Target:** `.swiper-slide-active > .tivoli-job-ad.fokus[target="_blank"]`
+  - **HTML:** `<a href="https://www.nordlys.no/vis/stillingledig/4587006?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Vi søker Operativ teknisk leder - Nordvik AS, Narvik" target="_blank">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `.swiper-slide-next > .tivoli-job-ad.fokus[target="_blank"]`
+  - **HTML:** `<a href="https://www.nordlys.no/vis/stillingledig/4587008?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Bilmekaniker Toyota - Nordvik AS, Narvik" target="_blank">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `div[data-swiper-slide-index="3"] > .tivoli-job-ad.fokus[target="_blank"]`
+  - **HTML:** `<a href="https://www.nordlys.no/vis/stillingledig/4587231?ref=jobcarousel" class="tivoli-job-ad fokus" tabindex="0" aria-label="Ledig stilling: Arealplanleggere interkommunalt plankontor" target="_blank">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
@@ -102,8 +142,28 @@
 #### Affected Elements:
 
 - **Target:** `brick-carousel-v3[data-slides="13"] > .carousel[role="region"][aria-label="Innholdskarusell"]`
-  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-8e8b11d2-5019-4f65-b2eb-051ce40616ad">`
+  - **HTML:** `<section data-static="" role="region" class="carousel" aria-label="Innholdskarusell" aria-describedby="carousel-title-4240ea82-3439-41ed-afb3-6d2e6367af7e">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
+
+
+### Links must have discernible text
+
+- **Impact:** serious
+- **Description:** Ensure links have discernible text
+- **Source:** Embedded code from Annonser
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
+- **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
+- **Count:** 2
+
+#### Affected Elements:
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, iframe[height="300"], a`
+  - **HTML:** `<a href="https://adclick.g.do..." target="_blank">`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, iframe[height="1000"], a`
+  - **HTML:** `<a href="https://adclick.g.do..." target="_blank">`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 
 ### Elements marked as presentational should be consistently ignored
@@ -129,7 +189,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 2
+- **Count:** 4
 
 #### Affected Elements:
 
@@ -137,7 +197,15 @@
   - **HTML:** `<amedia-username orderpage="//www.nordlys.no/tilbud" subscription-platform="amedia" publication="www.nordlys.no" subscription-text="Bli abonnent" subscription-link="true" links="" locale="nb-NO" theme="alfa">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#toppbanner-1`
-  - **HTML:** `<bazaar-ad data-component-layou...="commercial" position="toppbanner" class="am-bazaar-ad lp_topp..." labeled="true" display-config="" aria-labelledby="toppbanner-1-label" ad-index="1" id="toppbanner-1" data-id="toppbanner-1" tag-id="www.n…`
+- **Target:** `#toppbanner-1-label`
+  - **HTML:** `<span class="am-bazaar-ad--label" id="toppbanner-1-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, iframe[height="300"], #wrapper`
+  - **HTML:** `<div id="wrapper">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#google_ads_iframe_\/56257416\/www\.nordlys\.no\/toppbanner_0, iframe[height="1000"], a`
+  - **HTML:** `<a href="https://adclick.g.do..." target="_blank">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

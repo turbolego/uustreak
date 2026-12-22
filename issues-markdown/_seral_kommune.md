@@ -1,6 +1,6 @@
 # WCAG Violations Report for Åseral kommune
 
-**Timestamp:** 2026-12-21T04:25:39.793Z
+**Timestamp:** 2026-12-22T09:22:36.458Z
 **URL:** [https://www.aseral.kommune.no/](https://www.aseral.kommune.no/)
 **Total Violations:** 1
 

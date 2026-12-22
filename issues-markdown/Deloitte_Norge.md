@@ -1,6 +1,6 @@
 # WCAG Violations Report for Deloitte Norge
 
-**Timestamp:** 2026-12-21T04:38:15.519Z
+**Timestamp:** 2026-12-22T08:48:39.811Z
 **URL:** [https://www.deloitte.com/no/no.html](https://www.deloitte.com/no/no.html)
 **Total Violations:** 5
 
@@ -89,36 +89,36 @@
   - **HTML:** `<button type="button" aria-expanded="false" aria-controls="cmp-site-selector-dialog" aria-label="nettstedvelger">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#promo-v3-b90665bb`
-  - **HTML:** `<a class="cmp-promo-tracking cmp-promo-curated" target="_self" data-promo-category="curated" aria-label="Eventer" data-promo-name="Eventer" data-cq-id="199cde92" href="/no/no/events.html" data-bs-target="#promo-modal-b90665bb" id="promo-v3…`
+- **Target:** `#promo-v3-31197aec`
+  - **HTML:** `<a class="cmp-promo-tracking cmp-promo-curated" target="_self" data-promo-category="curated" aria-label="Eventer" data-promo-name="Eventer" data-cq-id="199cde92" href="/no/no/events.html" data-bs-target="#promo-modal-31197aec" id="promo-v3…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#promo-v3-f6d172f7`
+- **Target:** `#promo-v3-0ed11597`
   - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="State of AI in the N..." data-promo-content-t...="Research" data-promo-name="State of AI in the N..." data-cq-id="9e79184" href="/no/no/what-we-do/…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#promo-v3-c51987f4`
+- **Target:** `#promo-v3-38d8ff12`
   - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="Slik jobber vi med f..." data-promo-name="Slik jobber vi med f..." data-cq-id="a3e31ea3" href="/no/no/Industries/de..." data-bs-target="#promo-moda…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#promo-v3-2fb32543`
+- **Target:** `#promo-v3-101196c1`
   - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="The Future of Consum..." data-promo-content-t...="Industry" data-promo-name="The Future of Consum..." data-cq-id="a1fcea96" href="/no/no/Industries…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#promo-v3-5f53bd99`
+- **Target:** `#promo-v3-4c117330`
   - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="AI Customer Agent Se..." data-promo-content-t...="Collection" data-promo-name="AI Customer Agent Se..." data-cq-id="b3d2f3c7" href="/no/no/services…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#promo-v3-a6a30e0b`
+- **Target:** `#promo-v3-4c639ace`
   - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="Års- og bærekraftsra..." data-promo-name="Års- og bærekraftsra..." data-cq-id="cb087b8d" href="/no/no/about/governa..." data-bs-target="#promo-moda…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#promo-v3-8ca72728`
+- **Target:** `#promo-v3-0bd201ae`
   - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="A Nordic outlook on ..." data-promo-name="A Nordic outlook on ..." data-cq-id="72a317f6" href="/no/no/services/cons..." data-bs-target="#promo-moda…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#promo-v3-5426ed4b`
-  - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="Din guide til ESRS" data-promo-name="Din guide til ESRS" href="/no/no/services/audi..." data-bs-target="#promo-modal-5426ed4..." id="promo-v3-5426e…`
+- **Target:** `#promo-v3-8daa9373`
+  - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="Din guide til ESRS" data-promo-name="Din guide til ESRS" href="/no/no/services/audi..." data-bs-target="#promo-modal-8daa937..." id="promo-v3-8daa9…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.ot-cookie-policy-link`

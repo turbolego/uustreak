@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bompengeselskap nord AS
 
-**Timestamp:** 2026-12-21T04:29:50.556Z
+**Timestamp:** 2026-12-22T08:40:20.400Z
 **URL:** [https://bpsnord.no/](https://bpsnord.no/)
 **Total Violations:** 2
 

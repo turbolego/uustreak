@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kunst i offentlige rom KORO
 
-**Timestamp:** 2026-12-21T04:50:49.310Z
+**Timestamp:** 2026-12-22T09:37:46.819Z
 **URL:** [https://koro.no/](https://koro.no/)
 **Total Violations:** 2
 

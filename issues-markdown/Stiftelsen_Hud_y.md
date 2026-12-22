@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stiftelsen Hudøy
 
-**Timestamp:** 2026-12-21T05:09:47.672Z
+**Timestamp:** 2026-12-22T08:58:04.420Z
 **URL:** [https://hudoy.no/](https://hudoy.no/)
 **Total Violations:** 5
 
@@ -30,7 +30,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 1.86 (foreground color: #000000, background color: #00414f, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.av-countdown-time`
-  - **HTML:** `<span class="av-countdown-time " data-upate-width="days" style="">182</span>`
+  - **HTML:** `<span class="av-countdown-time " data-upate-width="days" style="">180</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.41 (foreground color: #c84246, background color: #fff4ce, font size: 16.5pt (22px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.av-countdown-time-label`
@@ -50,7 +50,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe`
-  - **HTML:** `<iframe src="//player.vimeo.com/video/1035582714?portrait=0&amp;byline=0&amp;title=0&amp;badge=0&amp;loop=1&amp;autopause=0&amp;api=1&amp;rel=0&amp;player_id=player_330_1592756441_940460366&amp;color=00414f"></iframe>`
+  - **HTML:** `<iframe src="//player.vimeo.com/video/1035582714?portrait=0&amp;byline=0&amp;title=0&amp;badge=0&amp;loop=1&amp;autopause=0&amp;api=1&amp;rel=0&amp;player_id=player_330_738555706_685184645&amp;color=00414f"></iframe>`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
@@ -149,20 +149,12 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 29
+- **Count:** 19
 
 #### Affected Elements:
 
-- **Target:** `iframe, .FocusTarget_module_focusTarget__abd564d5`
-  - **HTML:** `<div class="FocusTarget_module_focusTarget__abd564d5 shared_module_focusable__29a0c6d5" role="slider" aria-label="Progress Bar" aria-valuemin="0" aria-valuemax="60" aria-valuenow="17" aria-valuetext="00:16 of 01:00" tabindex="0" data-progr…`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `iframe, .VolumeControl_module_volumeControl__02ffae11`
-  - **HTML:** `<div role="slider" class="VolumeControl_module..." tabindex="0" aria-label="Volume (use up/down ..." aria-valuenow="0" aria-valuetext="0% volume" aria-valuemin="0" aria-valuemax="100" data-volume-control="true" style="overflow: hidden; op.…`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `iframe, a`
-  - **HTML:** `<a href="https://vimeo.com/1035582714?fl=pl&fe=vl" class="Link_module_link__bdf8051d VimeoLogoLink_module_vimeoLogo__8636d8c9 shared_module_focusable__29a0c6d5" aria-describedby="new-window" target="_blank" rel="noopener" data-vimeo-logo="…`
+- **Target:** `iframe, #error`
+  - **HTML:** `<div id="error" class="error">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.active-slide.slide-entry-wrap`
@@ -235,37 +227,5 @@
 
 - **Target:** `#design-by-netpower`
   - **HTML:** `<section style="background:#bacacd; text-align: center; padding: 8px 0px; color: rgba(0, 64, 79, 1); font-size: 14px" id="design-by-netpower"> <a href="http://netpower.no" style="color: rgba(0, 64, 79, 1)"> © Camp Hudøy 2020 | Design og ut…`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.gt-current-lang`
-  - **HTML:** `<a href="#" title="Norwegian" data-gt-lang="no" class="glink nturl notranslate gt-current-lang"><img loading="lazy" src="/wp-content/plugins/gtranslate/flags/svg/no.svg" width="24" height="24" alt="no"></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="English"]`
-  - **HTML:** `<a href="#" title="English" data-gt-lang="en" class="glink nturl notranslate"><img loading="lazy" src="/wp-content/plugins/gtranslate/flags/svg/en.svg" width="24" height="24" alt="en"></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Arabic"]`
-  - **HTML:** `<a href="#" title="Arabic" data-gt-lang="ar" class="glink nturl notranslate"><img loading="lazy" src="/wp-content/plugins/gtranslate/flags/svg/ar.svg" width="24" height="24" alt="ar"></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Somali"]`
-  - **HTML:** `<a href="#" title="Somali" data-gt-lang="so" class="glink nturl notranslate"><img loading="lazy" src="/wp-content/plugins/gtranslate/flags/svg/so.svg" width="24" height="24" alt="so"></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Urdu"]`
-  - **HTML:** `<a href="#" title="Urdu" data-gt-lang="ur" class="glink nturl notranslate"><img loading="lazy" src="/wp-content/plugins/gtranslate/flags/svg/ur.svg" width="24" height="24" alt="ur"></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Tamil"]`
-  - **HTML:** `<a href="#" title="Tamil" data-gt-lang="ta" class="glink nturl notranslate"><img loading="lazy" src="/wp-content/plugins/gtranslate/flags/svg/ta.svg" width="24" height="24" alt="ta"></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Polish"]`
-  - **HTML:** `<a href="#" title="Polish" data-gt-lang="pl" class="glink nturl notranslate"><img loading="lazy" src="/wp-content/plugins/gtranslate/flags/svg/pl.svg" width="24" height="24" alt="pl"></a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Ukrainian"]`
-  - **HTML:** `<a href="#" title="Ukrainian" data-gt-lang="uk" class="glink nturl notranslate"><img loading="lazy" src="/wp-content/plugins/gtranslate/flags/svg/uk.svg" width="24" height="24" alt="uk"></a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

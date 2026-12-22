@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helse midt-norge RHF
 
-**Timestamp:** 2026-12-21T04:43:23.416Z
+**Timestamp:** 2026-12-22T09:12:00.520Z
 **URL:** [https://www.helse-midt.no/](https://www.helse-midt.no/)
 **Total Violations:** 1
 

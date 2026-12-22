@@ -1,6 +1,6 @@
 # WCAG Violations Report for EY
 
-**Timestamp:** 2026-12-21T04:38:02.257Z
+**Timestamp:** 2026-12-22T08:51:28.011Z
 **URL:** [https://www.ey.com/no_no](https://www.ey.com/no_no)
 **Total Violations:** 3
 
@@ -62,7 +62,7 @@
 #### Affected Elements:
 
 - **Target:** `#image-render-bd6c3e038a > .cmp-image__image[height="2560"][loading="lazy"]`
-  - **HTML:** `<img src="/adobe/dynamicmedia/..." srcset="/adobe/dynamicmedia/..." loading="lazy" class="cmp-image__image" itemprop="contentUrl" width="3840" height="2560" alt="Snødekte fjell rundt..." title="Snødekte fjell og fj...">`
+  - **HTML:** `<img src="/adobe/dynamicmedia/..." srcset="/adobe/dynamicmedia/..." loading="lazy" class="cmp-image__image" itemprop="contentUrl" width="3840" height="2560" alt="A woman runs outdoor..." title="A woman runs outdoor...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.swiper-slide-visible > .up-hero-carousel__content-wrapper[data-up-hook-hero-carousel="contentWrapper"]`
@@ -117,7 +117,7 @@
   - **HTML:** `<a id="button-ab618830f8b6" class="up-button cmp-button..." href="https://www.ey.com/e..." data-analytics-categ...="Button" data-button-type="cta" data-snippet-url="/content/ey-unified-..." data-modal-variant="large" data-analytics-label="…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `img[height="2561"]`
+- **Target:** `#image-render-58f30bbef7 > .cmp-image__image[height="2561"][loading="lazy"]`
   - **HTML:** `<img src="/adobe/dynamicmedia/..." srcset="/adobe/dynamicmedia/..." loading="lazy" class="cmp-image__image" itemprop="contentUrl" width="3840" height="2561" alt="A woman standing wit..." title="Discover Your Versio...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -189,7 +189,7 @@
   - **HTML:** `<span class="mrxs date-txt"> 10 des. 2026 </span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.cmp-teaser__content > .cmp-teaser__description > .cmp-teaser__tagline > .date__text[href$="andreas-jacobsen"]`
+- **Target:** `.cmp-teaser.cmp-separator:nth-child(1) > div > .cmp-teaser__content > .cmp-teaser__description > .cmp-teaser__tagline > .date__text[href$="andreas-jacobsen"]`
   - **HTML:** `<a class="date__text" href="/no_no/people/andreas-jacobsen"> <strong>Andreas R. K. Jacobsen</strong> </a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -198,15 +198,15 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.cmp-teaser.cmp-separator:nth-child(2) > div > .cmp-teaser__content > .cmp-teaser__description > p`
-  - **HTML:** `<p>48 % av verdens største oppkjøpsfond tror KI blir viktigst for verdiskaping, men 45 % mener den er overhypet. Se EY-Parthenons nye studie.</p>`
+  - **HTML:** `<p>Aker BP, Mowi og Vår Energi får full score i EYs IR-analyse. Se hvordan hovedlisten på Oslo Børs gjør det, og hva som skiller de beste.</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.cmp-teaser.cmp-separator:nth-child(2) > div > .cmp-teaser__content > .cmp-teaser__description > .cmp-teaser__tagline > .mrxs.date-txt`
   - **HTML:** `<span class="mrxs date-txt"> 02 des. 2026 </span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[href$="helge-fredheim"]`
-  - **HTML:** `<a class="date__text" href="/no_no/people/helge-fredheim"> <strong>Helge Fredheim</strong> </a>`
+- **Target:** `.cmp-teaser.cmp-separator:nth-child(2) > div > .cmp-teaser__content > .cmp-teaser__description > .cmp-teaser__tagline > .date__text[href$="andreas-jacobsen"]`
+  - **HTML:** `<a class="date__text" href="/no_no/people/andreas-jacobsen"> <strong>Andreas R. K. Jacobsen</strong> </a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.cmp-teaser__content:nth-child(1) > .small-cell-description > .cmp-teaser__title`
@@ -217,8 +217,8 @@
   - **HTML:** `<span class="mrxs date-txt"> 02 des. 2026 </span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.cmp-teaser__content:nth-child(1) > .small-cell-description > .cmp-teaser__description > .cmp-teaser__tagline > .date__text[href$="andreas-jacobsen"]`
-  - **HTML:** `<a class="date__text" href="/no_no/people/andreas-jacobsen"> <strong>Andreas R. K. Jacobsen</strong> </a>`
+- **Target:** `a[href$="helge-fredheim"]`
+  - **HTML:** `<a class="date__text" href="/no_no/people/helge-fredheim"> <strong>Helge Fredheim</strong> </a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.cmp-teaser__content:nth-child(2) > .small-cell-description > .cmp-teaser__title`
@@ -298,7 +298,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.cmp-slider__slide[data-index="3"][href$="consulting"] > .cmp-slide__content.ma3xl > .cmp-slide__description.text-light-md`
-  - **HTML:** `<p class="cmp-slide__description text-light-md"> Featured: Sett en stø kurs med strategisk porteføljestyring </p>`
+  - **HTML:** `<p class="cmp-slide__description text-light-md"> Featured: HR-undersøkelsen 2026 </p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.cmp-slider__slide[data-index="3"][href$="consulting"] > .cmp-slide__content.ma3xl > .cmp-slide__subTitle > span`

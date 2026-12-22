@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kvinnherad kommune
 
-**Timestamp:** 2026-12-21T04:56:13.554Z
+**Timestamp:** 2026-12-22T09:38:28.183Z
 **URL:** [https://www.kvinnherad.kommune.no/](https://www.kvinnherad.kommune.no/)
 **Total Violations:** 3
 
@@ -22,39 +22,39 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(2) > .rek-link.env-button--ghost.rekai-pill-radius`
-  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/kontakt-oss/kontakt-kvinnherad-kommune">Kontakt Kvinnherad kommune</a>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(3) > .rek-link.env-button--ghost[href$="organisasjonen"]`
-  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/om-kvinnherad/organisasjonen">Organisasjonen</a>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(4) > .rek-link.env-button--ghost.rekai-pill-radius`
   - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/populaere-lenker/ledige-stillingar">Ledige stillingar</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
+- **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(3) > .rek-link.env-button--ghost.rekai-pill-radius`
+  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/kontakt-oss/kontakt-kvinnherad-kommune">Kontakt Kvinnherad kommune</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(4) > .rek-link.env-button--ghost[href$="organisasjonen"]`
+  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/om-kvinnherad/organisasjonen">Organisasjonen</a>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
 - **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(5) > .rek-link.env-button--ghost.rekai-pill-radius`
-  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/tenester/plan-bygg-og-eigedom/plan/kontakt">Kontakt</a>`
+  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/tenester/barnehage-og-skule/grunnskule/kontakt">Kontakt</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(6) > .rek-link.env-button--ghost[href$="moteplan"]`
-  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/tenester/politikk/moteplan">Møteplan</a>`
+- **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(6) > .rek-link.env-button--ghost.rekai-pill-radius`
+  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/tenester/helse-og-omsorg/institusjonar/rosendalstunet">Rosendalstunet</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(7) > .rek-link.env-button--ghost[href$="om-kommunen"]`
-  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/om-kvinnherad/om-kommunen">Om kommunen</a>`
+- **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(7) > .rek-link.env-button--ghost.rekai-pill-radius`
+  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/kontakt-oss/viktige-telefonnummer">Viktige telefonnummer</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(8) > .rek-link.env-button--ghost.rekai-pill-radius`
-  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/tenester/barnehage-og-skule/kulturskule/om-kulturskulen">Om kulturskulen</a>`
+  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/tenester/helse-og-omsorg/vurdering-og-koordinerande-eining/hukommelsesteam">Hukommelsesteam</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-right--medium.env-m-top--small.env-list__item:nth-child(9) > .rek-link.env-button--ghost.rekai-pill-radius`
-  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/tenester/sosiale-tenester/nav-kvinnherad/om-nav-kvinnherad">Om NAV Kvinnherad</a>`
+  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/tenester/barnehage-og-skule/kulturskule/om-kulturskulen">Om kulturskulen</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#rekai_12_54bdac5919c988ca0ba3e22 > .rekai-pills.env-list--horizontal.env-list > .env-m-top--small.env-list__item:nth-child(10) > .rek-link.env-button--ghost.rekai-pill-radius`
-  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/tenester/helse-og-omsorg/vurdering-og-koordinerande-eining/hukommelsesteam">Hukommelsesteam</a>`
+  - **HTML:** `<a data-aisource="1" class="rek-link normal env-button env-button--primary env-button--ghost rekai-pill-radius" href="/tenester/politikk/styre-rad-og-utval">Styre, råd og utval</a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #386f91, background color: #cfe1ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 

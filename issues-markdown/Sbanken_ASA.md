@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sbanken ASA
 
-**Timestamp:** 2026-12-21T05:05:16.085Z
+**Timestamp:** 2026-12-22T08:46:08.077Z
 **URL:** [https://sbanken.no/](https://sbanken.no/)
 **Total Violations:** 2
 

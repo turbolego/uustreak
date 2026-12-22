@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dedicare AS
 
-**Timestamp:** 2026-12-21T04:34:48.953Z
+**Timestamp:** 2026-12-22T08:48:05.134Z
 **URL:** [https://www.dedicare.no/](https://www.dedicare.no/)
 **Total Violations:** 9
 
@@ -142,7 +142,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe[title="reCAPTCHA"]`
-  - **HTML:** `<iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-9rinmep5ujkf" frameborder="0" scrolling="no" sandbox="allow-forms allow-po..." src="https://www.google.c..." tabindex="-1">`
+  - **HTML:** `<iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-q0alwt3ypz4" frameborder="0" scrolling="no" sandbox="allow-forms allow-po..." src="https://www.google.c..." tabindex="-1">`
   - **Failure summary:** Fix all of the following: Element is not focusable.
 
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lofotr Vikingmuseum AS
 
-**Timestamp:** 2026-12-21T04:53:23.051Z
+**Timestamp:** 2026-12-22T09:41:11.889Z
 **URL:** [https://www.museumnord.no/vare-museer/lofotr-vikingmuseum/](https://www.museumnord.no/vare-museer/lofotr-vikingmuseum/)
 **Total Violations:** 9
 
@@ -145,16 +145,12 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
 - **Target:** `#post-100760 > .mn-archive-menu__item > .mn-archive-menu__image_scaffold > .w-100.h-100`
   - **HTML:** `<a href="https://www.museumnord.no/2026/12/02/magisk-juleverksted-pa-lofotr/" class="h-100 w-100">`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `#post-100417 > .mn-archive-menu__item > .mn-archive-menu__image_scaffold > .w-100.h-100`
-  - **HTML:** `<a href="https://www.museumnord.no/2026/11/23/viqueens-inspirert-superlordag-pa-borg/" class="h-100 w-100">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 
@@ -181,7 +177,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 3
+- **Count:** 2
 
 #### Affected Elements:
 
@@ -189,11 +185,7 @@
   - **HTML:** `<div class="card-exhibition__image" style="background-image: url('https://www.museumnord.no/wp-content/uploads/2026/12/PXL_20261210_122917474-800x1000.jpg');" aria-label="" role="img"></div>`
   - **Failure summary:** Fix any of the following: aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
 
-- **Target:** `#post-100760 > .mn-archive-menu__item > .mn-archive-menu__image_scaffold > .w-100.h-100 > .h-100[aria-label=""][role="img"]`
+- **Target:** `.h-100[aria-label=""][role="img"]`
   - **HTML:** `<div class="h-100" style="background: url('https://www.museumnord.no/wp-content/uploads/2026/12/PXL_20261128_110416070-600x338.jpg') no-repeat center center; background-size: cover;" aria-label="" role="img"></div>`
-  - **Failure summary:** Fix any of the following: aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
-
-- **Target:** `#post-100417 > .mn-archive-menu__item > .mn-archive-menu__image_scaffold > .w-100.h-100 > .h-100[aria-label=""][role="img"]`
-  - **HTML:** `<div class="h-100" style="background: url('https://www.museumnord.no/wp-content/uploads/2026/11/Media-8-600x338.jpg') no-repeat center center; background-size: cover;" aria-label="" role="img"></div>`
   - **Failure summary:** Fix any of the following: aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
 

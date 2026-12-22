@@ -1,6 +1,6 @@
 # WCAG Violations Report for Øvre romerike brann og redning IKS
 
-**Timestamp:** 2026-12-21T05:02:03.587Z
+**Timestamp:** 2026-12-22T09:24:33.239Z
 **URL:** [https://www.orbrann.no/](https://www.orbrann.no/)
 **Total Violations:** 2
 

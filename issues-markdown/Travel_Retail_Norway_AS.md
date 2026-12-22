@@ -1,6 +1,6 @@
 # WCAG Violations Report for Travel Retail Norway AS
 
-**Timestamp:** 2026-12-21T05:20:38.076Z
+**Timestamp:** 2026-12-22T09:07:48.393Z
 **URL:** [https://www.tax-free.no/no/](https://www.tax-free.no/no/)
 **Total Violations:** 9
 
@@ -65,7 +65,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 38
+- **Count:** 39
 
 #### Affected Elements:
 
@@ -166,7 +166,7 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `#scrollable_viewport_24 > trn-product-card:nth-child(5) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
-  - **HTML:** `<button _ngcontent-ng-c3803406788="" type="button" trn-button="" size="small" class="trn-button w-100 justify-between trn-button--primary trn-button--small" aria-label="Legg i handlekurven After Eight After Eight 85,00 NOK">`
+  - **HTML:** `<button _ngcontent-ng-c3803406788="" type="button" trn-button="" size="small" class="trn-button w-100 justify-between trn-button--primary trn-button--small" aria-label="Legg i handlekurven After Eight After Eight 69,90 NOK">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `#scrollable_viewport_24 > trn-product-card:nth-child(6) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
@@ -179,6 +179,10 @@
 
 - **Target:** `#scrollable_viewport_24 > trn-product-card:nth-child(8) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
   - **HTML:** `<button _ngcontent-ng-c3803406788="" type="button" trn-button="" size="small" class="trn-button w-100 justify-between trn-button--primary trn-button--small" aria-label="Legg i handlekurven Freia I love Norway Melkehjerter Freia 59,90 NOK">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `#scrollable_viewport_24 > trn-product-card:nth-child(9) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`
+  - **HTML:** `<button _ngcontent-ng-c3803406788="" type="button" trn-button="" size="small" class="trn-button w-100 justify-between trn-button--primary trn-button--small" aria-label="Legg i handlekurven Rituals Homme Body Care Set Rituals 399,00 NOK">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `trn-product-card:nth-child(10) > .product[_ngcontent-ng-c3803406788=""] > .product-controls[_ngcontent-ng-c3803406788=""] > .trn-button--primary.trn-button--small.justify-between`

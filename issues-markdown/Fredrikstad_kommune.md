@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fredrikstad kommune
 
-**Timestamp:** 2026-12-21T04:44:28.755Z
+**Timestamp:** 2026-12-22T09:05:50.517Z
 **URL:** [https://www.fredrikstad.kommune.no/](https://www.fredrikstad.kommune.no/)
 **Total Violations:** 4
 
@@ -45,17 +45,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 5
+- **Count:** 3
 
 #### Affected Elements:
-
-- **Target:** `.font-semibold.text-xl`
-  - **HTML:** `<p class="font-semibold text-xl"> <a href="/driftsmeldinger" class="no-underline hover:underline text-black">Driftsmeldinger</a> </p>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Vannlekkasje Årfuglveien"]`
-  - **HTML:** `<a href="/driftsmeldinger/vannlekkasje-aarfuglveien/" title="Vannlekkasje Årfuglveien" class="no-underline hover:underline text-black">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#q`
   - **HTML:** `<input id="q" name="q" type="search" aria-label="Søketekst" class="block border-1 borde..." placeholder="Skriv hva du trenger..." required="">`
@@ -81,51 +73,51 @@
 
 #### Affected Elements:
 
-- **Target:** `a[href="/kalender?id=1736045"] > .p-4 > .list-none.m-0.p-0 > .items-left.gap-2.flex:nth-child(1) > .text-fk-blue[width="1em"][height="1em"]`
+- **Target:** `a[href="/kalender?id=1736045"] > .p-4 > .list-none.m-0.p-0 > .items-left.gap-2.flex:nth-child(1) > .h-6[width="1em"][height="1em"]`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" width="1em" height="1em" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1736045"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(2) > .text-fk-blue.h-6.w-6`
+- **Target:** `a[href="/kalender?id=1736045"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(2) > .h-6.w-6.text-fk-blue`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1736045"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(3) > .text-fk-blue.h-6.w-6`
+- **Target:** `a[href="/kalender?id=1736045"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(3) > .h-6.w-6.text-fk-blue`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1765423"] > .p-4 > .list-none.m-0.p-0 > .items-left.gap-2.flex:nth-child(1) > .text-fk-blue[width="1em"][height="1em"]`
+- **Target:** `a[href="/kalender?id=1765423"] > .p-4 > .list-none.m-0.p-0 > .items-left.gap-2.flex:nth-child(1) > .h-6[width="1em"][height="1em"]`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" width="1em" height="1em" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1765423"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(2) > .text-fk-blue.h-6.w-6`
+- **Target:** `a[href="/kalender?id=1765423"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(2) > .h-6.w-6.text-fk-blue`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1765423"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(3) > .text-fk-blue.h-6.w-6`
+- **Target:** `a[href="/kalender?id=1765423"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(3) > .h-6.w-6.text-fk-blue`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1747231"] > .p-4 > .list-none.m-0.p-0 > .items-left.gap-2.flex:nth-child(1) > .text-fk-blue[width="1em"][height="1em"]`
+- **Target:** `a[href="/kalender?id=1753112"] > .p-4 > .list-none.m-0.p-0 > .items-left.gap-2.flex:nth-child(1) > .h-6[width="1em"][height="1em"]`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" width="1em" height="1em" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1747231"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(2) > .text-fk-blue.h-6.w-6`
+- **Target:** `a[href="/kalender?id=1753112"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(2) > .h-6.w-6.text-fk-blue`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1747231"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(3) > .text-fk-blue.h-6.w-6`
+- **Target:** `a[href="/kalender?id=1753112"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(3) > .h-6.w-6.text-fk-blue`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1739755"] > .p-4 > .list-none.m-0.p-0 > .items-left.gap-2.flex:nth-child(1) > .text-fk-blue[width="1em"][height="1em"]`
+- **Target:** `a[href="/kalender?id=1763756"] > .p-4 > .list-none.m-0.p-0 > .items-left.gap-2.flex:nth-child(1) > .h-6[width="1em"][height="1em"]`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" width="1em" height="1em" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1739755"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(2) > .text-fk-blue.h-6.w-6`
+- **Target:** `a[href="/kalender?id=1763756"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(2) > .h-6.w-6.text-fk-blue`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 
-- **Target:** `a[href="/kalender?id=1739755"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(3) > .text-fk-blue.h-6.w-6`
+- **Target:** `a[href="/kalender?id=1763756"] > .p-4 > .list-none.m-0.p-0 > .mt-2.items-left.gap-2:nth-child(3) > .h-6.w-6.text-fk-blue`
   - **HTML:** `<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fk-blue" fill="none" viewBox="0 0 24 24" focusable="false" role="img">`
   - **Failure summary:** Fix any of the following: Element has no child that is a title aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element ha…
 

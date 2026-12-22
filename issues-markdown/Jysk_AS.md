@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jysk AS
 
-**Timestamp:** 2026-12-21T04:47:22.424Z
+**Timestamp:** 2026-12-22T09:29:00.295Z
 **URL:** [https://jysk.no/](https://jysk.no/)
 **Total Violations:** 3
 
@@ -53,28 +53,36 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 5
+- **Count:** 7
 
 #### Affected Elements:
 
 - **Target:** `.snap-start:nth-child(1) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/spisestue/spisestoler/spisestol-adslev-beige-stoff-natur-eikefarget#DyProductRecommendations">`
+  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/baderom/handklaer/badehandkle-karlstad-70x140cm-mork-brun#DyProductRecommendations">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-describedby="2347497-_r_1m_"]`
+  - **HTML:** `<a aria-label="Lenke til produkt" aria-describedby="2347497-_r_1m_" class="cursor-pointer text-left no-underline text-xs font-bold pt-1 pb-2" href="/baderom/handklaer/badehandkle-karlstad-70x140cm-mork-brun#DyProductRecommendations">+ fler…`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `.snap-start:nth-child(2) > article > .mb-4.flex-col.w-full > .w-full[data-testid="product-pdp-link"]`
+  - **HTML:** `<a aria-label="Se mer Ramme VALTER 21x30cm svart A4-størrelse" data-testid="product-pdp-link" tabindex="0" class="cursor-pointer w-full" href="/interior/dekorasjon/rammer/ramme-valter-21x30cm-svart-a4-storrelse#DyProductRecommendations">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.snap-start:nth-child(2) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/interior/skinn/imitert-lammeskinn-taks-60x160-beige#DyProductRecommendations">`
+  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/interior/dekorasjon/rammer/ramme-valter-21x30cm-svart-a4-storrelse#DyProductRecommendations">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.snap-start:nth-child(3) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/oppbevaring/garderobeskap/skap-billund-119x193-4-dorer-2-skuffer-travertinfarget-beige#DyProductRecommendations">`
+  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/soverom/madrasser/skummadrasser/skummadrass-90x200-wellpur-glomma-ekstra-fast#DyProductRecommendations">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-describedby="3289832-_r_1o_"]`
+  - **HTML:** `<a aria-label="Lenke til produkt" aria-describedby="3289832-_r_1o_" class="cursor-pointer text-left no-underline text-xs font-bold pt-1 pb-2" href="/soverom/madrasser/skummadrasser/skummadrass-90x200-wellpur-glomma-ekstra-fast#DyProductRec…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.snap-start:nth-child(4) > article > .h-full.flex-col.flex > .theme-product-info.justify-between.flex > .text-left.no-underline[aria-label="Lenke til produkt"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/baderom/handklaer/handkle-torsby-50x90cm-gra#DyProductRecommendations">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `a[aria-describedby="2350442-_r_6_"]`
-  - **HTML:** `<a aria-label="Lenke til produkt" aria-describedby="2350442-_r_6_" class="cursor-pointer text-left no-underline text-xs font-bold pt-1 pb-2" href="/baderom/handklaer/handkle-torsby-50x90cm-gra#DyProductRecommendations">+ flere størrelser</…`
+  - **HTML:** `<a aria-label="Lenke til produkt" class="cursor-pointer text-left no-underline" href="/spisestue/vitrineskap/vitrineskap-vesterby-hoy-2-dorer-mork-eik#DyProductRecommendations">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

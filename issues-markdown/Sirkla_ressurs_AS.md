@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sirkla ressurs AS
 
-**Timestamp:** 2026-12-21T05:11:11.899Z
+**Timestamp:** 2026-12-22T08:47:10.594Z
 **URL:** [https://www.sirklaressurs.no/](https://www.sirklaressurs.no/)
 **Total Violations:** 5
 
@@ -42,11 +42,11 @@
 #### Affected Elements:
 
 - **Target:** `#block-0dd62fe92e76f97f2ad5 > .sqs-block-content > .sqs-text-block-container > .sqs-html-content[data-sqsp-text-block-content=""] > h3`
-  - **HTML:** `<h3 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.9s; transition-delay: 0.157895s;" class="preFade"><span class="sqsrte-text-color--lightAccent"><em>Me tek avfall til nye verdiar.</em></span></h3>`
+  - **HTML:** `<h3 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.9s; transition-delay: 0.16s;" class="preFade"><span class="sqsrte-text-color--lightAccent"><em>Me tek avfall til nye verdiar.</em></span></h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 - **Target:** `.sqs-block-content.preFade > .sqs-text-block-container > .sqs-html-content[data-sqsp-text-block-content=""] > h3`
-  - **HTML:** `<h3 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.9s; transition-delay: 0.473684s;" class="preFade">SIRKLA RESSURS</h3>`
+  - **HTML:** `<h3 style="white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.9s; transition-delay: 0.472s;" class="preFade">SIRKLA RESSURS</h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 

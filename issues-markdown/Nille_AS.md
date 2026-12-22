@@ -1,8 +1,8 @@
 # WCAG Violations Report for Nille AS
 
-**Timestamp:** 2026-12-21T04:56:04.444Z
+**Timestamp:** 2026-12-22T08:30:00.643Z
 **URL:** [https://www.nille.no/](https://www.nille.no/)
-**Total Violations:** 7
+**Total Violations:** 6
 
 ## Violation Details
 
@@ -33,6 +33,10 @@
 
 #### Affected Elements:
 
+- **Target:** `.swiper-slide-active.swiper-slide > .itemCard--fAqEIsz > .content--TOIX07K > .cardFooter--i51evOt > .priceBlock--bKZeERY > .primary--BWNWw5X.sizeSmall--WWaw80h[type="button"]`
+  - **HTML:** `<button class="button--BYZIOh3 primary--BWNWw5X sizeSmall--WWaw80h shapeCircle--kmXa7Wq" type="button" aria-label=""><i class="fa-regular fa-bag-shopping"></i></button>`
+  - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
+
 - **Target:** `.swiper-slide-next.swiper-slide > .itemCard--fAqEIsz > .content--TOIX07K > .cardFooter--i51evOt > .priceBlock--bKZeERY > .primary--BWNWw5X.sizeSmall--WWaw80h[type="button"]`
   - **HTML:** `<button class="button--BYZIOh3 primary--BWNWw5X sizeSmall--WWaw80h shapeCircle--kmXa7Wq" type="button" aria-label=""><i class="fa-regular fa-bag-shopping"></i></button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
@@ -50,6 +54,10 @@
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
 - **Target:** `.swiper-slide:nth-child(6) > .itemCard--fAqEIsz > .content--TOIX07K > .cardFooter--i51evOt > .priceBlock--bKZeERY > .primary--BWNWw5X.sizeSmall--WWaw80h[type="button"]`
+  - **HTML:** `<button class="button--BYZIOh3 primary--BWNWw5X sizeSmall--WWaw80h shapeCircle--kmXa7Wq" type="button" aria-label=""><i class="fa-regular fa-bag-shopping"></i></button>`
+  - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
+
+- **Target:** `.swiper-slide:nth-child(7) > .itemCard--fAqEIsz > .content--TOIX07K > .cardFooter--i51evOt > .priceBlock--bKZeERY > .primary--BWNWw5X.sizeSmall--WWaw80h[type="button"]`
   - **HTML:** `<button class="button--BYZIOh3 primary--BWNWw5X sizeSmall--WWaw80h shapeCircle--kmXa7Wq" type="button" aria-label=""><i class="fa-regular fa-bag-shopping"></i></button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
@@ -72,30 +80,6 @@
 - **Target:** `.swiper-slide:nth-child(12) > .itemCard--fAqEIsz > .content--TOIX07K > .cardFooter--i51evOt > .priceBlock--bKZeERY > .primary--BWNWw5X.sizeSmall--WWaw80h[type="button"]`
   - **HTML:** `<button class="button--BYZIOh3 primary--BWNWw5X sizeSmall--WWaw80h shapeCircle--kmXa7Wq" type="button" aria-label=""><i class="fa-regular fa-bag-shopping"></i></button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
-
-- **Target:** `.swiper-slide:nth-child(13) > .itemCard--fAqEIsz > .content--TOIX07K > .cardFooter--i51evOt > .priceBlock--bKZeERY > .primary--BWNWw5X.sizeSmall--WWaw80h[type="button"]`
-  - **HTML:** `<button class="button--BYZIOh3 primary--BWNWw5X sizeSmall--WWaw80h shapeCircle--kmXa7Wq" type="button" aria-label=""><i class="fa-regular fa-bag-shopping"></i></button>`
-  - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
-
-- **Target:** `.swiper-slide:nth-child(14) > .itemCard--fAqEIsz > .content--TOIX07K > .cardFooter--i51evOt > .priceBlock--bKZeERY > .primary--BWNWw5X.sizeSmall--WWaw80h[type="button"]`
-  - **HTML:** `<button class="button--BYZIOh3 primary--BWNWw5X sizeSmall--WWaw80h shapeCircle--kmXa7Wq" type="button" aria-label=""><i class="fa-regular fa-bag-shopping"></i></button>`
-  - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
-
-
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `span:nth-child(4)`
-  - **HTML:** `<span>Kjøkkenutstyr</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.12 (foreground color: #8b8b8b, background color: #f5f5f5, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
 
 
 ### Document should not have more than one banner landmark
@@ -145,7 +129,7 @@
   - **HTML:** `<a class="" title="" aria-label="" href="/category/jul/" data-discover="true">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `div[data-swiper-slide-index="1"] > a[title=""][data-discover="true"][aria-label=""]`
+- **Target:** `.swiper-slide-prev > a[title=""][data-discover="true"][aria-label=""]`
   - **HTML:** `<a class="" title="" aria-label="" href="/produkter/kjokken/borddekking/servise-glass-og-bestikk/" data-discover="true">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 

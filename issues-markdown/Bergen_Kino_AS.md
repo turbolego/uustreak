@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergen Kino AS
 
-**Timestamp:** 2026-12-21T04:31:55.375Z
+**Timestamp:** 2026-12-22T08:36:57.913Z
 **URL:** [https://www.bergenkino.no/](https://www.bergenkino.no/)
 **Total Violations:** 9
 
@@ -13,7 +13,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 73
+- **Count:** 77
 
 #### Affected Elements:
 
@@ -25,288 +25,304 @@
   - **HTML:** `<a href="/vilkar" target="_blank" class="text-dark-primary label-link"> Les mer </a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.26 (foreground color: #6792bd, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj1dbc10e97a5342e99697fecccebe0680_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.9 fra 72 brukere </div>`
+- **Target:** `#obj2d03251631ee401bb9ae2231f9ebebe5_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.7 fra 82 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3108794"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3108800"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>13:45</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3108795"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3108801"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:00</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/2962215"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/2962218"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:15</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109137"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3053956"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:15</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3108069"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109697"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:15</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3053946"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3053953"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:30</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109138"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109698"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:45</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109127"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109691"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:45</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109219"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109646"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:31</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109221"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109619"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>19:46</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109216"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3112553"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:01</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3110758"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109644"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:31</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109214"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109642"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:46</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109213"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109621"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>22:16</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109220"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109620"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:01</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109217"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109645"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:16</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3110764"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3110773"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:46</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109215"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-  - **HTML:** `<span class="program__showtime-endtime">-<wbr>00:01</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[href="/showtime/3109225"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109622"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>13:45</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109224"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109623"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:00</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109223"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109624"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:15</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109222"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109625"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:45</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj7f6e64b4fb3041139b201fbfb59ec75b_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.4 fra 25 brukere </div>`
+- **Target:** `#obj7f8aa201c6bc414b839c0008da4a25a2_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.4 fra 28 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3053960"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3053963"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:45</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109209"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109618"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>13:45</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109210"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109617"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:00</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3053950"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3053957"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:15</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109212"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109615"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:15</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109349"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109700"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:30</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109143"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109692"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:30</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3108071"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3053958"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:30</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109211"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109616"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:30</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109142"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109699"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:45</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109229"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109647"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>22:45</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obja636fb5e51d243e78c81e80bc14c32af_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj35968c7494c14e279646b0d4ba758664_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 26 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109381"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-  - **HTML:** `<span class="program__showtime-endtime">-<wbr>13:25</span>`
+- **Target:** `a[href="/showtime/3109658"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>14:25</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109240"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109654"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:10</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109241"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109655"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>19:55</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109242"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109656"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:10</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj43931d2713ef4a1aa9d9cf7cdd68a935_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 60 brukere </div>`
+- **Target:** `a[href="/showtime/3112573"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:25</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `#obj96d8194342b841d7872be008fab80cd1_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 62 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109235"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109678"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>14:08</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[href="/showtime/3109650"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:33</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109236"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109651"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:23</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109234"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109649"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:23</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109233"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109648"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:53</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#objb09a96ec5168477ebcdf114a26fc1e6d_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obja703b9ad496044c9af92cd047527de33_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 6 fra 2 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109195"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109728"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>13:19</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[href="/showtime/3109635"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:04</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj1cd71490c4fc4a03956e9e66931d9043_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj7507945bb79d47f48e3649ff620228b2_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.5 fra 1 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109197"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109636"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>22:50</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj46f897b17ae64dd0a8aaee62ed0c95bc_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.7 fra 17 brukere </div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[href="/showtime/3109205"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-  - **HTML:** `<span class="program__showtime-endtime">-<wbr>12:30</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[href="/showtime/3109202"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-  - **HTML:** `<span class="program__showtime-endtime">-<wbr>14:30</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[href="/showtime/3109206"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-  - **HTML:** `<span class="program__showtime-endtime">-<wbr>16:30</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[href="/showtime/3109203"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-  - **HTML:** `<span class="program__showtime-endtime">-<wbr>19:00</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[href="/showtime/3109204"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-  - **HTML:** `<span class="program__showtime-endtime">-<wbr>19:30</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `#obj19733a75c7ae4f969d4ff09b8e5acd42_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objefed9e3c58a441c88961e74afabda8ee_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.1 fra 13 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109244"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109657"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>14:24</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109243"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-  - **HTML:** `<span class="program__showtime-endtime">-<wbr>16:24</span>`
+- **Target:** `a[href="/showtime/3109629"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>16:54</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj3979bad1eb6b4da3bf455d5fd9bab008_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj5b7166948db748f9a4cf9019914479e4_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 52 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3110115"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109632"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>14:20</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[href="/showtime/3110842"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>16:50</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#objc694b38f70ab4e70a362ec21c173e802_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj6f4a600020e0494983ea498f625da3ac_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.5 fra 13 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109528"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109659"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>16:56</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj6bf448cedd964c9d8add258a6134b3a6_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objbb5755d309034945b45aae5d88f44778_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.7 fra 18 brukere </div>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[href="/showtime/3109641"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>11:45</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[href="/showtime/3109673"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>12:30</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[href="/showtime/3109672"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>14:30</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[href="/showtime/3109612"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>16:30</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[href="/showtime/3109613"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>19:00</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[href="/showtime/3109640"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>19:30</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `#objdc4ebec23cb74074af826366f6e03fd6_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.6 fra 71 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109199"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109637"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>14:15</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109200"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109638"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:30</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109238"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
-  - **HTML:** `<span class="program__showtime-endtime">-<wbr>14:02</span>`
+- **Target:** `a[href="/showtime/3109653"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+  - **HTML:** `<span class="program__showtime-endtime">-<wbr>13:32</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109237"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109652"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>15:02</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj954ba3957bc9428fa2593fd6f04076cc_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj2c9c8c52bf6e4a00ac9119b900c85467_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 6 fra 1 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[href="/showtime/3109198"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
+- **Target:** `a[href="/showtime/3109611"] > .showtime_card.p-2.bg-gray-100 > .program__showtimeTime > .program__showtime-endtime`
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>12:26</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.top-list_subtitle`
-  - **HTML:** `<div class="top-list_subtitle pt-0 pb-0">Uke av <span class="text-capitalize">desember 14 - 21</span></div>`
+  - **HTML:** `<div class="top-list_subtitle pt-0 pb-0">Uke av <span class="text-capitalize">desember 15 - 22</span></div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.23 (foreground color: #7b7b7b, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.text-capitalize`
-  - **HTML:** `<span class="text-capitalize">desember 14 - 21</span>`
+  - **HTML:** `<span class="text-capitalize">desember 15 - 22</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.23 (foreground color: #7b7b7b, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 
@@ -321,11 +337,11 @@
 
 #### Affected Elements:
 
-- **Target:** `#obj3979bad1eb6b4da3bf455d5fd9bab008_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
+- **Target:** `#obj5b7166948db748f9a4cf9019914479e4_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
   - **HTML:** `<img src="https://images.filmgrail.com/KK2023_Logo_ToLinjer_hvit.svg?width=1200&amp;optimizer=image" class="kinoclubb__logo">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#objc694b38f70ab4e70a362ec21c173e802_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
+- **Target:** `#obj6f4a600020e0494983ea498f625da3ac_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
   - **HTML:** `<img src="https://images.filmgrail.com/KK2023_Logo_ToLinjer_hvit.svg?width=1200&amp;optimizer=image" class="kinoclubb__logo">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
@@ -385,80 +401,80 @@
 
 #### Affected Elements:
 
-- **Target:** `div[aria-label="1 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/you-can-see-everything/3108"]`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/you-can-see-everything/3108" data-target-partial=""> </a>`
+- **Target:** `div[aria-label="1 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/i-play-rocky/3112"]`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/i-play-rocky/3112" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `div[aria-label="2 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer.position-absolute`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/bukkene-bruse-drar-til-syden/2615" data-target-partial=""> </a>`
+- **Target:** `div[aria-label="2 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/wicker/3090"]`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/wicker/3090" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `div[aria-label="3 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/viqueens/2937"]`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/viqueens/2937" data-target-partial=""> </a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `div[aria-label="4 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/jumanji-open-world/2639"]`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/jumanji-open-world/2639" data-target-partial=""> </a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `div[aria-label="5 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/angry-birds-3/2935"]`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/angry-birds-3/2935" data-target-partial=""> </a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `div[aria-label="6 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/avengers-doomsday/2933"]`
+- **Target:** `div[aria-label="3 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/avengers-doomsday/2933"]`
   - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/avengers-doomsday/2933" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.swiper-slide-prev > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/dune-part-three/2934"]`
+- **Target:** `div[aria-label="4 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/dune-part-three/2934"]`
   - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/dune-part-three/2934" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.swiper-slide-active > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/julenissens-verksted/2616"]`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/julenissens-verksted/2616" data-target-partial=""> </a>`
+- **Target:** `div[aria-label="5 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/fatherland/2975"]`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/fatherland/2975" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.swiper-slide-next > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer.position-absolute`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/the-hunger-games-sunrise-on-the-reaping/2642" data-target-partial=""> </a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `div[aria-label="10 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/you-can-see-everything/3108"]`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/you-can-see-everything/3108" data-target-partial=""> </a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-- **Target:** `div[aria-label="11 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer.position-absolute`
+- **Target:** `div[aria-label="6 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer.position-absolute`
   - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/bukkene-bruse-drar-til-syden/2615" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `div[aria-label="12 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/viqueens/2937"]`
+- **Target:** `.swiper-slide-prev > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/viqueens/2937"]`
   - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/viqueens/2937" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `div[aria-label="13 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/jumanji-open-world/2639"]`
+- **Target:** `.swiper-slide-active > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/jumanji-open-world/2639"]`
   - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/jumanji-open-world/2639" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `div[aria-label="14 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/angry-birds-3/2935"]`
+- **Target:** `.swiper-slide-next > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/angry-birds-3/2935"]`
   - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/angry-birds-3/2935" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `div[aria-label="15 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/avengers-doomsday/2933"]`
+- **Target:** `div[aria-label="10 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/i-play-rocky/3112"]`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/i-play-rocky/3112" data-target-partial=""> </a>`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+- **Target:** `div[aria-label="11 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/wicker/3090"]`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/wicker/3090" data-target-partial=""> </a>`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+- **Target:** `div[aria-label="12 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/avengers-doomsday/2933"]`
   - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/avengers-doomsday/2933" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.swiper-slide-duplicate-prev > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/dune-part-three/2934"]`
+- **Target:** `div[aria-label="13 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/dune-part-three/2934"]`
   - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/dune-part-three/2934" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.swiper-slide-duplicate-active > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/julenissens-verksted/2616"]`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/julenissens-verksted/2616" data-target-partial=""> </a>`
+- **Target:** `div[aria-label="14 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/fatherland/2975"]`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/fatherland/2975" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `.swiper-slide-duplicate-next > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer.position-absolute`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/the-hunger-games-sunrise-on-the-reaping/2642" data-target-partial=""> </a>`
+- **Target:** `div[aria-label="15 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer.position-absolute`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/bukkene-bruse-drar-til-syden/2615" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `div[aria-label="19 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/you-can-see-everything/3108"]`
-  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/you-can-see-everything/3108" data-target-partial=""> </a>`
+- **Target:** `.swiper-slide-duplicate-prev > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/viqueens/2937"]`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/viqueens/2937" data-target-partial=""> </a>`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+- **Target:** `.swiper-slide-duplicate-active > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/jumanji-open-world/2639"]`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/jumanji-open-world/2639" data-target-partial=""> </a>`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+- **Target:** `.swiper-slide-duplicate-next > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/angry-birds-3/2935"]`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/angry-birds-3/2935" data-target-partial=""> </a>`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+- **Target:** `div[aria-label="19 / 19"] > .head-carousel__text-wrapper.align-items-end.d-flex > .head-carousel__interactive-zone.cursor-pointer[href="/f/i-play-rocky/3112"]`
+  - **HTML:** `<a class="head-carousel__interactive-zone position-absolute cursor-pointer" href="/f/i-play-rocky/3112" data-target-partial=""> </a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div:nth-child(1) > .footer__download_btn[rel="noopener noreferrer"][target="_blank"]`
@@ -485,7 +501,7 @@
   - **HTML:** `<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">`
   - **Failure summary:** Fix any of the following: maximum-scale=1.0 on <meta> tag disables zooming on mobile devices
 
-- **Target:** `meta[name="viewport"]:nth-child(34)`
+- **Target:** `meta[name="viewport"]:nth-child(36)`
   - **HTML:** `<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">`
   - **Failure summary:** Fix any of the following: maximum-scale=1.0 on <meta> tag disables zooming on mobile devices
 
@@ -529,12 +545,28 @@
   - **HTML:** `<div class="header-transparent d-flex justify-content-center">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#swiper-wrapper-2c7bb3ba6da5f456`
-  - **HTML:** `<div class="swiper-wrapper" id="swiper-wrapper-2c7bb3ba6da5f456" aria-live="off" style="transition-duration: 0ms; transform: translate3d(-9058px, 0px, 0px);">`
+- **Target:** `#swiper-wrapper-ee587c7cb70462c2`
+  - **HTML:** `<div class="swiper-wrapper" id="swiper-wrapper-ee587c7cb70462c2" aria-live="off" style="transition-duration: 0ms; transform: translate3d(-9058px, 0px, 0px);">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.obj8d1b849c684541aab5a0a4e80bdda891 > section > .flex-row.font-weight-semi-bold.mb-4`
+- **Target:** `.objfcbe22aa94c34da1a4d465e97ff1347e > section > .flex-row.font-weight-semi-bold.mb-4`
   - **HTML:** `<div class=" font-weight-semi-bold mb-4 d-flex justify-content-between align-items-center flex-row ">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div:nth-child(1) > .card_item[onclick="contentSwitcherGAArticle();"] > .card_item__link[data-target-partial="true"] > .card_item__title.font-weight-bold.mt-3`
+  - **HTML:** `<div class="card_item__title font-weight-bold mt-3">Bukkene Bruse drar til Syden</div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div:nth-child(1) > .card_item[onclick="contentSwitcherGAArticle();"] > .card_item__link[data-target-partial="true"] > .card_item__subtitle.mt-1`
+  - **HTML:** `<div class="card_item__subtitle mt-1">De tre Bukkene Bruse bytter ut vafler på sætra med grisefest i Syden i denne helsprø animasjonsfilmen. Storebror, Mellombror og Lillebror Bruse rømmer fra Trollet og sommerregnet for å dra på verdens .…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[href="/f/istid-6-kokepunkt/2886"] > .card_item__title.font-weight-bold.mt-3`
+  - **HTML:** `<div class="card_item__title font-weight-bold mt-3">Istid 6: Kokepunkt</div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[href="/f/istid-6-kokepunkt/2886"] > .card_item__subtitle.mt-1`
+  - **HTML:** `<div class="card_item__subtitle mt-1">Gjengen er tilbake i en ny heit film!</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.card_item__link[href="/f/avengers-doomsday/2933"][data-target-partial="true"] > .card_item__title.font-weight-bold.mt-3`
@@ -553,20 +585,12 @@
   - **HTML:** `<div class="card_item__subtitle mt-1">Alt har ledet til dette øyeblikket.</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div:nth-child(3) > .card_item[onclick="contentSwitcherGAArticle();"] > .card_item__link[data-target-partial="true"] > .card_item__title.font-weight-bold.mt-3`
+- **Target:** `div:nth-child(5) > .card_item[onclick="contentSwitcherGAArticle();"] > .card_item__link[data-target-partial="true"] > .card_item__title.font-weight-bold.mt-3`
   - **HTML:** `<div class="card_item__title font-weight-bold mt-3">Jul på Bergen Kino: Her er filmfavorittene!</div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div:nth-child(3) > .card_item[onclick="contentSwitcherGAArticle();"] > .card_item__link[data-target-partial="true"] > .card_item__subtitle.mt-1`
+- **Target:** `div:nth-child(5) > .card_item[onclick="contentSwitcherGAArticle();"] > .card_item__link[data-target-partial="true"] > .card_item__subtitle.mt-1`
   - **HTML:** `<div class="card_item__subtitle mt-1">Finn årets beste filmer for store og små – perfekt for julestemning, familiekvelder og kinomagi i vintermørket. </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div:nth-child(4) > .card_item[onclick="contentSwitcherGAArticle();"] > .card_item__link[data-target-partial="true"] > .card_item__title.font-weight-bold.mt-3`
-  - **HTML:** `<div class="card_item__title font-weight-bold mt-3">Bukkene Bruse drar til Syden</div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `div:nth-child(4) > .card_item[onclick="contentSwitcherGAArticle();"] > .card_item__link[data-target-partial="true"] > .card_item__subtitle.mt-1`
-  - **HTML:** `<div class="card_item__subtitle mt-1">De tre Bukkene Bruse bytter ut vafler på sætra med grisefest i Syden i denne helsprø animasjonsfilmen. Storebror, Mellombror og Lillebror Bruse rømmer fra Trollet og sommerregnet for å dra på verdens .…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/klasseturen/3127"] > .card_item__title.font-weight-bold.mt-3`
@@ -577,331 +601,323 @@
   - **HTML:** `<div class="card_item__subtitle mt-1">Når en skoleklasse drar på studietur til Auschwitz i Polen, er intensjonen at de skal oppleve en av historiens største tragedier på kroppen. For tenåringene derimot er dette først og fremst en mulighe.…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[href="/f/bygd-pa-kjarlighet/2942"] > .card_item__title.font-weight-bold.mt-3`
-  - **HTML:** `<div class="card_item__title font-weight-bold mt-3">Bygd på kjærlighet</div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[href="/f/bygd-pa-kjarlighet/2942"] > .card_item__subtitle.mt-1`
-  - **HTML:** `<div class="card_item__subtitle mt-1">«Bygd på kjærlighet» er basert på de virkelige hendelsene som førte til at Pizza Grandiosa så dagens lys. Filmen tar oss med tilbake til 80-tallet, der en gjeng vestlendinger nekter å føye seg, og hel.…`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#obj47f55cff54444d82b58ef0ed4e7cbb1a_adform`
-  - **HTML:** `<div id="obj47f55cff54444d82b58ef0ed4e7cbb1a_adform" class="w-100 mb-2 text-center py-3 adform " style="overflow: hidden; min-height: 332px; background-color: rgb(244, 244, 244); border-radius: 8px;"><span class="adform-text">reklame</span…`
+- **Target:** `#obj5eedffd2aaff40439edd4684a9173206_adform`
+  - **HTML:** `<div id="obj5eedffd2aaff40439edd4684a9173206_adform" class="w-100 mb-2 text-center py-3 adform " style="overflow: hidden; min-height: 332px; background-color: rgb(244, 244, 244); border-radius: 8px;"><span class="adform-text">reklame</span…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.py-4.container > section > .flex-row.font-weight-semi-bold.mb-4`
   - **HTML:** `<div class=" font-weight-semi-bold mb-4 d-flex justify-content-between align-items-center flex-row "> <div class="align-items-center block_title_header d-flex w-100 pb-0"> Kinoprogram </div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj6cf2513b8d2d4034b40cb22c6361c2b9_dates`
-  - **HTML:** `<select class="btn filter-dropdown rounded undefined" id="obj6cf2513b8d2d4034b40cb22c6361c2b9_dates">`
+- **Target:** `#obj01368061fb2542699e754d0598856980_dates`
+  - **HTML:** `<select class="btn filter-dropdown rounded undefined" id="obj01368061fb2542699e754d0598856980_dates">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj6cf2513b8d2d4034b40cb22c6361c2b9_sortOptions`
-  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj6cf2513b8d2d4034b40cb22c6361c2b9_sortOptions">`
+- **Target:** `#obj01368061fb2542699e754d0598856980_sortOptions`
+  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj01368061fb2542699e754d0598856980_sortOptions">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj6cf2513b8d2d4034b40cb22c6361c2b9_screens`
-  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj6cf2513b8d2d4034b40cb22c6361c2b9_screens">`
+- **Target:** `#obj01368061fb2542699e754d0598856980_screens`
+  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj01368061fb2542699e754d0598856980_screens">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj486ebf701aa44df99f77af2b7a1709e5`
-  - **HTML:** `<div id="obj486ebf701aa44df99f77af2b7a1709e5" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj41c7a56ada024bddb46b00457de50100`
+  - **HTML:** `<div id="obj41c7a56ada024bddb46b00457de50100" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.movie-title.font-weight-semi-bold[href="/f/avengers-doomsday/2933"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/avengers-doomsday/2933" data-target-partial="true">Avengers: Doomsday</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1dbc10e97a5342e99697fecccebe0680_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.9 fra 72 brukere </div>`
+- **Target:** `#obj2d03251631ee401bb9ae2231f9ebebe5_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.7 fra 82 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1dbc10e97a5342e99697fecccebe0680_showtimes > p`
+- **Target:** `#obj2d03251631ee401bb9ae2231f9ebebe5_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 2t 30m | USA | action, eventyr, superheltfilm</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objfefe5cd095854d5ba449e11059645f54`
-  - **HTML:** `<div id="objfefe5cd095854d5ba449e11059645f54" class="col-12 py-0 ">`
+- **Target:** `#objf96b242057ba404ea58a01287480ef32`
+  - **HTML:** `<div id="objf96b242057ba404ea58a01287480ef32" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objb3a2ece0357247f6b5ec7c86b2765c49`
-  - **HTML:** `<div id="objb3a2ece0357247f6b5ec7c86b2765c49" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj1ae8c91918de496b8eaebe539677a0f7`
+  - **HTML:** `<div id="obj1ae8c91918de496b8eaebe539677a0f7" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.movie-title.font-weight-semi-bold[href="/f/dune-part-three/2934"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/dune-part-three/2934" data-target-partial="true">Dune: Part Three</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj7f6e64b4fb3041139b201fbfb59ec75b_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.4 fra 25 brukere </div>`
+- **Target:** `#obj7f8aa201c6bc414b839c0008da4a25a2_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.4 fra 28 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj7f6e64b4fb3041139b201fbfb59ec75b_showtimes > p`
+- **Target:** `#obj7f8aa201c6bc414b839c0008da4a25a2_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 2t 30m | USA | sci-fi, drama, action</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj8a4e6e80477644d4913ac4251ee040b3`
-  - **HTML:** `<div id="obj8a4e6e80477644d4913ac4251ee040b3" class="col-12 py-0 ">`
+- **Target:** `#obj406e85e2188a45e397176c81a803064f`
+  - **HTML:** `<div id="obj406e85e2188a45e397176c81a803064f" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj7341e3a32c1042f7b7780a66cbfcce99`
-  - **HTML:** `<div id="obj7341e3a32c1042f7b7780a66cbfcce99" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj3847a5a2465f44e0bfb36a7b909ee362`
+  - **HTML:** `<div id="obj3847a5a2465f44e0bfb36a7b909ee362" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/ebenezer/2890"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/ebenezer/2890" data-target-partial="true">Ebenezer</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obja636fb5e51d243e78c81e80bc14c32af_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj35968c7494c14e279646b0d4ba758664_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 26 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obja636fb5e51d243e78c81e80bc14c32af_showtimes > p`
+- **Target:** `#obj35968c7494c14e279646b0d4ba758664_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 1t 55m | USA | sort komedie, fantasy, drama</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj11a6c5834605499bb61a7a1e23820dd8`
-  - **HTML:** `<div id="obj11a6c5834605499bb61a7a1e23820dd8" class="col-12 py-0 ">`
+- **Target:** `#obj24d086737b134ce794680a670aec60eb`
+  - **HTML:** `<div id="obj24d086737b134ce794680a670aec60eb" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj060d4b87475740bd847166db960429b9_adform`
-  - **HTML:** `<div id="obj060d4b87475740bd847166db960429b9_adform" class="w-100 mb-2 text-center py-3 adform mt-5 mb-4" style="overflow: hidden; min-height: 332px; background-color: rgb(244, 244, 244); border-radius: 8px;"><span class="adform-text">rekl…`
+- **Target:** `#objcd610492a0eb4ec5ac6560b2f74b863b_adform`
+  - **HTML:** `<div id="objcd610492a0eb4ec5ac6560b2f74b863b_adform" class="w-100 mb-2 text-center py-3 adform mt-5 mb-4" style="overflow: hidden; min-height: 332px; background-color: rgb(244, 244, 244); border-radius: 8px;"><span class="adform-text">rekl…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj0c249a5c3e204c4596e0fd34287c5032`
-  - **HTML:** `<div id="obj0c249a5c3e204c4596e0fd34287c5032" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj78ad40f76da744b8a09fdcbb8cdffaf3`
+  - **HTML:** `<div id="obj78ad40f76da744b8a09fdcbb8cdffaf3" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj43931d2713ef4a1aa9d9cf7cdd68a935_showtimes > .movie-title.font-weight-semi-bold.h5`
+- **Target:** `#obj96d8194342b841d7872be008fab80cd1_showtimes > .movie-title.font-weight-semi-bold.h5`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/the-hunger-games-sunrise-on-the-reaping/2642" data-target-partial="true">The Hunger Games: Sunrise on the Reaping</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj43931d2713ef4a1aa9d9cf7cdd68a935_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 60 brukere </div>`
+- **Target:** `#obj96d8194342b841d7872be008fab80cd1_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 62 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj43931d2713ef4a1aa9d9cf7cdd68a935_showtimes > p`
+- **Target:** `#obj96d8194342b841d7872be008fab80cd1_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 2t 38m | USA | eventyr, action</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj9c08ce5157f2454689ed3a098407cb33`
-  - **HTML:** `<div id="obj9c08ce5157f2454689ed3a098407cb33" class="col-12 py-0 ">`
+- **Target:** `#obj0717e9ddb36d40539b4e012c2d536367`
+  - **HTML:** `<div id="obj0717e9ddb36d40539b4e012c2d536367" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj695e9db535d04341acb41f27af205aa7`
-  - **HTML:** `<div id="obj695e9db535d04341acb41f27af205aa7" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obje43138c568b448bc939431f137357548`
+  - **HTML:** `<div id="obje43138c568b448bc939431f137357548" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/hexe-det-magiske-riket/2929"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/hexe-det-magiske-riket/2929" data-target-partial="true">Hexe: det magiske riket</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objb09a96ec5168477ebcdf114a26fc1e6d_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obja703b9ad496044c9af92cd047527de33_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 6 fra 2 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objb09a96ec5168477ebcdf114a26fc1e6d_showtimes > p`
+- **Target:** `#obja703b9ad496044c9af92cd047527de33_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">6 år | 1t 49m | USA | familiefilm, eventyr, animasjon</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obja196d894c28645ef9a48132fc8e75b5b`
-  - **HTML:** `<div id="obja196d894c28645ef9a48132fc8e75b5b" class="col-12 py-0 ">`
+- **Target:** `#obj5d90542dd78844b78e21980f0ee2486c`
+  - **HTML:** `<div id="obj5d90542dd78844b78e21980f0ee2486c" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj376455f2323f490a88677b9d4d8654d2`
-  - **HTML:** `<div id="obj376455f2323f490a88677b9d4d8654d2" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obje105365943dd494f87b49aee35c6a4ae`
+  - **HTML:** `<div id="obje105365943dd494f87b49aee35c6a4ae" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/violent-night-2/2891"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/violent-night-2/2891" data-target-partial="true">Violent Night 2</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1cd71490c4fc4a03956e9e66931d9043_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj7507945bb79d47f48e3649ff620228b2_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.5 fra 1 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1cd71490c4fc4a03956e9e66931d9043_showtimes > p`
+- **Target:** `#obj7507945bb79d47f48e3649ff620228b2_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">15 år | 1t 50m | USA | komedie, action</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objeec0f33b8fd749ca8b606eba1fa8da2e`
-  - **HTML:** `<div id="objeec0f33b8fd749ca8b606eba1fa8da2e" class="col-12 py-0 ">`
+- **Target:** `#obja1398662aa2d4a53b6377638dd79f45a`
+  - **HTML:** `<div id="obja1398662aa2d4a53b6377638dd79f45a" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj09bb5de858dc4b7597295bf71e33899c`
-  - **HTML:** `<div id="obj09bb5de858dc4b7597295bf71e33899c" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj465d10dbd3c24d7b97dd7f8966098a77`
+  - **HTML:** `<div id="obj465d10dbd3c24d7b97dd7f8966098a77" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.movie-title.font-weight-semi-bold[href="/f/julenissens-verksted/2616"]`
-  - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/julenissens-verksted/2616" data-target-partial="true">Julenissens verksted</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#obj46f897b17ae64dd0a8aaee62ed0c95bc_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
-  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.7 fra 17 brukere </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#obj46f897b17ae64dd0a8aaee62ed0c95bc_showtimes > p`
-  - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">Tillatt for alle | 1t 13m | Norge | familiefilm, barnefilm, animasjon</p>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#objede88da0350d448e8fafe045d269fd32`
-  - **HTML:** `<div id="objede88da0350d448e8fafe045d269fd32" class="col-12 py-0 ">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#obj031e29d46f41480ba02fc32fd33bc0a5`
-  - **HTML:** `<div id="obj031e29d46f41480ba02fc32fd33bc0a5" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.movie-title.font-weight-semi-bold[href="/f/you-can-see-everything/3108"]`
+- **Target:** `a[href="/f/you-can-see-everything/3108"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/you-can-see-everything/3108" data-target-partial="true">You Can See Everything</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj19733a75c7ae4f969d4ff09b8e5acd42_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objefed9e3c58a441c88961e74afabda8ee_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.1 fra 13 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj19733a75c7ae4f969d4ff09b8e5acd42_showtimes > p`
+- **Target:** `#objefed9e3c58a441c88961e74afabda8ee_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">Tillatt for alle | 2t 54m | USA | dokumentar, biografi</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obja1a880b80c0e45f4af328c4de7edc118`
-  - **HTML:** `<div id="obja1a880b80c0e45f4af328c4de7edc118" class="col-12 py-0 ">`
+- **Target:** `#obj899912765f6143a9939c126ba9d752cb`
+  - **HTML:** `<div id="obj899912765f6143a9939c126ba9d752cb" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objf8db3722612d4a31b3cc9d85bafcf5d5`
-  - **HTML:** `<div id="objf8db3722612d4a31b3cc9d85bafcf5d5" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj0267ef223d3a4dbd94fb59595b12e4b0`
+  - **HTML:** `<div id="obj0267ef223d3a4dbd94fb59595b12e4b0" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/markens-grode/2860"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/markens-grode/2860" data-target-partial="true">Markens grøde</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj3979bad1eb6b4da3bf455d5fd9bab008_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj5b7166948db748f9a4cf9019914479e4_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 52 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj3979bad1eb6b4da3bf455d5fd9bab008_showtimes > p`
+- **Target:** `#obj5b7166948db748f9a4cf9019914479e4_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 2t 35m | Norge | drama</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj3979bad1eb6b4da3bf455d5fd9bab008_showtimes > .my-3 > .kinoclub`
+- **Target:** `#obj5b7166948db748f9a4cf9019914479e4_showtimes > .my-3 > .kinoclub`
   - **HTML:** `<div class="kinoclub">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj3b2727830ab4499ab0ede7d2c6039238`
-  - **HTML:** `<div id="obj3b2727830ab4499ab0ede7d2c6039238" class="col-12 py-0 ">`
+- **Target:** `#obj925cdf65f841448191473b731191f1ca`
+  - **HTML:** `<div id="obj925cdf65f841448191473b731191f1ca" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj99e27fc9ff9944159678fdae95957370`
-  - **HTML:** `<div id="obj99e27fc9ff9944159678fdae95957370" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj5771e82a9ae9402daab772c5abc8b58c`
+  - **HTML:** `<div id="obj5771e82a9ae9402daab772c5abc8b58c" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/wild-horse-nine/2889"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/wild-horse-nine/2889" data-target-partial="true">Wild Horse Nine</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objc694b38f70ab4e70a362ec21c173e802_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj6f4a600020e0494983ea498f625da3ac_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.5 fra 13 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objc694b38f70ab4e70a362ec21c173e802_showtimes > p`
+- **Target:** `#obj6f4a600020e0494983ea498f625da3ac_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">15 år | 1t 56m | USA | sort komedie, drama</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objc694b38f70ab4e70a362ec21c173e802_showtimes > .my-3 > .kinoclub`
+- **Target:** `#obj6f4a600020e0494983ea498f625da3ac_showtimes > .my-3 > .kinoclub`
   - **HTML:** `<div class="kinoclub">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj05c5f1ba7fd84350aea9f3450909f09b`
-  - **HTML:** `<div id="obj05c5f1ba7fd84350aea9f3450909f09b" class="col-12 py-0 ">`
+- **Target:** `#obj5bcbb92a656a4661ac7ce1c21a24f1ae`
+  - **HTML:** `<div id="obj5bcbb92a656a4661ac7ce1c21a24f1ae" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objc8b3d77412d74357a337c775dc48c562`
-  - **HTML:** `<div id="objc8b3d77412d74357a337c775dc48c562" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj600bda721f4749789610bf4bda89bdbe`
+  - **HTML:** `<div id="obj600bda721f4749789610bf4bda89bdbe" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[href="/f/julenissens-verksted/2616"]`
+  - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/julenissens-verksted/2616" data-target-partial="true">Julenissens verksted</a>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#objbb5755d309034945b45aae5d88f44778_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+  - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.7 fra 18 brukere </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#objbb5755d309034945b45aae5d88f44778_showtimes > p`
+  - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">Tillatt for alle | 1t 13m | Norge | familiefilm, barnefilm, animasjon</p>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#obj3f60f4898d5d47199523de0348663595`
+  - **HTML:** `<div id="obj3f60f4898d5d47199523de0348663595" class="col-12 py-0 ">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#objeac2879f7b344c76874151539e14f8f0`
+  - **HTML:** `<div id="objeac2879f7b344c76874151539e14f8f0" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/pensjonskuppet/2645"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/pensjonskuppet/2645" data-target-partial="true">Pensjonskuppet</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj6bf448cedd964c9d8add258a6134b3a6_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objdc4ebec23cb74074af826366f6e03fd6_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.6 fra 71 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj6bf448cedd964c9d8add258a6134b3a6_showtimes > p`
+- **Target:** `#objdc4ebec23cb74074af826366f6e03fd6_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">9 år | 1t 50m | Norge | komedie, action</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj2ddd3020fc524744b88cd3f4645fc336`
-  - **HTML:** `<div id="obj2ddd3020fc524744b88cd3f4645fc336" class="col-12 py-0 ">`
+- **Target:** `#obj12db7a732701462aaa9ce8420a2b32a0`
+  - **HTML:** `<div id="obj12db7a732701462aaa9ce8420a2b32a0" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj16d9d4e08122447bb5f8da5c8edb9bf4`
-  - **HTML:** `<div id="obj16d9d4e08122447bb5f8da5c8edb9bf4" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj0cb856e5a4cd41bcbcc5552c31592612`
+  - **HTML:** `<div id="obj0cb856e5a4cd41bcbcc5552c31592612" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/katten-med-hatten/2640"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/katten-med-hatten/2640" data-target-partial="true">Katten med hatten</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj9d1ef5d426114ba78b076a69af6b9030_showtimes > p`
+- **Target:** `#obje7072577c61e440f854ee8464e06bb72_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">6 år | 1t 47m | USA | komedie, familiefilm, barnefilm, animasjon</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objec136c3d81504f3aafa2614cc8bfaf32`
-  - **HTML:** `<div id="objec136c3d81504f3aafa2614cc8bfaf32" class="col-12 py-0 ">`
+- **Target:** `#objda17391652d14b8aaae21269a8a32e5c`
+  - **HTML:** `<div id="objda17391652d14b8aaae21269a8a32e5c" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objb4990e112b8144bab6322582a1341eb5`
-  - **HTML:** `<div id="objb4990e112b8144bab6322582a1341eb5" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objedea47a958b847c699512e5236f9a8a1`
+  - **HTML:** `<div id="objedea47a958b847c699512e5236f9a8a1" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj954ba3957bc9428fa2593fd6f04076cc_showtimes > .movie-title.font-weight-semi-bold.h5`
+- **Target:** `#obj2c9c8c52bf6e4a00ac9119b900c85467_showtimes > .movie-title.font-weight-semi-bold.h5`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/asterix-kongeriket-nubia/2931" data-target-partial="true">Asterix: Kongeriket Nubia</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj954ba3957bc9428fa2593fd6f04076cc_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj2c9c8c52bf6e4a00ac9119b900c85467_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 6 fra 1 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj954ba3957bc9428fa2593fd6f04076cc_showtimes > p`
+- **Target:** `#obj2c9c8c52bf6e4a00ac9119b900c85467_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">Tillatt for alle | 1t 26m | Frankrike | familiefilm, animasjon</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj21436dec40ed4aad9560531db9d618e8`
-  - **HTML:** `<div id="obj21436dec40ed4aad9560531db9d618e8" class="col-12 py-0 ">`
+- **Target:** `#obj8bc13a1945774126842e480346e9a941`
+  - **HTML:** `<div id="obj8bc13a1945774126842e480346e9a941" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.objd84a83a8e8944670ad7505c4f45eea7c > section > .flex-row.font-weight-semi-bold.mb-4`
+- **Target:** `.obj623cc1af028d41a79d2f1a01eca0b7eb > section > .flex-row.font-weight-semi-bold.mb-4`
   - **HTML:** `<div class=" font-weight-semi-bold mb-4 d-flex justify-content-between align-items-center flex-row "> <div class="align-items-center block_title_header d-flex w-100 pb-0"> Ukentlig toppfilmliste </div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.top-list_subtitle`
-  - **HTML:** `<div class="top-list_subtitle pt-0 pb-0">Uke av <span class="text-capitalize">desember 14 - 21</span></div>`
+  - **HTML:** `<div class="top-list_subtitle pt-0 pb-0">Uke av <span class="text-capitalize">desember 15 - 22</span></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objf99cadb9ee494cea808a243041092e24 > .top-card_wrapper.d-flex`
+- **Target:** `#objcc5ed75f873f4d90bfb5b667b1d9c5f1 > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj32f8f15cb49c44b2ae021a27388497ac > .top-card_wrapper.d-flex`
+- **Target:** `#objc3f836c5913c42dd95df6153cdc4172c > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objce344f63e45847af9fe0c396e9ed7765 > .top-card_wrapper.d-flex`
+- **Target:** `#obj9ce0f40e7b904e40a7f6701b97acd02d > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="min-height:initial;">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1a6f010ee44e442b84123aae53370443 > .top-card_wrapper.d-flex`
+- **Target:** `#obj3912167d342147899bec447cff71b630 > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj2043bb22146641a68c540c7f8886a612 > .top-card_wrapper.d-flex`
+- **Target:** `#objf203348f78834521a78fbee6f15671d1 > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objf9cb750a86344475afd5d35da2b19343 > .top-card_wrapper.d-flex`
+- **Target:** `#objc2c9e27a68054f77af6d31949682afff > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="min-height:initial;">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -957,16 +973,16 @@
 
 #### Affected Elements:
 
-- **Target:** `#obj6cf2513b8d2d4034b40cb22c6361c2b9_dates`
-  - **HTML:** `<select class="btn filter-dropdown rounded undefined" id="obj6cf2513b8d2d4034b40cb22c6361c2b9_dates">`
+- **Target:** `#obj01368061fb2542699e754d0598856980_dates`
+  - **HTML:** `<select class="btn filter-dropdown rounded undefined" id="obj01368061fb2542699e754d0598856980_dates">`
   - **Failure summary:** Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do n…
 
-- **Target:** `#obj6cf2513b8d2d4034b40cb22c6361c2b9_sortOptions`
-  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj6cf2513b8d2d4034b40cb22c6361c2b9_sortOptions">`
+- **Target:** `#obj01368061fb2542699e754d0598856980_sortOptions`
+  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj01368061fb2542699e754d0598856980_sortOptions">`
   - **Failure summary:** Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do n…
 
-- **Target:** `#obj6cf2513b8d2d4034b40cb22c6361c2b9_screens`
-  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj6cf2513b8d2d4034b40cb22c6361c2b9_screens">`
+- **Target:** `#obj01368061fb2542699e754d0598856980_screens`
+  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj01368061fb2542699e754d0598856980_screens">`
   - **Failure summary:** Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do n…
 
 - **Target:** `.movie-filter-dropdown`

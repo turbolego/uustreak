@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statistisk sentralbyrå
 
-**Timestamp:** 2026-12-21T05:08:03.156Z
+**Timestamp:** 2026-12-22T08:52:03.608Z
 **URL:** [https://www.ssb.no/](https://www.ssb.no/)
 **Total Violations:** 2
 
@@ -33,12 +33,12 @@
 
 #### Affected Elements:
 
-- **Target:** `a[aria-label="Dette ligger under juletreet"]`
-  - **HTML:** `<a class="ssb-picture-card vertical w-100 group" href="https://www.ssb.no/utenriksokonomi/utenrikshandel/artikler/hva-skjuler-seg-i-sekken-til-nissen-i-ar" aria-label="Dette ligger under juletreet" aria-describedby="0-text">`
+- **Target:** `a[aria-describedby="0-text"]`
+  - **HTML:** `<a class="ssb-picture-card vertical w-100 group" href="https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/ukrainske-flyktninger-kommer-raskere-i-jobb-enn-andre-flyktninger" aria-label="Ukrainske flyktninger kommer raskt i jobb" aria-…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-describedby="1-text"]`
-  - **HTML:** `<a class="ssb-picture-card vertical w-100 group" href="https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/statistikk/konjunkturtendensene/artikler/veksten-i-norsk-okonomi-vil-ta-seg-opp" aria-label="Veksten i økonomien vil ta…`
+- **Target:** `a[aria-label="Dette ligger under juletreet"]`
+  - **HTML:** `<a class="ssb-picture-card vertical w-100 group" href="https://www.ssb.no/utenriksokonomi/utenrikshandel/artikler/hva-skjuler-seg-i-sekken-til-nissen-i-ar" aria-label="Dette ligger under juletreet" aria-describedby="1-text">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `a[aria-label="Tall om tallene"]`

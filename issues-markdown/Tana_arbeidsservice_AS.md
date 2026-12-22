@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tana arbeidsservice AS
 
-**Timestamp:** 2026-12-21T05:13:42.361Z
+**Timestamp:** 2026-12-22T09:04:57.538Z
 **URL:** [https://www.tana-arbeidsservice.no/](https://www.tana-arbeidsservice.no/)
 **Total Violations:** 1
 
@@ -17,7 +17,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#splide01-slide01`
-  - **HTML:** `<li class="wp-block-kadence-sli..." id="splide01-slide01" role="tabpanel" aria-roledescription="slide" aria-label="%1$s of %2$s" style="margin-right: 0px; w...">`
+- **Target:** `#splide01-slide03`
+  - **HTML:** `<li class="wp-block-kadence-sli..." id="splide01-slide03" role="tabpanel" aria-roledescription="slide" aria-label="%1$s of %2$s" style="margin-right: 0px; w...">`
   - **Failure summary:** Fix any of the following: ARIA role tabpanel is not allowed for given element
 

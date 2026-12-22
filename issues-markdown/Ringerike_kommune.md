@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ringerike kommune
 
-**Timestamp:** 2026-12-21T05:03:51.602Z
+**Timestamp:** 2026-12-22T08:43:18.460Z
 **URL:** [https://www.ringerike.kommune.no/](https://www.ringerike.kommune.no/)
 **Total Violations:** 5
 
@@ -50,23 +50,23 @@
 #### Affected Elements:
 
 - **Target:** `div[data-blockid="46"] > .ssp__panel__news-item:nth-child(1) > .ssp__panel__news-item-anchor > .ssp__panel__news-image-text > .row > .col-sm-5.pr-15.pr-sm-0 > .ssp__panel__news-image[data-responsiveimage="true"][width="204"]`
-  - **HTML:** `<img class="ssp__panel__news-image" data-original="/link/17d6a64e83a342ec83150c1d0632cca3.aspx" data-responsiveimage="true" width="204" height="" src="https://res.cloudinary.com/ssp/image/fetch/w_204,q_100,c_fill/https://www.ringerike.komm…`
+  - **HTML:** `<img class="ssp__panel__news-image" data-original="/link/9b7de08cb4b94908943412130c1cf9d9.aspx" data-responsiveimage="true" width="204" height="" src="https://res.cloudinary.com/ssp/image/fetch/w_204,q_100,c_fill/https://www.ringerike.komm…`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `div[data-blockid="46"] > .ssp__panel__news-item:nth-child(2) > .ssp__panel__news-item-anchor > .ssp__panel__news-image-text > .row > .col-sm-5.pr-15.pr-sm-0 > .ssp__panel__news-image[data-responsiveimage="true"][width="204"]`
-  - **HTML:** `<img class="ssp__panel__news-image" data-original="/link/8e973010581c4704b17445a9cf58abfb.aspx" data-responsiveimage="true" width="204" height="" src="https://res.cloudinary.com/ssp/image/fetch/w_204,q_100,c_fill/https://www.ringerike.komm…`
+  - **HTML:** `<img class="ssp__panel__news-image" data-original="/link/f25a83f7d1ec4fcdbcd79fc5b5f63622.aspx" data-responsiveimage="true" width="204" height="" src="https://res.cloudinary.com/ssp/image/fetch/w_204,q_100,c_fill/https://www.ringerike.komm…`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `div[data-blockid="46"] > .ssp__panel__news-item:nth-child(3) > .ssp__panel__news-item-anchor > .ssp__panel__news-image-text > .row > .col-sm-5.pr-15.pr-sm-0 > .ssp__panel__news-image[data-responsiveimage="true"][width="204"]`
-  - **HTML:** `<img class="ssp__panel__news-image" data-original="/link/ef3ca0be87914d8e8ee225f750260d4f.aspx" data-responsiveimage="true" width="204" height="" src="https://res.cloudinary.com/ssp/image/fetch/w_204,q_100,c_fill/https://www.ringerike.komm…`
+  - **HTML:** `<img class="ssp__panel__news-image" data-original="/link/17d6a64e83a342ec83150c1d0632cca3.aspx" data-responsiveimage="true" width="204" height="" src="https://res.cloudinary.com/ssp/image/fetch/w_204,q_100,c_fill/https://www.ringerike.komm…`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `div[data-blockid="46"] > .ssp__panel__news-item:nth-child(4) > .ssp__panel__news-item-anchor > .ssp__panel__news-image-text > .row > .col-sm-5.pr-15.pr-sm-0 > .ssp__panel__news-image[data-responsiveimage="true"][width="204"]`
-  - **HTML:** `<img class="ssp__panel__news-image" data-original="/link/c62f504ed2f2457898344fc62be15eeb.aspx" data-responsiveimage="true" width="204" height="" src="https://res.cloudinary.com/ssp/image/fetch/w_204,q_100,c_fill/https://www.ringerike.komm…`
+  - **HTML:** `<img class="ssp__panel__news-image" data-original="/link/85ce5fbbad384631968b56386e3cb1d4.aspx" data-responsiveimage="true" width="204" height="" src="https://res.cloudinary.com/ssp/image/fetch/w_204,q_100,c_fill/https://www.ringerike.komm…`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `div[data-blockid="46"] > .ssp__panel__news-item:nth-child(5) > .ssp__panel__news-item-anchor > .ssp__panel__news-image-text > .row > .col-sm-5.pr-15.pr-sm-0 > .ssp__panel__news-image[data-responsiveimage="true"][width="204"]`
-  - **HTML:** `<img class="ssp__panel__news-image" data-original="/link/85ce5fbbad384631968b56386e3cb1d4.aspx" data-responsiveimage="true" width="204" height="" src="https://res.cloudinary.com/ssp/image/fetch/w_204,q_100,c_fill/https://www.ringerike.komm…`
+  - **HTML:** `<img class="ssp__panel__news-image" data-original="/link/8e973010581c4704b17445a9cf58abfb.aspx" data-responsiveimage="true" width="204" height="" src="https://res.cloudinary.com/ssp/image/fetch/w_204,q_100,c_fill/https://www.ringerike.komm…`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `div[data-blockid="12423"] > .ssp__panel__news-item:nth-child(1) > .ssp__panel__news-item-anchor > .ssp__panel__news-image-text > .row > .col-sm-5.pr-15.pr-sm-0 > .ssp__panel__news-image[data-responsiveimage="true"][width="204"]`

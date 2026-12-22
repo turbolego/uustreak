@@ -1,8 +1,8 @@
 # WCAG Violations Report for Helgeland havn IKS
 
-**Timestamp:** 2026-12-21T04:42:53.052Z
+**Timestamp:** 2026-12-22T09:11:07.681Z
 **URL:** [https://www.helgelandhavn.no/](https://www.helgelandhavn.no/)
-**Total Violations:** 5
+**Total Violations:** 6
 
 ## Violation Details
 
@@ -26,15 +26,19 @@
 
 - **Impact:** serious
 - **Description:** Ensure <iframe> and <frame> elements have an accessible name
-- **Source:** Embedded code from marinetraffic.com
+- **Source:** Embedded code from Innhold i iframe and marinetraffic.com
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag412, section508, section508.22.i, TTv5, TT12.d, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-2.1.1
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
 
 - **Target:** `#marinetraffic`
   - **HTML:** `<iframe name="marinetraffic" id="marinetraffic" width="100%" height="400" scrolling="no" frameborder="0" src="https://www.marinetraffic.com/en/ais/embed/zoom:9/centery:65.95/centerx:12.6/maptype:0/shownames:false/mmsi:0/shipid:0/fleet:/fle…`
+  - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
+
+- **Target:** `#marinetraffic, .chilipiper-frame`
+  - **HTML:** `<iframe class="chilipiper-frame" src="https://kpler.chilip..." style="border: 0px; overflo...">`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
@@ -58,6 +62,22 @@
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 
+### Elements must have their visible text as part of their accessible name
+
+- **Impact:** serious
+- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Source:** Embedded code from Innhold i iframe
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
+- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#marinetraffic, #countDownSecs`
+  - **HTML:** `<button class="MuiButtonBase-root css-1yvrar6" tabindex="0" type="button" id="countDownSecs" aria-label="Click to refresh map">9m</button>`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
 - **Impact:** moderate
@@ -65,12 +85,16 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
 
 - **Target:** `.quick-mode`
   - **HTML:** `<nav class="tile-common standard-menu d-print-none nav-inline navbar-nav d-none d-lg-block quick-mode">`
+  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
+
+- **Target:** `#main-content`
+  - **HTML:** `<main id="main-content">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 

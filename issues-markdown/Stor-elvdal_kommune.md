@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stor-elvdal kommune
 
-**Timestamp:** 2026-12-21T05:11:39.670Z
+**Timestamp:** 2026-12-22T08:59:31.765Z
 **URL:** [https://www.stor-elvdal.kommune.no/](https://www.stor-elvdal.kommune.no/)
 **Total Violations:** 8
 
@@ -105,7 +105,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 19
+- **Count:** 20
 
 #### Affected Elements:
 
@@ -114,66 +114,70 @@
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(1) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/ordfoerers-adventskalender-20desember"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/ordfoerers-adventskalender-22desember"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(2) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/vi-synger-julen-inn-moratunetgrantun"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/omattatt-paa-koppang-har-aapent-lille-julaften-fra-kl"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(3) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/tid-for-vannmaaleravlesning"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/hjem-til-stor-elvdal-i-jula"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(4) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/julehilsen-fra-fallviltgruppa"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/vi-synger-julen-inn-moratunetgrantun"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(5) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/aapningstider-i-julen-1797599138-1628991167318109_1810508224410275"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/tid-for-vannmaaleravlesning"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(6) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/byggeplaner-for-det-nye-aaret"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/julehilsen-fra-fallviltgruppa"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(7) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/takk-for-skytesesongen-2026"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/aapningstider-i-julen-1797599138-1628991167318109_1810508224410275"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(8) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/oppdatering-paa-oensketreet"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/byggeplaner-for-det-nye-aaret"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(9) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/faa-mer-ut-av-innbyggerappen-tips-og-veiledning-til-bedrifter-lag-og-foreninger"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/takk-for-skytesesongen-2026"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(10) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/julens-aapningstider-paa-tiurn-kro"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/oppdatering-paa-oensketreet"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(11) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/juletrefest-i-noren"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/julens-aapningstider-paa-tiurn-kro"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(12) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/naa-er-det-jul-1797334780"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/juletrefest-i-noren"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(13) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/oensketreet-er-paa-plass-paa-biblioteket"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/naa-er-det-jul-1797334780"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(14) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/vaare-aapningstider"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/oensketreet-er-paa-plass-paa-biblioteket"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(15) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/aarsmoete-2027-sollia-skytterlag"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/vaare-aapningstider"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(16) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/aarsmoete-2027-sollia-skytterlag"></a>`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+
+- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(17) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
   - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/julebord-paa-rondane-river-lodge"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
@@ -217,7 +221,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 41
+- **Count:** 42
 
 #### Affected Elements:
 
@@ -363,6 +367,10 @@
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB.sc-7008ad0c-2[scale="0.5"]:nth-child(16) > .cm-visually-hidden`
   - **HTML:** `<span class="cm-visually-hidden">Gi til siden 15</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB.sc-7008ad0c-2[scale="0.5"]:nth-child(17) > .cm-visually-hidden`
+  - **HTML:** `<span class="cm-visually-hidden">Gi til siden 16</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[data-id="55"]`

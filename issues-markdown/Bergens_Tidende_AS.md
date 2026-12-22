@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergens Tidende AS
 
-**Timestamp:** 2026-12-21T04:32:27.886Z
+**Timestamp:** 2026-12-22T08:38:00.685Z
 **URL:** [https://www.bt.no/](https://www.bt.no/)
 **Total Violations:** 4
 
@@ -17,9 +17,9 @@
 
 #### Affected Elements:
 
-- **Target:** `iframe[title="555 direkte front"], .road-number-sign`
-  - **HTML:** `<span class="road-number-sign svelte-18eysc1">555</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.43 (foreground color: #ffffff, background color: #008a4b, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1
+- **Target:** `iframe[title="widget"], span`
+  - **HTML:** `<span> Podkast</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.83 (foreground color: #1c7eff, background color: #ffffff, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1
 
 
 ### Frames must have an accessible name
@@ -33,7 +33,7 @@
 
 #### Affected Elements:
 
-- **Target:** `smart-frame:nth-child(23) > iframe[allowfullscreen=""][allowtransparency=""][allow="web-share"]`
+- **Target:** `smart-frame[data-pulse-provider-id="bt"]:nth-child(22) > iframe[allowtransparency=""][allow="web-share"][allowfullscreen=""]`
   - **HTML:** `<iframe allowfullscreen="" allowtransparency="" allow="web-share" loading="lazy" sandbox="allow-scripts allow-..." scrolling="no" style="border:none;overflow..." src="https://www.bt.no/da...">`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
@@ -50,7 +50,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe[title="Julebyen (annonsørinnhold)"], a`
-  - **HTML:** `<a class="ps-teaser__link" href="https://www.bt.no/brandstudio/feature/v/julebyen-bergen/jul-i-bergen-debatt/" target="_top" aria-label="Dette er vi uenige om hver eneste jul">`
+  - **HTML:** `<a class="ps-teaser__link" href="https://www.bt.no/brandstudio/feature/v/julebyen-bergen/julekalender/" target="_top" aria-label="Hvor er nissen i dag? Åpne dagens luke">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

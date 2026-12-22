@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sør-aurdal kommune
 
-**Timestamp:** 2026-12-21T05:07:39.437Z
+**Timestamp:** 2026-12-22T09:04:34.388Z
 **URL:** [https://www.sor-aurdal.kommune.no/](https://www.sor-aurdal.kommune.no/)
 **Total Violations:** 5
 
@@ -34,35 +34,35 @@
 #### Affected Elements:
 
 - **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(1) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Friskis og svettis Valdres Sør</td>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(2) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
-  - **HTML:** `<td class="g-color-primary">Friskis og svettis Valdres Sør</td>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(3) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
   - **HTML:** `<td class="g-color-primary">Nasjonalforeningen Hedalen Helselag</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(4) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(2) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
   - **HTML:** `<td class="g-color-primary">Sør-Aurdal kommune</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(5) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(3) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
   - **HTML:** `<td class="g-color-primary">Sør-Aurdalkoret</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(6) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(4) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
   - **HTML:** `<td class="g-color-primary">Friskis og svettis Valdres Sør</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(7) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(5) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
   - **HTML:** `<td class="g-color-primary">Sør-Aurdal Frivilligsentral</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(8) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(6) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
   - **HTML:** `<td class="g-color-primary">Bagn Idrettslag</td>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(7) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+  - **HTML:** `<td class="g-color-primary">Nasjonalforeningen Hedalen Helselag</td>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
+
+- **Target:** `iframe[data-load-src$="true"], .col-sm-6.col-md-4.col-lg-3:nth-child(8) > article > a > .g-pa-10 > table > tbody > tr:nth-child(4) > .g-color-primary`
+  - **HTML:** `<td class="g-color-primary">Sør-Aurdal kommune</td>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.09 (foreground color: #4fa369, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
 
@@ -150,7 +150,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(1) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18218&amp;lang=1&amp;MId1=8">Formannskapet</a></h3>`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18224&amp;lang=1&amp;MId1=8">Formannskapet</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(1) > .event-text > .event-location`
@@ -162,7 +162,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(2) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18217&amp;lang=1&amp;MId1=8">Eldreråd</a></h3>`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18223&amp;lang=1&amp;MId1=8">Eldreråd</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(2) > .event-text > .event-location`
@@ -174,7 +174,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(3) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18220&amp;lang=1&amp;MId1=8">Råd for mennesker med nedsatt funksjonsevne</a></h3>`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18226&amp;lang=1&amp;MId1=8">Råd for mennesker med nedsatt funksjonsevne</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(3) > .event-text > .event-location`
@@ -186,7 +186,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(4) > .event-text > h3`
-  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18221&amp;lang=1&amp;MId1=8">Ungdomsråd</a></h3>`
+  - **HTML:** `<h3 class="event-title"><a href="/Kalender/CalendarEvent.aspx?Id=18227&amp;lang=1&amp;MId1=8">Ungdomsråd</a></h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.event:nth-child(4) > .event-text > .event-location`

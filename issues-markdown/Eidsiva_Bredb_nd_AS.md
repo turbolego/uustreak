@@ -1,6 +1,6 @@
 # WCAG Violations Report for Eidsiva Bredbånd AS
 
-**Timestamp:** 2026-12-21T04:35:11.582Z
+**Timestamp:** 2026-12-22T08:51:40.173Z
 **URL:** [https://www.eidsiva.no/](https://www.eidsiva.no/)
 **Total Violations:** 6
 
@@ -41,7 +41,7 @@
 
 #### Affected Elements:
 
-- **Target:** `#pHDI108hbva > main`
+- **Target:** `#pbAJb8C5Wsq > main`
   - **HTML:** `<main>`
   - **Failure summary:** Fix any of the following: The main landmark is contained in another landmark.
 

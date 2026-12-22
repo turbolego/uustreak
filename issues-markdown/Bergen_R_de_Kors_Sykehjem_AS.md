@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergen Røde Kors Sykehjem AS
 
-**Timestamp:** 2026-12-21T04:27:58.966Z
+**Timestamp:** 2026-12-22T08:37:12.617Z
 **URL:** [https://brks.no/](https://brks.no/)
 **Total Violations:** 1
 

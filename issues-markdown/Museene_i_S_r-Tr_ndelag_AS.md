@@ -1,6 +1,6 @@
 # WCAG Violations Report for Museene i Sør-Trøndelag AS
 
-**Timestamp:** 2026-12-21T04:55:10.162Z
+**Timestamp:** 2026-12-22T08:27:42.772Z
 **URL:** [https://mist.no/](https://mist.no/)
 **Total Violations:** 1
 

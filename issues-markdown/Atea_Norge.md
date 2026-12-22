@@ -1,6 +1,6 @@
 # WCAG Violations Report for Atea Norge
 
-**Timestamp:** 2026-12-21T04:27:21.352Z
+**Timestamp:** 2026-12-22T08:34:22.810Z
 **URL:** [https://www.atea.no/](https://www.atea.no/)
 **Total Violations:** 6
 
@@ -34,7 +34,7 @@
 #### Affected Elements:
 
 - **Target:** `#menuTarget, .nav__primary--icon`
-  - **HTML:** `<span _ngcontent-ng-c4232304864="" role="button" tabindex="0" class="nav__primary--icon offline ng-star-inserted">`
+  - **HTML:** `<span _ngcontent-ng-c4232304864="" role="button" tabindex="0" class="nav__primary--icon online ng-star-inserted">`
   - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
 
 
@@ -50,7 +50,7 @@
 #### Affected Elements:
 
 - **Target:** `#widget2, #movie_player`
-  - **HTML:** `<div class="html5-video-player y..." tabindex="" id="movie_player" data-version="/s/player/32ecd6ef/p..." aria-label="YouTube-videospiller">`
+  - **HTML:** `<div class="html5-video-player y..." tabindex="" id="movie_player" data-version="/s/player/e03ac44d/p..." aria-label="YouTube-videospiller">`
   - **Failure summary:** Fix all of the following: aria-label attribute cannot be used on "div" elements with no valid role attribute.
 
 

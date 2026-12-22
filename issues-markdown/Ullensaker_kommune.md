@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ullensaker kommune
 
-**Timestamp:** 2026-12-21T05:16:32.101Z
+**Timestamp:** 2026-12-22T09:10:28.866Z
 **URL:** [https://www.ullensaker.kommune.no/](https://www.ullensaker.kommune.no/)
 **Total Violations:** 3
 
@@ -17,28 +17,28 @@
 
 #### Affected Elements:
 
-- **Target:** `.item:nth-child(1) > a > time`
-  - **HTML:** `<time> 18.12.2026 13:03:00 </time>`
+- **Target:** `a[href$="nye-sfo-priser/"] > time`
+  - **HTML:** `<time> 21.12.2026 15:09:13 </time>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.item:nth-child(2) > a > time`
-  - **HTML:** `<time> 18.12.2026 12:51:10 </time>`
+  - **HTML:** `<time> 18.12.2026 13:03:00 </time>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.item:nth-child(3) > a > time`
-  - **HTML:** `<time> 15.12.2026 14:30:33 </time>`
+  - **HTML:** `<time> 18.12.2026 12:51:10 </time>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.item:nth-child(4) > a > time`
-  - **HTML:** `<time> 11.12.2026 12:00:00 </time>`
+  - **HTML:** `<time> 15.12.2026 14:30:33 </time>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.item:nth-child(5) > a > time`
-  - **HTML:** `<time> 08.12.2026 14:56:44 </time>`
+  - **HTML:** `<time> 11.12.2026 12:00:00 </time>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.item:nth-child(6) > a > time`
-  - **HTML:** `<time> 05.12.2026 00:00:00 </time>`
+  - **HTML:** `<time> 08.12.2026 14:56:44 </time>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#accept-all`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kristiansand Dyrepark AS
 
-**Timestamp:** 2026-12-21T04:49:58.760Z
+**Timestamp:** 2026-12-22T09:33:23.059Z
 **URL:** [https://www.dyreparken.no/](https://www.dyreparken.no/)
 **Total Violations:** 4
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `.entered, #movie_player`
-  - **HTML:** `<div class="html5-video-player y..." tabindex="" id="movie_player" data-version="/s/player/32ecd6ef/p..." aria-label="YouTube-videospiller">`
+  - **HTML:** `<div class="html5-video-player y..." tabindex="" id="movie_player" data-version="/s/player/e03ac44d/p..." aria-label="YouTube-videospiller">`
   - **Failure summary:** Fix all of the following: aria-label attribute cannot be used on "div" elements with no valid role attribute.
 
 

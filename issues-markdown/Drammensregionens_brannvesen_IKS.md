@@ -1,6 +1,6 @@
 # WCAG Violations Report for Drammensregionens brannvesen IKS
 
-**Timestamp:** 2026-12-21T04:39:14.170Z
+**Timestamp:** 2026-12-22T08:50:54.065Z
 **URL:** [https://drbv.no/](https://drbv.no/)
 **Total Violations:** 4
 

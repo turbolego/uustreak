@@ -1,6 +1,6 @@
 # WCAG Violations Report for Haugesund kommune
 
-**Timestamp:** 2026-12-21T04:42:20.210Z
+**Timestamp:** 2026-12-22T09:10:26.456Z
 **URL:** [https://www.haugesund.kommune.no/](https://www.haugesund.kommune.no/)
 **Total Violations:** 3
 
@@ -13,12 +13,16 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 4
+- **Count:** 5
 
 #### Affected Elements:
 
 - **Target:** `html`
   - **HTML:** `<html lang="nb" style="--bc-primary-color-5...">`
+  - **Failure summary:** Fix all of the following: Document does not have a main landmark
+
+- **Target:** `iframe[title="Raffle launcher button"], html`
+  - **HTML:** `<html lang="no">`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 - **Target:** `iframe[title="Raffle launcher"], html`
@@ -41,12 +45,16 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 4
+- **Count:** 5
 
 #### Affected Elements:
 
 - **Target:** `html`
   - **HTML:** `<html lang="nb" style="--bc-primary-color-5...">`
+  - **Failure summary:** Fix all of the following: Page must have a level-one heading
+
+- **Target:** `iframe[title="Raffle launcher button"], html`
+  - **HTML:** `<html lang="no">`
   - **Failure summary:** Fix all of the following: Page must have a level-one heading
 
 - **Target:** `iframe[title="Raffle launcher"], html`

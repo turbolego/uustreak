@@ -1,6 +1,6 @@
 # WCAG Violations Report for Telenor ASA
 
-**Timestamp:** 2026-12-21T05:14:24.009Z
+**Timestamp:** 2026-12-22T09:05:59.578Z
 **URL:** [https://www.telenor.no/privat/](https://www.telenor.no/privat/)
 **Total Violations:** 4
 
@@ -34,7 +34,7 @@
 #### Affected Elements:
 
 - **Target:** `.card-wrap.medium[data-v-bb772dac=""]:nth-child(1) > .shadow-m.card-vertical[gray="false"] > .content[data-v-bf0df00b=""] > .margin-bottom-s.tn-heading.left`
-  - **HTML:** `<h3 class="tn-heading title-m left margin-bottom-s" data-v-5b5257ef="" data-v-e756c21e=""><!--[-->Se kampen om gullet<!--]--></h3>`
+  - **HTML:** `<h3 class="tn-heading title-m left margin-bottom-s" data-v-5b5257ef="" data-v-e756c21e=""><!--[-->Julegavetips<!--]--></h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 - **Target:** `.dropdown-category.footer.dark:nth-child(1) > .dropdown-link[data-v-515173b3=""] > .dropdown-header.hidden-mobile[data-v-515173b3=""] > h6`

@@ -1,8 +1,8 @@
 # WCAG Violations Report for P4 Radio AS
 
-**Timestamp:** 2026-12-21T05:06:59.165Z
+**Timestamp:** 2026-12-22T08:39:23.789Z
 **URL:** [https://www.lydenavradio.no/p4/](https://www.lydenavradio.no/p4/)
-**Total Violations:** 8
+**Total Violations:** 7
 
 ## Violation Details
 
@@ -178,24 +178,8 @@
 #### Affected Elements:
 
 - **Target:** `img[width="100"]`
-  - **HTML:** `<img data-v-1d53f05b="" src="https://ddjh0q34m0xak.cloudfront.net/mmo/MusicLibrary/3e961941-a144-4352-89e2-c5f4973ec881.jpg?w=200&amp;ar=1x1" width="100" height="100" style="opacity: 1;">`
+  - **HTML:** `<img data-v-1d53f05b="" src="https://ddjh0q34m0xak.cloudfront.net/mmo/MusicLibrary/78229d3a-1f50-4485-ac5e-d1561d8d2b4a.jpg?w=200&amp;ar=1x1" width="100" height="100" style="opacity: 1;">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-
-### Alternative text of images should not be repeated as text
-
-- **Impact:** minor
-- **Description:** Ensure image alternative is not repeated as text
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright
-- **Tags:** cat.text-alternatives, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `img[alt="P12 Hitmix"]`
-  - **HTML:** `<img data-v-0b1e5a2e="" alt="P12 Hitmix" loading="lazy" src="https://ddjh0q34m0xak.cloudfront.net/mmo/channelimages/4dbb7ffb-71a0-4f77-ad2b-ac4d6985c408.png?h=100" height="50">`
-  - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
 
 
 ### Form elements must have labels
@@ -246,7 +230,7 @@
 #### Affected Elements:
 
 - **Target:** `.image-container[data-v-2e87abb0=""] > a[data-v-2e87abb0=""]`
-  - **HTML:** `<a href="/podkast/4/misjonen-med-antonsen-og-golden/episode/353259/best-of-hoest-2026-del-1-goldens-buksekjoep-bestemor-antonsen-d2" data-v-2e87abb0="">`
+  - **HTML:** `<a href="/podkast/5/p4s-radiofrokost/episode/353351/vi-oensker-oss-heller-et-godt-gammelt-aar" data-v-2e87abb0="">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.content-box.compact[data-v-0039b892=""] > .image-link[data-v-0039b892=""]`

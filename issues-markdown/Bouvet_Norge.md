@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bouvet Norge
 
-**Timestamp:** 2026-12-21T04:34:02.940Z
+**Timestamp:** 2026-12-22T08:40:32.704Z
 **URL:** [https://www.bouvet.no/](https://www.bouvet.no/)
 **Total Violations:** 6
 
@@ -101,7 +101,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 37
+- **Count:** 41
 
 #### Affected Elements:
 
@@ -194,11 +194,11 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[role="grid"] > .course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-name`
-  - **HTML:** `<span class="course-calendar-name">PST presenterer trusselbildet for 2027 </span>`
+  - **HTML:** `<span class="course-calendar-name">Modernisering av applikasjoner med KI: Hva er mulig nå? </span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `time[datetime="2027-02-11"]`
-  - **HTML:** `<time datetime="2027-02-11">11. feb.</time>`
+- **Target:** `time[datetime="2027-01-21"]`
+  - **HTML:** `<time datetime="2027-01-21">21. jan.</time>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[role="grid"] > .course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-main-category`
@@ -206,6 +206,22 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.course-calendar-wrap-row:nth-child(3) > .course-calendar-row.util-flex-row > .course-calendar-sub-category`
+  - **HTML:** `<span class="course-calendar-sub-category">Bergen</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[role="grid"] > .course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-name`
+  - **HTML:** `<span class="course-calendar-name">PST presenterer trusselbildet for 2027 </span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `time[datetime="2027-02-11"]`
+  - **HTML:** `<time datetime="2027-02-11">11. feb.</time>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[role="grid"] > .course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-main-category`
+  - **HTML:** `<span class="course-calendar-main-category">Frokostseminarer</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-sub-category`
   - **HTML:** `<span class="course-calendar-sub-category">Bouvets lokaler på Kjøita 6 </span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -241,11 +257,11 @@
   - **HTML:** `<span class="course-calendar-date">6. jan.</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-name`
+- **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-name`
   - **HTML:** `<span class="course-calendar-name">ISTQB Certified Tester – Testing with Generative AI (CT-GenAI)</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-date`
+- **Target:** `.container-flex-justify-center > .course-calendar > .course-calendar-wrap[data-wrap-cols="true"][data-wrap-rows="true"] > .course-calendar-wrap-row:nth-child(4) > .course-calendar-row.util-flex-row > .course-calendar-date`
   - **HTML:** `<span class="course-calendar-date">11. jan.</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

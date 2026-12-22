@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norges grønne fagskole - Vea
 
-**Timestamp:** 2026-12-21T04:58:00.855Z
+**Timestamp:** 2026-12-22T08:33:38.971Z
 **URL:** [https://www.vea-fs.no/](https://www.vea-fs.no/)
 **Total Violations:** 8
 
@@ -70,7 +70,7 @@
 #### Affected Elements:
 
 - **Target:** `.elementor-element-8c7e535`
-  - **HTML:** `<header class="elementor-element elementor-element-8c7e535 elementor-hidden-mobile e-con-full e-flex e-con e-parent e-lazyloaded is-mac" data-id="8c7e535" data-element_type="container" data-e-type="container" data-settings="{"background_ba…`
+  - **HTML:** `<header class="elementor-element elementor-element-8c7e535 elementor-hidden-mobile e-con-full e-flex e-con e-parent e-lazyloaded" data-id="8c7e535" data-element_type="container" data-e-type="container" data-settings="{"background_backgroun…`
   - **Failure summary:** Fix any of the following: The banner landmark is contained in another landmark.
 
 
@@ -146,30 +146,30 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.elementor-element-bf03930`
-  - **HTML:** `<div class="elementor-element elementor-element-bf03930 elementor-widget elementor-widget-heading is-mac" data-id="bf03930" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">`
+  - **HTML:** `<div class="elementor-element elementor-element-bf03930 elementor-widget elementor-widget-heading" data-id="bf03930" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.e-loop-item-51581`
+- **Target:** `.e-loop-item-51703`
   - **HTML:** `<div data-elementor-type="loop-item" data-elementor-id="49136" class="elementor elementor-..." data-elementor-post-...="elementor_library" data-custom-edit-han...="1">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.e-loop-item-51468`
+- **Target:** `.e-loop-item-51506`
   - **HTML:** `<div data-elementor-type="loop-item" data-elementor-id="49136" class="elementor elementor-..." data-elementor-post-...="elementor_library" data-custom-edit-han...="1">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.e-loop-item-51303`
+- **Target:** `.e-loop-item-51736`
   - **HTML:** `<div data-elementor-type="loop-item" data-elementor-id="49136" class="elementor elementor-..." data-elementor-post-...="elementor_library" data-custom-edit-han...="1">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.e-loop-item-51219`
+- **Target:** `.e-loop-item-51452`
   - **HTML:** `<div data-elementor-type="loop-item" data-elementor-id="49136" class="elementor elementor-..." data-elementor-post-...="elementor_library" data-custom-edit-han...="1">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.e-loop-item-51226`
+- **Target:** `.e-loop-item-51009`
   - **HTML:** `<div data-elementor-type="loop-item" data-elementor-id="49136" class="elementor elementor-..." data-elementor-post-...="elementor_library" data-custom-edit-han...="1">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.e-loop-item-51205`
+- **Target:** `.e-loop-item-51597`
   - **HTML:** `<div data-elementor-type="loop-item" data-elementor-id="49136" class="elementor elementor-..." data-elementor-post-...="elementor_library" data-custom-edit-han...="1">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

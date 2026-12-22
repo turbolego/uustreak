@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vestlia Resort AS
 
-**Timestamp:** 2026-12-21T05:24:10.169Z
+**Timestamp:** 2026-12-22T09:16:27.908Z
 **URL:** [https://vestlia.no/](https://vestlia.no/)
 **Total Violations:** 6
 
@@ -26,7 +26,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.61 (foreground color: #ffffff, background color: #a87f50, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#widgetContainer, button[aria-controls="radix-P0-2"] > .pr-3.min-w-0.overflow-hidden > .flex-row.gap-2.text-ellipsis > .text-left.text-bv_smallFontSize.min-w-0`
-  - **HTML:** `<p class="min-w-0 break-words text-left text-bv_smallFontSize text-bv_inputColor">21 Dec 2026</p>`
+  - **HTML:** `<p class="min-w-0 break-words text-left text-bv_smallFontSize text-bv_inputColor">22 Dec 2026</p>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3 (foreground color: #b68e58, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `#widgetContainer, button[aria-controls="radix-P0-3"] > .pr-3.min-w-0.overflow-hidden > .flex-row.gap-2.text-ellipsis > .text-left.text-bv_smallFontSize.min-w-0`
