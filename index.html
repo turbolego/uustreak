@@ -1396,9 +1396,10 @@
             tableContainer.innerHTML = '';
 
             const latestReports = reports;
-            const [projectsByName, forenklaKontrollScores] = await Promise.all([
+            const [projectsByName, forenklaKontrollScores2025, forenklaKontrollScores2026] = await Promise.all([
                 loadProjects(),
                 loadForenklaKontrollScores(),
+                loadForenklaKontrollScores2026(),
             ]);
             const reportStreaks = new Map();
             const reportDayCounts = new Map();
@@ -1438,6 +1439,7 @@
                 'Dager med brudd',
                 'Feil pga. embedded kode',
                 'Score forenkla kontroll 2025',
+                'Score forenkla kontroll 2026',
                 ...(viewMode === 'types' ? Array.from(allViolationTypes) : Array.from(allViolationTags)),
             ];
 
@@ -1571,12 +1573,25 @@
                         cell.textContent = count > 0 && providers.length ? `${count} (${providers.join(', ')})` : count;
                     } else if (index === FORENKLA_KONTROLL_COLUMN_INDEX) {
                         const key = forenklaKontrollUrlKey(project?.baseURL ?? report.url);
-                        const result = forenklaKontrollScores.get(key);
+                        const result = forenklaKontrollScores2025.get(key);
                         if (result) {
                             const link = document.createElement('a');
                             link.href = result.reportUrl;
                             link.textContent = result.score;
                             link.setAttribute('aria-label', `${result.score} – forenkla kontroll 2025 for ${report.project}`);
+                            cell.dataset.sortValue = result.score;
+                            cell.appendChild(link);
+                        } else {
+                            cell.textContent = '–';
+                        }
+                    } else if (index === FORENKLA_KONTROLL_COLUMN_INDEX + 1) {
+                        const key = forenklaKontrollUrlKey(project?.baseURL ?? report.url);
+                        const result = forenklaKontrollScores2026.get(key);
+                        if (result) {
+                            const link = document.createElement('a');
+                            link.href = result.reportUrl;
+                            link.textContent = result.score;
+                            link.setAttribute('aria-label', `${result.score} – forenkla kontroll 2026 for ${report.project}`);
                             cell.dataset.sortValue = result.score;
                             cell.appendChild(link);
                         } else {
@@ -1624,8 +1639,9 @@
         }
 
         const FORENKLA_KONTROLL_COLUMN_INDEX = 9;
+        const FORENKLA_KONTROLL_COLUMN_INDEX_2026 = FORENKLA_KONTROLL_COLUMN_INDEX + 1;
         // Per-violation-type and WCAG-tag columns are collapsed by default.
-        const FIRST_DETAIL_COLUMN_INDEX = FORENKLA_KONTROLL_COLUMN_INDEX + 1;
+        const FIRST_DETAIL_COLUMN_INDEX = FORENKLA_KONTROLL_COLUMN_INDEX_2026 + 1;
         let detailColumnsExpanded = false;
 
         function applyDetailColumnsState(table, detailColumnCount) {
@@ -1659,7 +1675,8 @@
             if (!rows.length) return;
 
             const firstCell = rows[0].children[columnIndex];
-            const isScoreColumn = columnIndex === FORENKLA_KONTROLL_COLUMN_INDEX;
+            const isScoreColumn = columnIndex === FORENKLA_KONTROLL_COLUMN_INDEX ||
+                columnIndex === FORENKLA_KONTROLL_COLUMN_INDEX_2026;
             const isNumeric = isScoreColumn || firstCell?.dataset.sortValue !== undefined ||
                 !isNaN(firstCell?.textContent);
             
