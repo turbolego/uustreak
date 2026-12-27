@@ -170,6 +170,10 @@ test('2026 keeps shared-domain løysings separate and pins the winning row', () 
 
 test('every 2026 override points at the expected project and score', () => {
     const scores = indexScores(report2026, urls2026);
+    assert.deepEqual(
+        Object.keys(expected2026Overrides).map(Number),
+        Object.keys(urls2026).map(Number)
+    );
     for (const [id, expected] of Object.entries(expected2026Overrides)) {
         const override = urls2026[Number(id)];
         assert.equal(key(override), expected.url, `override ${id} should resolve to ${expected.url}`);
