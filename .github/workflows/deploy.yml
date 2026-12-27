@@ -689,8 +689,8 @@ jobs:
           # Copy assets folder (includes favicons and images)
           cp -r assets gh-pages-branch/
           
-          # Copy project achievements and the 2025 score dataset
-          cp projects.json forenkla_kontroll_2025.json gh-pages-branch/
+          # Copy project achievements and the score datasets
+          cp projects.json forenkla_kontroll_2025.json forenkla_kontroll_2026.json gh-pages-branch/
           
           # Copy discovery and metadata files
           cp CNAME gh-pages-branch/
@@ -699,7 +699,7 @@ jobs:
           cp llms.txt gh-pages-branch/
           cp -r .well-known gh-pages-branch/
 
-          for required_file in CNAME robots.txt sitemap.xml llms.txt .well-known/ai-catalog.json; do
+          for required_file in CNAME robots.txt sitemap.xml llms.txt forenkla_kontroll_2025.json forenkla_kontroll_2026.json .well-known/ai-catalog.json; do
             if [ ! -s "gh-pages-branch/$required_file" ]; then
               echo "❌ Required Pages file missing or empty: $required_file"
               exit 1

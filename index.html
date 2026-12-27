@@ -1396,11 +1396,24 @@
             tableContainer.innerHTML = '';
 
             const latestReports = reports;
-            const [projectsByName, forenklaKontrollScores2025, forenklaKontrollScores2026] = await Promise.all([
+            const forenklaKontrollLoadErrors = new Map();
+            const [projectsResult, result2025, result2026] = await Promise.allSettled([
                 loadProjects(),
-                loadForenklaKontrollScores(),
+                loadForenklaKontrollScores2025(),
                 loadForenklaKontrollScores2026(),
             ]);
+            if (projectsResult.status === 'rejected') throw projectsResult.reason;
+            const projectsByName = projectsResult.value;
+            // Keep the other year working if one dataset fails, and show why in
+            // the affected column instead of rendering a silent '–'.
+            const forenklaKontrollScores2025 = result2025.status === 'fulfilled'
+                ? result2025.value
+                : emptyForenklaKontrollScores();
+            const forenklaKontrollScores2026 = result2026.status === 'fulfilled'
+                ? result2026.value
+                : emptyForenklaKontrollScores();
+            if (result2025.status === 'rejected') forenklaKontrollLoadErrors.set('2025', result2025.reason);
+            if (result2026.status === 'rejected') forenklaKontrollLoadErrors.set('2026', result2026.reason);
             const reportStreaks = new Map();
             const reportDayCounts = new Map();
             const viewMode = document.getElementById('view-selector').value;
@@ -1443,6 +1456,16 @@
                 ...(viewMode === 'types' ? Array.from(allViolationTypes) : Array.from(allViolationTags)),
             ];
 
+            // Derive the score/detail boundaries from the column list so a new
+            // column inserted before them cannot shift the detail range silently.
+            const score2025ColumnIndex = columns.indexOf('Score forenkla kontroll 2025');
+            const score2026ColumnIndex = columns.indexOf('Score forenkla kontroll 2026');
+            if (score2025ColumnIndex === -1 || score2026ColumnIndex === -1) {
+                throw new Error('Tabellen mangler Score forenkla kontroll-kolonner');
+            }
+            // The 2026 score column is immediately followed by the first detail column.
+            const firstDetailColumnIndex = score2026ColumnIndex + 1;
+
             const table = document.createElement('table');
             table.className = 'sortable';
             table.classList.toggle('details-collapsed', !detailColumnsExpanded);
@@ -1459,7 +1482,7 @@
             columns.forEach((col, index) => {
                 const th = document.createElement('th');
                 th.setAttribute('scope', 'col');
-                if (index >= FIRST_DETAIL_COLUMN_INDEX) th.classList.add('detail-col');
+                if (index >= firstDetailColumnIndex) th.classList.add('detail-col');
 
                 // Don't make the rank column sortable
                 if (index !== 0) {
@@ -1486,7 +1509,7 @@
                     sortIcon.setAttribute('aria-hidden', 'true');
                     button.appendChild(sortIcon);
 
-                    button.addEventListener('click', () => sortTable(table, index));
+                    button.addEventListener('click', () => sortTable(table, index, false, columns));
                     th.appendChild(button);
                 } else {
                     // Non-sortable column (rank)
@@ -1511,7 +1534,7 @@
                 columns.forEach((col, index) => {
                     const cell = document.createElement('td');
                     cell.dataset.label = col;
-                    if (index >= FIRST_DETAIL_COLUMN_INDEX) cell.classList.add('detail-col');
+                    if (index >= firstDetailColumnIndex) cell.classList.add('detail-col');
                     if (index === 0) {
                         // Rank column - will be updated after sorting
                         cell.className = 'rank-cell';
@@ -1571,9 +1594,13 @@
                             : { count: 0, providers: [] };
                         cell.dataset.sortValue = count;
                         cell.textContent = count > 0 && providers.length ? `${count} (${providers.join(', ')})` : count;
-                    } else if (index === FORENKLA_KONTROLL_COLUMN_INDEX) {
+                    } else if (index === score2025ColumnIndex) {
                         const key = forenklaKontrollUrlKey(project?.baseURL ?? report.url);
-                        const result = forenklaKontrollScores2025.get(key);
+                        const result = forenklaKontrollScore(
+                            forenklaKontrollScores2025,
+                            key,
+                            project?.organisasjonsnummer
+                        );
                         if (result) {
                             const link = document.createElement('a');
                             link.href = result.reportUrl;
@@ -1581,12 +1608,19 @@
                             link.setAttribute('aria-label', `${result.score} – forenkla kontroll 2025 for ${report.project}`);
                             cell.dataset.sortValue = result.score;
                             cell.appendChild(link);
+                        } else if (forenklaKontrollLoadErrors.has('2025')) {
+                            cell.textContent = 'Ikke tilgjengelig';
+                            cell.title = forenklaKontrollLoadErrors.get('2025').message;
                         } else {
                             cell.textContent = '–';
                         }
-                    } else if (index === FORENKLA_KONTROLL_COLUMN_INDEX + 1) {
+                    } else if (index === score2026ColumnIndex) {
                         const key = forenklaKontrollUrlKey(project?.baseURL ?? report.url);
-                        const result = forenklaKontrollScores2026.get(key);
+                        const result = forenklaKontrollScore(
+                            forenklaKontrollScores2026,
+                            key,
+                            project?.organisasjonsnummer
+                        );
                         if (result) {
                             const link = document.createElement('a');
                             link.href = result.reportUrl;
@@ -1594,6 +1628,9 @@
                             link.setAttribute('aria-label', `${result.score} – forenkla kontroll 2026 for ${report.project}`);
                             cell.dataset.sortValue = result.score;
                             cell.appendChild(link);
+                        } else if (forenklaKontrollLoadErrors.has('2026')) {
+                            cell.textContent = 'Ikke tilgjengelig';
+                            cell.title = forenklaKontrollLoadErrors.get('2026').message;
                         } else {
                             cell.textContent = '–';
                         }
@@ -1623,28 +1660,24 @@
                 const option = document.createElement('option');
                 option.value = String(index);
                 option.textContent = column;
-                if (index >= FIRST_DETAIL_COLUMN_INDEX) option.className = 'detail-col-option';
+                if (index >= firstDetailColumnIndex) option.className = 'detail-col-option';
                 mobileSortColumn.appendChild(option);
             });
-            applyDetailColumnsState(table, columns.length - FIRST_DETAIL_COLUMN_INDEX);
+            applyDetailColumnsState(table, columns.length - firstDetailColumnIndex, firstDetailColumnIndex, columns);
             mobileSortColumn.value = '6';
-            mobileSortColumn.onchange = () => sortTable(table, Number(mobileSortColumn.value));
+            mobileSortColumn.onchange = () => sortTable(table, Number(mobileSortColumn.value), false, columns);
             document.getElementById('mobile-sort-direction').onclick = () => {
-                sortTable(table, Number(mobileSortColumn.value));
+                sortTable(table, Number(mobileSortColumn.value), false, columns);
             };
 
             // Set initial sort direction and apply sort
             table.dataset.sortDirection = 'desc';
-            sortTable(table, 6, true);
+            sortTable(table, 6, true, columns);
         }
 
-        const FORENKLA_KONTROLL_COLUMN_INDEX = 9;
-        const FORENKLA_KONTROLL_COLUMN_INDEX_2026 = FORENKLA_KONTROLL_COLUMN_INDEX + 1;
-        // Per-violation-type and WCAG-tag columns are collapsed by default.
-        const FIRST_DETAIL_COLUMN_INDEX = FORENKLA_KONTROLL_COLUMN_INDEX_2026 + 1;
         let detailColumnsExpanded = false;
 
-        function applyDetailColumnsState(table, detailColumnCount) {
+        function applyDetailColumnsState(table, detailColumnCount, firstDetailColumnIndex, columns) {
             const toggle = document.getElementById('toggle-detail-columns');
             table.classList.toggle('details-collapsed', !detailColumnsExpanded);
             toggle.setAttribute('aria-expanded', String(detailColumnsExpanded));
@@ -1660,23 +1693,32 @@
 
             toggle.onclick = () => {
                 detailColumnsExpanded = !detailColumnsExpanded;
-                applyDetailColumnsState(table, detailColumnCount);
+                applyDetailColumnsState(table, detailColumnCount, firstDetailColumnIndex, columns);
                 // Don't leave the table sorted by a column that is now hidden
-                if (!detailColumnsExpanded && currentSortColumnIndex >= FIRST_DETAIL_COLUMN_INDEX) {
-                    sortTable(table, 6, true);
+                if (!detailColumnsExpanded && currentSortColumnIndex >= firstDetailColumnIndex) {
+                    sortTable(table, 6, true, columns);
                 }
             };
         }
 
-        function sortTable(table, columnIndex, isInitialSort = false) {
+        function forenklaKontrollColumnIndexes(columns) {
+            const score2025 = columns.indexOf('Score forenkla kontroll 2025');
+            const score2026 = columns.indexOf('Score forenkla kontroll 2026');
+            if (score2025 === -1 || score2026 === -1) {
+                throw new Error('Tabellen mangler Score forenkla kontroll-kolonner');
+            }
+            return { score2025, score2026, firstDetail: score2026 + 1 };
+        }
+
+        function sortTable(table, columnIndex, isInitialSort = false, columns) {
             const tbody = table.querySelector('tbody');
             const rows = Array.from(tbody.querySelectorAll('tr'));
 
             if (!rows.length) return;
 
+            const { score2025, score2026 } = forenklaKontrollColumnIndexes(columns);
             const firstCell = rows[0].children[columnIndex];
-            const isScoreColumn = columnIndex === FORENKLA_KONTROLL_COLUMN_INDEX ||
-                columnIndex === FORENKLA_KONTROLL_COLUMN_INDEX_2026;
+            const isScoreColumn = columnIndex === score2025 || columnIndex === score2026;
             const isNumeric = isScoreColumn || firstCell?.dataset.sortValue !== undefined ||
                 !isNaN(firstCell?.textContent);
             
