@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lotteri- og stiftelsestilsynet
 
-**Timestamp:** 2026-12-22T09:41:25.281Z
+**Timestamp:** 2026-12-27T05:46:51.828Z
 **URL:** [https://lottstift.no/](https://lottstift.no/)
 **Total Violations:** 1
 
@@ -10,14 +10,10 @@
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `.skip-link`
-  - **HTML:** `<a class="skip-link screen-reader-text" href="#content">Gå til hovedinnhold</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
+- `.skip-link`
