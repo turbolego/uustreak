@@ -1405,7 +1405,9 @@
             if (projectsResult.status === 'rejected') throw projectsResult.reason;
             const projectsByName = projectsResult.value;
             // Keep the other year working if one dataset fails, and show why in
-            // the affected column instead of rendering a silent '–'.
+            // the affected column instead of rendering a silent '–'. The two
+            // years use separate indexes, so a 2026 score never overwrites the
+            // 2025 history.
             const forenklaKontrollScores2025 = result2025.status === 'fulfilled'
                 ? result2025.value
                 : emptyForenklaKontrollScores();

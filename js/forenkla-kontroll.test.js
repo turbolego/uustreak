@@ -148,6 +148,23 @@ test('all 2026 scores match project URLs, including labels that require correcti
     assert.equal(forenklaKontrollScore(scores, 'https://www.uio.no/').score, 98);
 });
 
+test('2025 and 2026 scores stay separate for projects present in both years', () => {
+    const scores2025 = indexScores(report);
+    const scores2026 = indexScores(report2026, urls2026);
+    // Both years contain these organisations; building the 2026 index must not
+    // overwrite the 2025 score (or vice versa), since the table keeps both.
+    const bothYears = [
+        { url: 'https://agderfk.no/', score2025: 85, score2026: 91 },
+        { url: 'https://akt.no/', score2025: 81, score2026: 90 },
+        { url: 'https://www.dsb.no/', score2025: 97, score2026: 99 },
+        { url: 'https://oslo.kommune.no/', score2025: 89, score2026: 80 },
+    ];
+    for (const { url, score2025, score2026 } of bothYears) {
+        assert.equal(forenklaKontrollScore(scores2025, url).score, score2025, `2025 score for ${url}`);
+        assert.equal(forenklaKontrollScore(scores2026, url).score, score2026, `2026 score for ${url}`);
+    }
+});
+
 test('2026 keeps shared-domain løysings separate and pins the winning row', () => {
     const scores = indexScores(report2026, urls2026);
     const shared = [
