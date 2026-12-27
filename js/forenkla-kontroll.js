@@ -149,8 +149,9 @@ function forenklaKontrollScore(index, url, organisasjonsnummer) {
     const key = forenklaKontrollUrlKey(url);
     if (!key) return undefined;
     if (organisasjonsnummer) {
-        const exact = index.byUrlOrg.get(forenklaKontrollScoreKey(key, organisasjonsnummer));
-        if (exact) return exact;
+        // An org number must match exactly: falling back to the URL-only entry
+        // would let a stale/wrong org show another organisation's score and link.
+        return index.byUrlOrg.get(forenklaKontrollScoreKey(key, organisasjonsnummer));
     }
     return index.byUrl.get(key);
 }

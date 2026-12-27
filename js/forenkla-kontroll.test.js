@@ -185,6 +185,26 @@ test('2026 keeps shared-domain løysings separate and pins the winning row', () 
     assert.equal(forenklaKontrollScore(scores, 'https://statsforvalteren.no/'), undefined);
 });
 
+test('a supplied org must match exactly and does not fall back to URL-only', () => {
+    const scores = indexScores(report2026, urls2026);
+    const troms = projects.find(p => p.name === 'Statsforvalteren i Troms og Finnmark');
+    assert.ok(troms, 'Troms project missing');
+    assert.equal(forenklaKontrollScore(scores, troms.baseURL, '999999999'), undefined);
+    assert.equal(forenklaKontrollScore(scores, troms.baseURL, troms.organisasjonsnummer).score, 93);
+});
+
+test('statsforvalteren projects carry their org numbers and resolve to 93/100', () => {
+    const troms = projects.find(p => p.name === 'Statsforvalteren i Troms og Finnmark');
+    const fellest = projects.find(p => p.name === 'Statsforvalterens fellestjeneste hovedside');
+    assert.ok(troms, 'Troms project missing');
+    assert.ok(fellest, 'fellestjeneste project missing');
+    assert.equal(troms.organisasjonsnummer, '967311014');
+    assert.equal(fellest.organisasjonsnummer, '921627009');
+    const scores = indexScores(report2026, urls2026);
+    assert.equal(forenklaKontrollScore(scores, troms.baseURL, troms.organisasjonsnummer).score, 93);
+    assert.equal(forenklaKontrollScore(scores, fellest.baseURL, fellest.organisasjonsnummer).score, 100);
+});
+
 test('every 2026 override points at the expected project and score', () => {
     const scores = indexScores(report2026, urls2026);
     assert.deepEqual(
