@@ -1,0 +1,184 @@
+{
+  "project": "Veterinærinstituttet",
+  "timestamp": "2026-12-28T19:56:13.596Z",
+  "url": "https://www.vetinst.no/",
+  "total_violations": 6,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h4>Har du funnet syke eller døde dyr?</h4>",
+          "target": [
+            "h4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 6,
+      "nodes": [
+        {
+          "html": "<img src=\"/_/image/3fb33c38-a9fa-43d3-bc0a-9ab555431c3f:6ac9e2e6dea6a64b1441a0c34ecf72c01ed118d4/square-48/Sykdom%2048px.svg.svg\" alt=\"Sykdom A - Å\" data-svg-injectable=\"\" loading=\"lazy\" width=\"48\" height=\"48\">",
+          "target": [
+            "img[alt=\"Sykdom A - Å\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img src=\"/_/image/f4af6349-ac1e-4de9-a333-7a0ebae283e4:e633daa967ec1bd86178e907a0148fa01c4d412e/square-48/Pr%C3%B8vetaking%2048px.svg.svg\" alt=\"Prøvetaking \" data-svg-injectable=\"\" loading=\"lazy\" width=\"48\" height=\"48\">",
+          "target": [
+            "img[alt=\"Prøvetaking \"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img src=\"/_/image/94f6b384-e6c4-459a-b5c2-26e3baa1ff5b:3f161c5e23c09cf1bcd6d0ba2cd45857d708d457/square-48/Dyr%2048px.svg.svg\" alt=\"Helsestatus dyr\" data-svg-injectable=\"\" loading=\"lazy\" width=\"49\" height=\"49\">",
+          "target": [
+            "img[alt=\"Helsestatus dyr\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img src=\"/_/image/5d48d6cc-22c9-410c-be4e-0e137916814a:ec86bd2da807553ddd14ea8ea9589295e652492a/square-48/Earth-1--Streamline-Core.svg-48.svg\" alt=\"Internasjonalt samarbeid\" data-svg-injectable=\"\" loading=\"lazy\" width=\"48\" height=\"48\">",
+          "target": [
+            "img[alt=\"Internasjonalt samarbeid\"][width=\"48\"][height=\"48\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img src=\"/_/image/faa2f1f2-d147-40e1-961d-e5e5e44690f5:9883de014cc2aaef73e7733e67f33e6b595771ce/square-48/Forsking%2048px.svg.svg\" alt=\"Forskning \" data-svg-injectable=\"\" loading=\"lazy\" width=\"49\" height=\"49\">",
+          "target": [
+            "img[alt=\"Forskning \"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img src=\"/_/image/8acc0efb-505f-4d08-ba41-c7033ee6c289:d2ae327c476ad86baeed141f0664b24f75e977b6/square-48/Rapporter%2048px.svg.svg\" alt=\"Rapporter\" data-svg-injectable=\"\" loading=\"lazy\" width=\"49\" height=\"49\">",
+          "target": [
+            "img[alt=\"Rapporter\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    },
+    {
+      "id": "landmark-contentinfo-is-top-level",
+      "impact": "moderate",
+      "description": "Ensure the contentinfo landmark is at top level",
+      "help": "Contentinfo landmark should not be contained in another landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-contentinfo-is-top-level?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<footer data-portal-component-type=\"part\" class=\"main-footer\">",
+          "target": [
+            ".main-footer"
+          ],
+          "failureSummary": "Fix any of the following:\n  The contentinfo landmark is contained in another landmark."
+        }
+      ]
+    },
+    {
+      "id": "landmark-no-duplicate-contentinfo",
+      "impact": "moderate",
+      "description": "Ensure the document has at most one contentinfo landmark",
+      "help": "Document should not have more than one contentinfo landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<footer class=\"footer\" data-portal-region=\"footer\">",
+          "target": [
+            ".footer"
+          ],
+          "failureSummary": "Fix any of the following:\n  Document has more than one contentinfo landmark"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<footer class=\"footer\" data-portal-region=\"footer\">",
+          "target": [
+            ".footer"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a data-target=\"mega-menu\" aria-expanded=\"false\" aria-controls=\"mega-menu\" href=\"javascript:void(0)\" data-opened-text=\"Lukk\" data-closed-text=\"Meny\"><span></span></a>",
+          "target": [
+            "a[data-target=\"mega-menu\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    }
+  ]
+}
