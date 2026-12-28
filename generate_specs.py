@@ -190,7 +190,13 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                             ...strategy.extraArgs
                         ]
                     }};
-                    
+
+                                        const proxyServer = process.env.PLAYWRIGHT_PROXY;
+                    if (proxyServer) {{
+                        launchOptions.proxy = {{ server: proxyServer }};
+                        console.log(`Using proxy: ${{proxyServer}}`);
+                    }}
+
                     // Add executable path for self-hosted runners if specified
                     if (process.env.PLAYWRIGHT_BROWSERS_PATH) {{
                         console.log(`Using custom browser path: ${{process.env.PLAYWRIGHT_BROWSERS_PATH}}`);
@@ -371,7 +377,22 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         
         if (!navigationSuccess) {{
             console.log('🚨 All navigation strategies failed - site may be blocking automated traffic');
-            
+
+            let challengeDetected = false;
+            try {{
+                if (currentPage && !currentPage.isClosed()) {{
+                    const challengeTitle = (await currentPage.title().catch(() => '')).toLowerCase();
+                    const challengeBody = (await currentPage.textContent('body').catch(() => '')).toLowerCase();
+                    const challengeMarkers = ['just a moment', 'attention required', 'cf-chl', 'captcha', 'cf-browser-verification', 'access denied', 'forbidden'];
+                    challengeDetected = challengeMarkers.some((marker) =>
+                        challengeTitle.includes(marker) ||
+                        (challengeBody.length < 3000 && challengeBody.includes(marker))
+                    );
+                }}
+            }} catch (challengeError) {{
+                console.log(`Could not inspect final page for challenge: ${{challengeError.message}}`);
+            }}
+
             // Create a comprehensive failure report for blocked sites
             const timestamp = new Date().toISOString()
                 .replace(/:/g, '-')
@@ -389,8 +410,11 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                 attempted_urls: urlCandidates,
                 navigation_failure: true,
                 blocked_by_bot_protection: true,
+                blocked_by_challenge: challengeDetected,
                 error: {{
-                    message: `Site appears to be blocking automated traffic. Consider using a self-hosted runner or proxy.`,
+                    message: challengeDetected
+                        ? `Site is presenting a bot/challenge document; a proxy or self-hosted runner may be required.`
+                        : `Site appears to be blocking automated traffic. Consider using a self-hosted runner or proxy.`,
                     last_error: lastError?.message || 'Unknown error',
                     details: 'The site may be using WAF/Cloudflare/bot protection that blocks datacenter IPs. All ${{fallbackStrategies.length}} strategies failed.',
                     recommendation: 'Use a self-hosted GitHub runner or residential proxy to bypass IP-based blocking.'
