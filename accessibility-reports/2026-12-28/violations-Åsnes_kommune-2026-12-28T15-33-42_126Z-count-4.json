@@ -1,0 +1,265 @@
+{
+  "project": "Åsnes kommune",
+  "timestamp": "2026-12-28T15:33:42.126Z",
+  "url": "https://www.asnes.kommune.no/",
+  "total_violations": 4,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "empty-heading",
+      "impact": "minor",
+      "description": "Ensure headings have discernible text",
+      "help": "Headings should not be empty",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "best-practice"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span></span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_ctl04_WebpartId_49 > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span></span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_ctl11_WebpartId_73 > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span></span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_ctl12_WebpartId_77 > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": "moderate",
+      "description": "Ensure the document has a main landmark",
+      "help": "Document should have one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html lang=\"nb\" style=\"height: 100%;\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+        }
+      ]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "description": "Ensure that the page, or at least one of its frames contains a level-one heading",
+      "help": "Page should contain a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html lang=\"nb\" style=\"height: 100%;\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 23,
+      "nodes": [
+        {
+          "html": "<div class=\"webPart accessible-title\" id=\"ctl00_ctl00_ctl00_innhold_ctl03_WebpartId_41\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_ctl03_WebpartId_41"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span>Tjenester</span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_82 > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"3\">Barn og utdanning</span>",
+          "target": [
+            "a[data-id=\"39\"] > span > .text[role=\"heading\"][aria-level=\"3\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"3\">Kultur, idrett og fritid</span>",
+          "target": [
+            "a[data-id=\"40\"] > span > .text[role=\"heading\"][aria-level=\"3\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"3\">Tekniske tjenester</span>",
+          "target": [
+            "a[data-id=\"41\"] > span > .text[role=\"heading\"][aria-level=\"3\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"3\">Skatt, gebyr og avgifter</span>",
+          "target": [
+            "a[data-id=\"42\"] > span > .text[role=\"heading\"][aria-level=\"3\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"3\">Helse, omsorg og velferd</span>",
+          "target": [
+            "a[data-id=\"43\"] > span > .text[role=\"heading\"][aria-level=\"3\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"3\">Planer</span>",
+          "target": [
+            "a[data-id=\"44\"] > span > .text[role=\"heading\"][aria-level=\"3\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"3\">Næring og landbruk</span>",
+          "target": [
+            "a[data-id=\"45\"] > span > .text[role=\"heading\"][aria-level=\"3\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPart below-service-menu accessible-title\" id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_83\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_83"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span>Aktuelt</span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_84 > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li>",
+          "target": [
+            ".container > ul > li:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"datoPublisert\">18.12.2026</span>",
+          "target": [
+            "li:nth-child(2) > .datoPublisert"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_84_WebpartId_84_rptArtikler_ctl02_hlLink\" class=\"MargLink\" href=\"/nyheter/kom-med-forslag-til-ungdommens-kulturstipend.13704.aspx\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_84_WebpartId_84_rptArtikler_ctl02_hlLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"datoPublisert\">17.12.2026</span>",
+          "target": [
+            "li:nth-child(3) > .datoPublisert"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_84_WebpartId_84_rptArtikler_ctl03_hlLink\" class=\"MargLink\" href=\"/nyheter/les-av-vannmalerstanden.3886.aspx\">\n                        <span class=\"tittel\">Les av vannmålerstanden</span>\n                    </a>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_84_WebpartId_84_rptArtikler_ctl03_hlLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"datoPublisert\">17.12.2026</span>",
+          "target": [
+            "li:nth-child(4) > .datoPublisert"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_84_WebpartId_84_rptArtikler_ctl04_hlLink\" class=\"MargLink\" href=\"/nyheter/nye-nettlosninger-tas-i-bruk-pa-nyaret.13702.aspx\">\n                        <span class=\"tittel\">Nye nettløsninger tas i bruk på nyåret</span>\n                    </a>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_84_WebpartId_84_rptArtikler_ctl04_hlLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"datoPublisert\">14.12.2026</span>",
+          "target": [
+            "li:nth-child(5) > .datoPublisert"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_84_WebpartId_84_rptArtikler_ctl05_hlLink\" class=\"MargLink\" href=\"/nyheter/sov-godt-sovnkurs.8996.aspx\">\n                        <span class=\"tittel\">\"Sov godt\" - søvnkurs</span>\n                    </a>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_84_WebpartId_84_rptArtikler_ctl05_hlLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPartBunnLink\">\n            <a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_84_WebpartId_84_hlLinkAlle\" class=\"MargLink\" href=\"/nyheter/\">Vis nyhetsarkiv</a>\n        </div>",
+          "target": [
+            ".webPartBunnLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"bottom-boxes\">",
+          "target": [
+            ".bottom-boxes"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"container-floating-notifications\" style=\"background: url(\"/images/1px_Black_Opacity_75.png\");\">",
+          "target": [
+            ".container-floating-notifications"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

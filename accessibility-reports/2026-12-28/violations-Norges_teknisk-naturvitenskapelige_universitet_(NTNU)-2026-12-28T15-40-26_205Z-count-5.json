@@ -1,0 +1,142 @@
+{
+  "project": "Norges teknisk-naturvitenskapelige universitet (NTNU)",
+  "timestamp": "2026-12-28T15:40:26.205Z",
+  "url": "https://www.ntnu.no/",
+  "total_violations": 5,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "description": "Ensure an element's role supports its ARIA attributes",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<div aria-expanded=\"false\" class=\"collapse navbar-collapse\" id=\"navigationCollapse\">",
+          "target": [
+            "#navigationCollapse"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-expanded=\"false\""
+        },
+        {
+          "html": "<div aria-expanded=\"false\" class=\"collapse navbar-collapse justify-content-end\" id=\"searchCollapse\">",
+          "target": [
+            "#searchCollapse"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-expanded=\"false\""
+        }
+      ]
+    },
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img id=\"header_logo\" alt=\"NTNU Hjemmeside\" width=\"120px\" src=\"https://www.ntnu.no/o/ntnu-theme/images/ntnu-logo-web-v1.svg\" height=\"23px\">",
+          "target": [
+            "#header_logo"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<nav class=\"quick-access-nav\" id=\"gjfl_quickAccessNav\">\n\t\t<h1 class=\"hide-accessible\">Navigasjon</h1>\n\n\t\t<ul>\n\t\t\t\n\t\t\t\t<li><a href=\"#main-content\">Hopp til innhold</a></li>\n\t\t\t\n\n\t\t\t\n\t\t</ul>\n\t</nav>",
+          "target": [
+            "#gjfl_quickAccessNav"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        },
+        {
+          "html": "<div class=\"justify-content-end navbar-form my-2 my-md-0\" role=\"search\">\n\t\t</div>",
+          "target": [
+            ".navbar-form.my-2.my-md-0:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "impact": "serious",
+      "description": "Ensure that lists are structured correctly",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=playwright",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<ul class=\"horizontal-list\">",
+          "target": [
+            ".horizontal-list"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h1 class=\"sr-only\">NTNU: Norges teknisk-naturvitenskapelige universitet</h1>",
+          "target": [
+            "#content > h1"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

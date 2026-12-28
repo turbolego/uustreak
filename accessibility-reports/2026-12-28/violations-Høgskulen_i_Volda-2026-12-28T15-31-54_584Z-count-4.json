@@ -1,0 +1,131 @@
+{
+  "project": "Høgskulen i Volda",
+  "timestamp": "2026-12-28T15:31:54.584Z",
+  "url": "https://www.hivolda.no/",
+  "total_violations": 4,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<button data-action=\"consent\" data-action-type=\"save\" class=\"save uc-save-button\" id=\"save\" aria-label=\"Lagre innstillinger\" tabindex=\"0\">\n                                    Lagre innstillinger\n                                  </button>",
+          "target": [
+            [
+              "#usercentrics-cmp-ui",
+              "#save"
+            ]
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.06 (foreground color: #ffffff, background color: #a0b8c8, font size: 11.2pt (14.994px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h4 class=\"nav-title collapsable visually-hidden\">Høgskulen i Volda</h4>",
+          "target": [
+            "nav:nth-child(2) > .nav-title.collapsable"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2026-08/HiVolda_2024_Campus_web-1159-1.jpg?h=5feec6c1&amp;itok=66iGpezK\" width=\"796\" height=\"448\">",
+          "target": [
+            ".wp-block-hivolda-preview-article > div > .preview > a > figure > img[loading=\"lazy\"][width=\"796\"][height=\"448\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2026-12/7S6A7202.JPG?h=a141e9ea&amp;itok=kM4xKN9N\" width=\"796\" height=\"448\">",
+          "target": [
+            ".slick-current > .preview > a > figure > img[loading=\"lazy\"][width=\"796\"][height=\"448\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2026-12/DKS1.jpg?h=c0cc7ab4&amp;itok=abTMZxBn\" width=\"796\" height=\"448\">",
+          "target": [
+            "div[data-slick-index=\"1\"] > .preview > a > figure > img[loading=\"lazy\"][width=\"796\"][height=\"448\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<nav class=\"menu-primary js-hide-on-search\">",
+          "target": [
+            ".js-hide-on-search"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    }
+  ]
+}

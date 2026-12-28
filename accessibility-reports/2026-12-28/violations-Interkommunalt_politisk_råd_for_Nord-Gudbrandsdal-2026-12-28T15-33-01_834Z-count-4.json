@@ -1,0 +1,189 @@
+{
+  "project": "Interkommunalt politisk råd for Nord-Gudbrandsdal",
+  "timestamp": "2026-12-28T15:33:01.834Z",
+  "url": "https://www.nord-gudbrandsdal.no/",
+  "total_violations": 4,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "aria-allowed-role",
+      "impact": "minor",
+      "description": "Ensure role attribute has an appropriate value for the element",
+      "help": "ARIA role should be appropriate for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img alt=\"Interkommunalt politisk råd Nord-Gudbrandsdal\" role=\"presentation\" src=\"/handlers/bv.ashx/ib7f23054-3c9f-4406-8362-d05a9ae9ce6b/052539ee47ipr_logopng.png\">",
+          "target": [
+            "#customLogo > img[role=\"presentation\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  ARIA role presentation is not allowed for given element"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 5,
+      "nodes": [
+        {
+          "html": "<span>Meny</span>",
+          "target": [
+            "#mainMenuToggle > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #ffffff, background color: #ff6633, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a class=\"InnholdLinkTekst link-webpage external-link external\" href=\"https://uustatus.no/nn/erklaringer/publisert/d6c25358-e4ff-4d0a-9a3f-326893060725\" data-id=\"69061\">Tilgjengelighetserklæring</a>",
+          "target": [
+            "a[data-id=\"69061\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.6 (foreground color: #ff6633, background color: #f2f2f2, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a class=\"InnholdLinkTekst link-email \" href=\"mailto:e-post@regionkontoret.no\" data-id=\"9056\">Send e-post</a>",
+          "target": [
+            "a[data-id=\"9056\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.6 (foreground color: #ff6633, background color: #f2f2f2, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a class=\"InnholdLinkTekst link-webpage \" href=\"https://www.nord-gudbrandsdal.no/oversikt-tilsette/\" data-id=\"7859\">Finn ansatt</a>",
+          "target": [
+            "a[data-id=\"7859\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.6 (foreground color: #ff6633, background color: #f2f2f2, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a class=\"InnholdLinkTekst link-email \" href=\"mailto:marita.aaheim@regionkontoret.no\" data-id=\"83605\">Marita Aaheim</a>",
+          "target": [
+            "a[data-id=\"83605\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.6 (foreground color: #ff6633, background color: #f2f2f2, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": "moderate",
+      "description": "Ensure the document has a main landmark",
+      "help": "Document should have one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html lang=\"nb\" xml:lang=\"nb\" style=\"height: 100%;\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 9,
+      "nodes": [
+        {
+          "html": "<div id=\"middleBoxes\">",
+          "target": [
+            "#middleBoxes"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span>Aktuelt</span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_580 > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li>",
+          "target": [
+            ".container > ul > li:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_580_WebpartId_580_rptArtikler_ctl02_hlLink\" class=\"MargLink\" href=\"/aktuelt/samhandlingsradgiver-for-helseregion-nord-gudbrandsdal-50-vikariat-01-11-2026-18-06-2027.120024.aspx\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_580_WebpartId_580_rptArtikler_ctl02_hlLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_580_WebpartId_580_rptArtikler_ctl03_hlLink\" class=\"MargLink\" href=\"/aktuelt/pa-grunn-av-stor-interesse-og-fullbooket-oppfolgingsdag-29-september-setter-vi-na-opp-en-ekstra-kursdag.117427.aspx\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_580_WebpartId_580_rptArtikler_ctl03_hlLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_580_WebpartId_580_rptArtikler_ctl04_hlLink\" class=\"MargLink\" href=\"/aktuelt/regional-ungdomsfestival-pa-dombas-gratis-for-ungdom.117410.aspx\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_580_WebpartId_580_rptArtikler_ctl04_hlLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPartBunnLink\">\n            <a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_580_WebpartId_580_hlLinkAlle\" class=\"MargLink\" href=\"/aktuelt/\">Alle saker</a>\n        </div>",
+          "target": [
+            ".webPartBunnLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"Sone7001\" class=\"zone Zone webPartZoneVertical\">",
+          "target": [
+            "#Sone7001"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"container-floating-notifications\" style=\"background: url(\"/images/1px_Black_Opacity_75.png\");\">",
+          "target": [
+            ".container-floating-notifications"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}
