@@ -1,6 +1,6 @@
 # WCAG Violations Report for Deloitte Norge
 
-**Timestamp:** 2026-12-27T05:04:27.274Z
+**Timestamp:** 2026-12-28T08:00:15.273Z
 **URL:** [https://www.deloitte.com/no/no.html](https://www.deloitte.com/no/no.html)
 **Total Violations:** 5
 
@@ -10,77 +10,150 @@
 
 - **Impact:** minor
 - **Description:** Ensure role attribute has an appropriate value for the element
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright
 - **Tags:** cat.aria, best-practice
 - **Count:** 8
 
 #### Affected Elements:
 
-- `.cmp-dual-slider__left-wrapper > .cmp-dual-slider__slide > .swiper-wrapper.cmp-dual-slider__slide-wrapper > .swiper-slide.cmp-dual-slider__slide-item[role="group"]:nth-child(1)`
-- `#-target-2-1`
-- `#-target-3-1`
-- `#-target-4-1`
-- `.cmp-dual-slider__right-wrapper > .cmp-dual-slider__slide > .swiper-wrapper.cmp-dual-slider__slide-wrapper > .swiper-slide.cmp-dual-slider__slide-item[role="group"]:nth-child(1)`
-- `#-target-2-2`
-- `#-target-3-2`
-- `#-target-4-2`
+- **Target:** `.cmp-dual-slider__left-wrapper > .cmp-dual-slider__slide > .swiper-wrapper.cmp-dual-slider__slide-wrapper > .swiper-slide.cmp-dual-slider__slide-item[role="group"]:nth-child(1)`
+  - **HTML:** `<li id="-target-1-1" class="swiper-slide cmp-dual-slider__slide-item" role="group">`
+  - **Failure summary:** Fix any of the following: ARIA role group is not allowed for given element
+
+- **Target:** `#-target-2-1`
+  - **HTML:** `<li id="-target-2-1" class="swiper-slide cmp-dual-slider__slide-item" role="group">`
+  - **Failure summary:** Fix any of the following: ARIA role group is not allowed for given element
+
+- **Target:** `#-target-3-1`
+  - **HTML:** `<li id="-target-3-1" class="swiper-slide cmp-dual-slider__slide-item" role="group">`
+  - **Failure summary:** Fix any of the following: ARIA role group is not allowed for given element
+
+- **Target:** `#-target-4-1`
+  - **HTML:** `<li id="-target-4-1" class="swiper-slide cmp-dual-slider__slide-item" role="group">`
+  - **Failure summary:** Fix any of the following: ARIA role group is not allowed for given element
+
+- **Target:** `.cmp-dual-slider__right-wrapper > .cmp-dual-slider__slide > .swiper-wrapper.cmp-dual-slider__slide-wrapper > .swiper-slide.cmp-dual-slider__slide-item[role="group"]:nth-child(1)`
+  - **HTML:** `<li id="-target-1-2" class="swiper-slide cmp-dual-slider__slide-item" role="group">`
+  - **Failure summary:** Fix any of the following: ARIA role group is not allowed for given element
+
+- **Target:** `#-target-2-2`
+  - **HTML:** `<li id="-target-2-2" class="swiper-slide cmp-dual-slider__slide-item" role="group">`
+  - **Failure summary:** Fix any of the following: ARIA role group is not allowed for given element
+
+- **Target:** `#-target-3-2`
+  - **HTML:** `<li id="-target-3-2" class="swiper-slide cmp-dual-slider__slide-item" role="group">`
+  - **Failure summary:** Fix any of the following: ARIA role group is not allowed for given element
+
+- **Target:** `#-target-4-2`
+  - **HTML:** `<li id="-target-4-2" class="swiper-slide cmp-dual-slider__slide-item" role="group">`
+  - **Failure summary:** Fix any of the following: ARIA role group is not allowed for given element
+
 
 ### Heading levels should only increase by one
 
 - **Impact:** moderate
 - **Description:** Ensure the order of headings is semantically correct
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 2
 
 #### Affected Elements:
 
-- `#title-v2-24efabdc > .cmp-title__text`
-- `h5`
+- **Target:** `#title-v2-24efabdc > .cmp-title__text`
+  - **HTML:** `<h3 class="cmp-title__text"><span>Aktuelt</span></h3>`
+  - **Failure summary:** Fix any of the following: Heading order invalid
+
+- **Target:** `h5`
+  - **HTML:** `<h5 class="cmp-title__text"> Følg oss </h5>`
+  - **Failure summary:** Fix any of the following: Heading order invalid
+
 
 ### Elements must have their visible text as part of their accessible name
 
 - **Impact:** serious
 - **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 11
+- **Count:** 10
 
 #### Affected Elements:
 
-- `#search-button`
-- `button[aria-label="nettstedvelger"]`
-- `#promo-v3-65360ad3`
-- `#promo-v3-ba31f438`
-- `#promo-v3-dd5143b1`
-- `#promo-v3-64ff69be`
-- `#promo-v3-635e0fec`
-- `#promo-v3-09f0b7da`
-- `#promo-v3-87682706`
-- `#promo-v3-4865f45d`
-- `.ot-cookie-policy-link`
+- **Target:** `#search-button`
+  - **HTML:** `<button _ngcontent-ng-c1781588593="" aria-label="Search" type="button" id="search-button" role="button">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `button[aria-label="nettstedvelger"]`
+  - **HTML:** `<button type="button" aria-expanded="false" aria-controls="cmp-site-selector-dialog" aria-label="nettstedvelger">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `#promo-v3-3bf97b71`
+  - **HTML:** `<a class="cmp-promo-tracking cmp-promo-curated" target="_self" data-promo-category="curated" aria-label="Eventer" data-promo-name="Eventer" data-cq-id="199cde92" href="/no/no/events.html" data-bs-target="#promo-modal-3bf97b71" id="promo-v3…`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `#promo-v3-d844fb9b`
+  - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="State of AI in the N..." data-promo-content-t...="Research" data-promo-name="State of AI in the N..." data-cq-id="9e79184" href="/no/no/what-we-do/…`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `#promo-v3-8ad946cb`
+  - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="Slik jobber vi med f..." data-promo-name="Slik jobber vi med f..." data-cq-id="a3e31ea3" href="/no/no/Industries/de..." data-bs-target="#promo-moda…`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `#promo-v3-a98357dd`
+  - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="The Future of Consum..." data-promo-content-t...="Industry" data-promo-name="The Future of Consum..." data-cq-id="a1fcea96" href="/no/no/Industries…`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `#promo-v3-0685e35e`
+  - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="AI Customer Agent Se..." data-promo-content-t...="Collection" data-promo-name="AI Customer Agent Se..." data-cq-id="b3d2f3c7" href="/no/no/services…`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `#promo-v3-60519999`
+  - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="Års- og bærekraftsra..." data-promo-name="Års- og bærekraftsra..." data-cq-id="cb087b8d" href="/no/no/about/governa..." data-bs-target="#promo-moda…`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `#promo-v3-9d61049a`
+  - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="A Nordic outlook on ..." data-promo-name="A Nordic outlook on ..." data-cq-id="72a317f6" href="/no/no/services/cons..." data-bs-target="#promo-moda…`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `#promo-v3-d4f4765b`
+  - **HTML:** `<a class="cmp-promo-tracking c..." target="_self" data-promo-category="curated" aria-label="Din guide til ESRS" data-promo-name="Din guide til ESRS" href="/no/no/services/audi..." data-bs-target="#promo-modal-d4f4765..." id="promo-v3-d4f47…`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
 
 ### <ul> and <ol> must only directly contain <li>, <script> or <template> elements
 
 - **Impact:** serious
 - **Description:** Ensure that lists are structured correctly
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/list?application=playwright
 - **Tags:** cat.structure, wcag2a, wcag131, EN-301-549, EN-9.1.3.1, RGAAv4, RGAA-9.3.1
 - **Count:** 2
 
 #### Affected Elements:
 
-- `.cmp-dual-slider__left-wrapper > .cmp-dual-slider__slide > .swiper-wrapper.cmp-dual-slider__slide-wrapper`
-- `.cmp-dual-slider__right-wrapper > .cmp-dual-slider__slide > .swiper-wrapper.cmp-dual-slider__slide-wrapper`
+- **Target:** `.cmp-dual-slider__left-wrapper > .cmp-dual-slider__slide > .swiper-wrapper.cmp-dual-slider__slide-wrapper`
+  - **HTML:** `<ul class="swiper-wrapper cmp-dual-slider__slide-wrapper">`
+  - **Failure summary:** Fix all of the following: List element has direct children that are not allowed: [role=group]
+
+- **Target:** `.cmp-dual-slider__right-wrapper > .cmp-dual-slider__slide > .swiper-wrapper.cmp-dual-slider__slide-wrapper`
+  - **HTML:** `<ul class="swiper-wrapper cmp-dual-slider__slide-wrapper">`
+  - **Failure summary:** Fix all of the following: List element has direct children that are not allowed: [role=group]
+
 
 ### All page content should be contained by landmarks
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- `.cmp-header__welcome`
+- **Target:** `.cmp-header__welcome`
+  - **HTML:** `<div class="cmp-header__welcome">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
