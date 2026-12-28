@@ -1,0 +1,188 @@
+{
+  "project": "Sokkeldirektoratet",
+  "timestamp": "2026-12-28T17:00:54.859Z",
+  "url": "https://www.sodir.no/",
+  "total_violations": 4,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h3>Ny rapport bekrefter betydelige mineralressurser på sokkelen</h3>",
+          "target": [
+            ".frontpage__campaign-figcaption-link > h3"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 7,
+      "nodes": [
+        {
+          "html": "<img class=\"img\" src=\"/4b00ce/globalassets/1-sodir/ikoner/faktasider.svg\" alt=\"Faktasider\" title=\"Faktasider\">",
+          "target": [
+            "img[alt=\"Faktasider\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"img\" src=\"/4a460b/globalassets/1-sodir/ikoner/faktakart.svg\" alt=\"Faktakart\" title=\"Faktakart\">",
+          "target": [
+            "img[alt=\"Faktakart\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"img\" src=\"/4a460b/globalassets/1-sodir/ikoner/resultat-av-leteboring.svg\" alt=\"Resultat av leteboring\" title=\"Resultat av leteboring\">",
+          "target": [
+            "img[alt=\"Resultat av leteboring\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"img\" src=\"/4a460b/globalassets/1-sodir/ikoner/geofysiske-undersokelser.svg\" alt=\"Geofysiske undersøkelser\" title=\"Geofysiske undersøkelser\">",
+          "target": [
+            "img[alt=\"Geofysiske undersøkelser\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"img\" src=\"/4ae41f/globalassets/1-sodir/ikoner/co-2-lagring.svg\" alt=\"CO2-lagring\" title=\"CO2-lagring\">",
+          "target": [
+            "img[alt=\"CO2-lagring\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"img\" src=\"/4a460b/globalassets/1-sodir/ikoner/havbunnsmineraler.svg\" alt=\"Havbunnsmineraler\" title=\"Havbunnsmineraler\">",
+          "target": [
+            "img[alt=\"Havbunnsmineraler\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"img\" src=\"/4a460b/globalassets/1-sodir/ikoner/apne-data.svg\" alt=\"Data og analyser\" title=\"Data og analyser\">",
+          "target": [
+            "img[alt=\"Data og analyser\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 8,
+      "nodes": [
+        {
+          "html": "<h1 class=\"visually-hidden\">Sokkeldirektoratet</h1>",
+          "target": [
+            "h1"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"chart-container-zing-oil-cd10bd37-a2f2-45df-a627-21fd0016ee65-text-ruler\" class=\"zc-text-ruler\" style=\"white-space: nowrap; top: -9999px; left: -9999px; position: absolute; font-size: 18px; font-family: arial; font-weight: normal; line-height: 130%;\">Foreløpig</div>",
+          "target": [
+            "#chart-container-zing-oil-cd10bd37-a2f2-45df-a627-21fd0016ee65-text-ruler"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"chart-container-zing-liquid-9deb80e6-e96e-4f1d-a8fc-379e8711acc8-text-ruler\" class=\"zc-text-ruler\" style=\"white-space: nowrap; top: -9999px; left: -9999px; position: absolute; font-size: 12px; font-family: &quot;Open Sans&quot;; font-weight: 600; line-height: 130%;\">2.5</div>",
+          "target": [
+            "#chart-container-zing-liquid-9deb80e6-e96e-4f1d-a8fc-379e8711acc8-text-ruler"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"chart-container-zing-gas-810a4130-54c8-4059-ae56-3ff2807dc0ca-text-ruler\" class=\"zc-text-ruler\" style=\"white-space: nowrap; top: -9999px; left: -9999px; position: absolute; font-size: 12px; font-family: &quot;Open Sans&quot;; font-weight: 600; line-height: 130%;\">400</div>",
+          "target": [
+            "#chart-container-zing-gas-810a4130-54c8-4059-ae56-3ff2807dc0ca-text-ruler"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2>Godta informasjonskapsler</h2>",
+          "target": [
+            ".cookie-consent-modal-header > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"cookie-consent-language-switcher\">\n                            <a class=\"logo-row-tool logo-row-tool-language\" href=\"/en\">English</a>\n                        </div>",
+          "target": [
+            ".cookie-consent-language-switcher"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"cookie-consent-modal-description\">",
+          "target": [
+            ".cookie-consent-modal-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"cookie-consent-actions\">\n                    <a id=\"consent-accept-all\" class=\"button expand primary\">Godkjenn alle</a>\n                    <a id=\"consent-accept-necessary\" class=\"button expand secondary\">Bare nødvendige</a>\n                </div>",
+          "target": [
+            ".cookie-consent-actions"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    },
+    {
+      "id": "tabindex",
+      "impact": "serious",
+      "description": "Ensure tabindex attribute values are not greater than 0",
+      "help": "Elements should not have tabindex greater than zero",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a href=\"#main\" class=\"skip-link\" tabindex=\"1\">Til hovedinnhold</a>",
+          "target": [
+            ".skip-link"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+        }
+      ]
+    }
+  ]
+}

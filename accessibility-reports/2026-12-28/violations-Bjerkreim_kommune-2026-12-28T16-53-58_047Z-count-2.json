@@ -1,0 +1,132 @@
+{
+  "project": "Bjerkreim kommune",
+  "timestamp": "2026-12-28T16:53:58.048Z",
+  "url": "https://www.bjerkreim.kommune.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img class=\"logo\" src=\"/design/bjerkreim_kommune/bjerkreim/v2018/assets/images/logo-bjerkreim.svg?v=20251120\" alt=\"Bjerkreim kommune\">",
+          "target": [
+            ".default-logo--desktop > img[alt=\"Bjerkreim kommune\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 12,
+      "nodes": [
+        {
+          "html": "<span class=\"text\">Barnevern, barnehage, helsestasjon og skole</span>",
+          "target": [
+            "a[data-id=\"18629\"] > span > .text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\">Helse og omsorg</span>",
+          "target": [
+            "a[data-id=\"18630\"] > span > .text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\">Teknisk, eiendom og landbruk</span>",
+          "target": [
+            "a[data-id=\"18631\"] > span > .text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\">Kultur, idrett, fritid og turisme</span>",
+          "target": [
+            "a[data-id=\"18632\"] > span > .text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\">Næring og miljø</span>",
+          "target": [
+            "a[data-id=\"18634\"] > span > .text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\">Alle tjenester</span>",
+          "target": [
+            "a[data-id=\"20187\"] > span > .text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.bjerkreim.kommune.no/tjenester/beredskap/\" data-id=\"36836\" class=\"\"><span><span class=\"img\"></span><span class=\"text\">Beredskap</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_244 > .webPartInnhold > .vListe > .toplevel:nth-child(7)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.bjerkreim.kommune.no/politikk/kommunestyret-pa-nett-tv/\" data-id=\"37246\" class=\"\"><span><span class=\"img\"></span><span class=\"text\">Se kommunestyret på nett-tv</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_244 > .webPartInnhold > .vListe > .toplevel:nth-child(8)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPart frontpage__shortcut-menu\" id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_245\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl00_WebpartId_245"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span>Aktuelt</span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_250 > .webPartTittel"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<ul>",
+          "target": [
+            ".container > ul"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPartBunnLink\">\n            <a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_250_WebpartId_250_hlLinkAlle\" class=\"MargLink\" href=\"/aktuelt/\">Se alle saker</a>\n        </div>",
+          "target": [
+            ".webPartBunnLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}
