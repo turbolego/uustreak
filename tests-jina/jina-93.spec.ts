@@ -81,7 +81,7 @@ function fetchProxyList(): string[] {
             if (!match) continue;
             const scheme = (match[1] || 'http').toLowerCase();
             proxies.add(`${scheme}://${match[2]}:${match[3]}`);
-            if (proxies.size >= 8) break;
+            if (proxies.size >= 16) break;
         }
         return [...proxies];
     } catch {
@@ -92,7 +92,10 @@ function fetchProxyList(): string[] {
 async function tryProxiedPage(target: string, proxy: string, label: string, timeout: number) {
     let browser: any = null;
     try {
-        browser = await chromium.launch({ proxy: { server: proxy } });
+        browser = await chromium.launch({
+            proxy: { server: proxy },
+            args: ['--no-sandbox']
+        });
         const context = await browser.newContext({
             userAgent: CHROMIUM_UA,
             ...CONTEXT
@@ -110,18 +113,21 @@ async function tryProxiedPage(target: string, proxy: string, label: string, time
             };
         }
         await browser.close().catch(() => {});
+        const isChallenge = response ? await pageIsChallenge(page) : true;
+        console.log(`   -> not usable: status ${response ? response.status() : 'none'} challenge=${isChallenge}`);
         return null;
-    } catch {
+    } catch (e: any) {
+        console.log(`   -> launch/nav error: ${e?.message?.slice(0, 200) || String(e)}`);
         if (browser) await browser.close().catch(() => {});
         return null;
     }
 }
 
 async function proxiedFallback(target: string) {
-    const proxies = fetchProxyList().slice(0, 4);
+    const proxies = fetchProxyList().slice(0, 12);
     for (const proxy of proxies) {
         console.log(`🌐 Tor/proxy fallback ${target}: trying ${proxy}`);
-        const result = await tryProxiedPage(target, proxy, `proxy ${proxy}`, 30000);
+        const result = await tryProxiedPage(target, proxy, `proxy ${proxy}`, 20000);
         if (result) return result;
     }
     console.log(`🌐 Tor/proxy fallback ${target}: trying Tor SOCKS5`);
