@@ -1,0 +1,123 @@
+{
+  "project": "Jæren Everk AS",
+  "timestamp": "2026-12-28T22:38:32.310Z",
+  "url": "https://jev.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 9,
+      "nodes": [
+        {
+          "html": "<a aria-label=\"Gå til https://jaereneverk.digpro.se/outagemap2/?cust=jae&app=fpp\" href=\"https://jaereneverk.digpro.se/outagemap2/?cust=jae&app=fpp\" target=\"_blank\">",
+          "target": [
+            ".bot-cta > a[target=\"_blank\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"https://esmart24web.no/Jaren/Touch/Login?ReturnURL=Home%2FIndex&queryString=\" href=\"https://esmart24web.no/Jaren/Touch/Login?ReturnURL=Home%2FIndex&queryString=\" class=\"header-btn  \">",
+          "target": [
+            ".header-btn:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://jev.no/norgespris\" href=\"https://jev.no/norgespris\">\n                                                                        Les mer\n                                </a>",
+          "target": [
+            ".home-entry.bot-cta > a[href$=\"norgespris\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://powercatch-jaeren.atlassian.net/servicedesk/customer/portal/1\" href=\"https://powercatch-jaeren.atlassian.net/servicedesk/customer/portal/1\">",
+          "target": [
+            "#module-2 > .wrapper > ._w > ._m5.mid > .arrow-link-external.home-entry.bot-cta > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://esmart24web.no/Jaren/Touch/Login?ReturnURL=Home%2FIndex&queryString=\" href=\"https://esmart24web.no/Jaren/Touch/Login?ReturnURL=Home%2FIndex&queryString=\">",
+          "target": [
+            "#module-3 > .wrapper > ._w > ._m5.mid > .arrow-link-external.home-entry.bot-cta > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://jev.no/artikkel/norgespris-i-2027-du-ma-bestille-pa-nytt\" href=\"https://jev.no/artikkel/norgespris-i-2027-du-ma-bestille-pa-nytt\" class=\"article-card-in\">",
+          "target": [
+            ".article-card._s6._l4:nth-child(1) > .article-card-in"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://jev.no/artikkel/egenberedskapsuka-2026-er-du-forberedt-pa-a-klare-deg-i-en-uke\" href=\"https://jev.no/artikkel/egenberedskapsuka-2026-er-du-forberedt-pa-a-klare-deg-i-en-uke\" class=\"article-card-in\">",
+          "target": [
+            ".article-card._s6._l4:nth-child(2) > .article-card-in"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://jev.no/artikkel/norgespris\" href=\"https://jev.no/artikkel/norgespris\" class=\"article-card-in\">",
+          "target": [
+            ".article-card._s6._l4:nth-child(3) > .article-card-in"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://esmart24web.no/Jaren/Touch/Login?ReturnURL=Home%2FIndex&queryString=\" href=\"https://esmart24web.no/Jaren/Touch/Login?ReturnURL=Home%2FIndex&queryString=\" target=\"_blank\">",
+          "target": [
+            "._xl4.ql:nth-child(3) > a[target=\"_blank\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<div class=\"cm__content \">\n                <h3>Denne nettsiden benytter seg av tredjeparts cookies</h3>\n          </div>",
+          "target": [
+            "div[data-cm-view=\"default\"] > .cm__content:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"cm__content \" style=\"\">",
+          "target": [
+            "div[data-cm-view=\"default\"] > .cm__content:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}
