@@ -79,7 +79,11 @@ jobs:
           cp js/tag-summary.js tests/
           cp js/validate-summaries.js tests/
           cp js/merge-summary-parts.js tests/
+      # Bound a wedged page/browser so one shard can't block the weekly deploy
+      # for the full job timeout; the step continues on error, so the shard's
+      # partial reports still upload and get merged.
       - name: Run WCAG Accessibility Tests (sharded)
+        timeout-minutes: 45
         env:
           NODE_OPTIONS: "--max_old_space_size=4096"
           ALLOW_HASH_FALLBACK: "false"
