@@ -1,0 +1,175 @@
+{
+  "project": "Voss parkering AS",
+  "timestamp": "2026-12-28T19:09:38.950Z",
+  "url": "https://www.vossparkering.no/",
+  "total_violations": 4,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a href=\"https://voss-permit.giantleap.no/business.html\" class=\"inline-block\n              rounded-none \n              bg-farge5\n              text-white\n              px-4 py-2 md:block md:py-3 md:px-6\">\n            Bedriftsprofil\n        </a>",
+          "target": [
+            ".bg-farge5"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.11 (foreground color: #ffffff, background color: #929292, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "landmark-no-duplicate-main",
+      "impact": "moderate",
+      "description": "Ensure the document has at most one main landmark",
+      "help": "Document should not have more than one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<main class=\"\n  mt-20\n    px-5 sm:px-12 text- bg-\n  \n  \n  py-20 lg:py-24 2xl:py-32\n  \">",
+          "target": [
+            ".mt-20"
+          ],
+          "failureSummary": "Fix any of the following:\n  Document has more than one main landmark"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<main class=\"\n  mt-20\n    px-5 sm:px-12 text- bg-\n  \n  \n  py-20 lg:py-24 2xl:py-32\n  \">",
+          "target": [
+            ".mt-20"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 11,
+      "nodes": [
+        {
+          "html": "<div class=\"px-5 sm:px-12 bg-inherit py-20 lg:py-24 2xl:py-32\n               pt-0 lg:pt-0 2xl:pt-0               pb-0 lg:pb-0 2xl:pb-0               \">",
+          "target": [
+            ".pt-0"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section class=\"px-5 sm:px-12 text-inherit bg-inherit py-20 lg:py-24 2xl:py-32\n\t\t pb-0 lg:pb-0 2xl:pb-0 \">",
+          "target": [
+            ".pb-0.lg\\:pb-0.\\32 xl\\:pb-0:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section class=\"px-5 sm:px-12 text-inherit bg-none py-20 lg:py-24 2xl:py-32\">",
+          "target": [
+            ".bg-none:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section class=\"px-5 sm:px-12 text-inherit bg-inherit py-20 lg:py-24 2xl:py-32\n\t\t pb-0 lg:pb-0 2xl:pb-0 \">",
+          "target": [
+            ".pb-0.lg\\:pb-0.\\32 xl\\:pb-0:nth-child(8)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"px-5 sm:px-12 text-inherit bg-inherit py-20 lg:py-24 2xl:py-32\">",
+          "target": [
+            ".bg-inherit.text-inherit.py-20:nth-child(9)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section class=\"px-5 sm:px-12 text-inherit bg-inherit py-20 lg:py-24 2xl:py-32\n\t\t pb-0 lg:pb-0 2xl:pb-0 \">",
+          "target": [
+            ".pb-0.lg\\:pb-0.\\32 xl\\:pb-0:nth-child(10)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section id=\"block-13320\" class=\"px-5 sm:px-12 text-inherit bg-inherit py-20 lg:py-24 2xl:py-32\">",
+          "target": [
+            "#block-13320"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section class=\"px-5 sm:px-12 text-inherit bg-inherit py-20 lg:py-24 2xl:py-32\n\t\t pb-0 lg:pb-0 2xl:pb-0 \">",
+          "target": [
+            ".pb-0.lg\\:pb-0.\\32 xl\\:pb-0:nth-child(12)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"flex flex-col\">\n            <label class=\"mb-1 text-sm leading-1.6 lg:text-sm lg:leading-1.6 2xl:text-base 2xl:leading-1.6\" for=\"firstname\">Fornamn</label>\n            <input type=\"text\" id=\"firstname\" name=\"firstname\" class=\"rounded-none\">\n        </div>",
+          "target": [
+            "form > .flex-col.flex:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"flex flex-col\">\n            <label class=\"mb-1 text-sm leading-1.6 lg:text-sm lg:leading-1.6 2xl:text-base 2xl:leading-1.6\" for=\"lastname\">Etternamn</label>\n            <input type=\"text\" id=\"lastname\" name=\"lastname\" class=\"rounded-none\">\n        </div>",
+          "target": [
+            "form > .flex-col.flex:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"flex flex-col col-span-full\">\n            <label class=\"mb-1 text-sm leading-1.6 lg:text-sm lg:leading-1.6 2xl:text-base 2xl:leading-1.6\" for=\"email\">E-post</label>\n            <input type=\"email\" id=\"email\" name=\"email\" required=\"\" class=\"rounded-none \">\n        </div>",
+          "target": [
+            ".col-span-full"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

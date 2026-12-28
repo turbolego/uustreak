@@ -1,0 +1,44 @@
+{
+  "project": "Sigdal kommune",
+  "timestamp": "2026-12-28T19:01:20.795Z",
+  "url": "https://www.sigdal.kommune.no/",
+  "total_violations": 1,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<a class=\"campaign__item\" href=\"https://kongsbergregionen.no/informasjon-til-innbyggere-og-parorende/\" aria-label=\"Mitt Aidn – digital kontakt med helsetjenesten (Åpner i nytt vindu)\" target=\"_blank\">",
+          "target": [
+            ".campaign__item[target=\"_blank\"]:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a class=\"campaign__item\" href=\"https://sigdal.frivilligsentral.no/kalender\" aria-label=\"Hva skjer? -  Kalender (Åpner i nytt vindu)\" target=\"_blank\">",
+          "target": [
+            ".campaign__item[target=\"_blank\"]:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    }
+  ]
+}

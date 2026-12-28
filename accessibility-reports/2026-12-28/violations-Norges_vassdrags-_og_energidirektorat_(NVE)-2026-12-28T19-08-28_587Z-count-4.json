@@ -1,0 +1,139 @@
+{
+  "project": "Norges vassdrags- og energidirektorat (NVE)",
+  "timestamp": "2026-12-28T19:08:28.588Z",
+  "url": "https://www.nve.no/",
+  "total_violations": 4,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h4 id=\"-1_1065_2287_2288_79051\">\n            Vassmagasinstatistikk veke 51 2026\n        </h4>",
+          "target": [
+            "#-\\31 _1065_2287_2288_79051"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<img data-src=\"/media/14894/des-202...\" data-slimmage=\"true\" src=\"/media/14894/des-202...\" data-pixel-width=\"320\">",
+          "target": [
+            "a[aria-labelledby=\"-1_1065_2287_2288_79051\"] > .n-card-image > img[data-slimmage=\"true\"][data-pixel-width=\"320\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img data-src=\"/media/19010/radiato...\" data-slimmage=\"true\" src=\"/media/19010/radiato...\" data-pixel-width=\"320\">",
+          "target": [
+            "a[aria-labelledby=\"-1_1065_2287_10381_79050\"] > .n-card-image > img[data-slimmage=\"true\"][data-pixel-width=\"320\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img data-src=\"/media/14402/energib...\" data-slimmage=\"true\" src=\"/media/14402/energib...\" data-pixel-width=\"320\">",
+          "target": [
+            "a[aria-labelledby=\"-1_1080_40925_10383_79043\"] > .n-card-image > img[data-slimmage=\"true\"][data-pixel-width=\"320\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<a href=\"/nytt-fra-nve/rapporter-vassmagasinstatistikk/vassmagasinstatistikk-veke-51-2026/\" class=\"n-card\" aria-labelledby=\"-1_1065_2287_2288_79051\">",
+          "target": [
+            "a[aria-labelledby=\"-1_1065_2287_2288_79051\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a href=\"/nytt-fra-nve/nyheter-energi/paamelding-for-norgespris-fjernvarme-aapner-5-januar/\" class=\"n-card\" aria-labelledby=\"-1_1065_2287_10381_79050\">",
+          "target": [
+            "a[aria-labelledby=\"-1_1065_2287_10381_79050\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a href=\"/reguleringsmyndigheten/nytt-fra-rme/nyheter-reguleringsmyndigheten-for-energi/oppdatert-informasjonsmateriell-om-norgespris-for-2027/\" class=\"n-card\" aria-labelledby=\"-1_1080_40925_10383_79043\">",
+          "target": [
+            "a[aria-labelledby=\"-1_1080_40925_10383_79043\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "description": "Ensure that the page, or at least one of its frames contains a level-one heading",
+      "help": "Page should contain a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html lang=\"nb\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
+        }
+      ]
+    }
+  ]
+}
