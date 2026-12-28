@@ -1,0 +1,172 @@
+{
+  "project": "Garantikassen for Fiskere",
+  "timestamp": "2026-12-28T10:02:25.629Z",
+  "url": "https://www.garantikassen.no/",
+  "total_violations": 5,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h3 itemprop=\"headline\">Midlertidig tilskudd for fiskenæringen i Oslofjorden for konvensjonelle kystfartøy</h3>",
+          "target": [
+            "article[data-articleid=\"369\"] > .card-body > a[target=\"_self\"]:nth-child(1) > h3"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": "moderate",
+      "description": "Ensure the document has a main landmark",
+      "help": "Document should have one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html lang=\"no\" prefix=\"dcterms: http://purl.org/dc/terms/#; og: http://ogp.me/ns/website#\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<nav class=\"tile-common standard-menu d-print-none nav-inline navbar-nav d-none d-lg-block quick-mode\">",
+          "target": [
+            ".navbar-nav"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<a href=\"https://www.garantikassen.no/\">\n            <svg data-fileid=\"547\" shape-rendering=\"auto\" aria-hidden=\"true\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\"><use xlink:href=\"#logo_garantikassen\"></use></svg>\n                    </a>",
+          "target": [
+            ".col-5 > .tile-content > a[href$=\"garantikassen.no/\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"#placeholder-collapse-top-1\" data-toggle=\"collapse\" class=\"search toggler collapsed\" aria-expanded=\"false\" onclick=\"setTimeout(function() { document.getElementById('searchBar').focus(); });\">",
+          "target": [
+            "a[href=\"#placeholder-collapse-top-1\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.garantikassen.no/\">\n            <svg data-fileid=\"549\" shape-rendering=\"auto\" aria-hidden=\"true\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\"><use xlink:href=\"#logo_garantikassen_footer\"></use></svg>\n                    </a>",
+          "target": [
+            ".pt-0 > .tile-content > a[href$=\"garantikassen.no/\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 5,
+      "nodes": [
+        {
+          "html": "<div id=\"placeholder-content-1\" class=\"bg-white p-0\">",
+          "target": [
+            "#placeholder-content-1"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"placeholder-content-3\">",
+          "target": [
+            "#placeholder-content-3"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"main-content-only tile-common article-banner col-12 col-lg-4 stripped-design \">",
+          "target": [
+            ".main-content-only.stripped-design.article-banner:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"main-content-only tile-common article-banner col-12 col-lg-4 stripped-design \">",
+          "target": [
+            ".main-content-only.stripped-design.article-banner:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"coretrek-footer\" class=\"d-print-none bg-dark-secondary\">",
+          "target": [
+            "#coretrek-footer"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}
