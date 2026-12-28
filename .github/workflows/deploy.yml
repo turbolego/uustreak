@@ -10,103 +10,40 @@ permissions:
   id-token: write
   actions: write
 
+# One audit per week. The old first-Sunday gate only reduced runs, and the
+# duplicate "*- Sunday" workflow already ran every Sunday, so both are gone.
+concurrency:
+  group: wcag-audit
+  cancel-in-progress: false
+
+env:
+  SHARDS: '3'
+
 jobs:
-  # ──────────────────────────────────────────────────────────
-  # 1. Gate‑keeper job — true only on the first Sunday
-  # ──────────────────────────────────────────────────────────
-  gate:
-    runs-on: ubuntu-26.04
-    outputs:
-      run: ${{ steps.first_sunday.outputs.run }}
-    steps:
-      - name: Detect first‑Sunday‑of‑month
-        id: first_sunday
-        run: |
-          day_of_month=$(date +'%d')   # 01‑31
-          # Sunday guaranteed (workflow triggered only on Sunday)
-          if [ "$day_of_month" -le 7 ]; then
-            echo "✅ First Sunday — running main workflow"
-            echo "run=true"  >> "$GITHUB_OUTPUT"
-          else
-            echo "⏭️  Not first Sunday — skipping"
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          fi
-
-  # ──────────────────────────────────────────────────────────
-  # 2. Your original workflow starts here, guarded by the gate
-  # ──────────────────────────────────────────────────────────
-  setup:
-    needs: gate
-    if: ${{ needs.gate.outputs.run == 'true' || github.event_name == 'workflow_dispatch' }}
-    runs-on: ubuntu-26.04
-    outputs:
-      matrix: ${{ steps.set-matrix.outputs.matrix }}
-      cache-path: ${{ steps.cache-output.outputs.cache-path }}
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: '26'
-      - name: Cache Node.js modules
-        uses: actions/cache@v6
-        with:
-          path: ~/.npm
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-node-
-      - name: Cache Playwright browser directory
-        id: playwright-cache
-        uses: actions/cache@v6
-        with:
-          path: ~/.cache/ms-playwright
-          key: ${{ runner.os }}-playwright-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-playwright-
-      - name: Install dependencies and Playwright browsers
-        id: cache-output
-        run: |
-          npm ci
-          npx playwright install chromium firefox --with-deps
-          echo "cache-path=$(pwd)" >> $GITHUB_ENV
-      - name: Generate test distribution
-        id: set-matrix
-        run: |
-          SPECS=(tests/*.spec.ts)
-          TOTAL_SPECS=${#SPECS[@]}
-          BATCH_SIZE=$(( TOTAL_SPECS / 2 ))
-          if [ "$BATCH_SIZE" -lt 1 ]; then
-            BATCH_SIZE=1
-          fi
-          BATCH_COUNT=2
-          BATCHES=$(seq -s ',' 0 $((BATCH_COUNT - 1)) | jq -R 'split(",")' | jq -c '{batch: .}')
-          echo "matrix=$BATCHES" >> $GITHUB_OUTPUT
-          echo "Total specs: $TOTAL_SPECS"
-          echo "Batch size: $BATCH_SIZE"
-          echo "Batch count: $BATCH_COUNT"
-
+  # Replaces the old gate + setup jobs: the matrix is static, so no job has to
+  # install dependencies or browsers just to count spec files.
   wcag-test:
-    needs: [gate, setup]
-    if: ${{ needs.gate.outputs.run == 'true' || github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-26.04
+    timeout-minutes: 60
     strategy:
-      matrix: ${{ fromJson(needs.setup.outputs.matrix) }}
+      matrix:
+        include:
+          # batch index matches the summary part file (daily_summary_part_<n>.json),
+          # shard is the 1-based Playwright shard number.
+          - { batch: 0, shard: 1 }
+          - { batch: 1, shard: 2 }
+          - { batch: 2, shard: 3 }
       fail-fast: false
-      max-parallel: 2
+      max-parallel: 3
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          fetch-depth: 1
       - uses: actions/setup-node@v7
         with:
           node-version: '26'
-      - name: Cache Node.js modules
-        uses: actions/cache@v6
-        with:
-          path: ~/.npm
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-node-
+          cache: npm
       - name: Cache Playwright browser directory
         uses: actions/cache@v6
         with:
@@ -114,27 +51,14 @@ jobs:
           key: ${{ runner.os }}-playwright-${{ hashFiles('**/package-lock.json') }}
           restore-keys: |
             ${{ runner.os }}-playwright-
-      - name: Install Node.js dependencies
-        run: npm ci
-      - name: Install Playwright browsers with dependencies
+      - name: Install Node.js dependencies and Playwright browsers
         run: |
-          export PLAYWRIGHT_BROWSERS_PATH=~/.cache/ms-playwright
-          npx playwright install chromium firefox --with-deps
-      - name: Ensure Python and venv are available
-        run: |
-          # Check if python3 and venv are available
-          if ! python3 -m venv --help >/dev/null 2>&1; then
-            echo "Warning: Python venv module not available. Installing python3-venv..."
-            sudo apt-get update && sudo apt-get install -y python3-venv
-          else
-            echo "Python venv module is available"
-          fi
-      - name: Set up Python virtual environment
-        run: |
-          python3 -m venv venv
-          source venv/bin/activate
-          pip install --upgrade pip
-          pip install beautifulsoup4 requests
+          npm ci
+          # webkit is in the generated fallback chain; installing only
+          # chromium/firefox made those specs fail on a hosted runner.
+          npx playwright install chromium firefox webkit --with-deps
+      - name: Check Python
+        run: python3 --version
       - name: Verify projects.json exists
         run: |
           # Verify that projects.json exists
@@ -150,49 +74,49 @@ jobs:
           fi
       - name: Generate spec files
         run: |
-          source venv/bin/activate
           python3 generate_specs.py
           # Copy tag-summary.js and validation script to tests directory
           cp js/tag-summary.js tests/
           cp js/validate-summaries.js tests/
           cp js/merge-summary-parts.js tests/
-      - name: Run WCAG Accessibility Tests for batch
+      - name: Run WCAG Accessibility Tests (sharded)
         env:
           NODE_OPTIONS: "--max_old_space_size=4096"
-          BATCH_INDEX: ${{ matrix.batch }}
           ALLOW_HASH_FALLBACK: "false"
+          # tag-summary.js uses this to write daily_summary_part_<n>.json
+          BATCH_INDEX: ${{ matrix.batch }}
         run: |
-          export BATCH_INDEX=${{ matrix.batch }}
-          mapfile -t ALL_SPECS < <(ls tests/*.spec.ts)
-          TOTAL_SPECS=${#ALL_SPECS[@]}
-          BATCH_SIZE=$(( TOTAL_SPECS / 2 ))
-          if [ "$BATCH_SIZE" -lt 1 ]; then
-            BATCH_SIZE=1
-          fi
-          START_INDEX=$((${{ matrix.batch }} * $BATCH_SIZE))
-          for ((i = START_INDEX; i < START_INDEX + BATCH_SIZE && i < ${#ALL_SPECS[@]}; i++)); do
-            if [ -f "${ALL_SPECS[$i]}" ]; then
-              SPEC_FILE="${ALL_SPECS[$i]}"
-              PROJECT_NAME=$(basename "$SPEC_FILE" .spec.ts | tr '_' ' ')
-              echo "Running Playwright tests for '$PROJECT_NAME' ($SPEC_FILE)"
-              npx playwright test "$SPEC_FILE" || echo "Test completed with violations for $PROJECT_NAME"
-            fi
-          done
+          echo "Shard ${{ matrix.shard }}/${{ env.SHARDS }} (batch ${{ matrix.batch }})"
+          # One Playwright process per shard. The old loop relaunched a browser
+          # for every one of the ~289 pages; here the browser stays warm and
+          # pages run 3-at-a-time inside the shard.
+          npx playwright test \
+            --shard=${{ matrix.shard }}/${{ env.SHARDS }} \
+            --workers=3 \
+            --retries=0
         continue-on-error: true
       - name: Upload test results
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: test-results-batch-${{ matrix.batch }}
+          name: test-results-shard-${{ matrix.shard }}
           path: |
             accessibility-reports/
             playwright-report/
-          retention-days: 3
+          retention-days: 7
+      - name: Upload invalid URLs files
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: invalid-urls-files
+          path: invalid-urls-artifacts/
+          retention-days: 30
+          if-no-files-found: ignore
 
   merge-summaries:
-    needs: [gate, wcag-test]
+    needs: [wcag-test]
     runs-on: ubuntu-26.04
-    if: ${{ always() && (needs.gate.outputs.run == 'true' || github.event_name == 'workflow_dispatch') && needs.wcag-test.result == 'success' }}
+    if: ${{ always() && needs.wcag-test.result == 'success' }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -208,7 +132,7 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           path: artifacts
-          pattern: test-results-batch-*
+          pattern: test-results-shard-*
           merge-multiple: true
           
       - name: Merge Summary Parts
@@ -229,8 +153,9 @@ jobs:
           echo "Found part files:"
           ls -la "accessibility-reports/summaries/$TODAY/daily_summary_part_"*.json 2>/dev/null || echo "No part files found"
           
-          # Run merge (2 is the number of parallel jobs/batches)
-          node js/merge-summary-parts.js "$TODAY" 2
+          # Count the real parts so this stays correct if the shard count changes.
+          PARTS=$(find accessibility-reports/summaries/$TODAY -name 'daily_summary_part_*.json' | wc -l)
+          node js/merge-summary-parts.js "$TODAY" "$PARTS"
           
           # Verify the merged file
           if [ -f "accessibility-reports/summaries/$TODAY/daily_summary.json" ]; then
@@ -260,9 +185,9 @@ jobs:
           retention-days: 7
 
   deploy:
-    needs: [gate, wcag-test, merge-summaries]
+    needs: [wcag-test, merge-summaries]
     runs-on: ubuntu-26.04
-    if: ${{ always() && (needs.gate.outputs.run == 'true' || github.event_name == 'workflow_dispatch') && needs.merge-summaries.result == 'success' }}
+    if: ${{ always() && needs.merge-summaries.result == 'success' }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -297,7 +222,7 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           path: artifacts
-          pattern: test-results-batch-*
+          pattern: test-results-shard-*
           merge-multiple: true
       - name: Download merged summary artifacts
         uses: actions/download-artifact@v8
@@ -480,7 +405,7 @@ jobs:
           mkdir -p "$TARGET_DIR"
 
           # Loop through all report directories for each project batch
-          for REPORT_DIR in artifacts/test-results-batch-*/playwright-report; do
+          for REPORT_DIR in artifacts/test-results-shard-*/playwright-report; do
             echo "Checking directory: $REPORT_DIR"
             if [ -d "$REPORT_DIR" ]; then
               PROJECT_NAME=$(basename "$(dirname "$REPORT_DIR")")  # Extract project name
