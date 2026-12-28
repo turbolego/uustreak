@@ -1,0 +1,73 @@
+{
+  "project": "Statens Arbeidsmiljøinstitutt",
+  "timestamp": "2026-12-28T08:26:06.216Z",
+  "url": "https://stami.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<button class=\"menu-toggle stami-button\" aria-controls=\"primary-menu\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"Hovedmeny\">Meny</button>",
+          "target": [
+            "button"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<div class=\"site-logo\">\n\t\t\t\t\t<a href=\"https://stami.no/\" title=\"Gå til forsiden\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<img id=\"brand-logo\" src=\"https://stami.no/wp-content/themes/stami/dist/images/stami-pos.svg\" alt=\"STAMI\">\n\t\t\t\t\t\t\n\t\t\t\t\t</a>\n\t\t\t</div>",
+          "target": [
+            ".site-logo"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a class=\"header-search__link stami-button\" href=\"https://stami.no/sok/\">\n\t\t\t\t\t<span class=\"header-search__icon header-search__icon--magnifying-glass\"></span>\n\t\t\t\t\t<span class=\"header-search__text\">Søk</span>\n\t\t\t\t</a>",
+          "target": [
+            ".header-search__link"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"dk_nb_container\" class=\"dk_nb_container\">",
+          "target": [
+            "#dk_nb_container"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

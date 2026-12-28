@@ -1,0 +1,46 @@
+{
+  "project": "Helse- og omsorgsdepartementet",
+  "timestamp": "2026-12-28T08:22:29.578Z",
+  "url": "https://nettsteder.regjeringen.no/",
+  "total_violations": 1,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<span>\n\t\t\tSøk\t\t</span>",
+          "target": [
+            ".site-header--search--toggle > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.07 (foreground color: #777777, background color: #f4f4f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a class=\"wp-block-button__link has-background wp-element-button\" href=\"https://nettsteder.regjeringen.no/kom-i-gang/\" style=\"--border-color:#07a7e3;border-radius:10px;background-color:#07a7e3;text-transform:none\">Kom i gang</a>",
+          "target": [
+            ".wp-block-column.wp-block-column-is-layout-flow.is-layout-flow:nth-child(1) > .wp-block-buttons.wp-block-buttons-is-layout-flex.is-layout-flex > .is-style-default.wp-block-button.has-custom-width > .wp-block-button__link.wp-element-button.has-background"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.74 (foreground color: #ffffff, background color: #07a7e3, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    }
+  ]
+}
