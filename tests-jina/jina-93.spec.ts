@@ -59,7 +59,7 @@ async function pageIsChallenge(page: any): Promise<boolean> {
 }
 
 const CHROMIUM_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
-const TOR_PROXY = 'socks5h://127.0.0.1:9050';
+const TOR_PROXY = 'socks5://127.0.0.1:9050';
 const PROXY_LIST_URL = 'https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/http/data.txt';
 
 // Public proxy list used only as a last-resort transport for pages that
