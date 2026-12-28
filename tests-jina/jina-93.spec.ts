@@ -81,7 +81,7 @@ function fetchProxyList(): string[] {
             if (!match) continue;
             const scheme = (match[1] || 'http').toLowerCase();
             proxies.add(`${scheme}://${match[2]}:${match[3]}`);
-            if (proxies.size >= 16) break;
+            if (proxies.size >= 8) break;
         }
         return [...proxies];
     } catch {
@@ -124,7 +124,7 @@ async function tryProxiedPage(target: string, proxy: string, label: string, time
 }
 
 async function proxiedFallback(target: string) {
-    const proxies = fetchProxyList().slice(0, 12);
+    const proxies = fetchProxyList().slice(0, 4);
     for (const proxy of proxies) {
         console.log(`🌐 Tor/proxy fallback ${target}: trying ${proxy}`);
         const result = await tryProxiedPage(target, proxy, `proxy ${proxy}`, 20000);
