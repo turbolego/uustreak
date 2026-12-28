@@ -15,6 +15,14 @@ const targets: Target[] = JSON.parse(fs.readFileSync(targetsPath, 'utf8'));
 const outDir = path.resolve(process.cwd(), 'accessibility-reports/jina');
 fs.mkdirSync(outDir, { recursive: true });
 
+const CONTEXT = {
+    locale: 'nb-NO',
+    timezoneId: 'Europe/Oslo',
+    geolocation: { latitude: 59.9139, longitude: 10.7522 },
+    permissions: ['geolocation']
+};
+const FIREFOX_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/20100101 Firefox/121.0';
+
 const timestamp = () => new Date().toISOString()
     .replace(/:/g, '-')
     .replace(/\./g, '_');
@@ -70,7 +78,7 @@ function mapViolations(results: any) {
 test.describe('Jina Reader axe scans', () => {
     for (const target of targets) {
         test(`Jina axe: ${target.project}`, async ({ page, browser }) => {
-            test.setTimeout(120000);
+            test.setTimeout(180000);
             const ts = timestamp();
             let html = '';
             let jinaStatus = 0;
@@ -110,7 +118,7 @@ test.describe('Jina Reader axe scans', () => {
                     try {
                         const response = await page.goto(target.url, {
                             waitUntil: 'domcontentloaded',
-                            timeout: 30000
+                            timeout: 60000
                         });
                         httpStatus = response?.status() ?? null;
                         finalUrl = page.url();
@@ -119,11 +127,14 @@ test.describe('Jina Reader axe scans', () => {
                         if (response?.status() === 403 || await pageIsChallenge(page)) {
                             await page.close().catch(() => {});
                             extraBrowser = await firefox.launch();
-                            const context = await extraBrowser.newContext();
+                            const context = await extraBrowser.newContext({
+                                userAgent: FIREFOX_UA,
+                                ...CONTEXT
+                            });
                             const firefoxPage = await context.newPage();
                             const firefoxResponse = await firefoxPage.goto(target.url, {
                                 waitUntil: 'domcontentloaded',
-                                timeout: 30000
+                                timeout: 60000
                             });
                             httpStatus = firefoxResponse?.status() ?? null;
                             finalUrl = firefoxPage.url();
@@ -141,7 +152,7 @@ test.describe('Jina Reader axe scans', () => {
                 }
 
                 if (usedJina) {
-                    await page.setContent(html, { waitUntil: 'load', timeout: 30000 });
+                    await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 60000 });
                     await page.waitForTimeout(1000);
                 }
 
@@ -204,6 +215,7 @@ test.describe('Jina Reader axe scans', () => {
                 );
                 fs.writeFileSync(failedPath, JSON.stringify(failed, null, 2));
                 console.log(`⚠️ Jina axe FAILED for ${target.project}: ${failed.error.message}`);
+                throw new Error(`Jina axe failed for ${target.project}: ${failed.error.message}`);
             } finally {
                 if (extraBrowser) await extraBrowser.close().catch(() => {});
             }
