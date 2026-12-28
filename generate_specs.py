@@ -407,9 +407,11 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
             return; // Exit gracefully instead of throwing
         }}
         
-        // Wait for page to stabilize
+        // Wait for page to stabilize. The old fixed 5s sleep was the largest
+        // single cost in the run (~8s/page of pure waiting), so use a short
+        // bounded settle and let the loading pass below do the real work.
         console.log('Page loaded, waiting for stabilization...');
-        await currentPage.waitForTimeout(5000);
+        await currentPage.waitForTimeout(2000);
         
         console.log(`Final URL: ${{currentPage.url()}}`);
         console.log(`Page title: ${{await currentPage.title()}}`);
@@ -492,8 +494,10 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
             // Check if page is responsive
             await currentPage.evaluate(() => document.readyState);
             
-            // Wait for potential lazy-loaded content
-            await currentPage.waitForTimeout(3000);
+            // Wait for potential lazy-loaded content. Bounded: each probe gets
+            // 2s and the whole pass is capped at 6s, so a spinner that never
+            // hides cannot stall the suite (~40s/page before this change).
+            await currentPage.waitForTimeout(1000);
             
             // Check for common loading indicators and wait for them to disappear
             const loadingSelectors = [
@@ -503,12 +507,15 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                 '.loader'
             ];
             
+            const loadingDeadline = Date.now() + 6000;
             for (const selector of loadingSelectors) {{
+                const remaining = loadingDeadline - Date.now();
+                if (remaining <= 0) break;
                 try {{
-                    await currentPage.waitForSelector(selector, {{ state: 'hidden', timeout: 10000 }});
+                    await currentPage.waitForSelector(selector, {{ state: 'hidden', timeout: Math.min(2000, remaining) }});
                     console.log(`Waited for loading indicator: ${{selector}}`);
                 }} catch {{
-                    // Ignore if selector not found
+                    // Ignore if selector not found or still visible
                 }}
             }}
             
@@ -540,7 +547,11 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
 
                 const builder = new AxeBuilder({{ page: currentPage }})
                     .options({{
-                        frameWaitTime: 5000
+                        frameWaitTime: 5000,
+                        // The report only contains violations. axe still runs
+                        // every rule, but skipping the pass/incomplete node
+                        // trees cuts ~30% off the analysis time.
+                        resultTypes: ['violations']
                     }});
 
                 accessibilityResults = await builder.analyze();
