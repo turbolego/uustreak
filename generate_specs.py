@@ -457,15 +457,30 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         // moment to settle, then judge.
         let errorPageReal = false;
         if (stillForbidden) {{
-            const waitStart = Date.now();
-            while (Date.now() - waitStart < 10000) {{
-                const maybeTitle = ((await currentPage.title().catch(() => '')) || '').toLowerCase();
-                const maybeBody = ((await currentPage.textContent('body')) || '').toLowerCase();
-                const settled = maybeTitle.trim()
-                    && !challengeTitleMarkers.some((marker) => maybeTitle.includes(marker))
-                    && maybeBody.length >= 8000;
-                if (settled) {{ errorPageReal = true; break; }}
-                await currentPage.waitForTimeout(300);
+            const settle = async () => {{
+                const waitStart = Date.now();
+                while (Date.now() - waitStart < 10000) {{
+                    const maybeTitle = ((await currentPage.title().catch(() => '')) || '').toLowerCase();
+                    const maybeBody = ((await currentPage.textContent('body')) || '').toLowerCase();
+                    const settled = maybeTitle.trim()
+                        && !challengeTitleMarkers.some((marker) => maybeTitle.includes(marker))
+                        && maybeBody.length >= 8000;
+                    if (settled) return true;
+                    await currentPage.waitForTimeout(300);
+                }}
+                return false;
+            }};
+            errorPageReal = await settle();
+            if (!errorPageReal) {{
+                // One reload: a WAF challenge or slow document can clear.
+                console.log('403 document not settled - reloading once...');
+                const reload = await currentPage.reload({{ waitUntil: 'domcontentloaded', timeout: 45000 }}).catch(() => null);
+                if (reload) {{
+                    pageStatus = reload.status();
+                    navigationStatus = reload.status();
+                }}
+                await currentPage.waitForTimeout(2000);
+                errorPageReal = await settle();
             }}
         }}
         const pageTitle = ((await currentPage.title().catch(() => '')) || '').toLowerCase();
