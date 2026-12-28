@@ -1,0 +1,130 @@
+{
+  "project": "Etna nett AS",
+  "timestamp": "2026-12-28T18:32:17.192Z",
+  "url": "https://etna.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 10,
+      "nodes": [
+        {
+          "html": "<a aria-label=\"Gå til https://quantinsight.net/outage/index.html#/7080005046404\" href=\"https://quantinsight.net/outage/index.html#/7080005046404\" target=\"_blank\">",
+          "target": [
+            ".bot-cta > a[target=\"_blank\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"https://esmart24web.no/Vokks/Touch/Login?ReturnURL=Home%2FIndex&enterpriseType=DI\" href=\"https://esmart24web.no/Vokks/Touch/Login?ReturnURL=Home%2FIndex&enterpriseType=DI\" class=\"header-btn  \">",
+          "target": [
+            ".header-btn:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://etnanett.atlassian.net/servicedesk/customer/portal\" href=\"https://etnanett.atlassian.net/servicedesk/customer/portal\">\n                                                                        Logg inn på kundeportal\n                                </a>",
+          "target": [
+            ".arrow-link-external.home-entry.bot-cta > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://etna.no/min-side\" href=\"https://etna.no/min-side\">\n                                                                        Logg inn på Min side\n                                </a>",
+          "target": [
+            ".home-entry.bot-cta > a[href$=\"min-side\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://etna.no/norgespris\" href=\"https://etna.no/norgespris\">\n                                                                        Les mer\n                                </a>",
+          "target": [
+            ".home-entry.bot-cta > a[href$=\"norgespris\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://etna.no/artikkel/norgespris-i-2027-du-ma-bestille-pa-nytt\" href=\"https://etna.no/artikkel/norgespris-i-2027-du-ma-bestille-pa-nytt\" class=\"article-card-in\">",
+          "target": [
+            ".article-card._s6._l4:nth-child(1) > .article-card-in"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://etna.no/artikkel/egenberedskapsuka-2026-er-du-forberedt-pa-a-klare-deg-i-en-uke\" href=\"https://etna.no/artikkel/egenberedskapsuka-2026-er-du-forberedt-pa-a-klare-deg-i-en-uke\" class=\"article-card-in\">",
+          "target": [
+            ".article-card._s6._l4:nth-child(2) > .article-card-in"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://etna.no/artikkel/norgespris\" href=\"https://etna.no/artikkel/norgespris\" class=\"article-card-in\">",
+          "target": [
+            ".article-card._s6._l4:nth-child(3) > .article-card-in"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://www.facebook.com/Etna-Nett-100234918570512\" href=\"https://www.facebook.com/Etna-Nett-100234918570512\" target=\"_blank\">\n                                                    Facebook Etna Nett AS\n                                                </a>",
+          "target": [
+            "._xl4.ql:nth-child(1) > a[target=\"_blank\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://esmart24web.no/Vokks/Touch/Login?ReturnURL=Home%2FIndex&enterpriseType=DI\" href=\"https://esmart24web.no/Vokks/Touch/Login?ReturnURL=Home%2FIndex&enterpriseType=DI\" target=\"_blank\">",
+          "target": [
+            "._xl4.ql:nth-child(2) > a[target=\"_blank\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<div class=\"cm__content \">\n                <h3>Denne nettsiden benytter seg av tredjeparts cookies</h3>\n          </div>",
+          "target": [
+            "div[data-cm-view=\"default\"] > .cm__content:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"cm__content \" style=\"\">",
+          "target": [
+            "div[data-cm-view=\"default\"] > .cm__content:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}
