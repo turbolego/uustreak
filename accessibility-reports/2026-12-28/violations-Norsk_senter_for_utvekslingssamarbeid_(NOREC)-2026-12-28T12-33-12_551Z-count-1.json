@@ -1,0 +1,51 @@
+{
+  "project": "Norsk senter for utvekslingssamarbeid (NOREC)",
+  "timestamp": "2026-12-28T12:33:12.551Z",
+  "url": "https://www.norec.no/",
+  "total_violations": 1,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<a aria-label=\"Fase 2\" class=\"group flex flex-col gap-size-2 rounded-[2px] px-size-6 pb-size-6 pt-size-6 bg-site-primary-light\" href=\"/nb/meir-om-fase-2\">",
+          "target": [
+            "a[aria-label=\"Fase 2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Fase to august\" class=\"group flex flex-col gap-size-2 rounded-[2px] px-size-6 pb-size-6 pt-size-6 bg-site-primary-light\" href=\"/nb/meir-om-fase-2\">",
+          "target": [
+            "a[aria-label=\"Fase to august\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Fase 1\" class=\"group flex flex-col gap-size-2 rounded-[2px] px-size-6 pb-size-6 pt-size-6 bg-site-primary-light\" href=\"/nb/meir-om-fase-1\">",
+          "target": [
+            "a[aria-label=\"Fase 1\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "project": "Vestre Toten kommune",
+  "timestamp": "2026-12-28T12:32:00.444Z",
+  "url": "https://fyrverkerietbibliotek.no/nb",
+  "total_violations": 3,
+  "browser_used": "firefox",
+  "fallback_used": true,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 8,
+      "nodes": [
+        {
+          "html": "<time>10</time>",
+          "target": [
+            ".css-1rfvysa > .css-1dtqrhc > .css-1jc6tns.chakra-stack > span > .css-2u79rr > .css-epvm6 > time:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.75 (foreground color: #bc5600, background color: #dbe8ef, font size: 14.4pt (19.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<time>14</time>",
+          "target": [
+            ".css-1rfvysa > .css-1dtqrhc > .css-1jc6tns.chakra-stack > span > .css-2u79rr > .css-epvm6 > time:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.75 (foreground color: #bc5600, background color: #dbe8ef, font size: 14.4pt (19.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<time>10</time>",
+          "target": [
+            ".css-22qciw:nth-child(3) > .css-1dtqrhc > .css-1jc6tns.chakra-stack > span > .css-2u79rr > .css-epvm6 > time:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.75 (foreground color: #bc5600, background color: #dbe8ef, font size: 14.4pt (19.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<time>14</time>",
+          "target": [
+            ".css-22qciw:nth-child(3) > .css-1dtqrhc > .css-1jc6tns.chakra-stack > span > .css-2u79rr > .css-epvm6 > time:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.75 (foreground color: #bc5600, background color: #dbe8ef, font size: 14.4pt (19.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<time>10</time>",
+          "target": [
+            ".css-22qciw:nth-child(5) > .css-1dtqrhc > .css-1jc6tns.chakra-stack > span > .css-2u79rr > .css-epvm6 > time:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.75 (foreground color: #bc5600, background color: #dbe8ef, font size: 14.4pt (19.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<time>14</time>",
+          "target": [
+            ".css-22qciw:nth-child(5) > .css-1dtqrhc > .css-1jc6tns.chakra-stack > span > .css-2u79rr > .css-epvm6 > time:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.75 (foreground color: #bc5600, background color: #dbe8ef, font size: 14.4pt (19.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span>Stengt</span>",
+          "target": [
+            ".css-22qciw:nth-child(7) > .css-1dtqrhc > .css-1jc6tns.chakra-stack > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.75 (foreground color: #bc5600, background color: #dbe8ef, font size: 14.4pt (19.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span>Stengt</span>",
+          "target": [
+            ".css-22qciw:nth-child(10) > .css-1dtqrhc > .css-1jc6tns.chakra-stack > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.75 (foreground color: #bc5600, background color: #dbe8ef, font size: 14.4pt (19.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "landmark-main-is-top-level",
+      "impact": "moderate",
+      "description": "Ensure the main landmark is at top level",
+      "help": "Main landmark should not be contained in another landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<main id=\"main\" class=\"css-1ydscum\">",
+          "target": [
+            "#main"
+          ],
+          "failureSummary": "Fix any of the following:\n  The main landmark is contained in another landmark."
+        }
+      ]
+    },
+    {
+      "id": "valid-lang",
+      "impact": "serious",
+      "description": "Ensure lang attributes have valid values",
+      "help": "lang attribute must have a valid value",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/valid-lang?application=playwright",
+      "tags": [
+        "cat.language",
+        "wcag2aa",
+        "wcag312",
+        "TTv5",
+        "TT11.b",
+        "EN-301-549",
+        "EN-9.3.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.8.1"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<h3 lang=\"nno\" class=\"chakra-heading css-196lorf\">Kom ei jente gåande : roman</h3>",
+          "target": [
+            "h3[lang=\"nno\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Value of lang attribute not included in the list of valid languages"
+        },
+        {
+          "html": "<h3 lang=\"nob\" class=\"chakra-heading css-196lorf\">Nattsang</h3>",
+          "target": [
+            "#bibbi-work\\:709cbf4a-9a03-4d71-bceb-40ef2f5d4acd > .css-196lorf[lang=\"nob\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Value of lang attribute not included in the list of valid languages"
+        },
+        {
+          "html": "<h3 lang=\"nob\" class=\"chakra-heading css-196lorf\">Iggy : roman</h3>",
+          "target": [
+            "#bibbi-work\\:c51032a2-97bb-4a6d-bed7-215d6be2c3ee > .css-196lorf[lang=\"nob\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Value of lang attribute not included in the list of valid languages"
+        }
+      ]
+    }
+  ]
+}

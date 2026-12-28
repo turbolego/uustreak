@@ -1,0 +1,300 @@
+{
+  "project": "Modum Vekst og inkludering AS",
+  "timestamp": "2026-12-28T12:29:25.602Z",
+  "url": "https://modumindustrias.no/",
+  "total_violations": 6,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "description": "Ensure ARIA attributes are not prohibited for an element's role",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<div class=\"html5-video-player y...\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/e03ac44d/p...\" aria-label=\"YouTube-videospiller\">",
+          "target": [
+            "#widget2",
+            "#movie_player"
+          ],
+          "failureSummary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+        },
+        {
+          "html": "<div class=\"html5-video-player y...\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/e03ac44d/p...\" aria-label=\"YouTube-videospiller\">",
+          "target": [
+            "#widget4",
+            "#movie_player"
+          ],
+          "failureSummary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 4,
+      "nodes": [
+        {
+          "html": "<span class=\"elementor-button-text\">Modum VI avd. ASVO</span>",
+          "target": [
+            ".elementor-sticky--active > .e-con-inner > .elementor-element-7a3cd59.elementor-hidden-mobile[data-id=\"7a3cd59\"] > .elementor-widget-container > .elementor-button-wrapper > .elementor-button-link.elementor-size-sm[href$=\"modumasvo.no/\"] > .elementor-button-content-wrapper > .elementor-button-text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #ffffff, background color: #009245, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span class=\"elementor-button-text\">Send melding</span>",
+          "target": [
+            ".elementor-element-5dde4d0 > .elementor-widget-container > .elementor-button-wrapper > .elementor-button-link.elementor-size-sm.elementor-button > .elementor-button-content-wrapper > .elementor-button-text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #ffffff, background color: #009245, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://modumindustrias.no/\" aria-current=\"page\" class=\"elementor-item elementor-item-active\">Hjem</a>",
+          "target": [
+            "#menu-1-55ee0878 > .menu-item-home.current-menu-item.page_item > .elementor-item-active[aria-current=\"page\"][href$=\"modumindustrias.no/\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.49 (foreground color: #c8d5dc, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-heading-title elementor-size-default\">©2026 Modum Vekst- og Inkludering AS</p>",
+          "target": [
+            ".elementor-element-2a022a98 > .elementor-widget-container > p"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #ffffff, background color: #009245, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<h5 class=\"elementor-heading-title elementor-size-default\">Døråpneren til arbeid</h5>",
+          "target": [
+            "h5"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        },
+        {
+          "html": "<h4 class=\"elementor-image-box-title\"><a href=\"https://modumindustrias.no/trevare/\">Trevare</a></h4>",
+          "target": [
+            ".elementor-element-6ac643b4 > .elementor-widget-container > .elementor-image-box-wrapper > .elementor-image-box-content > h4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        },
+        {
+          "html": "<h6 class=\"elementor-heading-title elementor-size-default\">Snarveier</h6>",
+          "target": [
+            ".elementor-element-2d82b14a > .elementor-widget-container > h6"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<nav aria-label=\"Meny\" class=\"elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-underline e--animation-fade\">",
+          "target": [
+            ".elementor-nav-menu--layout-horizontal"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        },
+        {
+          "html": "<div class=\"elementor-image-carousel-wrapper swiper swiper-initialized swiper-horizontal swiper-pointer-events\" role=\"region\" aria-roledescription=\"carousel\" aria-label=\"Bildekarusell\" dir=\"ltr\">",
+          "target": [
+            ".elementor-element-64bf79c1 > .elementor-widget-container > .elementor-image-carousel-wrapper.swiper.swiper-initialized"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a href=\"https://modumindustrias.no\">",
+          "target": [
+            ".elementor-sticky--active > .e-con-inner > .elementor-element-69d85ff.elementor-widget-theme-site-logo[data-id=\"69d85ff\"] > .elementor-widget-container > a[href$=\"modumindustrias.no\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 13,
+      "nodes": [
+        {
+          "html": "<div id=\"player\" style=\"width: 100%; height: 100%;\">",
+          "target": [
+            "#widget2",
+            "#player"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-744ddc7c elementor-widget-mobile__width-initial elementor-hidden-mobile elementor-widget elementor-widget-heading\" data-id=\"744ddc7c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">",
+          "target": [
+            ".elementor-element-744ddc7c"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-592b6334 elementor-widget elementor-widget-heading\" data-id=\"592b6334\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">",
+          "target": [
+            ".elementor-element-592b6334"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-42e2a7d8 elementor-widget elementor-widget-heading\" data-id=\"42e2a7d8\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">",
+          "target": [
+            ".elementor-element-42e2a7d8"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-307b3e9e e-flex e-con-boxed e-con e-parent e-lazyloaded\" data-id=\"307b3e9e\" data-element_type=\"container\" data-e-type=\"container\">",
+          "target": [
+            ".elementor-element-307b3e9e"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-3dc2c581 elementor-widget elementor-widget-heading\" data-id=\"3dc2c581\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">",
+          "target": [
+            ".elementor-element-3dc2c581"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-35450854 elementor-widget elementor-widget-text-editor\" data-id=\"35450854\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">",
+          "target": [
+            ".elementor-element-35450854"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-3fb98fe e-con-full e-flex e-con e-child\" data-id=\"3fb98fe\" data-element_type=\"container\" data-e-type=\"container\">",
+          "target": [
+            ".elementor-element-3fb98fe"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-dc6ae4c e-con-full e-flex e-con e-child\" data-id=\"dc6ae4c\" data-element_type=\"container\" data-e-type=\"container\">",
+          "target": [
+            ".elementor-element-dc6ae4c"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-16e8e3b elementor-widget elementor-widget-heading\" data-id=\"16e8e3b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">",
+          "target": [
+            ".elementor-element-16e8e3b"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-a757d42 elementor-widget elementor-widget-text-editor\" data-id=\"a757d42\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">",
+          "target": [
+            ".elementor-element-a757d42"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-5384f59e e-con-full e-flex e-con e-child\" data-id=\"5384f59e\" data-element_type=\"container\" data-e-type=\"container\">",
+          "target": [
+            ".elementor-element-5384f59e"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"elementor-element elementor-element-78b38063 elementor-widget elementor-widget-heading\" data-id=\"78b38063\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">",
+          "target": [
+            ".elementor-element-78b38063"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

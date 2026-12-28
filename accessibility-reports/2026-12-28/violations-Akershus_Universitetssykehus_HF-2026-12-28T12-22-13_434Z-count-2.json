@@ -1,0 +1,97 @@
+{
+  "project": "Akershus Universitetssykehus HF",
+  "timestamp": "2026-12-28T12:22:13.434Z",
+  "url": "https://ocher.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "link-in-text-block",
+      "impact": "serious",
+      "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+      "help": "Links must be distinguishable without relying on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2a",
+        "wcag141",
+        "TTv5",
+        "TT13.a",
+        "EN-301-549",
+        "EN-9.1.4.1",
+        "RGAAv4",
+        "RGAA-10.6.1"
+      ],
+      "violation_count": 6,
+      "nodes": [
+        {
+          "html": "<a href=\"https://ocher.no/final-program-for-ocher-2025/program-12th-ocher-2025/\" rel=\"attachment wp-att-1130\">Program 2025</a>",
+          "target": [
+            "a[rel=\"attachment wp-att-1130\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 2.27:1 with the surrounding text. (Minimum contrast is 3:1, link text: #b6412f, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        },
+        {
+          "html": "<a href=\"https://app.checkin.no/event/72322/ocher-2025\">registration is open here</a>",
+          "target": [
+            "p:nth-child(2) > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 2.27:1 with the surrounding text. (Minimum contrast is 3:1, link text: #b6412f, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        },
+        {
+          "html": "<a href=\"https://forms.office.com/e/Bz1UNRk8Rn\">here</a>",
+          "target": [
+            "#post-1109 > .entry-content > p:nth-child(1) > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 2.27:1 with the surrounding text. (Minimum contrast is 3:1, link text: #b6412f, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        },
+        {
+          "html": "<a href=\"https://www.mmu.ac.uk/about-us/faculties/health-and-education/staff/profile/professor-alison-pilnick\">Alison Pilnick</a>",
+          "target": [
+            "p:nth-child(3) > a:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 2.27:1 with the surrounding text. (Minimum contrast is 3:1, link text: #b6412f, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        },
+        {
+          "html": "<a href=\"https://www.dnbm.univr.it/?ent=persona&amp;id=1174\">Lidia del Piccolo</a>",
+          "target": [
+            "p:nth-child(3) > a:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 2.27:1 with the surrounding text. (Minimum contrast is 3:1, link text: #b6412f, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        },
+        {
+          "html": "<a href=\"https://www.med.uio.no/klinmed/personer/vit/paalgul/index.html\">Pål Gulbrandsen</a>",
+          "target": [
+            "p:nth-child(3) > a:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 2.27:1 with the surrounding text. (Minimum contrast is 3:1, link text: #b6412f, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<div id=\"cookie-law-info-bar\" data-nosnippet=\"true\" style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-family: inherit; bottom: 0px; position: fixed; display: block;\">",
+          "target": [
+            "#cookie-law-info-bar"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

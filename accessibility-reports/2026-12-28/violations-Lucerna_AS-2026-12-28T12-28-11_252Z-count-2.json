@@ -1,0 +1,123 @@
+{
+  "project": "Lucerna AS",
+  "timestamp": "2026-12-28T12:28:11.252Z",
+  "url": "https://www.lucerna.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 9,
+      "nodes": [
+        {
+          "html": "<a aria-label=\"Gå til https://www.lucerna.no/priser\" href=\"https://www.lucerna.no/priser\">\n                                                                        Les mer her\n                                </a>",
+          "target": [
+            ".home-entry.bot-cta > a[href$=\"priser\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://esmart24web.no/Lucerna/Touch\" href=\"https://esmart24web.no/Lucerna/Touch\">\n                                                                        Logg inn på Min Side\n                                </a>",
+          "target": [
+            "#module-2 > .wrapper > ._w > ._m5.mid > .arrow-link-external.home-entry.bot-cta > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://lucerna.minstrøm.com/\" href=\"https://lucerna.minstrøm.com/\">\n                                                                        Åpne Min Strøm\n                                </a>",
+          "target": [
+            "a[href$=\"lucerna.minstrøm.com/\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://www.lucerna.no/stromstotte\" href=\"https://www.lucerna.no/stromstotte\">\n                                                                        Regjeringens kompensasjonsordning for høye strømpriser\n                                </a>",
+          "target": [
+            "#module-5 > .wrapper > ._w > ._m5.mid > .home-entry.bot-cta > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://www.lucerna.no/nye-nettleiepriser-fra-1-januar-2027\" href=\"https://www.lucerna.no/nye-nettleiepriser-fra-1-januar-2027\" class=\"article-card-in\">",
+          "target": [
+            ".article-card._s6._l4:nth-child(1) > .article-card-in"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://www.lucerna.no/elbilladere-i-fokus-hos-det-lokale-eltilsyn-dle\" href=\"https://www.lucerna.no/elbilladere-i-fokus-hos-det-lokale-eltilsyn-dle\" class=\"article-card-in\">",
+          "target": [
+            ".article-card._s6._l4:nth-child(2) > .article-card-in"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://www.lucerna.no/elsikkerhet-i-desember\" href=\"https://www.lucerna.no/elsikkerhet-i-desember\" class=\"article-card-in\">",
+          "target": [
+            ".article-card._s6._l4:nth-child(3) > .article-card-in"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://www.lucerna.no/noytralitet\" href=\"https://www.lucerna.no/noytralitet\">\n                                                    Nøytralitet\n                                                </a>",
+          "target": [
+            "._xl4.ql:nth-child(2) > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a aria-label=\"Gå til https://www.lucerna.no/personvernerklaering\" href=\"https://www.lucerna.no/personvernerklaering\">\n                                                    Personvernerklæring\n                                                </a>",
+          "target": [
+            "._xl4.ql:nth-child(3) > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<div class=\"cm__content \">\n                <h3>Denne nettsiden benytter seg av tredjeparts cookies</h3>\n          </div>",
+          "target": [
+            "div[data-cm-view=\"default\"] > .cm__content:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"cm__content \" style=\"\">",
+          "target": [
+            "div[data-cm-view=\"default\"] > .cm__content:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}
