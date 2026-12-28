@@ -117,8 +117,53 @@ jobs:
           retention-days: 30
           if-no-files-found: ignore
 
+  jina-scan:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 50
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+          cache: npm
+      - name: Cache Playwright browser directory
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-playwright-
+      - name: Install dependencies and browsers
+        run: |
+          npm ci
+          # The Jina scan uses Chromium primarily and Firefox as the
+          # engine-specific challenge fallback.
+          npx playwright install chromium firefox --with-deps
+      - name: Run Jina Reader axe scans (93 pages)
+        timeout-minutes: 45
+        env:
+          NODE_OPTIONS: "--max_old_space_size=4096"
+          BATCH_INDEX: jina
+        run: |
+          npx playwright test \
+            --config=playwright.jina.config.ts \
+            --workers=3 \
+            --retries=0
+      - name: Upload Jina results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: jina-results
+          path: |
+            accessibility-reports/
+            playwright-report/
+          retention-days: 7
+
   merge-summaries:
-    needs: [wcag-test]
+    needs: [wcag-test, jina-scan]
     runs-on: ubuntu-26.04
     if: ${{ always() && needs.wcag-test.result == 'success' }}
     steps:
@@ -138,7 +183,25 @@ jobs:
           path: artifacts
           pattern: test-results-shard-*
           merge-multiple: true
-          
+
+      - name: Download Jina scan results
+        uses: actions/download-artifact@v8
+        with:
+          name: jina-results
+          path: artifacts-jina
+          if-no-files-found: ignore
+
+      - name: Include Jina summary part
+        run: |
+          TODAY=$(date +%Y-%m-%d)
+          mkdir -p "accessibility-reports/summaries/$TODAY"
+          if [ -f "artifacts-jina/accessibility-reports/summaries/$TODAY/daily_summary_part_jina.json" ]; then
+            cp "artifacts-jina/accessibility-reports/summaries/$TODAY/daily_summary_part_jina.json" "accessibility-reports/summaries/$TODAY/"
+            echo "Included Jina summary part"
+          else
+            echo "No Jina summary part found"
+          fi
+
       - name: Merge Summary Parts
         run: |
           echo "Merging summary part files..."
