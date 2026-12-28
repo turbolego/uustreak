@@ -238,6 +238,7 @@ function overlayStaticSite(sourceDir, outputDir) {
         'styles.css',
         'projects.json',
         'forenkla_kontroll_2025.json',
+        'forenkla_kontroll_2026.json',
         'results.json',
         'test-results.json',
         'favicon.ico',

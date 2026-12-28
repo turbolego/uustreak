@@ -1,0 +1,31 @@
+{
+  "project": "Arendal havn KF",
+  "timestamp": "2026-12-28T07:47:57.587Z",
+  "url": "https://www.arendalhavn.no/",
+  "total_violations": 1,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img alt=\"Arendal Havn\" src=\"/handlers/bv.ashx/i65f0d4d7-c73b-4cdf-8195-562c6c86e0d8/e8182arendal_havn_logo_primar_bla.svg\">",
+          "target": [
+            "img[alt=\"Arendal Havn\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "project": "Indre Fosen kommune",
+  "timestamp": "2026-12-28T07:44:07.957Z",
+  "url": "https://www.indrefosen.kommune.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img alt=\"Indre Fosen kommune\" src=\"/handlers/bv.ashx/ie76db73d-0643-47a9-98aa-bdbf528071f6/indre-fosen-logo-1.png\">",
+          "target": [
+            "img[alt=\"Indre Fosen kommune\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<div class=\"back-to-top-button-wrapper\">\n            <a class=\"back-to-top-button js-back-to-top-button\" href=\"#header\">\n              <span>Til toppen</span>\n            </a>\n          </div>",
+          "target": [
+            ".back-to-top-button-wrapper"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

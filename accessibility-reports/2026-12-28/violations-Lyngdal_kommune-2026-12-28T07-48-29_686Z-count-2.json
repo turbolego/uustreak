@@ -1,0 +1,78 @@
+{
+  "project": "Lyngdal kommune",
+  "timestamp": "2026-12-28T07:48:29.687Z",
+  "url": "https://lyngdal.kommune.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 4,
+      "nodes": [
+        {
+          "html": "<button class=\"align-middle text-da...\" data-toggle=\"collapse\" data-target=\"#translate-collapse\" aria-expanded=\"false\" aria-controls=\"translate-collapse\" aria-label=\"toggle googletransla...\">",
+          "target": [
+            ".mr-lg-6.mr-3.d-inline-block > button[data-target=\"#translate-collapse\"][aria-controls=\"translate-collapse\"][aria-label=\"toggle googletranslate\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<button class=\"align-middle text-da...\" data-toggle=\"collapse\" data-target=\"#listen-to-text\" aria-expanded=\"false\" aria-controls=\"listen-to-text\" aria-label=\"toggle listen to tex...\">",
+          "target": [
+            "button[data-target=\"#listen-to-text\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<button class=\"align-middle btn font-weight-normal header__buttons header__topnav__button px-1 px-sm-3 px-lg-5 rounded-0 ml-3  mb-1 mb-sm-0 icon--closed-open\" data-toggle=\"collapse\" data-target=\"#mega-menu\" aria-controls=\"mega-menu\" aria-expanded=\"false\" aria-label=\"Toggle navigation\">",
+          "target": [
+            ".header__top-row > .container > .py-5.row > .top-links.col-7.col-sm-8 > .align-text-center.text-right > .header__buttons.header__topnav__button.px-1"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<button class=\"btn btn-primary to-top border-white\" style=\"font-size: 19px;\" data-toggle=\"collapse\" data-target=\"#mega-menu\" aria-controls=\"mega-menu\" aria-expanded=\"false\" aria-label=\"Toggle navigation\">",
+          "target": [
+            ".d-md-block.d-none > .border-white.btn-primary.to-top"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "label-title-only",
+      "impact": "serious",
+      "description": "Ensure that every form element has a visible label and is not solely labeled using hidden labels, or the title or aria-describedby attributes",
+      "help": "Form elements should have a visible label",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-title-only?application=playwright",
+      "tags": [
+        "cat.forms",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<input type=\"text\" id=\"search__input--id\" class=\"search__input\" title=\"Skriv spørsmålet ditt her\" value=\"\" placeholder=\"Hva lurer du på?\">",
+          "target": [
+            "#search__input--id"
+          ],
+          "failureSummary": "Fix all of the following:\n  Only title used to generate label for form element"
+        }
+      ]
+    }
+  ]
+}
