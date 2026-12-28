@@ -412,8 +412,12 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         console.log(`Page title: ${{await currentPage.title()}}`);
         console.log(`Browser used: ${{browserUsed}}`);
 
+        // Classify by status semantics + document content, not a per-page
+        // list: 404/410/405 is an error document by definition, 429/5xx is
+        // transient (retry once), and 401/403 may still carry the real app
+        // document (norwegian.com answers 403 with the homepage HTML).
         // Skip outage/error pages so they do not affect score or streak.
-        const pageStatus = typeof navigationStatus === 'number' ? navigationStatus : null;
+        let pageStatus = typeof navigationStatus === 'number' ? navigationStatus : null;
         const errorDocumentMarkers = [
             'just a moment', 'attention required', 'captcha', 'cf-chl',
             'access denied', 'forbidden', 'page not found', 'not found',
@@ -428,12 +432,31 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
             'just a moment', 'attention required', 'cf-chl', 'captcha',
             'cf-browser-verification'
         ];
-        // A WAF can answer a 4xx with a JS-required interstitial or a
-        // challenge page before the real document arrives (norwegian.com
-        // does: 403 + a 2.8k shell, real 17k page after ~4s). Give error
-        // pages a bounded moment to settle, then judge.
+        const originalStatus = pageStatus;
+        const isTransient = originalStatus === 429 || (originalStatus !== null && originalStatus >= 500);
+        if (isTransient) {{
+            // Rate limit / server error: back off and retry once; a 2xx on
+            // the retry is audited like any other page.
+            console.log(`HTTP ${{pageStatus}} - retrying once after backoff...`);
+            await currentPage.waitForTimeout(8000);
+            const retry = await currentPage.reload({{ waitUntil: 'domcontentloaded', timeout: 45000 }}).catch(() => null);
+            if (retry) {{
+                pageStatus = retry.status();
+                navigationStatus = retry.status();
+            }}
+            await currentPage.waitForTimeout(2000);
+        }}
+        const status = navigationStatus;
+        const isPermanentError = status === 404 || status === 410 || status === 405;
+        const stillForbidden = status === 401 || status === 403;
+        const stillTransient = status === 429 || (status !== null && status >= 500);
+
+        // A 403 can answer with a JS-required interstitial or challenge
+        // before the real document arrives (norwegian.com: 403 + a 2.8k
+        // shell, real 17k page after ~4s). Give forbidden pages a bounded
+        // moment to settle, then judge.
         let errorPageReal = false;
-        if (pageStatus !== null && pageStatus >= 400) {{
+        if (stillForbidden) {{
             const waitStart = Date.now();
             while (Date.now() - waitStart < 10000) {{
                 const maybeTitle = ((await currentPage.title().catch(() => '')) || '').toLowerCase();
@@ -449,11 +472,11 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         const bodyText = ((await currentPage.textContent('body')) || '').toLowerCase();
         const looksLikeErrorDocument = errorDocumentMarkers.some((marker) => pageTitle.includes(marker))
             || bodyText.length < 1500
-            || (pageStatus !== null && pageStatus >= 400 && !errorPageReal);
-        // A 403 can still carry the real app document (norwegian.com returns
-        // the homepage HTML with a 403), so scan it and keep the status in
-        // the report; other 4xx/5xx error documents stay skipped.
-        const statusBasedSkip = pageStatus !== null && pageStatus >= 400 && looksLikeErrorDocument;
+            || (status !== null && status >= 400 && !errorPageReal);
+        // 404/410/405 skip outright (resource does not exist); 429/5xx skip
+        // when still transient after the retry; 401/403 skip only when the
+        // document is a challenge/error rather than the real app page.
+        const statusBasedSkip = isPermanentError || stillTransient || (stillForbidden && looksLikeErrorDocument);
         const outageMarkers = [
             'maintenance',
             'under maintenance',
