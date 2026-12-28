@@ -1,0 +1,181 @@
+{
+  "project": "Nordmøre og Romsdal brann og redning IKS",
+  "timestamp": "2026-12-28T11:46:35.031Z",
+  "url": "https://www.norbr.no//",
+  "total_violations": 3,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img alt=\"Nordmøre og Romsdal brann og redning IKS\" src=\"/handlers/bv.ashx/i8cd35213-6b8f-45c6-b22e-f85363cd2f51/logo-m-tekst.png\">",
+          "target": [
+            ".custom-logo > img"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": "moderate",
+      "description": "Ensure the document has a main landmark",
+      "help": "Document should have one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html lang=\"nb\" style=\"height: 100%;\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 16,
+      "nodes": [
+        {
+          "html": "<input name=\"ctl00$ctl00$ctl00$innhold$ctl07$WebpartId_395$WebpartId_395$txtSearch\" type=\"text\" id=\"ctl00_ctl00_ctl00_innhold_ctl07_WebpartId_395_WebpartId_395_txtSearch\" class=\"js-liten-trigger-search\" aria-label=\"Søketekst\" placeholder=\"Hva leter du etter?\" data-handled=\"true\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_ctl07_WebpartId_395_WebpartId_395_txtSearch"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"Sone5000\" class=\"zone Zone webPartZoneVertical\">",
+          "target": [
+            "#Sone5000"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span>Tjenester</span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_399 > .webPartTittel"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.norbr.no/alle-tjenester/feiing-og-tilsyn/\" data-id=\"14161\" class=\"\"><span><span class=\"img\"></span><span class=\"text\" role=\"heading\" aria-level=\"3\">Feiing og tilsyn</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_399 > .webPartInnhold > .vListe > .toplevel:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.norbr.no/alle-tjenester/bal-og-grilling/\" data-id=\"14162\" class=\"\"><span><span class=\"img\"></span><span class=\"text\" role=\"heading\" aria-level=\"3\">Bål og grilling</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_399 > .webPartInnhold > .vListe > .toplevel:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.norbr.no/alle-tjenester/meld-inn-arrangement-eller-overnatting/\" data-id=\"14164\" class=\"\"><span><span class=\"img\"></span><span class=\"text\" role=\"heading\" aria-level=\"3\">Meld inn arrangement eller overnatting</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_399 > .webPartInnhold > .vListe > .toplevel:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.norbr.no/alle-tjenester/fyrverkeri/\" data-id=\"14163\" class=\"\"><span><span class=\"img\"></span><span class=\"text\" role=\"heading\" aria-level=\"3\">Fyrverkeri</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_399 > .webPartInnhold > .vListe > .toplevel:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.norbr.no/alle-tjenester/brannsikkerhet/\" data-id=\"14166\" class=\"\"><span><span class=\"img\"></span><span class=\"text\" role=\"heading\" aria-level=\"3\">Brannsikkerhet</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_399 > .webPartInnhold > .vListe > .toplevel:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.norbr.no/alle-tjenester/boligalarm-med-direktevarsling/\" data-id=\"14167\" class=\"\"><span><span class=\"img\"></span><span class=\"text\" role=\"heading\" aria-level=\"3\">Boligalarm med direktevarsling</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_399 > .webPartInnhold > .vListe > .toplevel:nth-child(6)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.norbr.no/alle-tjenester/trygg-hjemme/\" data-id=\"18970\" class=\"\"><span><span class=\"img\"></span><span class=\"text\" role=\"heading\" aria-level=\"3\">Trygg hjemme</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_399 > .webPartInnhold > .vListe > .toplevel:nth-child(7)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.norbr.no/alle-tjenester/brannvesenets-kursoversikt/\" data-id=\"14169\" class=\"\"><span><span class=\"img\"></span><span class=\"text\" role=\"heading\" aria-level=\"3\">Kursoversikt</span></span></a></li>",
+          "target": [
+            ".toplevel:nth-child(8)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel\"><a href=\"https://www.norbr.no/alle-tjenester/slik-blir-du-brannkonstabel/\" data-id=\"14168\" class=\"\"><span><span class=\"img\"></span><span class=\"text\" role=\"heading\" aria-level=\"3\">Slik blir du brannkonstabel</span></span></a></li>",
+          "target": [
+            ".toplevel:nth-child(9)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPart frontpage__service-menu frontpage__service-menu--lower\" id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_400\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_400"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span>Aktuelt</span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_403 > .webPartTittel"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<ul>",
+          "target": [
+            ".container > ul"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPartBunnLink\">\n            <a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_403_WebpartId_403_hlLinkAlle\" class=\"MargLink\" href=\"/aktuelt/\">Se alle saker</a>\n        </div>",
+          "target": [
+            ".webPartBunnLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}
