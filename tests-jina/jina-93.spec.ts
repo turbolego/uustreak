@@ -78,7 +78,7 @@ function mapViolations(results: any) {
 test.describe('Jina Reader axe scans', () => {
     for (const target of targets) {
         test(`Jina axe: ${target.project}`, async ({ page, browser }) => {
-            test.setTimeout(180000);
+            test.setTimeout(240000);
             const ts = timestamp();
             let html = '';
             let jinaStatus = 0;
@@ -116,43 +116,70 @@ test.describe('Jina Reader axe scans', () => {
                     // gets a WAF challenge (the same engine-specific behaviour
                     // the normal scanner relies on).
                     try {
-                        const response = await page.goto(target.url, {
-                            waitUntil: 'domcontentloaded',
-                            timeout: 60000
-                        });
-                        httpStatus = response?.status() ?? null;
+                    let response: any = null;
+                    let navError = '';
+                    // Retry a null/timeout navigation once; a null response is
+                    // treated as unusable and handed to Firefox below.
+                    for (let attempt = 0; attempt < 2; attempt++) {
+                        try {
+                            response = await page.goto(target.url, {
+                                waitUntil: 'domcontentloaded',
+                                timeout: 90000
+                            });
+                            if (response) break;
+                        } catch (e: any) {
+                            navError = e?.message?.slice(0, 300) || String(e);
+                        }
+                        if (attempt < 1) await new Promise(resolve => setTimeout(resolve, 2000));
+                    }
+
+                    const directUsable = response && response.status() !== 403;
+                    if (directUsable && !(await pageIsChallenge(page))) {
+                        httpStatus = response.status();
                         finalUrl = page.url();
                         await page.waitForTimeout(1500);
-
-                        if (response?.status() === 403 || await pageIsChallenge(page)) {
-                            await page.close().catch(() => {});
-                            extraBrowser = await firefox.launch();
-                            const context = await extraBrowser.newContext({
-                                userAgent: FIREFOX_UA,
-                                ...CONTEXT
-                            });
-                            const firefoxPage = await context.newPage();
-                            const firefoxResponse = await firefoxPage.goto(target.url, {
-                                waitUntil: 'domcontentloaded',
-                                timeout: 60000
-                            });
-                            httpStatus = firefoxResponse?.status() ?? null;
+                        scannedPage = page;
+                        browserUsed = 'chromium+direct';
+                    } else {
+                        // Chromium challenge/no response: Firefox is the
+                        // engine-specific fallback.
+                        await page.close().catch(() => {});
+                        extraBrowser = await firefox.launch();
+                        const firefoxContext = await extraBrowser.newContext({
+                            userAgent: FIREFOX_UA,
+                            ...CONTEXT
+                        });
+                        const firefoxPage = await firefoxContext.newPage();
+                        let firefoxResponse: any = null;
+                        for (let attempt = 0; attempt < 2 && !firefoxResponse; attempt++) {
+                            try {
+                                firefoxResponse = await firefoxPage.goto(target.url, {
+                                    waitUntil: 'domcontentloaded',
+                                    timeout: 90000
+                                });
+                                if (firefoxResponse) break;
+                            } catch (e: any) {
+                                navError = e?.message?.slice(0, 300) || String(e);
+                            }
+                            if (attempt < 1) await new Promise(resolve => setTimeout(resolve, 2000));
+                        }
+                        if (firefoxResponse && firefoxResponse.status() !== 403 && !(await pageIsChallenge(firefoxPage))) {
+                            httpStatus = firefoxResponse.status();
                             finalUrl = firefoxPage.url();
                             await firefoxPage.waitForTimeout(1500);
                             scannedPage = firefoxPage;
                             browserUsed = 'firefox+direct';
-
-                            if (httpStatus === 403 || await pageIsChallenge(firefoxPage)) {
-                                throw new Error('Both Chromium and Firefox returned a challenge/403');
-                            }
+                        } else {
+                            throw new Error(`Chromium/Firefox could not load a usable document${navError ? `: ${navError}` : ''}`);
                         }
-                    } catch (e: any) {
-                        lastError = e?.message?.slice(0, 300) || String(e);
                     }
+                } catch (e: any) {
+                    lastError = e?.message?.slice(0, 300) || String(e);
+                }
                 }
 
                 if (usedJina) {
-                    await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 60000 });
+                    await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 90000 });
                     await page.waitForTimeout(1000);
                 }
 

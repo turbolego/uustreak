@@ -150,7 +150,7 @@ jobs:
         run: |
           npx playwright test \
             --config=playwright.jina.config.ts \
-            --workers=3 \
+            --workers=2 \
             --retries=0
       - name: Upload Jina results
         if: always()
