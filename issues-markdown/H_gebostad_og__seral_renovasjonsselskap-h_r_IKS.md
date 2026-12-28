@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hægebostad og åseral renovasjonsselskap-hår IKS
 
-**Timestamp:** 2026-12-28T08:11:13.622Z
+**Timestamp:** 2026-12-28T12:34:07.601Z
 **URL:** [https://har-renovasjon.no/](https://har-renovasjon.no/)
 **Total Violations:** 6
 
@@ -21,7 +21,7 @@
   - **HTML:** `<h5 class="post-title is-large "> <a href="https://har-renovasjon.no/2026/12/14/viktig-renovasjonsinformasjon-for-2027/" class="plain">Viktig renovasjonsinformasjon for 2027</a> </h5>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
-- **Target:** `#text-39207043 > .uppercase`
+- **Target:** `#text-3526305295 > .uppercase`
   - **HTML:** `<h3 class="uppercase">Torsland avfallsplass</h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
@@ -81,9 +81,13 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 3
+- **Count:** 4
 
 #### Affected Elements:
+
+- **Target:** `.cookie-statement[data-relative_url=""][href$="har-renovasjon.no/"]`
+  - **HTML:** `<a class="cmplz-link cookie-statement" href="https://har-renovasjon.no/" data-relative_url=""></a>`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `p:nth-child(1) > a`
   - **HTML:** `<a href="https://haegebostad.kommune.no/"><img class="alignnone wp-image-479" src="https://www.har-renovasjon.no/wp-content/uploads/2026/08/Stor_74311c0f-0854-41c8-893f-5cda67ce5cff.png" alt="" width="140" height="59"></a>`

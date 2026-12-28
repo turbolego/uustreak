@@ -1,6 +1,6 @@
 # WCAG Violations Report for Larvik kulturhus bølgen KF
 
-**Timestamp:** 2026-12-28T07:47:12.684Z
+**Timestamp:** 2026-12-28T12:26:56.458Z
 **URL:** [https://www.bolgenkulturhus.no/](https://www.bolgenkulturhus.no/)
 **Total Violations:** 7
 

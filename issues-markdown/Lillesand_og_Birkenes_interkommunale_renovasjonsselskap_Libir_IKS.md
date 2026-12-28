@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lillesand og Birkenes interkommunale renovasjonsselskap Libir IKS
 
-**Timestamp:** 2026-12-28T07:47:42.379Z
+**Timestamp:** 2026-12-28T12:27:26.162Z
 **URL:** [https://www.libir.no/](https://www.libir.no/)
 **Total Violations:** 2
 

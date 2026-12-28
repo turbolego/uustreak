@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vevelstad kommune
 
-**Timestamp:** 2026-12-28T07:52:31.460Z
+**Timestamp:** 2026-12-28T12:32:03.359Z
 **URL:** [https://www.vevelstad.kommune.no/](https://www.vevelstad.kommune.no/)
 **Total Violations:** 4
 

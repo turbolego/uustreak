@@ -1,26 +1,10 @@
 # WCAG Violations Report for Nord-odal kommune
 
-**Timestamp:** 2026-12-28T07:51:03.598Z
+**Timestamp:** 2026-12-28T12:32:49.010Z
 **URL:** [https://www.nord-odal.kommune.no/](https://www.nord-odal.kommune.no/)
-**Total Violations:** 6
+**Total Violations:** 4
 
 ## Violation Details
-
-### ARIA role should be appropriate for the element
-
-- **Impact:** minor
-- **Description:** Ensure role attribute has an appropriate value for the element
-- **Source:** Embedded code from Cookie Information
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright
-- **Tags:** cat.aria, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#declineButton`
-  - **HTML:** `<button tabindex="0" aria-label="Avvis" id="declineButton" class="coi-banner__decline" role="alert" aria-atomic="true" style="display: flex;"> Avvis </button>`
-  - **Failure summary:** Fix any of the following: ARIA role alert is not allowed for given element
-
 
 ### Heading levels should only increase by one
 
@@ -54,22 +38,6 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
-### Document should not have more than one banner landmark
-
-- **Impact:** moderate
-- **Description:** Ensure the document has at most one banner landmark
-- **Source:** Embedded code from Cookie Information
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=playwright
-- **Tags:** cat.semantics, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#coiOverlay`
-  - **HTML:** `<div id="coiOverlay" role="banner" aria-hidden="false" style="display: flex;">`
-  - **Failure summary:** Fix any of the following: Document has more than one banner landmark
-
-
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
 - **Impact:** moderate
@@ -77,13 +45,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
-
-- **Target:** `#coiOverlay`
-  - **HTML:** `<div id="coiOverlay" role="banner" aria-hidden="false" style="display: flex;">`
-  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 - **Target:** `.global-header__nav`
   - **HTML:** `<nav class="global-header__nav">`
@@ -97,13 +61,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
-
-- **Target:** `#content-link`
-  - **HTML:** `<div id="content-link" class="d-print-none"><a class="sr-only sr-only-focusable" href="#main-content">Til innhold</a></div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#coretrek-footer`
   - **HTML:** `<div id="coretrek-footer" class="d-print-none" style="">`

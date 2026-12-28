@@ -1,6 +1,6 @@
 # WCAG Violations Report for Randaberg kommune
 
-**Timestamp:** 2026-12-28T07:42:42.469Z
+**Timestamp:** 2026-12-28T12:22:09.034Z
 **URL:** [https://randaberg.kommune.no/](https://randaberg.kommune.no/)
 **Total Violations:** 1
 

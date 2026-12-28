@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vågan kommune
 
-**Timestamp:** 2026-12-28T07:51:18.990Z
+**Timestamp:** 2026-12-28T12:30:42.282Z
 **URL:** [https://vagan.kommune.no/](https://vagan.kommune.no/)
 **Total Violations:** 2
 

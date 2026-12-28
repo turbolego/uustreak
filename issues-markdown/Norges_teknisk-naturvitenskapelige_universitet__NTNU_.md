@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norges teknisk-naturvitenskapelige universitet (NTNU)
 
-**Timestamp:** 2026-12-28T07:52:02.994Z
+**Timestamp:** 2026-12-28T12:32:43.905Z
 **URL:** [https://www.ntnu.no/](https://www.ntnu.no/)
 **Total Violations:** 5
 
@@ -53,8 +53,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#brlv_quickAccessNav`
-  - **HTML:** `<nav class="quick-access-nav" id="brlv_quickAccessNav"> <h1 class="hide-accessible">Navigasjon</h1> <ul> <li><a href="#main-content">Hopp til innhold</a></li> </ul> </nav>`
+- **Target:** `#gfoq_quickAccessNav`
+  - **HTML:** `<nav class="quick-access-nav" id="gfoq_quickAccessNav"> <h1 class="hide-accessible">Navigasjon</h1> <ul> <li><a href="#main-content">Hopp til innhold</a></li> </ul> </nav>`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
 - **Target:** `.navbar-form.my-2.my-md-0:nth-child(1)`

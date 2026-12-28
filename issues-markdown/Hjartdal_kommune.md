@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hjartdal kommune
 
-**Timestamp:** 2026-12-28T07:43:00.835Z
+**Timestamp:** 2026-12-28T12:22:24.179Z
 **URL:** [https://hjartdal.kommune.no/](https://hjartdal.kommune.no/)
 **Total Violations:** 1
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hurdal kommune
 
-**Timestamp:** 2026-12-28T07:43:39.979Z
+**Timestamp:** 2026-12-28T12:23:04.973Z
 **URL:** [https://hurdal.kommune.no/](https://hurdal.kommune.no/)
 **Total Violations:** 5
 

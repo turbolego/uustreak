@@ -1,6 +1,6 @@
 # WCAG Violations Report for Moss kommune
 
-**Timestamp:** 2026-12-28T07:49:49.132Z
+**Timestamp:** 2026-12-28T12:29:43.005Z
 **URL:** [https://www.moss.kommune.no/](https://www.moss.kommune.no/)
 **Total Violations:** 3
 
@@ -29,28 +29,12 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 5
+- **Count:** 1
 
 #### Affected Elements:
 
 - **Target:** `html`
   - **HTML:** `<html lang="nb" style="--innsyn-primary-theme-color: #0a3f51; --innsyn-primary-contrast-color: #FFFFFF; --innsyn-primary-neutral-color: #c2d6ee; --innsyn-secondary-theme-color: #f9a4ce; --innsyn-secondary-contrast-color: #00000; --innsyn-s…`
-  - **Failure summary:** Fix all of the following: Document does not have a main landmark
-
-- **Target:** `iframe[title="Raffle launcher button"], html`
-  - **HTML:** `<html lang="no">`
-  - **Failure summary:** Fix all of the following: Document does not have a main landmark
-
-- **Target:** `iframe[title="Raffle launcher"], html`
-  - **HTML:** `<html lang="no">`
-  - **Failure summary:** Fix all of the following: Document does not have a main landmark
-
-- **Target:** `iframe[title="Raffle feedback"], html`
-  - **HTML:** `<html lang="no">`
-  - **Failure summary:** Fix all of the following: Document does not have a main landmark
-
-- **Target:** `iframe[title="Raffle intro banner"], html`
-  - **HTML:** `<html lang="no">`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 

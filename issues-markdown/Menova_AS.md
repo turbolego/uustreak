@@ -1,6 +1,6 @@
 # WCAG Violations Report for Menova AS
 
-**Timestamp:** 2026-12-28T07:49:02.289Z
+**Timestamp:** 2026-12-28T12:29:00.026Z
 **URL:** [https://menova.menova.no/](https://menova.menova.no/)
 **Total Violations:** 5
 

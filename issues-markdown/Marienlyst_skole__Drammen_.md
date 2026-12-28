@@ -1,6 +1,6 @@
 # WCAG Violations Report for Marienlyst skole (Drammen)
 
-**Timestamp:** 2026-12-28T09:09:21.715Z
+**Timestamp:** 2026-12-28T12:28:41.561Z
 **URL:** [https://www.drammen.kommune.no/tjenester/skole/skolene-i-drammen/marienlyst-skole/](https://www.drammen.kommune.no/tjenester/skole/skolene-i-drammen/marienlyst-skole/)
 **Total Violations:** 5
 

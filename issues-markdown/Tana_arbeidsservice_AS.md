@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tana arbeidsservice AS
 
-**Timestamp:** 2026-12-28T07:48:54.666Z
+**Timestamp:** 2026-12-28T12:28:19.377Z
 **URL:** [https://www.tana-arbeidsservice.no/](https://www.tana-arbeidsservice.no/)
 **Total Violations:** 1
 

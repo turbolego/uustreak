@@ -1,6 +1,6 @@
 # WCAG Violations Report for Veterinærinstituttet
 
-**Timestamp:** 2026-12-28T07:52:28.679Z
+**Timestamp:** 2026-12-28T12:31:55.517Z
 **URL:** [https://www.vetinst.no/](https://www.vetinst.no/)
 **Total Violations:** 6
 

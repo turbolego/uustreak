@@ -1,8 +1,8 @@
 # WCAG Violations Report for Telemark fylkeskommune
 
-**Timestamp:** 2026-12-28T07:49:07.430Z
+**Timestamp:** 2026-12-28T12:28:37.554Z
 **URL:** [https://telemarkfylke.no/](https://telemarkfylke.no/)
-**Total Violations:** 4
+**Total Violations:** 3
 
 ## Violation Details
 
@@ -20,34 +20,6 @@
 - **Target:** `.toppsak-list-item.multiple:nth-child(1) > .toppsak-list-item-anchor.text-decoration--none > .toppsak-list-item-content > .toppsak-list-item-text > div:nth-child(1) > h3`
   - **HTML:** `<h3 class="text-decoration--underline text-decoration--hover--child--none"> Opningstider på tannklinikkane i jula 2026 </h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
-
-
-### Images must have alternative text
-
-- **Impact:** critical
-- **Description:** Ensure <img> elements have alternative text or a role of none or presentation
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
-- **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 4
-
-#### Affected Elements:
-
-- **Target:** `iframe, div[data-approved-index="0"] > div > .postPicture.none > .postImgWrapper.landscapeCrop > .postImg`
-  - **HTML:** `<img class="postImg" src="https://scontent-atl...">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `iframe, div[data-approved-index="1"] > div > .postPicture.none > .postImgWrapper.landscapeCrop > .postImg`
-  - **HTML:** `<img class="postImg" src="https://scontent-atl...">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `iframe, div[data-approved-index="2"] > div > .postPicture.none > .postImgWrapper.landscapeCrop > .postImg`
-  - **HTML:** `<img class="postImg" src="https://scontent-atl...">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
-
-- **Target:** `iframe, div[data-approved-index="3"] > div > .postPicture.none > .postImgWrapper.landscapeCrop > .postImg`
-  - **HTML:** `<img class="postImg" src="https://scontent-atl...">`
-  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 
 ### All page content should be contained by landmarks

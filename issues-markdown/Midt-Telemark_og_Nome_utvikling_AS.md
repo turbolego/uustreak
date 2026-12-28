@@ -1,6 +1,6 @@
 # WCAG Violations Report for Midt-Telemark og Nome utvikling AS
 
-**Timestamp:** 2026-12-28T07:49:19.084Z
+**Timestamp:** 2026-12-28T12:29:10.317Z
 **URL:** [https://mtnu.no/](https://mtnu.no/)
 **Total Violations:** 4
 
@@ -17,8 +17,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#sm-17984441552494497-5`
-  - **HTML:** `<a class="elementor-item has-submenu" id="sm-17984441552494497-5" aria-haspopup="true" aria-controls="sm-17984441552494497-6" aria-expanded="false">`
+- **Target:** `#sm-17984609461669265-5`
+  - **HTML:** `<a class="elementor-item has-submenu" id="sm-17984609461669265-5" aria-haspopup="true" aria-controls="sm-17984609461669265-6" aria-expanded="false">`
   - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-expanded="false"
 
 

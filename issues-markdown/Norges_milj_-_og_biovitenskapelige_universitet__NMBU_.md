@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norges miljø- og biovitenskapelige universitet (NMBU)
 
-**Timestamp:** 2026-12-28T07:51:54.275Z
+**Timestamp:** 2026-12-28T12:32:33.735Z
 **URL:** [https://www.nmbu.no/](https://www.nmbu.no/)
 **Total Violations:** 2
 

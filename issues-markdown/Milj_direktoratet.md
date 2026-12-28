@@ -1,6 +1,6 @@
 # WCAG Violations Report for Miljødirektoratet
 
-**Timestamp:** 2026-12-28T07:49:21.123Z
+**Timestamp:** 2026-12-28T12:29:12.815Z
 **URL:** [https://www.miljodirektoratet.no/](https://www.miljodirektoratet.no/)
 **Total Violations:** 3
 

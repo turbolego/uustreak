@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norsk Bergverksmuseum STI
 
-**Timestamp:** 2026-12-28T07:52:13.677Z
+**Timestamp:** 2026-12-28T12:32:58.851Z
 **URL:** [https://norskbergverksmuseum.no/](https://norskbergverksmuseum.no/)
 **Total Violations:** 1
 

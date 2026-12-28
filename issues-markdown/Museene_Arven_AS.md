@@ -1,6 +1,6 @@
 # WCAG Violations Report for Museene Arven AS
 
-**Timestamp:** 2026-12-28T09:10:23.329Z
+**Timestamp:** 2026-12-28T12:29:45.464Z
 **URL:** [https://stiklestad.no/](https://stiklestad.no/)
 **Total Violations:** 7
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kontrollutvalgssekretariatet for romsdal ko
 
-**Timestamp:** 2026-12-28T07:45:50.036Z
+**Timestamp:** 2026-12-28T12:25:26.510Z
 **URL:** [https://www.kontrollutvalgromsdal.no/](https://www.kontrollutvalgromsdal.no/)
 **Total Violations:** 5
 
@@ -97,8 +97,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#BD519CB3-9B99-4E83-9A1B-6F20E381F540`
-  - **HTML:** `<button draggable="false" aria-label="Endre kartstil" title="Endre kartstil" type="button" aria-haspopup="true" aria-expanded="false" id="BD519CB3-9B99-4E83-9..." style="background: padding-...">`
+- **Target:** `#\38 09D469D-721D-416D-B880-B1CFF42423B9`
+  - **HTML:** `<button draggable="false" aria-label="Endre kartstil" title="Endre kartstil" type="button" aria-haspopup="true" aria-expanded="false" id="809D469D-721D-416D-B..." style="background: padding-...">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

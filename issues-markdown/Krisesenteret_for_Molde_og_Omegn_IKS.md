@@ -1,6 +1,6 @@
 # WCAG Violations Report for Krisesenteret for Molde og Omegn IKS
 
-**Timestamp:** 2026-12-28T07:46:13.147Z
+**Timestamp:** 2026-12-28T12:25:50.936Z
 **URL:** [https://www.krisesenteretmolde.no/](https://www.krisesenteretmolde.no/)
 **Total Violations:** 3
 

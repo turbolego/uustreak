@@ -1,6 +1,6 @@
 # WCAG Violations Report for Horisont miljøpark IKS
 
-**Timestamp:** 2026-12-28T07:43:23.607Z
+**Timestamp:** 2026-12-28T12:22:47.422Z
 **URL:** [https://www.hiks.no/](https://www.hiks.no/)
 **Total Violations:** 10
 
@@ -105,8 +105,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#searchBar_element_f63d5d44_2`
-  - **HTML:** `<input autocomplete="off" placeholder="Skriv inn hele adressen" title="Hva leter du etter?" id="searchBar_element_f63d5d44_2" class="searchBar has-clear" type="text" name="address" value="">`
+- **Target:** `#searchBar_element_12b68ef4_2`
+  - **HTML:** `<input autocomplete="off" placeholder="Skriv inn hele adressen" title="Hva leter du etter?" id="searchBar_element_12b68ef4_2" class="searchBar has-clear" type="text" name="address" value="">`
   - **Failure summary:** Fix all of the following: Only title used to generate label for form element
 
 - **Target:** `#searchBar`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stavanger Turistforening
 
-**Timestamp:** 2026-12-28T09:06:54.893Z
+**Timestamp:** 2026-12-28T12:26:07.216Z
 **URL:** [https://www.dnt.no/stavanger](https://www.dnt.no/stavanger)
 **Total Violations:** 10
 
@@ -157,7 +157,7 @@
   - **HTML:** `<img src="https://www.dnt.no/cdn-cgi/image/width=870,height=240,fit=crop,gravity=face,format=auto/https://www.dnt.no//globalassets/fotoware/2026/6/2025sommerkontor_foto_mariusdalseg_244.jpg?format=auto" class="h-38 w-full object-cover obje…`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#react_0HNQA4U9HRKL4 > .my-10 > .md\:grid-cols-4.mb-16.grid-cols-1 > .group.relative:nth-child(2) > div > .md\:flex-col.space-x-4.md\:space-x-0 > .w-2\/5.md\:mb-3.md\:w-full > .overflow-hidden.rounded-lg > picture > .t-\[10px\].md\:rounded-\[10px\].md\:group-hover\:scale-110`
+- **Target:** `#react_0HNQA4U9ICNAS > .my-10 > .md\:grid-cols-4.mb-16.grid-cols-1 > .group.relative:nth-child(2) > div > .md\:flex-col.space-x-4.md\:space-x-0 > .w-2\/5.md\:mb-3.md\:w-full > .overflow-hidden.rounded-lg > picture > .t-\[10px\].md\:rounded-\[10px\].md\:group-hover\:scale-110`
   - **HTML:** `<img src="https://www.dnt.no/cdn-cgi/image/width=450,height=315,fit=crop,gravity=face,format=auto/https://www.dnt.no//globalassets/fotoware/2026/12/vb-9402.jpg?format=auto" class="md:group-hover:scale-110 w-full md:transition object-cover …`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 

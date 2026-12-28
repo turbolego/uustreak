@@ -1,6 +1,6 @@
 # WCAG Violations Report for Irmat AS
 
-**Timestamp:** 2026-12-28T07:44:30.901Z
+**Timestamp:** 2026-12-28T12:23:58.992Z
 **URL:** [https://irmat.no/](https://irmat.no/)
 **Total Violations:** 4
 
@@ -173,9 +173,13 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 10
+- **Count:** 11
 
 #### Affected Elements:
+
+- **Target:** `.cookie-statement.cmplz-link[data-relative_url=""]`
+  - **HTML:** `<a class="cmplz-link cookie-statement" href="https://irmat.no/miljostasjonene/" data-relative_url=""></a>`
+  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.elementor-element-25108ff.elementor-section-items-stretch[data-id="25108ff"]:nth-child(1) > .elementor-column-gap-no.elementor-container > .elementor-element-7290ad7.elementor-col-33[data-id="7290ad7"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-d9897d1.elementor-widget-image[data-id="d9897d1"] > .elementor-widget-container > a[href$="irmat.no"]`
   - **HTML:** `<a href="http://irmat.no">`

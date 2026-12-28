@@ -1,6 +1,6 @@
 # WCAG Violations Report for Oslo kommune byrådsavdeling for miljø og samferdsel
 
-**Timestamp:** 2026-12-28T07:53:13.897Z
+**Timestamp:** 2026-12-28T12:34:04.354Z
 **URL:** [https://www.oslo.kommune.no/slik-bygger-vi-oslo/fornebubanen/#gref](https://www.oslo.kommune.no/slik-bygger-vi-oslo/fornebubanen/#gref)
 **Total Violations:** 1
 

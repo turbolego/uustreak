@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nordreisa kommune
 
-**Timestamp:** 2026-12-28T07:51:33.716Z
+**Timestamp:** 2026-12-28T12:31:58.552Z
 **URL:** [https://www.nordreisa.kommune.no/](https://www.nordreisa.kommune.no/)
 **Total Violations:** 5
 

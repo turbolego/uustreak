@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ukm norge trøndelag FKF
 
-**Timestamp:** 2026-12-28T07:50:25.185Z
+**Timestamp:** 2026-12-28T12:29:44.948Z
 **URL:** [https://www.ukm.no/](https://www.ukm.no/)
 **Total Violations:** 2
 
@@ -73,7 +73,11 @@
   - **HTML:** `<a aria-label="Workshop om stemmebruk" href="/arrangement/2027-ovreeiker-lardegasnakke">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `a[aria-label="Kreativ Møteplass"]:nth-child(15)`
+- **Target:** `a[aria-label="Scene og konferansier workshop"]`
+  - **HTML:** `<a aria-label="Scene og konferansier workshop" href="/arrangement/2027-amot-sceneogkonferansierworkshop">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
+
+- **Target:** `a[aria-label="Kreativ Møteplass"]:nth-child(16)`
   - **HTML:** `<a aria-label="Kreativ Møteplass" href="/arrangement/2027-kongsberg-kreativmoteplass2">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -93,7 +97,7 @@
   - **HTML:** `<a aria-label="UKM Asker 2027" href="/arrangement/2027-asker-asker">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(20)`
+- **Target:** `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(21)`
   - **HTML:** `<a aria-label="Workshop i hennamaling på Holmlia Kulturhavn" href="/arrangement/2027-sondrenordstrand-kunstkulturverkstedpaholmliakulturhavn">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -107,10 +111,6 @@
 
 - **Target:** `a[aria-label="Kvitsøy og Randaberg"]`
   - **HTML:** `<a aria-label="Kvitsøy og Randaberg" href="/arrangement/2027-kvitsoy-randaberkvitsoyograndaberg">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `.pb-6:nth-child(1) > .md\:grid-cols-2.xl\:grid-cols-2.grid-cols-1 > a:nth-child(24)`
-  - **HTML:** `<a aria-label="UKM Stjørdal 2027 // Biblioteket/Carbon" href="/arrangement/2027-stjordal-ukmstjordal2027biblioteketcarbon">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.grayscale.block[aria-label="GAMING KVELD PÅ B7"]`

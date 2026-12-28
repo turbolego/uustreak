@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sykehuspartner HF
 
-**Timestamp:** 2026-12-28T07:48:43.505Z
+**Timestamp:** 2026-12-28T12:28:08.322Z
 **URL:** [https://www.sykehuspartner.no/](https://www.sykehuspartner.no/)
 **Total Violations:** 1
 

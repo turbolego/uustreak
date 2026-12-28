@@ -1,6 +1,6 @@
 # WCAG Violations Report for Valdres energi AS
 
-**Timestamp:** 2026-12-28T09:11:42.749Z
+**Timestamp:** 2026-12-28T12:30:54.250Z
 **URL:** [https://www.valdresenergi.no/](https://www.valdresenergi.no/)
 **Total Violations:** 1
 

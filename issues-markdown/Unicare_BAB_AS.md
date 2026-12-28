@@ -1,6 +1,6 @@
 # WCAG Violations Report for Unicare BAB AS
 
-**Timestamp:** 2026-12-28T09:11:02.114Z
+**Timestamp:** 2026-12-28T12:30:10.995Z
 **URL:** [https://unicare.no/](https://unicare.no/)
 **Total Violations:** 8
 

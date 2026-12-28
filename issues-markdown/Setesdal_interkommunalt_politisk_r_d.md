@@ -1,6 +1,6 @@
 # WCAG Violations Report for Setesdal interkommunalt politisk råd
 
-**Timestamp:** 2026-12-28T07:44:27.873Z
+**Timestamp:** 2026-12-28T12:23:55.474Z
 **URL:** [https://www.setesdal.no/](https://www.setesdal.no/)
 **Total Violations:** 3
 

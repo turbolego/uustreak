@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ruter AS
 
-**Timestamp:** 2026-12-28T07:43:48.867Z
+**Timestamp:** 2026-12-28T12:23:13.120Z
 **URL:** [https://ruter.no/](https://ruter.no/)
 **Total Violations:** 1
 

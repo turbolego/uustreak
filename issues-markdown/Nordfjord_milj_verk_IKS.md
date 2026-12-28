@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nordfjord miljøverk IKS
 
-**Timestamp:** 2026-12-28T07:51:13.136Z
+**Timestamp:** 2026-12-28T12:31:23.987Z
 **URL:** [https://www.nomil.no/](https://www.nomil.no/)
 **Total Violations:** 5
 

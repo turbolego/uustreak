@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sigdal kommune
 
-**Timestamp:** 2026-12-28T07:44:33.497Z
+**Timestamp:** 2026-12-28T12:24:01.972Z
 **URL:** [https://www.sigdal.kommune.no/](https://www.sigdal.kommune.no/)
 **Total Violations:** 1
 

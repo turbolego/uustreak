@@ -1,6 +1,6 @@
 # WCAG Violations Report for Klagenemnda for industrielle rettar
 
-**Timestamp:** 2026-12-28T07:45:20.645Z
+**Timestamp:** 2026-12-28T12:24:55.104Z
 **URL:** [https://meklingsnemnda.no/](https://meklingsnemnda.no/)
 **Total Violations:** 2
 

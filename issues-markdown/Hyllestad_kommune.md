@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hyllestad kommune
 
-**Timestamp:** 2026-12-28T07:43:49.128Z
+**Timestamp:** 2026-12-28T12:23:14.047Z
 **URL:** [https://www.hyllestad.kommune.no/](https://www.hyllestad.kommune.no/)
 **Total Violations:** 3
 

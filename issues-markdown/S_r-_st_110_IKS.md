@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sør-Øst 110 IKS
 
-**Timestamp:** 2026-12-28T07:45:45.776Z
+**Timestamp:** 2026-12-28T12:25:13.230Z
 **URL:** [https://sorost110.no/](https://sorost110.no/)
 **Total Violations:** 2
 

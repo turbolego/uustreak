@@ -1,6 +1,6 @@
 # WCAG Violations Report for Innlandet fylkeskommune
 
-**Timestamp:** 2026-12-28T07:44:21.625Z
+**Timestamp:** 2026-12-28T12:23:48.814Z
 **URL:** [https://innlandetfylke.no/](https://innlandetfylke.no/)
 **Total Violations:** 1
 

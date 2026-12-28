@@ -1,6 +1,6 @@
 # WCAG Violations Report for MN-Vekst AS
 
-**Timestamp:** 2026-12-28T07:49:26.167Z
+**Timestamp:** 2026-12-28T12:29:18.079Z
 **URL:** [https://mnvekst.no/](https://mnvekst.no/)
 **Total Violations:** 5
 

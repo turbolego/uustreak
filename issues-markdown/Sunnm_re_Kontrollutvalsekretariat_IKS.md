@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sunnmøre Kontrollutvalsekretariat IKS
 
-**Timestamp:** 2026-12-28T07:48:16.274Z
+**Timestamp:** 2026-12-28T12:27:42.767Z
 **URL:** [https://kontrollutval.no/](https://kontrollutval.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Linea AS
 
-**Timestamp:** 2026-12-28T09:08:18.773Z
+**Timestamp:** 2026-12-28T12:27:33.070Z
 **URL:** [https://www.linea.no/](https://www.linea.no/)
 **Total Violations:** 1
 
@@ -26,6 +26,6 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `mon-cb-main, mon-cb-home, mon-cb-button:nth-child(1), button[aria-label="Godta kun nødvendige"]`
-  - **HTML:** `<button class="mon-cb-button-el primary" aria-label="Godta kun nødvendige"> <!--?lit$356635272$--><span><slot></slot></span> </button>`
+  - **HTML:** `<button class="mon-cb-button-el primary" aria-label="Godta kun nødvendige"> <!--?lit$238193245$--><span><slot></slot></span> </button>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 

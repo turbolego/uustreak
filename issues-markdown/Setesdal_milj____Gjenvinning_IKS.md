@@ -1,6 +1,6 @@
 # WCAG Violations Report for Setesdal miljø & Gjenvinning IKS
 
-**Timestamp:** 2026-12-28T07:44:34.375Z
+**Timestamp:** 2026-12-28T12:23:56.805Z
 **URL:** [https://www.smg-iks.no/](https://www.smg-iks.no/)
 **Total Violations:** 3
 

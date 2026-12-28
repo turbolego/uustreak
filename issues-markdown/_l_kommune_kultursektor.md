@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ål kommune kultursektor
 
-**Timestamp:** 2026-12-28T07:43:51.822Z
+**Timestamp:** 2026-12-28T12:22:17.167Z
 **URL:** [https://aal.kulturhus.no/](https://aal.kulturhus.no/)
 **Total Violations:** 7
 

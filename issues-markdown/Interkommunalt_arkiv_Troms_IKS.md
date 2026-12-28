@@ -1,6 +1,6 @@
 # WCAG Violations Report for Interkommunalt arkiv Troms IKS
 
-**Timestamp:** 2026-12-28T07:44:27.996Z
+**Timestamp:** 2026-12-28T12:23:55.670Z
 **URL:** [https://tidsmaskintroms.no/](https://tidsmaskintroms.no/)
 **Total Violations:** 6
 

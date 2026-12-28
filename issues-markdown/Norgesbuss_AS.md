@@ -1,26 +1,10 @@
 # WCAG Violations Report for Norgesbuss AS
 
-**Timestamp:** 2026-12-28T07:52:05.212Z
+**Timestamp:** 2026-12-28T12:32:50.849Z
 **URL:** [https://www.connectbus.no/](https://www.connectbus.no/)
-**Total Violations:** 4
+**Total Violations:** 3
 
 ## Violation Details
-
-### Frames must have an accessible name
-
-- **Impact:** serious
-- **Description:** Ensure <iframe> and <frame> elements have an accessible name
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright
-- **Tags:** cat.text-alternatives, wcag2a, wcag412, section508, section508.22.i, TTv5, TT12.d, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-2.1.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#\34 16652045039`
-  - **HTML:** `<iframe width="1" height="1" src="about:blank" id="416652045039" scrolling="no" marginwidth="0" marginheight="0" noresize="0" border="0" frameborder="0" framespacing="0" background="transparent" allowtransparency="allowTransparency" style=…`
-  - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
-
 
 ### Document should have one main landmark
 
@@ -29,16 +13,12 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
 - **Target:** `html`
   - **HTML:** `<html lang="no">`
-  - **Failure summary:** Fix all of the following: Document does not have a main landmark
-
-- **Target:** `#\34 16652045039, html`
-  - **HTML:** `<html><head></head><body marginwidth="0" marginheight="0"></body></html>`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 
@@ -49,16 +29,12 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
 - **Target:** `html`
   - **HTML:** `<html lang="no">`
-  - **Failure summary:** Fix all of the following: Page must have a level-one heading
-
-- **Target:** `#\34 16652045039, html`
-  - **HTML:** `<html><head></head><body marginwidth="0" marginheight="0"></body></html>`
   - **Failure summary:** Fix all of the following: Page must have a level-one heading
 
 
