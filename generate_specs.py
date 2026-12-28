@@ -1,9 +1,25 @@
 import json
 import os
+import re
 
-def create_spec_file(project_name, project_url):
-    # Convert spaces to underscores in filename
-    filename = f"{project_name.replace(' ', '_')}.spec.ts"
+def create_spec_file(project_name, project_url, used_filenames=None):
+    # Build a spec filename that is always a single path segment. Project
+    # names are free text and may contain "/" ("Deanu Gielda / Tana kommune"),
+    # which used to be written verbatim into tests/<name>.spec.ts and abort
+    # generation with FileNotFoundError. De-duplicate so two names can't
+    # overwrite each other's spec.
+    raw_stem = project_name.replace(' ', '_')
+    stem = re.sub(r'[/\<>:"|?*\x00-\x1f\\]', '_', raw_stem).strip('. ') or 'page'
+    if stem != raw_stem:
+        print(f"Note: sanitized filename for project {project_name!r} -> {stem!r}")
+    escaped_safe_name = stem.replace('\\', '\\\\').replace("'", "\\'")
+    filename = f"{stem}.spec.ts"
+    if used_filenames is not None:
+        suffix = 1
+        while filename.lower() in used_filenames:
+            suffix += 1
+            filename = f"{stem}-{suffix}.spec.ts"
+        used_filenames.add(filename.lower())
     
     # Escape single quotes and backslashes in project name for JavaScript strings
     escaped_project_name = project_name.replace('\\', '\\\\').replace("'", "\\'")
@@ -396,7 +412,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
 
             const failureReportPath = path.join(
                 outputDir,
-                `violations-{escaped_project_name}-${{timestamp}}-FAILED.json`
+                `violations-{escaped_safe_name}-${{timestamp}}-FAILED.json`
             );
 
             fs.writeFileSync(failureReportPath, JSON.stringify(failureReport, null, 2));
@@ -473,7 +489,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                   : 'Outage/error marker in short page body';
             const skippedReportPath = path.join(
                 outputDir,
-                `violations-{escaped_project_name}-${{timestamp}}-SKIPPED.json`
+                `violations-{escaped_safe_name}-${{timestamp}}-SKIPPED.json`
             );
 
             const skippedReport = {{
@@ -588,7 +604,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
 
         const filePath = path.join(
             outputDir,
-            `violations-{escaped_project_name}-${{timestamp}}-count-${{accessibilityResults.violations.length}}.json`
+            `violations-{escaped_safe_name}-${{timestamp}}-count-${{accessibilityResults.violations.length}}.json`
         );
 
         const report = {{
@@ -637,7 +653,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
 
         const fallbackReportPath = path.join(
             outputDir,
-            `violations-{escaped_project_name}-${{timestamp}}-FAILED.json`
+            `violations-{escaped_safe_name}-${{timestamp}}-FAILED.json`
         );
 
         const fallbackReport = {{
@@ -680,8 +696,9 @@ def main():
         projects = json.load(f)
 
     # Generate spec files for each project
+    used_filenames = set()
     for project in projects:
-        filename, content = create_spec_file(project['name'], project['baseURL'])
+        filename, content = create_spec_file(project['name'], project['baseURL'], used_filenames)
         file_path = os.path.join(tests_dir, filename)
 
         with open(file_path, 'w', encoding='utf-8') as f:
