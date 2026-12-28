@@ -208,25 +208,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                         // Stealth mode settings
                         locale: 'nb-NO',
                         timezoneId: 'Europe/Oslo',
-                        permissions: ['geolocation'],
-                        geolocation: {{ latitude: 59.9139, longitude: 10.7522 }}, // Oslo coordinates
-                        // Extra headers for better compatibility
-                        extraHTTPHeaders: {{
-                            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8',
-                            'Accept-Language': 'nb-NO,nb;q=0.9,no;q=0.8,nn;q=0.7,en-US;q=0.6,en;q=0.5',
-                            'Accept-Encoding': 'gzip, deflate, br',
-                            'Cache-Control': 'max-age=0',
-                            'Sec-Ch-Ua': '"Not_A Brand";v="8", "Chromium";v="120", "Google Chrome";v="120"',
-                            'Sec-Ch-Ua-Mobile': '?0',
-                            'Sec-Ch-Ua-Platform': '"Windows"',
-                            'Sec-Fetch-Dest': 'document',
-                            'Sec-Fetch-Mode': 'navigate',
-                            'Sec-Fetch-Site': 'none',
-                            'Sec-Fetch-User': '?1',
-                            'Upgrade-Insecure-Requests': '1'
-                        }}
                     }};
-                    
                     // Add mobile viewport for mobile user agent (only for Chromium-based browsers)
                     if (strategy.userAgent && strategy.userAgent.includes('iPhone') && strategy.browser === 'chromium') {{
                         contextOptions.viewport = {{ width: 390, height: 844 }}; // iPhone 14 Pro
@@ -294,13 +276,10 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                                 ) {{
                                     await route.abort();
                                 }} else {{
-                                    // Continue with modified headers for better compatibility
-                                    const headers = {{
-                                        ...request.headers(),
-                                        'Cache-Control': 'no-cache',
-                                        'Pragma': 'no-cache'
-                                    }};
-                                    await route.continue({{ headers }});
+                                    // Continue without touching headers: rewriting Cache-Control on the
+                                    // document request made Cloudflare challenge
+                                    // norwegian.com with a "Just a moment" page.
+                                    await route.continue();
                                 }}
                             }});
                         }} catch (routeError) {{
@@ -434,9 +413,47 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         console.log(`Browser used: ${{browserUsed}}`);
 
         // Skip outage/error pages so they do not affect score or streak.
-        const pageTitle = ((await currentPage.title()) || '').toLowerCase();
+        const pageStatus = typeof navigationStatus === 'number' ? navigationStatus : null;
+        const errorDocumentMarkers = [
+            'just a moment', 'attention required', 'captcha', 'cf-chl',
+            'access denied', 'forbidden', 'page not found', 'not found',
+            'method not allowed', 'too many requests', 'something went wrong',
+            'server error', 'bad gateway', 'gateway timeout', 'error 403',
+            'error 404', 'error 405', 'error 429', 'error 500', 'error 503'
+        ];
+        // Challenge titles are the reliable signal: the real norwegian.com
+        // page contains cf-chl / "enable javascript" strings in its scripts,
+        // so matching those in the body would reject a valid page.
+        const challengeTitleMarkers = [
+            'just a moment', 'attention required', 'cf-chl', 'captcha',
+            'cf-browser-verification'
+        ];
+        // A WAF can answer a 4xx with a JS-required interstitial or a
+        // challenge page before the real document arrives (norwegian.com
+        // does: 403 + a 2.8k shell, real 17k page after ~4s). Give error
+        // pages a bounded moment to settle, then judge.
+        let errorPageReal = false;
+        if (pageStatus !== null && pageStatus >= 400) {{
+            const waitStart = Date.now();
+            while (Date.now() - waitStart < 10000) {{
+                const maybeTitle = ((await currentPage.title().catch(() => '')) || '').toLowerCase();
+                const maybeBody = ((await currentPage.textContent('body')) || '').toLowerCase();
+                const settled = maybeTitle.trim()
+                    && !challengeTitleMarkers.some((marker) => maybeTitle.includes(marker))
+                    && maybeBody.length >= 8000;
+                if (settled) {{ errorPageReal = true; break; }}
+                await currentPage.waitForTimeout(300);
+            }}
+        }}
+        const pageTitle = ((await currentPage.title().catch(() => '')) || '').toLowerCase();
         const bodyText = ((await currentPage.textContent('body')) || '').toLowerCase();
-        const statusBasedSkip = typeof navigationStatus === 'number' && navigationStatus >= 400;
+        const looksLikeErrorDocument = errorDocumentMarkers.some((marker) => pageTitle.includes(marker))
+            || bodyText.length < 1500
+            || (pageStatus !== null && pageStatus >= 400 && !errorPageReal);
+        // A 403 can still carry the real app document (norwegian.com returns
+        // the homepage HTML with a 403), so scan it and keep the status in
+        // the report; other 4xx/5xx error documents stay skipped.
+        const statusBasedSkip = pageStatus !== null && pageStatus >= 400 && looksLikeErrorDocument;
         const outageMarkers = [
             'maintenance',
             'under maintenance',
@@ -614,6 +631,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
             total_violations: accessibilityResults.violations.length,
             browser_used: browserUsed,
             fallback_used: usingFallback,
+            http_status: pageStatus,
             violations: accessibilityResults.violations.map(violation => ({{
                 id: violation.id,
                 impact: violation.impact,
