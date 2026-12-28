@@ -454,7 +454,13 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
             'request blocked',
             'site is temporarily unavailable'
         ];
-        const markerBasedSkip = outageMarkers.some((marker) => pageTitle.includes(marker) || bodyText.includes(marker));
+        // Outage pages are small and/or say so in the <title>. Matching the
+        // whole body was wrong: full-size pages mention "maintenance" or
+        // "temporarily unavailable" in footers/widgets, which skipped 34
+        // healthy pages in the 2026-12-28 run (plantasjen.no among them).
+        const titleMarker = outageMarkers.some((marker) => pageTitle.includes(marker));
+        const bodyMarker = outageMarkers.some((marker) => bodyText.includes(marker));
+        const markerBasedSkip = titleMarker || (bodyMarker && bodyText.length < 1500);
 
         if (statusBasedSkip || markerBasedSkip) {{
             const timestamp = new Date().toISOString()
@@ -462,7 +468,9 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                 .replace(/\./g, '_');
             const skipReason = statusBasedSkip
                 ? `HTTP status ${{navigationStatus}}`
-                : 'Detected outage/error page marker in content';
+                : titleMarker
+                  ? 'Outage/error marker in page title'
+                  : 'Outage/error marker in short page body';
             const skippedReportPath = path.join(
                 outputDir,
                 `violations-{escaped_project_name}-${{timestamp}}-SKIPPED.json`
