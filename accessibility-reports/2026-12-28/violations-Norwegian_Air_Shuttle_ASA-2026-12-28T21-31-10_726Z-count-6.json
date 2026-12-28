@@ -1,0 +1,248 @@
+{
+  "project": "Norwegian Air Shuttle ASA",
+  "timestamp": "2026-12-28T21:31:10.726Z",
+  "url": "https://www.norwegian.com/",
+  "total_violations": 6,
+  "browser_used": "chromium",
+  "fallback_used": true,
+  "http_status": 403,
+  "violations": [
+    {
+      "id": "aria-conditional-attr",
+      "impact": "serious",
+      "description": "Ensure ARIA attributes are used as described in the specification of the element's role",
+      "help": "ARIA attributes must be used as specified for the element's role",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-conditional-attr?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<input id=\"ot-bnr-grp-id-C0001\" type=\"checkbox\" aria-checked=\"false\" disabled=\"true\" class=\"category-switch-handler\" name=\"ot-bnr-grp-id-C0001\" data-optanongroupid=\"C0001\" checked=\"\" aria-labelledby=\"ot-bnr-hdr-id-C0001\">",
+          "target": [
+            "#ot-bnr-grp-id-C0001"
+          ],
+          "failureSummary": "Fix all of the following:\n  Remove aria-checked, or set it to \"true\" to match the real checkbox state"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<span class=\"smartbanner__button__label\">View</span>",
+          "target": [
+            ".smartbanner__button__label"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.83 (foreground color: #1474fc, background color: #f3f3f3, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h4 class=\"ot-cat-header\" id=\"ot-bnr-hdr-id-C0001\">Strictly Necessary Cookies</h4>",
+          "target": [
+            "#ot-bnr-hdr-id-C0001"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 13,
+      "nodes": [
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/dk.svg\" alt=\"Danmark (Dansk)\" src=\"/Images/countries-flags/dk.svg\">",
+          "target": [
+            "img[data-src$=\"dk.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/de.svg\" alt=\"Deutschland (Deutsch)\" src=\"/Images/countries-flags/de.svg\">",
+          "target": [
+            "img[data-src$=\"de.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/es.svg\" alt=\"España (Español)\" src=\"/Images/countries-flags/es.svg\">",
+          "target": [
+            "img[data-src$=\"es.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/fi.svg\" alt=\"Finland (Suomi)\" src=\"/Images/countries-flags/fi.svg\">",
+          "target": [
+            "img[data-src$=\"fi.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/fr.svg\" alt=\"France (Français)\" src=\"/Images/countries-flags/fr.svg\">",
+          "target": [
+            "img[data-src$=\"fr.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/it.svg\" alt=\"Italia (Italiano)\" src=\"/Images/countries-flags/it.svg\">",
+          "target": [
+            "img[data-src$=\"it.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/nl.svg\" alt=\"Nederland (English)\" src=\"/Images/countries-flags/nl.svg\">",
+          "target": [
+            "img[data-src$=\"nl.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/no.svg\" alt=\"Norge (Norsk)\" src=\"/Images/countries-flags/no.svg\">",
+          "target": [
+            "img[data-src$=\"no.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/en.svg\" alt=\"Other countries (English)\" src=\"/Images/countries-flags/en.svg\">",
+          "target": [
+            "img[data-src$=\"en.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/pl.svg\" alt=\"Polska (Polski)\" src=\"/Images/countries-flags/pl.svg\">",
+          "target": [
+            "img[data-src$=\"pl.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/se.svg\" alt=\"Sverige (Svenska)\" src=\"/Images/countries-flags/se.svg\">",
+          "target": [
+            "img[data-src$=\"se.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/uk.svg\" alt=\"UK (English)\" src=\"/Images/countries-flags/uk.svg\">",
+          "target": [
+            "img[data-src$=\"uk.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        },
+        {
+          "html": "<img class=\"select-language__flag lazyloaded\" data-src=\"/Images/countries-flags/us.svg\" alt=\"US (English)\" src=\"/Images/countries-flags/us.svg\">",
+          "target": [
+            "img[data-src$=\"us.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a href=\"javascript:void();\" class=\"smartbanner__exit js_smartbanner__exit\"></a>",
+          "target": [
+            ".smartbanner__exit"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<div class=\"smartbanner smartbanner--ios js_smartbanner\">",
+          "target": [
+            ".smartbanner"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

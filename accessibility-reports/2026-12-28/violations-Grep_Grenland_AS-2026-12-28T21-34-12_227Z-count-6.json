@@ -1,0 +1,365 @@
+{
+  "project": "Grep Grenland AS",
+  "timestamp": "2026-12-28T21:34:12.227Z",
+  "url": "https://grepgrenland.no/",
+  "total_violations": 6,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 21,
+      "nodes": [
+        {
+          "html": "<span class=\"elementor-button-text\">SEND OSS EMAIL</span>",
+          "target": [
+            "a[href=\"mailto:post@grepgrenland.no\"] > .elementor-button-content-wrapper > .elementor-button-text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.64 (foreground color: #ffffff, background color: #1cb2a0, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<h6 class=\"elementor-heading-title elementor-size-default\">VIsste du at GREP</h6>",
+          "target": [
+            ".elementor-element-7ce3885 > .elementor-widget-container > h6"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #1cb2a0, background color: #f3f3f4, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<div class=\"elementor-heading-title elementor-size-default\">Vi har over hundre ordinært ansatte, flere hundre personer på varig tilrettelagt arbeid, og ikke minst ved fullt trykk på kvalifisering og formidling til arbeid for svært mange personer hvert år</div>",
+          "target": [
+            ".elementor-element-32032a1 > .elementor-widget-container > .elementor-heading-title.elementor-size-default"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tLeverer tre-emballasje til næringslivet. \nLager også rastebenker og sperrebukker \n\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-7d55130 > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tLokalisert på Engerfeltet i Porsgrunn. Leverer fruktkurver til bedriftsmarkedet i hele Grenland.\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-22e6aff > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tMarked Medier og kommunikasjon Lokalisert på Rødmyr. Leverer digitalisering av analoge formater, og driver videoproduksjon.​\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-afc249e > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tProduserer steintøy, porselen og glass, hovedsaklig til Preg interiør.\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-3809596 > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tLokalisert på Rødmyr i Skien. Produserer strikkevarer og andre tekstilprodukter, hovedsaklig for Preg interiør.\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-144e8b0 > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tLokalisert på Rødmyr i Skien. Produserer skilt, og lager trefjøler og andre treprodukter, hovedsaklig for Preg interiør.\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-1a53ee6 > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tLokalisert på Engerfeltet i Porsgrunn og på Eik i Bamble. Leverer serviceoppdrag innenfor blant annet gressklipping, rydding langs vei og forefallende vedlikeholdsoppdrag.\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-2f8a615 > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tLokalisert på Rødmyr i Skien. Utfører sikkerhetsmakulering med utkjøring og henting for bedriftskunder i hele Grenland.\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-622663a > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tLokalisert på Rødmyr i Skien. Leverer tjenester innen digitaltrykk, samt pakking, frankering og utsending av diverse trykksaker for kunder.\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-244970d > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tVår nettbutikk, hvor du kan kjøpe gave -og interiør produkter fra vår egen merkevare PREG<br>\nProdukter med merverdi\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-7210210 > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tGREP Vaskeri er et moderne vaskeri, som er spesialisert på arbeidstøy for industrien og en barrierelinje for arbeidstøy for laboratorier, helseinstitusjoner og hjemmehjelptjenesten.\t\t\t\t\t</p>",
+          "target": [
+            ".elementor-element-cd05069 > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.54 (foreground color: #7f7f90, background color: #f3f3f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<h5 class=\"elementor-heading-title elementor-size-default\">GREP Grenland AS</h5>",
+          "target": [
+            ".elementor-element-1a4d2715 > .elementor-widget-container > h5"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #1cb2a0, background color: #034047, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<h5 class=\"elementor-heading-title elementor-size-default\">Våre nettsider</h5>",
+          "target": [
+            ".elementor-element-446afa68 > .elementor-widget-container > h5"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #1cb2a0, background color: #034047, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<h5 class=\"elementor-heading-title elementor-size-default\">Kontakte oss</h5>",
+          "target": [
+            ".elementor-element-12e009c4 > .elementor-widget-container > h5"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #1cb2a0, background color: #034047, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span>\n\t\t\t\t\t\t\tEpost\t\t\t\t\t\t</span>",
+          "target": [
+            ".elementor-element-694110ab > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-title > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #1cb2a0, background color: #034047, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span>\n\t\t\t\t\t\t\tPost\t\t\t\t\t\t</span>",
+          "target": [
+            ".elementor-element-f57d8fb > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-title > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #1cb2a0, background color: #034047, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span>\n\t\t\t\t\t\t\tTelefon\t\t\t\t\t\t</span>",
+          "target": [
+            ".elementor-element-c5b31df > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-title > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #1cb2a0, background color: #034047, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span>\n\t\t\t\t\t\t\tHovedkontor\t\t\t\t\t\t</span>",
+          "target": [
+            ".elementor-element-bf2b993 > .elementor-widget-container > .elementor-icon-box-wrapper > .elementor-icon-box-content > .elementor-icon-box-title > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #1cb2a0, background color: #034047, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 7,
+      "nodes": [
+        {
+          "html": "<h6 class=\"elementor-heading-title elementor-size-default\">AFT - ARBEIDS FORBEREDENE TRENING</h6>",
+          "target": [
+            ".elementor-element-5a4ac5f > .elementor-widget-container > h6"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        },
+        {
+          "html": "<h6 class=\"elementor-heading-title elementor-size-default\">vI TILBYR EksPERTBISTAND</h6>",
+          "target": [
+            ".elementor-element-548f620 > .elementor-widget-container > h6"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        },
+        {
+          "html": "<h4 class=\"elementor-heading-title elementor-size-default\">grepfrukt.no</h4>",
+          "target": [
+            ".elementor-element-9686dfd > .elementor-widget-container > h4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        },
+        {
+          "html": "<h6 class=\"elementor-heading-title elementor-size-default\">VIsste du at GREP</h6>",
+          "target": [
+            ".elementor-element-7ce3885 > .elementor-widget-container > h6"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        },
+        {
+          "html": "<h6 class=\"elementor-heading-title elementor-size-default\">Vi er på utkikk etter utssalgsteder for PREG</h6>",
+          "target": [
+            ".elementor-element-939de85 > .elementor-widget-container > h6"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        },
+        {
+          "html": "<h6 class=\"elementor-heading-title elementor-size-default\">Vil du være med på å hjelpe mennesker ut i jobb?</h6>",
+          "target": [
+            ".elementor-element-2708b27 > .elementor-widget-container > h6"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        },
+        {
+          "html": "<h5 class=\"elementor-heading-title elementor-size-default\">GREP Grenland AS</h5>",
+          "target": [
+            ".elementor-element-1a4d2715 > .elementor-widget-container > h5"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<a href=\"https://grepgrenland.no/\">",
+          "target": [
+            "a[href$=\"grepgrenland.no/\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"http://grepgrenland.no\">",
+          "target": [
+            ".elementor-widget-container > a[href$=\"grepgrenland.no\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a class=\"skip-link screen-reader-text\" href=\"#content\">Skip to content</a>",
+          "target": [
+            ".skip-link"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    },
+    {
+      "id": "role-img-alt",
+      "impact": "serious",
+      "description": "Ensure [role=\"img\"] and [role=\"image\"] elements have alternative text",
+      "help": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<div class=\"elementor-cta__bg elementor-bg\" style=\"background-image: url();\" role=\"img\" aria-label=\"\"></div>",
+          "target": [
+            ".elementor-element-e52d137 > .elementor-widget-container > .elementor-cta > .elementor-cta__bg-wrapper > .elementor-cta__bg.elementor-bg[role=\"img\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<div class=\"elementor-cta__bg elementor-bg\" style=\"background-image: url();\" role=\"img\" aria-label=\"\"></div>",
+          "target": [
+            ".elementor-element-bafb2ef > .elementor-widget-container > .elementor-cta > .elementor-cta__bg-wrapper > .elementor-cta__bg.elementor-bg[role=\"img\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "tabindex",
+      "impact": "serious",
+      "description": "Ensure tabindex attribute values are not greater than 0",
+      "help": "Elements should not have tabindex greater than zero",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a id=\"pojo-a11y-skip-content\" class=\"pojo-skip-link pojo-skip-content\" tabindex=\"1\" accesskey=\"s\" href=\"#content\">Skip to content</a>",
+          "target": [
+            "#pojo-a11y-skip-content"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+        }
+      ]
+    }
+  ]
+}

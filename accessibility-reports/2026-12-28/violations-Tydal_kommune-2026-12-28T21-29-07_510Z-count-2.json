@@ -1,0 +1,181 @@
+{
+  "project": "Tydal kommune",
+  "timestamp": "2026-12-28T21:29:07.510Z",
+  "url": "https://www.tydal.kommune.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<a href=\"https://nb-no.facebook.com/tydalkommune/\" data-id=\"2017\" class=\"menyelement_1 external-link external\"><span><span class=\"img\"></span><span class=\"text\">Følg oss på Facebook</span></span></a>",
+          "target": [
+            "a[data-id=\"2017\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.instagram.com/tydalkommune/?hl=nb\" data-id=\"2022\" class=\"menyelement_2 external-link external\"><span><span class=\"img\"></span><span class=\"text\">Følg oss på Instagram</span></span></a>",
+          "target": [
+            "a[data-id=\"2022\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 16,
+      "nodes": [
+        {
+          "html": "<input name=\"ctl00$ctl00$ctl00$in...\" type=\"text\" id=\"ctl00_ctl00_ctl00_in...\" class=\"js-liten-trigger-sea...\" aria-label=\"Søketekst\" placeholder=\"Hva kan vi hjelpe de...\" style=\"width:610;\" data-handled=\"true\" autocomplete=\"off\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl01_WebpartId_318_WebpartId_318_txtSearch"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPart frontpage__service-menu-shortcuts accessible-title frontpage__service-menu--lower\" id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_319\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_319"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel first\"><a href=\"https://www.tydal.kommune.no/tjenester/oppvekst-og-familie/\" data-id=\"96037\" class=\"menyelement_1\"><span><span class=\"img\"></span><span class=\"text\">Oppvekst og familie</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_320 > .webPartInnhold > .vListe > .first.toplevel"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\">Helse og omsorg</span>",
+          "target": [
+            "a[data-id=\"455\"] > span > .text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\">Kultur, idrett og fritid</span>",
+          "target": [
+            "a[data-id=\"458\"] > span > .text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\">Næring</span>",
+          "target": [
+            ".menyelement_4 > span > .text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\">Plan, bygg og eiendom</span>",
+          "target": [
+            ".menyelement_5 > span > .text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<li class=\"toplevel last\"><a href=\"https://www.tydal.kommune.no/tjenester/selvbetjening/kommunens-digitale-selvbetjentlosninger/\" data-id=\"97619\" class=\"menyelement_6\"><span><span class=\"img\"></span><span class=\"text\">Selvbetjent</span></span></a></li>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_320 > .webPartInnhold > .vListe > .last.toplevel"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPart view-all--services\" id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_321\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_321"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span>Aktuelt i kommunen</span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl03_WebpartId_322 > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<ul>",
+          "target": [
+            ".articles-in-category > ul"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPartBunnLink\">\n            <a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl03_WebpartId_322_WebpartId_322_hlLinkAlle\" class=\"MargLink\" href=\"/aktuelt/\">Se flere aktuelle saker</a>\n        </div>",
+          "target": [
+            ".webPartBunnLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"bottom-boxes\">",
+          "target": [
+            ".bottom-boxes"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"footer-sole\">",
+          "target": [
+            ".footer-sole"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<audio id=\"vfact_testaudio\" controls=\"\"> not supported</audio>",
+          "target": [
+            "#vFact_audioFrame",
+            "#vfact_testaudio"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h1>Her er framen</h1>",
+          "target": [
+            "#vFact_audioFrame",
+            "h1"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

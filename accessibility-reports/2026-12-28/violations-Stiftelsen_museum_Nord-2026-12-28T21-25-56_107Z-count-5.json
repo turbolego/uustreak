@@ -1,0 +1,164 @@
+{
+  "project": "Stiftelsen museum Nord",
+  "timestamp": "2026-12-28T21:25:56.107Z",
+  "url": "https://www.museumnord.no/",
+  "total_violations": 5,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "aria-valid-attr",
+      "impact": "critical",
+      "description": "Ensure attributes that begin with aria- are valid ARIA attributes",
+      "help": "ARIA attributes must conform to valid names",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "violation_count": 4,
+      "nodes": [
+        {
+          "html": "<a href=\"https://www.museumnord.no/historier/den-norrone-pil-og-bue/\" title=\"Den norrøne pil og bue\" class=\"wp-block-button__link has-blue-primary-background-color\" aria-link=\"Les mer om Den norrøne pil og bue\">Les mer</a>",
+          "target": [
+            "a[title=\"Den norrøne pil og bue\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Invalid ARIA attribute name: aria-link"
+        },
+        {
+          "html": "<a href=\"https://www.museumnord.no/historier/fiske-og-sjofangst/\" title=\"Fiske og sjøfangst i vikingtid\" class=\"wp-block-button__link has-blue-primary-background-color\" aria-link=\"Les mer om Fiske og sjøfangst i vikingtid\">Les mer</a>",
+          "target": [
+            "a[title=\"Fiske og sjøfangst i vikingtid\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Invalid ARIA attribute name: aria-link"
+        },
+        {
+          "html": "<a href=\"https://www.museumnord.no/utstilling/handverkere/\" title=\"Høvdinghuset\" class=\"wp-block-button__link has-blue-primary-background-color\" aria-link=\"Les mer om Høvdinghuset\">Les mer</a>",
+          "target": [
+            "a[title=\"Høvdinghuset\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Invalid ARIA attribute name: aria-link"
+        },
+        {
+          "html": "<a href=\"https://www.museumnord.no/utstilling/maltider-pa-vikingers-vis/\" title=\"Måltider på vikingers vis\" class=\"wp-block-button__link has-blue-primary-background-color\" aria-link=\"Les mer om Måltider på vikingers vis\">Les mer</a>",
+          "target": [
+            "a[title=\"Måltider på vikingers vis\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Invalid ARIA attribute name: aria-link"
+        }
+      ]
+    },
+    {
+      "id": "button-name",
+      "impact": "critical",
+      "description": "Ensure buttons have discernible text",
+      "help": "Buttons must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<button class=\"menu-toggle\" id=\"header-menu-toggle\" aria-controls=\"primary-menu\" aria-expanded=\"false\"> <span class=\"hamburger\"></span> </button>",
+          "target": [
+            "#header-menu-toggle"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h5 class=\"mb-0\">Utvalgte historier</h5>",
+          "target": [
+            ".white > .d-flex.align-items-center.w-75 > h5"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a class=\"skip-link screen-reader-text\" href=\"#primary\">Skip to content</a>",
+          "target": [
+            ".skip-link"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    },
+    {
+      "id": "role-img-alt",
+      "impact": "serious",
+      "description": "Ensure [role=\"img\"] and [role=\"image\"] elements have alternative text",
+      "help": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<div class=\"block-16x9 card-img-top\" style=\"background: url('https://www.museumnord.no/wp-content/uploads/2021/05/Meals-450x157.jpg') no-repeat center center; background-size: cover;\" aria-label=\"\" role=\"img\"><div class=\"content\"></div></div>",
+          "target": [
+            "div[aria-label=\"\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    }
+  ]
+}

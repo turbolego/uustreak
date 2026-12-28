@@ -1,0 +1,128 @@
+{
+  "project": "Folkehallene IKS",
+  "timestamp": "2026-12-28T21:32:24.043Z",
+  "url": "https://folkehallene.no/",
+  "total_violations": 3,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "aria-allowed-role",
+      "impact": "minor",
+      "description": "Ensure role attribute has an appropriate value for the element",
+      "help": "ARIA role should be appropriate for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<video class=\"elementor-background-video-hosted\" role=\"presentation\" autoplay=\"\" muted=\"\" playsinline=\"\" loop=\"\" src=\"https://folkehallene.no/wp-content/uploads/2026/02/Web-Video_nadja_uten-efab.mp4\" style=\"width: 1280px; height: 720px;\"></video>",
+          "target": [
+            "video"
+          ],
+          "failureSummary": "Fix any of the following:\n  ARIA role presentation is not allowed for given element"
+        }
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://folkekortet.folkehallene.no/\" aria-label=\"Bestill Folkekortet\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Bestill nå</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>",
+          "target": [
+            "a[aria-label=\"Bestill Folkekortet\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "nested-interactive",
+      "impact": "serious",
+      "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+      "help": "Interactive controls must not be nested",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "violation_count": 7,
+      "nodes": [
+        {
+          "html": "<div class=\"jet-mega-menu-item__inner\" role=\"button\" tabindex=\"0\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-label=\"Besøk oss\">",
+          "target": [
+            "#jet-mega-menu-item-1815 > .jet-mega-menu-item__inner[aria-label=\"Besøk oss\"][aria-haspopup=\"true\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        },
+        {
+          "html": "<div class=\"jet-mega-menu-item__inner\" role=\"button\" tabindex=\"0\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-label=\"Idrettslag\">",
+          "target": [
+            "#jet-mega-menu-item-1816 > .jet-mega-menu-item__inner[aria-label=\"Idrettslag\"][aria-haspopup=\"true\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        },
+        {
+          "html": "<div class=\"jet-mega-menu-item__inner\" role=\"button\" tabindex=\"0\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-label=\"Skole & barnehage\">",
+          "target": [
+            "#jet-mega-menu-item-1817 > .jet-mega-menu-item__inner[aria-label=\"Skole & barnehage\"][aria-haspopup=\"true\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        },
+        {
+          "html": "<div class=\"jet-mega-menu-item__inner\" role=\"button\" tabindex=\"0\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-label=\"Bedrift\">",
+          "target": [
+            "#jet-mega-menu-item-1818 > .jet-mega-menu-item__inner[aria-label=\"Bedrift\"][aria-haspopup=\"true\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        },
+        {
+          "html": "<div class=\"jet-mega-menu-item__inner\" role=\"button\" tabindex=\"0\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-label=\"Arrangement\">",
+          "target": [
+            "#jet-mega-menu-item-1819 > .jet-mega-menu-item__inner[aria-label=\"Arrangement\"][aria-haspopup=\"true\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        },
+        {
+          "html": "<div class=\"jet-mega-menu-item__inner\" role=\"button\" tabindex=\"0\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-label=\"Om oss\">",
+          "target": [
+            "#jet-mega-menu-item-1821 > .jet-mega-menu-item__inner[aria-label=\"Om oss\"][aria-haspopup=\"true\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        },
+        {
+          "html": "<div class=\"jet-mega-menu-item__inner\" role=\"button\" tabindex=\"0\" aria-haspopup=\"true\" aria-expanded=\"false\" aria-label=\"Kontakt\">",
+          "target": [
+            "#jet-mega-menu-item-3778 > .jet-mega-menu-item__inner[aria-label=\"Kontakt\"][aria-haspopup=\"true\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        }
+      ]
+    }
+  ]
+}
