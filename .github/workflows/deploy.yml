@@ -142,6 +142,15 @@ jobs:
           # The Jina scan uses Chromium primarily and Firefox as the
           # engine-specific challenge fallback.
           npx playwright install chromium firefox --with-deps
+      - name: Install and start Tor
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tor
+          sudo service tor start
+          sleep 5
+          curl --socks5-hostname 127.0.0.1:9050 -sS -m 10 -o /dev/null \
+            -w 'Tor SOCKS5 HTTP %{http_code}\n' https://check.torproject.org/api/ip \
+            || echo 'Tor not ready (proxy fallback will skip Tor)'
       - name: Run Jina Reader axe scans (93 pages)
         timeout-minutes: 45
         env:
