@@ -1,0 +1,163 @@
+{
+  "project": "Fjordhagen AS",
+  "timestamp": "2026-12-28T09:12:23.008Z",
+  "url": "https://fjordhagen.com/",
+  "total_violations": 3,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 11,
+      "nodes": [
+        {
+          "html": "<span class=\"fusion-date\">12</span>",
+          "target": [
+            "#blog-1-post-1505 > .fusion-date-and-formats > .fusion-date-box.updated > .fusion-date"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.62 (foreground color: #ffffff, background color: #03a9f4, font size: 21.8pt (29px), font weight: bold). Expected contrast ratio of 3:1"
+        },
+        {
+          "html": "<span class=\"fusion-month-year\">02, 2025</span>",
+          "target": [
+            "#blog-1-post-1505 > .fusion-date-and-formats > .fusion-date-box.updated > .fusion-month-year"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.62 (foreground color: #ffffff, background color: #03a9f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://fjordhagen.com/kva-er-fjord-naeringsforum/\">Kva er Fjord Næringsforum?</a>",
+          "target": [
+            "#blog-1-post-1505 > .fusion-post-content.post-content > .blog-shortcode-post-title[data-fontsize=\"18\"][data-lineheight=\"27px\"] > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.62 (foreground color: #03a9f4, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span class=\"fusion-date\">16</span>",
+          "target": [
+            "#blog-1-post-1490 > .fusion-date-and-formats > .fusion-date-box.updated > .fusion-date"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.62 (foreground color: #ffffff, background color: #03a9f4, font size: 21.8pt (29px), font weight: bold). Expected contrast ratio of 3:1"
+        },
+        {
+          "html": "<span class=\"fusion-month-year\">10, 2024</span>",
+          "target": [
+            "#blog-1-post-1490 > .fusion-date-and-formats > .fusion-date-box.updated > .fusion-month-year"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.62 (foreground color: #ffffff, background color: #03a9f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://fjordhagen.com/garden-som-ressurs/\">Garden som ressurs</a>",
+          "target": [
+            "#blog-1-post-1490 > .fusion-post-content.post-content > .blog-shortcode-post-title[data-fontsize=\"18\"][data-lineheight=\"27px\"] > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.62 (foreground color: #03a9f4, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span class=\"fusion-month-year\">06, 2024</span>",
+          "target": [
+            "#blog-1-post-1446 > .fusion-date-and-formats > .fusion-date-box.updated > .fusion-month-year"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.62 (foreground color: #ffffff, background color: #03a9f4, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://fjordhagen.com/starte-bedrift-med-grundertenesta-hoppid-no/\">Starte bedrift med gründertenesta hoppid.no</a>",
+          "target": [
+            "#blog-1-post-1446 > .fusion-post-content.post-content > .blog-shortcode-post-title[data-fontsize=\"18\"][data-lineheight=\"27px\"] > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.62 (foreground color: #03a9f4, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span class=\"post-date\">12. februar 2025</span>",
+          "target": [
+            "li:nth-child(1) > .post-date"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #8c8989, background color: #363839, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span class=\"post-date\">16. oktober 2024</span>",
+          "target": [
+            "li:nth-child(2) > .post-date"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #8c8989, background color: #363839, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span class=\"post-date\">7. juni 2024</span>",
+          "target": [
+            "li:nth-child(3) > .post-date"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #8c8989, background color: #363839, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h4 class=\"widget-title fusion-responsive-typography-calculated\" data-fontsize=\"13\" data-lineheight=\"19.5px\" style=\"--fontSize: 13; line-height: 1.5; --minFontSize: 13;\">Kontakt oss</h4>",
+          "target": [
+            "#contact_info-widget-2 > h4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a href=\"#\" class=\"fusion-close-search\"></a>",
+          "target": [
+            ".fusion-close-search"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    }
+  ]
+}

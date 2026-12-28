@@ -1,0 +1,171 @@
+{
+  "project": "Vågar Produkter AS",
+  "timestamp": "2026-12-28T09:11:37.627Z",
+  "url": "https://www.vagar-produkter.no/",
+  "total_violations": 5,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 6,
+      "nodes": [
+        {
+          "html": "<a href=\"#\" aria-label=\"åpne/lukke meny\" class=\"elementor-item elementor-item-anchor has-submenu\" role=\"link\" id=\"sm-17984490938879006-1\" aria-haspopup=\"true\" aria-controls=\"sm-17984490938879006-2\" aria-expanded=\"false\">",
+          "target": [
+            "#sm-17984490938879006-1"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a href=\"#\" aria-label=\"åpne/lukke meny\" class=\"elementor-item elementor-item-anchor has-submenu\" role=\"link\" id=\"sm-17984490938879006-3\" aria-haspopup=\"true\" aria-controls=\"sm-17984490938879006-4\" aria-expanded=\"false\">",
+          "target": [
+            "#sm-17984490938879006-3"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a href=\"#\" aria-label=\"åpne/lukke meny\" class=\"elementor-item elementor-item-anchor has-submenu\" role=\"link\" id=\"sm-17984490938879006-5\" aria-haspopup=\"true\" aria-controls=\"sm-17984490938879006-6\" aria-expanded=\"false\">",
+          "target": [
+            "#sm-17984490938879006-5"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a href=\"#\" aria-label=\"åpne/lukke meny\" class=\"elementor-item elementor-item-anchor has-submenu\" role=\"link\" id=\"sm-17984490938879006-7\" aria-haspopup=\"true\" aria-controls=\"sm-17984490938879006-8\" aria-expanded=\"false\">",
+          "target": [
+            "#sm-17984490938879006-7"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a href=\"#\" aria-label=\"åpne/lukke meny\" class=\"elementor-item elementor-item-anchor has-submenu\" role=\"link\" id=\"sm-17984490938879006-9\" aria-haspopup=\"true\" aria-controls=\"sm-17984490938879006-10\" aria-expanded=\"false\">",
+          "target": [
+            "#sm-17984490938879006-9"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a href=\"https://www.auroraborealis.no/\" target=\"_blank\" rel=\"noopener\" aria-label=\"new tab\" role=\"link\">AuroraBorealis.no</a>",
+          "target": [
+            "a[href$=\"auroraborealis.no/\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "link-in-text-block",
+      "impact": "serious",
+      "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+      "help": "Links must be distinguishable without relying on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2a",
+        "wcag141",
+        "TTv5",
+        "TT13.a",
+        "EN-301-549",
+        "EN-9.1.4.1",
+        "RGAAv4",
+        "RGAA-10.6.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a href=\"https://www.auroraborealis.no/\" target=\"_blank\" rel=\"noopener\" aria-label=\"new tab\" role=\"link\">AuroraBorealis.no</a>",
+          "target": [
+            "a[href$=\"auroraborealis.no/\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 2.33:1 with the surrounding text. (Minimum contrast is 3:1, link text: #0064de, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        }
+      ]
+    },
+    {
+      "id": "nested-interactive",
+      "impact": "serious",
+      "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+      "help": "Interactive controls must not be nested",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<div class=\"elementor-element el...\" data-id=\"ecc65fd\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{\"full_width\":\"stret...\" role=\"button\" data-widget_type=\"nav-menu.default\">",
+          "target": [
+            ".elementor-sticky--active > .elementor-container.elementor-column-gap-default > .elementor-col-66.elementor-element-01100aa[data-id=\"01100aa\"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-ecc65fd.ecs-toggle-align-right.elementor-nav-menu--stretch"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a class=\"skip-link screen-reader-text\" href=\"#content\" role=\"link\">Skip to content</a>",
+          "target": [
+            ".skip-link"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    },
+    {
+      "id": "tabindex",
+      "impact": "serious",
+      "description": "Ensure tabindex attribute values are not greater than 0",
+      "help": "Elements should not have tabindex greater than zero",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a id=\"pojo-a11y-skip-content\" class=\"pojo-skip-link pojo-skip-content\" tabindex=\"1\" accesskey=\"s\" href=\"#content\" role=\"link\">Hopp rett ned til innholdet</a>",
+          "target": [
+            "#pojo-a11y-skip-content"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "project": "Øvre eiker kommune",
+  "timestamp": "2026-12-28T09:14:10.583Z",
+  "url": "https://ovre-eiker.kommune.no/",
+  "total_violations": 1,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img alt=\"Øvre Eiker kommune\" src=\"/handlers/bv.ashx/i72bf66cf-713f-4fe4-a131-acfb1aed1305/ovre-eiker-logo.svg\">",
+          "target": [
+            "img[alt=\"Øvre Eiker kommune\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    }
+  ]
+}

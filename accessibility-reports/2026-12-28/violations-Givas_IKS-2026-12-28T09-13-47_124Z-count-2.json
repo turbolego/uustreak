@@ -1,0 +1,141 @@
+{
+  "project": "Givas IKS",
+  "timestamp": "2026-12-28T09:13:47.124Z",
+  "url": "https://givas.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<h6 class=\"elementor-heading-title elementor-size-default\">Kokevarselet for Bruvegen og Refset er opphevet!</h6>",
+          "target": [
+            ".jet-listing-dynamic-post-3367.jet-listing-grid__item[data-post-id=\"3367\"] > .jet-engine-listing-overlay-wrap > .elementor-300[data-elementor-id=\"300\"][data-elementor-type=\"jet-listing-items\"] > .elementor-element-4c30b80.e-transform[data-id=\"4c30b80\"] > .e-con-inner > .elementor-element-46c2abb.e-con-full[data-id=\"46c2abb\"] > .elementor-element-078e2a2.elementor-widget-heading[data-id=\"078e2a2\"] > h6"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        },
+        {
+          "html": "<h6 class=\"elementor-heading-title elementor-size-default\">Mokalenga</h6>",
+          "target": [
+            ".jet-listing-dynamic-post-3358 > .jet-engine-listing-overlay-wrap > .elementor-130[data-elementor-id=\"130\"][data-elementor-type=\"jet-listing-items\"] > .elementor-element-490c794.e-parent[data-id=\"490c794\"] > .e-con-inner > .elementor-element-db559b7.e-con-full[data-id=\"db559b7\"] > .elementor-element-9f66259.elementor-widget-heading[data-id=\"9f66259\"] > h6"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 11,
+      "nodes": [
+        {
+          "html": "<a class=\"elementor-element elementor-element-789aaef e-con-full e-flex e-con e-child\" data-id=\"789aaef\" data-element_type=\"container\" data-e-type=\"container\" href=\"https://givas.no\">",
+          "target": [
+            ".elementor-element-789aaef"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://givas.no/driftsmeldinger/na-vannledningsbrudd-grue-kommune/\" class=\"jet-engine-listing-overlay-link\"></a>",
+          "target": [
+            ".grid-col-desk-1 > .jet-listing-dynamic-post-3367.jet-listing-grid__item[data-post-id=\"3367\"] > .jet-engine-listing-overlay-wrap > .jet-engine-listing-overlay-link"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://givas.no/driftsmeldinger/julen2026/\" class=\"jet-engine-listing-overlay-link\"></a>",
+          "target": [
+            ".grid-col-desk-1 > .jet-listing-dynamic-post-3366.jet-listing-grid__item[data-post-id=\"3366\"] > .jet-engine-listing-overlay-wrap > .jet-engine-listing-overlay-link"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://givas.no/driftsmeldinger/na-vannledningsbrudd-grue-kommune/\" class=\"jet-engine-listing-overlay-link\"></a>",
+          "target": [
+            ".grid-col-desk-2 > .jet-listing-dynamic-post-3367.jet-listing-grid__item[data-post-id=\"3367\"] > .jet-engine-listing-overlay-wrap > .jet-engine-listing-overlay-link"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://givas.no/driftsmeldinger/julen2026/\" class=\"jet-engine-listing-overlay-link\"></a>",
+          "target": [
+            ".grid-col-desk-2 > .jet-listing-dynamic-post-3366.jet-listing-grid__item[data-post-id=\"3366\"] > .jet-engine-listing-overlay-wrap > .jet-engine-listing-overlay-link"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://givas.no/prosjekt/mokalenga/\" class=\"jet-engine-listing-overlay-link\"></a>",
+          "target": [
+            ".jet-listing-dynamic-post-3358 > .jet-engine-listing-overlay-wrap > .jet-engine-listing-overlay-link"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://givas.no/prosjekt/sollia-ny-vann-og-avlopsledning-med-tilhorende-overvannsledning/\" class=\"jet-engine-listing-overlay-link\"></a>",
+          "target": [
+            ".jet-listing-dynamic-post-3304 > .jet-engine-listing-overlay-wrap > .jet-engine-listing-overlay-link"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://givas.no/prosjekt/trygves-stokkes-veg/\" class=\"jet-engine-listing-overlay-link\"></a>",
+          "target": [
+            ".jet-listing-dynamic-post-3284 > .jet-engine-listing-overlay-wrap > .jet-engine-listing-overlay-link"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"elementor-icon\" href=\"https://www.facebook.com/givas.no\" target=\"_blank\">",
+          "target": [
+            ".elementor-element-e701026 > .elementor-icon-wrapper > .elementor-icon[target=\"_blank\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"elementor-icon\" href=\"https://no.linkedin.com/company/givas-iks\" target=\"_blank\">",
+          "target": [
+            ".elementor-element-8418290 > .elementor-icon-wrapper > .elementor-icon[target=\"_blank\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"elementor-icon\" href=\"https://www.instagram.com/givasiks/\" target=\"_blank\">",
+          "target": [
+            ".elementor-element-5fcedaf > .elementor-icon-wrapper > .elementor-icon[target=\"_blank\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    }
+  ]
+}
