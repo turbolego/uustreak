@@ -531,7 +531,15 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
             'web server is down',
             'ddos protection',
             'request blocked',
-            'site is temporarily unavailable'
+            'site is temporarily unavailable',
+            'website parked',
+            'domain parked',
+            'this domain is parked',
+            'parked domain',
+            'domain for sale',
+            'this domain may be for sale',
+            'buy this domain',
+            'parked free'
         ];
         // Outage pages are small and/or say so in the <title>. Matching the
         // whole body was wrong: full-size pages mention "maintenance" or
