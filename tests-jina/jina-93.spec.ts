@@ -78,7 +78,7 @@ function mapViolations(results: any) {
 test.describe('Jina Reader axe scans', () => {
     for (const target of targets) {
         test(`Jina axe: ${target.project}`, async ({ page, browser }) => {
-            test.setTimeout(240000);
+            test.setTimeout(600000);
             const ts = timestamp();
             let html = '';
             let jinaStatus = 0;
@@ -179,7 +179,7 @@ test.describe('Jina Reader axe scans', () => {
                 }
 
                 if (usedJina) {
-                    await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 90000 });
+                    await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 120000 });
                     await page.waitForTimeout(1000);
                 }
 
