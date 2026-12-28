@@ -1,0 +1,1214 @@
+{
+  "project": "Stiftelsen Kunstsilo",
+  "timestamp": "2026-12-28T23:07:24.423Z",
+  "url": "https://www.kunstsilo.no/no",
+  "total_violations": 7,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "button-name",
+      "impact": "critical",
+      "description": "Ensure buttons have discernible text",
+      "help": "Buttons must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "violation_count": 9,
+      "nodes": [
+        {
+          "html": "<button><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"carbon:arrow-left\" style=\"--size: 24px;\"></iconify-icon></button>",
+          "target": [
+            ".nav-arrows.svelte-3hjgby.start > button:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<button><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"carbon:arrow-right\" style=\"--size: 24px;\"></iconify-icon></button>",
+          "target": [
+            ".nav-arrows.svelte-3hjgby.start > button:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<button><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"carbon:arrow-left\" style=\"--size: 24px;\"></iconify-icon></button>",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .desktop-only.center.max-width-center > .end.nav-arrows.svelte-3hjgby > button:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<button><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"carbon:arrow-right\" style=\"--size: 24px;\"></iconify-icon></button>",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .desktop-only.center.max-width-center > .end.nav-arrows.svelte-3hjgby > button:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<button><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"carbon:arrow-left\" style=\"--size: 24px;\"></iconify-icon></button>",
+          "target": [
+            ".freeHeight > div > .slideshow.svelte-1fqw7yp > .desktop-only.center.max-width-center > .end.nav-arrows.svelte-3hjgby > button:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<button><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"carbon:arrow-right\" style=\"--size: 24px;\"></iconify-icon></button>",
+          "target": [
+            ".freeHeight > div > .slideshow.svelte-1fqw7yp > .desktop-only.center.max-width-center > .end.nav-arrows.svelte-3hjgby > button:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<button><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"carbon:arrow-left\" style=\"--size: 24px;\"></iconify-icon></button>",
+          "target": [
+            "section:nth-child(9) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .desktop-only.center.max-width-center > .end.nav-arrows.svelte-3hjgby > button:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<button><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"carbon:arrow-right\" style=\"--size: 24px;\"></iconify-icon></button>",
+          "target": [
+            "section:nth-child(9) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .desktop-only.center.max-width-center > .end.nav-arrows.svelte-3hjgby > button:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<button class=\"svelte-c2emmv\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"carbon:search\" style=\"--size: 24px;\"></iconify-icon></button>",
+          "target": [
+            ".svelte-c2emmv:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 5,
+      "nodes": [
+        {
+          "html": "<figcaption class=\"attribution svelte-vx171c\">  Franciska Clausen, Contrastes des formes, 1927. Tangen-samlingen. ©Franciska Clausen/BONO</figcaption>",
+          "target": [
+            "figure:nth-child(1) > figcaption"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<figcaption class=\"attribution svelte-vx171c\">  Reidar Aulie, Tivoli, 1935. Tangen-samlingen. ©Reidar Aulie/BONO</figcaption>",
+          "target": [
+            "figure:nth-child(2) > figcaption"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<figcaption class=\"attribution svelte-vx171c\">  Grete Helland-Hansen Nash, Seremonikar, 1990. Kunstsilo / Sørlandssamlingen © Grete Helland-Hansen Nash / BONO</figcaption>",
+          "target": [
+            "figure:nth-child(3) > figcaption"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<figcaption class=\"attribution svelte-vx171c\">  Adolph Tidemand, Nød, 1874. Christianssands Billedgalleris samling.</figcaption>",
+          "target": [
+            "figure:nth-child(4) > figcaption"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<figcaption class=\"attribution svelte-vx171c\">  Per Kleiva, Den amerikanske angsten, 1971. Tangen-samlingen. ©Per Kleiva/Bono</figcaption>",
+          "target": [
+            "figure:nth-child(6) > figcaption"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "frame-title",
+      "impact": "serious",
+      "description": "Ensure <iframe> and <frame> elements have an accessible name",
+      "help": "Frames must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.i",
+        "TTv5",
+        "TT12.d",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-2.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<iframe width=\"1\" height=\"1\" src=\"about:blank\" id=\"945620417958\" scrolling=\"no\" marginwidth=\"0\" marginheight=\"0\" noresize=\"0\" border=\"0\" frameborder=\"0\" framespacing=\"0\" background=\"transparent\" allowtransparency=\"allowTransparency\" style=\"position:absolute;top:-10px;left:-10px\"></iframe>",
+          "target": [
+            "#\\39 45620417958"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "violation_count": 44,
+      "nodes": [
+        {
+          "html": "<img src=\"https://cdn.kunstsilo.no/images/huq8coe7/production/551834ef130a462772bedc29557bc21eb42c2256-800x1067.jpg?rect=0,259,800,550&amp;w=480&amp;h=330&amp;q=80&amp;fit=max&amp;auto=format\" rounded=\"true\">",
+          "target": [
+            ".active.svelte-15h5nnv.image > img[rounded=\"true\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img src=\"https://cdn.kunstsilo.no/images/huq8coe7/production/b0fb7f8f24cecb210eb82e2e9f46a9968e319dc4-1280x1279.jpg?rect=0,200,1280,880&amp;w=480&amp;h=330&amp;q=80&amp;fit=max&amp;auto=format\" rounded=\"true\">",
+          "target": [
+            ".svelte-15h5nnv.image:nth-child(2) > img[rounded=\"true\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img src=\"https://cdn.kunstsilo.no/images/huq8coe7/production/554986c7c7a134d100f0571f33e6e845584cbd5d-3750x5000.jpg?rect=0,1211,3750,2578&amp;w=480&amp;h=330&amp;q=80&amp;fit=max&amp;auto=format\" rounded=\"true\">",
+          "target": [
+            ".svelte-15h5nnv.image:nth-child(3) > img[rounded=\"true\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".active.svelte-17ao828.auto > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(2) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(3) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(5) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(6) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(7) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(8) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(9) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-width: 1200px) 50vw, (max-width: 2500px) 30vw, 726px\" width=\"3200\" height=\"4570\" src=\"https://cdn.kunstsilo.no/images/huq8coe7/production/0c3841887e423c309ee7a01a2dc8f21d2ddb752c-4748x6781.jpg?w=3200&h=4570&q=80&fit=max&auto=format\" loading=\"lazy\" class=\"contain svelte-1hgrpgp\">",
+          "target": [
+            "img[height=\"4570\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-width: 1200px) 50vw, (max-width: 2500px) 30vw, 726px\" width=\"3200\" height=\"2448\" src=\"https://cdn.kunstsilo.no/images/huq8coe7/production/e3aabdfdcc74e36b899a95b7229690268a564670-3660x2800.tif?w=3200&h=2448&q=80&fit=max&auto=format\" loading=\"lazy\" class=\"contain svelte-1hgrpgp\">",
+          "target": [
+            "img[height=\"2448\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-width: 1200px) ...\" width=\"3200\" height=\"2595\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "img[height=\"2595\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-width: 1200px) 50vw, (max-width: 2500px) 30vw, 726px\" width=\"3200\" height=\"2372\" src=\"https://cdn.kunstsilo.no/images/huq8coe7/production/760bf541249cb211d1ad186f43331673ad6977c8-1500x1112.png?w=3200&h=2372&q=80&fit=max&auto=format\" loading=\"lazy\" class=\"contain svelte-1hgrpgp\">",
+          "target": [
+            "img[height=\"2372\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-width: 1200px) 50vw, (max-width: 2500px) 30vw, 726px\" width=\"3200\" height=\"3203\" src=\"https://cdn.kunstsilo.no/images/huq8coe7/production/f1df82d4eb90a489996a03fec88d5ea9e62b2e6d-5077x5083.tif?w=3200&h=3204&q=80&fit=max&auto=format\" loading=\"lazy\" class=\"contain svelte-1hgrpgp\">",
+          "target": [
+            "img[height=\"3203\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "a[href$=\"mot-vilde-eskedal\"] > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "section:nth-child(9) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(5) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "a[href$=\"mot-thyra-dragseth\"] > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "a[href$=\"kunstnercollage2\"] > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(14) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(15) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "a[href$=\"intervju-med-jonsi\"] > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "a[href$=\"gjenbruk\"] > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            "a[href$=\"bending-water\"] > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(32) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(33) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(47) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(51) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(52) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(53) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(56) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(57) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(58) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(60) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(64) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(65) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(66) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(67) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(68) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(69) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(70) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(71) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img sizes=\"(max-size: 768px) 80...\" width=\"3200\" height=\"2400\" src=\"https://cdn.kunstsil...\" loading=\"lazy\" class=\"contain svelte-1hgrp...\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(72) > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height=\"2400\"][width=\"3200\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "label-title-only",
+      "impact": "serious",
+      "description": "Ensure that every form element has a visible label and is not solely labeled using hidden labels, or the title or aria-describedby attributes",
+      "help": "Form elements should have a visible label",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-title-only?application=playwright",
+      "tags": [
+        "cat.forms",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<input class=\"mhForm__input mhForm__input--email\" id=\"my7w0dy6knb4jj0kww-contact:email\" name=\"contact:email\" type=\"email\" aria-describedby=\"my7w0dy6knb4jj0kww-error-contact:email\" autocomplete=\"email\" placeholder=\"Din e-postadresse\">",
+          "target": [
+            "#my7w0dy6knb4jj0kww-contact\\:email"
+          ],
+          "failureSummary": "Fix all of the following:\n  Only title used to generate label for form element"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<a href=\"/no\" class=\"\">",
+          "target": [
+            ".left.svelte-4n93oa > a[href=\"/no\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"/no/sok\" class=\"\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"carbon:search\" style=\"--size: 24px;\"></iconify-icon></a>",
+          "target": [
+            "a[href$=\"sok\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "impact": "serious",
+      "description": "Ensure that lists are structured correctly",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=playwright",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "violation_count": 88,
+      "nodes": [
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            ".regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .active.svelte-17ao828.auto > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(2) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(3) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(4) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(5) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(6) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(7) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(8) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            "section:nth-child(3) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(9) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Jul </span></ul>",
+          "target": [
+            ".freeHeight > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .active.svelte-17ao828.auto > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Utstilling</span></ul>",
+          "target": [
+            ".freeHeight > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(2) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Utstilling</span></ul>",
+          "target": [
+            ".freeHeight > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(3) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Utstilling</span></ul>",
+          "target": [
+            ".freeHeight > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(4) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".freeHeight > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(5) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".freeHeight > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(6) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Utstilling</span></ul>",
+          "target": [
+            "a[href$=\"ylve-thon\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            "a[href$=\"mot-bjorn-ransve\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Sparebanken Norge Kunstnerpris</span></ul>",
+          "target": [
+            "a[href$=\"mot-adin-music\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Sparebanken Norge Kunstnerpris</span></ul>",
+          "target": [
+            "a[href$=\"mot-vilde-eskedal\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Sparebanken Norge Kunstnerpris</span></ul>",
+          "target": [
+            "section:nth-child(9) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(5) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Sparebanken Norge Kunstnerpris</span></ul>",
+          "target": [
+            "a[href$=\"mot-thyra-dragseth\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            "a[href$=\"mot-brit-fuglevaag\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            "section:nth-child(9) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(8) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            "section:nth-child(9) > .regular.svelte-102kd4h > div > .slideshow.svelte-1fqw7yp > .slides.svelte-1fqw7yp > .multi-wrapper.hide-scrollbar.svelte-1fqw7yp > .svelte-17ao828.auto.slide:nth-child(9) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(10) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(11) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            "a[href$=\"kunstnercollage2\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            "a[href$=\"kunstnercollage1\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Bak lukkede dører</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(14) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(15) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(17) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Utstilling</span></ul>",
+          "target": [
+            "a[href$=\"intervju-med-jonsi\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Undervisning</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(19) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(20) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Bak lukkede dører</span></ul>",
+          "target": [
+            "a[href$=\"gjenbruk\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Utstilling</span></ul>",
+          "target": [
+            "a[href$=\"bending-water\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Utstilling</span></ul>",
+          "target": [
+            "a[href$=\"havets-dyp-film\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Sparebanken Sør Kunstnerpris 2024</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(24) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(25) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(26) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(27) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(28) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(29) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(30) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(31) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Playing with Fire</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(33) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(34) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Bak lukkede dører</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(35) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Gjerdeløa</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(36) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Utstilling</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(37) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Bak lukkede dører</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(38) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Utstilling</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(39) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Utstilling</span></ul>",
+          "target": [
+            "a[href$=\"edmund-de-waal\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(41) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(42) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(43) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo</span></ul>",
+          "target": [
+            "a[href$=\"kunstsilo-apner\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(45) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(46) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(47) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Undervisning</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(48) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Undervisning</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(49) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Undervisning</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(50) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Undervisning</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(51) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Bak lukkede dører</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(52) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Sørlandssamlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(53) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(54) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(55) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Bak lukkede dører</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(59) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(60) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Christianssands Billedgalleri</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(61) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo Live</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(62) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Bak lukkede dører</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(63) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Undervisning</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(64) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Bak lukkede dører</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(65) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Bak lukkede dører</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(66) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(67) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(68) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(69) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(70) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(71) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Bak lukkede dører</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(72) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(73) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(74) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(75) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Tangen-samlingen</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(76) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\">",
+          "target": [
+            "a[href$=\"gjerdeloa-historie\"] > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        },
+        {
+          "html": "<ul class=\"tags svelte-zryjwr\"><span class=\"tag undefined svelte-tfuydl\"><iconify-icon class=\"icon  svelte-1cwafn\" icon=\"ic:outline-circle\" style=\"--size: 16px;\"></iconify-icon> Kunstsilo</span></ul>",
+          "target": [
+            ".svelte-17ao828.auto.slide:nth-child(78) > .page-slide-link.slide > .tags"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: span"
+        }
+      ]
+    }
+  ]
+}

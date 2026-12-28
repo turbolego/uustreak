@@ -1,0 +1,800 @@
+{
+  "project": "Visit helgeland AS",
+  "timestamp": "2026-12-28T23:13:17.508Z",
+  "url": "https://visithelgeland.com/no/",
+  "total_violations": 8,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "aria-allowed-role",
+      "impact": "minor",
+      "description": "Ensure role attribute has an appropriate value for the element",
+      "help": "ARIA role should be appropriate for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<button tabindex=\"0\" onclick=\"CookieInformation.declineAllCategories()\" aria-label=\"Avvis alle\" id=\"declineButton\" class=\"coi-banner__decline\" role=\"alert\" aria-atomic=\"true\" style=\"display: flex;\">Avvis alle</button>",
+          "target": [
+            "#declineButton"
+          ],
+          "failureSummary": "Fix any of the following:\n  ARIA role alert is not allowed for given element"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h5>For gjester</h5>",
+          "target": [
+            "h5:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "html-lang-valid",
+      "impact": "serious",
+      "description": "Ensure the lang attribute of the <html> element has a valid value",
+      "help": "<html> element must have a valid value for the lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-lang-valid?application=playwright",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.4.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html class=\"no-js no-svg noScroll\" lang=\"\"nb-NO\"\" style=\"--goto-hub-button-background-color: #391211; --goto-hub-button-text-color: #FFFFFF; --goto-hub-button-radius: 50px; --goto-hub-badge-background-color: #D3EFF0; --goto-hub-badge-text-color: #0C0C0C;\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Value of lang attribute not included in the list of valid languages"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img class=\"pr-4\" height=\"61\" src=\"https://visithelgeland.com/app/themes/visit-helgeland/assets/img/miljofyrtarn-logo-footer.jpg\">",
+          "target": [
+            ".pr-4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "landmark-no-duplicate-banner",
+      "impact": "moderate",
+      "description": "Ensure the document has at most one banner landmark",
+      "help": "Document should not have more than one banner landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<div id=\"coiOverlay\" role=\"banner\" aria-hidden=\"false\" style=\"display: flex;\">",
+          "target": [
+            "#coiOverlay"
+          ],
+          "failureSummary": "Fix any of the following:\n  Document has more than one banner landmark"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<div id=\"coiOverlay\" role=\"banner\" aria-hidden=\"false\" style=\"display: flex;\">",
+          "target": [
+            "#coiOverlay"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        },
+        {
+          "html": "<nav class=\"navbar navbar-expand-lg navbar-dark\">",
+          "target": [
+            ".navbar-dark"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a href=\"https://visithelgeland.com/wp/wp-admin/post.php?post=1988&amp;action=edit#\"></a>",
+          "target": [
+            ".wp-block-group > .wp-block-paragraph > a"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 84,
+      "nodes": [
+        {
+          "html": "<a href=\"#content\" id=\"jump_to_content\">Jump to content</a>",
+          "target": [
+            "#jump_to_content"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section class=\"video-banner alignfull\">",
+          "target": [
+            ".video-banner"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section class=\"text_content\">\n<h1 class=\"wp-block-heading\">Oppdag ditt Helgeland</h1>\n\n<p class=\"wp-block-paragraph\"></p>\n</section>",
+          "target": [
+            ".text_content:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"wp-block-media-text alignwide has-media-on-the-right is-stacked-on-mobile\" style=\"grid-template-columns:auto 38%\">",
+          "target": [
+            ".wp-block-media-text"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"big-teaser alignfull\">",
+          "target": [
+            ".big-teaser.alignfull:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-row.card-deck.alignwide:nth-child(4) > .columns-3:nth-child(1) > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-row.card-deck.alignwide:nth-child(4) > .columns-3:nth-child(2) > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a class=\"columns-3\" href=\"https://visithelgeland.com/no/snille-toppturer/\" title=\"Snille toppturer\">",
+          "target": [
+            "a[title=\"Snille toppturer\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"big-teaser alignfull\">",
+          "target": [
+            ".big-teaser.alignfull:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2023/10/traena-badstue-naust-fasade-foto-moa-bjornson_1-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            ".card-6b32ed03db3fd > .columns-4[title=\"Badstuer\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-6b32ed03db3fd > .columns-4[title=\"Badstuer\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/05/Guidet-RIB_tur-med-Seloy-Kystferie_Kristoffer-Mollevik-_-Visit-Helgeland_3724962_1920-768x512.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            ".card-6b32ed03db3fd > .columns-4[title=\"Båttur med seilbåt eller RIB\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-6b32ed03db3fd > .columns-4[title=\"Båttur med seilbåt eller RIB\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/02/akaskidor_topptur-001_20250426_foto_MartinOlson-768x328.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Topptur på Helgeland\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Topptur på Helgeland\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2021/11/web-011910_Hans-Petter-Soerensen-_Visit-Helgeland-e1638454952556-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Hundekjøring\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Hundekjøring\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2021/03/web-rana-rodassdalen_topptur_vinter_030319_foto-simon-fossheim_01-768x329.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Vinteraktiviteter\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Vinteraktiviteter\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2021/09/web-nordlys-traena_01_020219_foto-arvidsbaranovs_eaglewoodpictures-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Nordlys på Helgeland\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Nordlys på Helgeland\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/02/Snowmobile-trip-in-the-winter-mountains_Kristin-Folsland-Olsen-_-Visit-Helgeland_20889250-scaled-e1697627536166-768x362.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Snøscooter\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Snøscooter\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a class=\"columns-4\" href=\"https://visithelgeland.com/no/topics/vinteraktiviteter/alpinsenter/\" title=\"Alpinsenter\">",
+          "target": [
+            "a[title=\"Alpinsenter\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2023/02/Langrenn-pa-Sjamoen_Kristoffer-Mollevik-_-Visit-Helgeland_4638281_1920-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Skitur, lysløyper og langrenn\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Skitur, lysløyper og langrenn\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"big-teaser alignfull\">",
+          "target": [
+            ".big-teaser.alignfull:nth-child(8)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Gastronomiske opplevelser\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Kule og koselige kaféer\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Historiske spisesteder\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"big-teaser alignfull\">",
+          "target": [
+            ".big-teaser.alignfull:nth-child(10)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Hotell og gjestegård\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Rorbu og sjøhus\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Campingplasser\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Feriehus og hytter\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"big-teaser alignfull\">",
+          "target": [
+            ".big-teaser.alignfull:nth-child(12)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Lokale butikker\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Samisk kultur\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Museer på Helgeland\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"big-teaser alignfull\">",
+          "target": [
+            ".big-teaser.alignfull:nth-child(14)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Finn reiseruter\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Oppdag reisemålene\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"big-teaser alignfull\">",
+          "target": [
+            ".big-teaser.alignfull:nth-child(16)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2024/10/Brevandring-andres-duran-73-169-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            ".card-6b32ed04075b0 > .columns-4:nth-child(1) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-6b32ed04075b0 > .columns-4:nth-child(1) > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/05/Saltfjellet_Svartisen-nasjonalpark_Kristoffer-Mollevik-_-Visit-Helgeland_2998922_1920-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Nasjonalparker på Helgeland\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Nasjonalparker på Helgeland\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/02/SETERGROTTA-FOTO-ROGER-BRENDHAGEN2-12968417_1920-768x512.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            ".card-6b32ed04075b0 > .columns-4:nth-child(3) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-6b32ed04075b0 > .columns-4:nth-child(3) > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2024/02/rivernorth-rafting_broadstone-_-visit-helgeland_3814232_1920-16-9-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Rafting og elvepadling\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Rafting og elvepadling\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/05/Winter-paddling-in-a-kayak-at-Stott-in-Meloy-Emilie-Solbakken-Visit-Helgeland-169-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Kajakk på Helgelandskysten\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Kajakk på Helgelandskysten\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/05/Hi-North-Oyfjellet-og-Helgelandstrappa-Mosjoen-Broadstone-Visit-Helgeland-768x512.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            ".card-6b32ed04075b0 > .columns-4:nth-child(6) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-6b32ed04075b0 > .columns-4:nth-child(6) > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2021/05/Terrengsykling-i-kveldssol-Kristoffer-Mollevik-Visit-Helgeland_3096642_1920-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Terrengsykling på Helgeland\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Terrengsykling på Helgeland\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/05/AErfugl_03-Hans-Petter-Sorensen-www.faroutfocus.no-Visit-Helgeland-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Fugletitting\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Fugletitting\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2021/09/web-simskardet-borgefjell_01_150921_foto-kristoffermollevikvisithelgeland-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Fjellturer og fotturer\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Fjellturer og fotturer\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/05/Fishing-trip-with-Seloy-Kystferie-in-Heroy-Kristoffer-Mollevik-Visit-Helgeland_3724971_1920-1-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            ".columns-4:nth-child(10) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".columns-4:nth-child(10) > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/05/Guidet-RIB_tur-med-Seloy-Kystferie_Kristoffer-Mollevik-_-Visit-Helgeland_3724962_1920-768x512.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            ".card-6b32ed04075b0 > .columns-4[title=\"Båttur med seilbåt eller RIB\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-6b32ed04075b0 > .columns-4[title=\"Båttur med seilbåt eller RIB\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/05/Bike-ride-in-the-midnight-sun-on-Heroy-Kristoffer-Mollevik-Visit-Helgeland_3725198_1920-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            "a[title=\"Øyhopping på Helgelandskysten\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Øyhopping på Helgelandskysten\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2020/07/b6744ac4-0032-43e1-baab-f036a71a8872-768x432.jpeg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            ".columns-4:nth-child(13) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".columns-4:nth-child(13) > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2022/05/Sykkeltur-i-midnattssola-pa-Heroy-Kristoffer-Mollevik-Visit-Helgeland_3725195_1920-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            ".columns-4:nth-child(14) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".columns-4:nth-child(14) > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<img decoding=\"async\" src=\"https://visithelgeland.com/app/uploads/2023/10/traena-badstue-naust-fasade-foto-moa-bjornson_1-768x432.jpg\" class=\"card-img-top card-img\" alt=\"...\">",
+          "target": [
+            ".card-6b32ed04075b0 > .columns-4[title=\"Badstuer\"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt=\"...\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-6b32ed04075b0 > .columns-4[title=\"Badstuer\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section class=\"text_content\">\n<h2 class=\"wp-block-heading has-text-align-center\" id=\"nar-vil-du-dra\">Når vil du reise?</h2>\n</section>",
+          "target": [
+            ".text_content:nth-child(18)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Sommerferie på Helgeland\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Høstferie på Helgeland\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            "a[title=\"Vinterferie på Helgeland\"] > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section class=\"text_content\">\n<h2 class=\"wp-block-heading has-text-align-center\">Hvordan vil du reise?</h2>\n</section>",
+          "target": [
+            ".text_content:nth-child(20)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-row.card-deck.alignwide:nth-child(21) > .columns-2:nth-child(1) > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"card-body card-under\">",
+          "target": [
+            ".card-row.card-deck.alignwide:nth-child(21) > .columns-2:nth-child(2) > .border-0.card > .card-under.card-body"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"wp-block-heading has-text-align-center\" id=\"omvisithelgeland\">Helgelands offisielle destinasjonsselskap</h2>",
+          "target": [
+            "#omvisithelgeland"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<p class=\"wp-block-paragraph\">",
+          "target": [
+            ".text_content:nth-child(22) > .wp-block-paragraph:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span>Vis hele teksten</span>",
+          "target": [
+            ".btn-more > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"text-center align\">Utforsk Helgeland på kartet</h2>",
+          "target": [
+            ".align"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

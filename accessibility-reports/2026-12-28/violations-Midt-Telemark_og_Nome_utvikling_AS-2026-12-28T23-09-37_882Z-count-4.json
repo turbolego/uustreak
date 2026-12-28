@@ -1,0 +1,220 @@
+{
+  "project": "Midt-Telemark og Nome utvikling AS",
+  "timestamp": "2026-12-28T23:09:37.882Z",
+  "url": "https://mtnu.no/",
+  "total_violations": 4,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "description": "Ensure an element's role supports its ARIA attributes",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a class=\"elementor-item has-submenu\" id=\"sm-17984993742558552-5\" aria-haspopup=\"true\" aria-controls=\"sm-17984993742558552-6\" aria-expanded=\"false\">",
+          "target": [
+            "#sm-17984993742558552-5"
+          ],
+          "failureSummary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-expanded=\"false\""
+        }
+      ]
+    },
+    {
+      "id": "aria-required-children",
+      "impact": "critical",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "help": "Certain ARIA roles must contain particular children",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "target": [
+            ".elementor-element-685e6bb > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: div[tabindex]"
+        },
+        {
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "target": [
+            ".elementor-element-cc764e4 > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: div[tabindex]"
+        },
+        {
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "target": [
+            ".elementor-element-15d0fc6 > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: div[tabindex]"
+        }
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 6,
+      "nodes": [
+        {
+          "html": "<a class=\"elementor-button elementor-button-link elementor-size-md\" href=\"/kontakt\" aria-label=\"Gå til side med kontaktinformasjon\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Kontakt oss</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>",
+          "target": [
+            "a[href$=\"kontakt\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://mtnu.no/tilskudd-til-investeringer-i-enok-tiltak-for-bedrifter-i-nome/\" aria-label=\"Les videre om denne artikkelen\">",
+          "target": [
+            ".e-loop-item-3935 > .elementor-element-5be5ab7.elementor-top-section[data-id=\"5be5ab7\"] > .elementor-column-gap-default.elementor-container > .elementor-element-8dd02c9.elementor-col-100[data-id=\"8dd02c9\"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-ac3fd2c.elementor-align-right[data-id=\"ac3fd2c\"] > .elementor-size-sm.elementor-button[aria-label=\"Les videre om denne artikkelen\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://mtnu.no/tilskudd-til-sirkulaer-utvikling-i-telemark/\" aria-label=\"Les videre om denne artikkelen\">",
+          "target": [
+            ".e-loop-item-5421 > .elementor-element-5be5ab7.elementor-top-section[data-id=\"5be5ab7\"] > .elementor-column-gap-default.elementor-container > .elementor-element-8dd02c9.elementor-col-100[data-id=\"8dd02c9\"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-ac3fd2c.elementor-align-right[data-id=\"ac3fd2c\"] > .elementor-size-sm.elementor-button[aria-label=\"Les videre om denne artikkelen\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://mtnu.no/ungdomsloftet-og-tilskuddordninger-for-a-inkludere-i-arbeidslivet/\" aria-label=\"Les videre om denne artikkelen\">",
+          "target": [
+            ".e-loop-item-5436 > .elementor-element-5be5ab7.elementor-top-section[data-id=\"5be5ab7\"] > .elementor-column-gap-default.elementor-container > .elementor-element-8dd02c9.elementor-col-100[data-id=\"8dd02c9\"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-ac3fd2c.elementor-align-right[data-id=\"ac3fd2c\"] > .elementor-size-sm.elementor-button[aria-label=\"Les videre om denne artikkelen\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://mtnu.no/mtnu-styrker-arbeidet-med-sentrumsutvikling/\" aria-label=\"Les videre om denne artikkelen\">",
+          "target": [
+            ".e-loop-item-5395 > .elementor-element-5be5ab7.elementor-top-section[data-id=\"5be5ab7\"] > .elementor-column-gap-default.elementor-container > .elementor-element-8dd02c9.elementor-col-100[data-id=\"8dd02c9\"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-ac3fd2c.elementor-align-right[data-id=\"ac3fd2c\"] > .elementor-size-sm.elementor-button[aria-label=\"Les videre om denne artikkelen\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<a class=\"elementor-button elementor-button-link elementor-size-md\" href=\"https://outlook.office365.com/book/VeiledninghosMidtTelemarkogNomeUtviklingASMTNU@mtnu.onmicrosoft.com/\" target=\"_blank\" aria-label=\"Gå videre til side med kontaktinformasjon\">",
+          "target": [
+            ".elementor-size-md.elementor-button[target=\"_blank\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 8,
+      "nodes": [
+        {
+          "html": "<a class=\"elementor-icon\" href=\"/tjenester/starte-bedrift/\">\n\t\t\t<i aria-hidden=\"true\" class=\"material-icons-outlined md-supervisor_account\" data-md-icon=\"supervisor_account\"></i>\t\t\t</a>",
+          "target": [
+            ".elementor-element-a8a97c5 > .elementor-icon-wrapper > .elementor-icon[href$=\"starte-bedrift/\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"elementor-icon\" href=\"/tjenester/starte-bedrift/\">\n\t\t\t<i aria-hidden=\"true\" class=\"material-icons-outlined md-arrow_forward\" data-md-icon=\"arrow_forward\"></i>\t\t\t</a>",
+          "target": [
+            ".elementor-element-3e2fdcf > .elementor-icon-wrapper > .elementor-icon[href$=\"starte-bedrift/\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"elementor-icon\" href=\"https://mtnu.no/tjenester/drive-og-utvikle-bedrift/\">\n\t\t\t<i aria-hidden=\"true\" class=\"material-icons-outlined md-business_center\" data-md-icon=\"business_center\"></i>\t\t\t</a>",
+          "target": [
+            ".elementor-element-3f11a94 > .elementor-icon-wrapper > .elementor-icon"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"elementor-icon\" href=\"https://mtnu.no/tjenester/drive-og-utvikle-bedrift/\">\n\t\t\t<i aria-hidden=\"true\" class=\"material-icons-outlined md-arrow_forward\" data-md-icon=\"arrow_forward\"></i>\t\t\t</a>",
+          "target": [
+            ".elementor-element-f3319f3 > .elementor-icon-wrapper > .elementor-icon"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"elementor-icon\" href=\"/prosjekter\">\n\t\t\t<i aria-hidden=\"true\" class=\"material-icons-outlined md-co_present\" data-md-icon=\"co_present\"></i>\t\t\t</a>",
+          "target": [
+            ".elementor-element-32cff63 > .elementor-icon-wrapper > .elementor-icon[href$=\"prosjekter\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"elementor-icon\" href=\"/prosjekter\">\n\t\t\t<i aria-hidden=\"true\" class=\"material-icons-outlined md-arrow_forward\" data-md-icon=\"arrow_forward\"></i>\t\t\t</a>",
+          "target": [
+            ".elementor-element-c09ddd1 > .elementor-icon-wrapper > .elementor-icon[href$=\"prosjekter\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"elementor-icon\" href=\"/tjenester/nettverk\">\n\t\t\t<i aria-hidden=\"true\" class=\"material-icons-outlined md-emoji_people\" data-md-icon=\"emoji_people\"></i>\t\t\t</a>",
+          "target": [
+            ".elementor-element-7605926 > .elementor-icon-wrapper > .elementor-icon[href$=\"nettverk\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"elementor-icon\" href=\"/tjenester/nettverk\">\n\t\t\t<i aria-hidden=\"true\" class=\"material-icons-outlined md-arrow_forward\" data-md-icon=\"arrow_forward\"></i>\t\t\t</a>",
+          "target": [
+            ".elementor-element-1f9a336 > .elementor-icon-wrapper > .elementor-icon[href$=\"nettverk\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    }
+  ]
+}
