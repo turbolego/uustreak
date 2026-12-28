@@ -53,11 +53,11 @@ jobs:
               cp "$page" "$TARGET/"
               echo "  copied $page"
             done
-            cp README.md favicon.ico styles.css projects.json forenkla_kontroll_2025.json "$TARGET/"
+            cp README.md favicon.ico styles.css projects.json forenkla_kontroll_2025.json forenkla_kontroll_2026.json "$TARGET/"
             cp CNAME "$TARGET/"
             cp robots.txt sitemap.xml llms.txt "$TARGET/"
             cp -r js assets .well-known "$TARGET/"
-            for required_file in CNAME robots.txt sitemap.xml llms.txt .well-known/ai-catalog.json; do
+            for required_file in CNAME robots.txt sitemap.xml llms.txt forenkla_kontroll_2025.json forenkla_kontroll_2026.json .well-known/ai-catalog.json; do
               if [ ! -s "$TARGET/$required_file" ]; then
                 echo "❌ Required Pages file missing or empty: $required_file"
                 exit 1

@@ -220,6 +220,7 @@ Listen med de 278 nettsidene fra statusmålingen til uutilsynet i 2018 er brukt 
 * privat-omsorg.no er lagt ned og erstattet med bpa-nord.no
 * bergenclinics.no slått sammen med helse-bergen.no - [Bergensklinikkene er historie – Helse Bergen overtar](https://www.rusfeltet.no/arkiv/bergensklinikkene-er-historie-helse-bergen-overtar)
 * Nettsidene for Alta Ungdomsskole ble flyttet fra alta.ungdomsskole.no til underside av alta.kommune.no
+* I tillegg har Forenkla kontroll 2026 lagt til 229 nye nettsider i listen – [Forenkla kontroll 2026](https://www.uutilsynet.no/tilsyn/gjennomforte-forenkla-kontrollar/3075)
 
 # Oppdagelse for KI-agenter
 

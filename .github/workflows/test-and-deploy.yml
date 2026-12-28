@@ -28,7 +28,10 @@ jobs:
       
       - name: Install Playwright Dependencies
         run: npx playwright install chromium firefox webkit --with-deps
-      
+
+      - name: Run unit tests
+        run: node --test js/forenkla-kontroll.test.js
+
       - name: Run WCAG Tests
         run: npx playwright test || echo "Test completed with violations"
         continue-on-error: true
@@ -46,6 +49,7 @@ jobs:
           cp -r js gh-pages-branch/
           cp styles.css gh-pages-branch/
           cp -r assets gh-pages-branch/
+          cp projects.json forenkla_kontroll_2025.json forenkla_kontroll_2026.json gh-pages-branch/
           cp CNAME robots.txt sitemap.xml llms.txt gh-pages-branch/
           cp -r .well-known gh-pages-branch/
           
