@@ -1,0 +1,322 @@
+{
+  "project": "Rendalen kommune",
+  "timestamp": "2026-12-28T14:43:19.334Z",
+  "url": "https://www.rendalen.kommune.no/",
+  "total_violations": 5,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 5,
+      "nodes": [
+        {
+          "html": "<span>Meny</span>",
+          "target": [
+            "#main-menu-toggle > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #ffffff, background color: #ae634b, font size: 13.8pt (18.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span>Vis alle</span>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl04_WebpartId_115_WebpartId_115_webPart_lnkSearch > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #ae634b, background color: #ffffff, font size: 13.8pt (18.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span class=\"tittel\">Åpningstider Koppang apotek i jula</span>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_116_WebpartId_116_rptArtikler_ctl01_hlLink > .tittel"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #ae634b, background color: #ffffff, font size: 16.8pt (22.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span class=\"tittel\">Åpningstider jula 2026 - Rendalen kommune</span>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_116_WebpartId_116_rptArtikler_ctl02_hlLink > .tittel"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #ae634b, background color: #ffffff, font size: 16.8pt (22.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_116_WebpartId_116_hlLinkAlle\" class=\"MargLink\" href=\"/aktuelt/\">Gå til nyhetsarkiv</a>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_116_WebpartId_116_hlLinkAlle"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #ae634b, background color: #ffffff, font size: 13.8pt (18.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h4 class=\"artikkelTittel\">",
+          "target": [
+            "h4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img alt=\"Rendalen kommune\" src=\"/handlers/bv.ashx/icf918fa0-34e2-4a08-9fa9-fa2004c02139/logo-rendalen-kommune.png\">",
+          "target": [
+            "img[alt=\"Rendalen kommune\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": "moderate",
+      "description": "Ensure the document has a main landmark",
+      "help": "Document should have one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html lang=\"nb\" style=\"--innsyn-primary-theme-color: #1672ac; --innsyn-primary-contrast-color: #FFFFFF; --innsyn-primary-neutral-color: #E7ECEA; --innsyn-secondary-theme-color: #c7e3f4; --innsyn-secondary-contrast-color: #141423; --innsyn-secondary-neutral-color: #E9E1DC; height: 100%;\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 25,
+      "nodes": [
+        {
+          "html": "<input name=\"ctl00$ctl00$ctl00$innhold$ctl11$WebpartId_48$WebpartId_48$txtSearch\" type=\"text\" id=\"ctl00_ctl00_ctl00_innhold_ctl11_WebpartId_48_WebpartId_48_txtSearch\" class=\"js-liten-trigger-search\" aria-label=\"Søketekst\" data-handled=\"true\" placeholder=\"Hva leter du etter?\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_ctl11_WebpartId_48_WebpartId_48_txtSearch"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Om Rendalen</span>",
+          "target": [
+            "a[data-id=\"429\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Koronavirus, fakta, kontaktinf., stillinger, postjournal, turistinf., beredskap, vigsel, politikk</span>",
+          "target": [
+            "a[data-id=\"429\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Oppvekst</span>",
+          "target": [
+            "a[data-id=\"13\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Barnehage, skole, SFO, svømmehaller, voksenopplæring, flyktningtjeneste</span>",
+          "target": [
+            "a[data-id=\"13\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Helse, omsorg, Nav og koronavaksinasjon</span>",
+          "target": [
+            "a[data-id=\"376\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Koronavirus, sykehjem, hjemmetjeneste, legekontor, helsestasjon, psykiatri, fysioterapi, Nav, krisesenter, barnevern</span>",
+          "target": [
+            "a[data-id=\"376\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Kart, plan, bygg og eiendom</span>",
+          "target": [
+            "a[data-id=\"380\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Kart, oppmåling, byggesak, planer, gebyrer, avgifter</span>",
+          "target": [
+            "a[data-id=\"380\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Kommunaltekniske tjenester</span>",
+          "target": [
+            "a[data-id=\"378\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Vei, vann, avløp, brannvern, feiing, avfall, renovasjon, gebyrer</span>",
+          "target": [
+            "a[data-id=\"378\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Næring, landbruk og naturforvaltning</span>",
+          "target": [
+            "a[data-id=\"381\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Skogbruk, jordbruk, landbruk, næring, eiendoms- og naturforvaltning</span>",
+          "target": [
+            "a[data-id=\"381\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Kultur, bibliotek og fritid</span>",
+          "target": [
+            "a[data-id=\"377\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Kulturkontor, bibliotek, Ungdommens hus, bygdemuseum, priser, lag/foreninger</span>",
+          "target": [
+            "a[data-id=\"377\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Økonomi, skatt og gebyrer</span>",
+          "target": [
+            "a[data-id=\"2293\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Budsjett, skatt, krav, leverandørfaktura, eiendomsskatt, avgifter/gebyrer</span>",
+          "target": [
+            "a[data-id=\"2293\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Mest brukte tjenester</span>",
+          "target": [
+            "a[data-id=\"448\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Koronaviruset, postjournal, møtedokumenter, ledige stillinger, beredskap</span>",
+          "target": [
+            "a[data-id=\"448\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"Sone6000\" class=\"zone Zone webPartZoneVertical\">",
+          "target": [
+            "#Sone6000"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"Sone7000\" class=\"zone Zone webPartZoneVertical\">",
+          "target": [
+            "#Sone7000"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span>Aktuelt i kommunen</span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_116 > .webPartTittel"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<ul>",
+          "target": [
+            ".container > ul"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPartBunnLink\">\n            <a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_116_WebpartId_116_hlLinkAlle\" class=\"MargLink\" href=\"/aktuelt/\">Gå til nyhetsarkiv</a>\n        </div>",
+          "target": [
+            ".webPartBunnLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"container-floating-notifications\" style=\"background: url(\"/images/1px_Black_Opacity_75.png\");\">",
+          "target": [
+            ".container-floating-notifications"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "project": "Salten Kommunerevisjon IKS",
+  "timestamp": "2026-12-28T14:48:58.515Z",
+  "url": "https://salten-revisjon.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a id=\"uub\" href=\"https://digitaltbyra.no\" target=\"_blank\" aria-label=\"Universelt utformet nettside fra Digitalt Byrå. Lenke åpnes i nytt vindu\">\n      <span>Universelt utformet nettside<i class=\"fab fa-accessible-icon\"></i></span><span>fra Digitalt Byrå</span>\n    </a>",
+          "target": [
+            "#uub"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<h2>Personvern og informasjonskapsler</h2>",
+          "target": [
+            ".pbconfwrap > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<p>Denne siden bruker ikke informasjonskapsler (cookies) foruten de som er nødvendige for å få siden til å fungere.<br>\n\t\t\t<a href=\"/ac/personvernerklaering\">Les mer om personvern og informasjonskapsler</a></p>",
+          "target": [
+            ".pbconfwrap > p"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"bottom-byline\">",
+          "target": [
+            ".bottom-byline"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}
