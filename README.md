@@ -223,7 +223,7 @@ Listen med de 278 nettsidene fra statusmålingen til uutilsynet i 2018 er brukt 
 * "Nordlandsnett AS" ble slått sammen med "Troms Kraft Nett" i 2021; det nye selskapet heter Arva. Testen bruker nå https://arva.no/ som kilde – [Troms Kraft: Fusjon Troms Kraft Nett og Nordlandsnett](https://www.tromskraft.no/nyheter/fusjon-troms-kraft-nett-og-nordlandsnett)
 * "Rakkestad energi AS" ble solgt og er nå en del av Elvia AS. Testen bruker nå https://www.elvia.no/ som kilde – [Pressemelding: Rakkestad kommune selger sine aksjer i Rakkestad Energi AS](https://www.rakkestad.kommune.no/nyhetsarkiv/nyheter-forside/2025-08-26-pressemelding---rakkestad-kommune-selger-sine-aksjer-i-rakkestad-energi-as)
 * "Stiftelsen museum Nord" fikk nytt URL til https://www.museumnord.no/
-* "Ulstein fjernvarme AS" er nede – domenet er parkert – og siden skips via den generelle parkert-sjekken til den er tilbake på linjen
+* Sider i vedlikehold, nede eller parkerte detekteres automatisk av skanneren og skips uten per-side-unntak
 * I tillegg har Forenkla kontroll 2026 lagt til 229 nye nettsider i listen – [Forenkla kontroll 2026](https://www.uutilsynet.no/tilsyn/gjennomforte-forenkla-kontrollar/3075)
 
 # Oppdagelse for KI-agenter
