@@ -60,6 +60,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         console.log(`Trying navigation strategies for URLs: ${{urlCandidates.join(', ')}}`);
         
         let navigationSuccess = false;
+        let forbiddenAttempts = 0;
         let lastError = null;
         let browserUsed = 'chromium';
         let navigationStatus = null;
@@ -132,8 +133,12 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         ];
         
         // Try each strategy with all URL candidates
-        for (const [strategyIndex, strategy] of fallbackStrategies.entries()) {{
-            if (navigationSuccess) break;
+                for (const [strategyIndex, strategy] of fallbackStrategies.entries()) {{
+            // A 401/403 can be a WAF challenge for one engine and the real
+            // document for another (Chromium gets "Vent litt", Firefox gets
+            // the real page on norwegian.com), so try a few engines before
+            // giving up. Cap it so a real 403 does not cost every engine.
+            if (navigationSuccess && (navigationStatus !== 401 && navigationStatus !== 403 || forbiddenAttempts >= 3)) break;
             
             console.log(`🔄 Trying strategy ${{strategyIndex + 1}}/${{fallbackStrategies.length}}: ${{strategy.name}}`);
             
@@ -315,6 +320,9 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                         console.log(`✅ ${{strategy.name}} navigation successful`);
                         navigationSuccess = true;
                         browserUsed = strategy.browser;
+                        if (navigationStatus === 401 || navigationStatus === 403) {{
+                            forbiddenAttempts += 1;
+                        }}
                         break;
                         
                     }} catch (attemptError) {{
