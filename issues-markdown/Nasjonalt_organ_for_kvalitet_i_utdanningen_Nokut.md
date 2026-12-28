@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nasjonalt organ for kvalitet i utdanningen Nokut
 
-**Timestamp:** 2026-12-28T12:30:09.116Z
+**Timestamp:** 2026-12-28T07:50:10.193Z
 **URL:** [https://www.nokut.no/](https://www.nokut.no/)
 **Total Violations:** 3
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Indre Agder og Telemark avfallsselskap IKS
 
-**Timestamp:** 2026-12-28T12:23:28.753Z
+**Timestamp:** 2026-12-28T07:44:02.876Z
 **URL:** [https://www.iata.no/?lang=no_NO](https://www.iata.no/?lang=no_NO)
 **Total Violations:** 9
 

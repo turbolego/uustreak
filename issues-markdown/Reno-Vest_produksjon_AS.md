@@ -1,6 +1,6 @@
 # WCAG Violations Report for Reno-Vest produksjon AS
 
-**Timestamp:** 2026-12-28T12:22:24.974Z
+**Timestamp:** 2026-12-28T07:42:58.789Z
 **URL:** [https://www.reno-vest.no/](https://www.reno-vest.no/)
 **Total Violations:** 3
 

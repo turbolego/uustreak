@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vitus Apotek Norsk Medisinaldepot AS
 
-**Timestamp:** 2026-12-28T12:32:22.453Z
+**Timestamp:** 2026-12-28T07:52:51.633Z
 **URL:** [https://www.vitusapotek.no/](https://www.vitusapotek.no/)
 **Total Violations:** 5
 
@@ -57,7 +57,7 @@
 
 #### Affected Elements:
 
-- **Target:** `.cms-recomendations:nth-child(6) > section > div > .carousel[aria-roledescription="carousel"][role="region"]`
+- **Target:** `.cms-recomendations:nth-child(6) > .recommendations > div > .carousel[aria-roledescription="carousel"][role="region"]`
   - **HTML:** `<div class="carousel" role="region" aria-roledescription="carousel">`
   - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
 
@@ -117,11 +117,11 @@
 
 #### Affected Elements:
 
-- **Target:** `.cms-recomendations:nth-child(6) > section > div > .carousel[aria-roledescription="carousel"][role="region"] > .carousel__wrapper > .carousel__container > .carousel__slides`
+- **Target:** `.cms-recomendations:nth-child(6) > .recommendations > div > .carousel[aria-roledescription="carousel"][role="region"] > .carousel__wrapper > .carousel__container > .carousel__slides`
   - **HTML:** `<ul class="carousel__slides">`
   - **Failure summary:** Fix any of the following: Element should have focusable content Element should be focusable
 
-- **Target:** `.cms-recomendations:nth-child(10) > section > div > .carousel[aria-roledescription="carousel"][role="region"] > .carousel__wrapper > .carousel__container > .carousel__slides`
+- **Target:** `.cms-recomendations:nth-child(11) > .recommendations > div > .carousel[aria-roledescription="carousel"][role="region"] > .carousel__wrapper > .carousel__container > .carousel__slides`
   - **HTML:** `<ul class="carousel__slides">`
   - **Failure summary:** Fix any of the following: Element should have focusable content Element should be focusable
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Røst kommune
 
-**Timestamp:** 2026-12-28T12:23:07.492Z
+**Timestamp:** 2026-12-28T07:43:43.847Z
 **URL:** [https://rost.kommune.no/](https://rost.kommune.no/)
 **Total Violations:** 1
 

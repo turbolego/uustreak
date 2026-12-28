@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norsk senter for utvekslingssamarbeid (NOREC)
 
-**Timestamp:** 2026-12-28T12:33:12.551Z
+**Timestamp:** 2026-12-28T07:52:27.371Z
 **URL:** [https://www.norec.no/](https://www.norec.no/)
 **Total Violations:** 1
 

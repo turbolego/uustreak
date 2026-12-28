@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statens Arbeidsmiljøinstitutt
 
-**Timestamp:** 2026-12-28T12:25:32.068Z
+**Timestamp:** 2026-12-28T07:46:04.060Z
 **URL:** [https://stami.no/](https://stami.no/)
 **Total Violations:** 2
 

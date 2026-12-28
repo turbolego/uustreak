@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kolumbus AS
 
-**Timestamp:** 2026-12-28T12:25:07.696Z
+**Timestamp:** 2026-12-28T07:45:35.751Z
 **URL:** [https://www.kolumbus.no/](https://www.kolumbus.no/)
 **Total Violations:** 7
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lier kommune
 
-**Timestamp:** 2026-12-28T12:27:17.359Z
+**Timestamp:** 2026-12-28T07:47:31.380Z
 **URL:** [https://www.lier.kommune.no/?spama](https://www.lier.kommune.no/?spama)
 **Total Violations:** 5
 

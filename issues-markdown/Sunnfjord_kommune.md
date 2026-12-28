@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sunnfjord kommune
 
-**Timestamp:** 2026-12-28T12:27:38.886Z
+**Timestamp:** 2026-12-28T07:48:13.390Z
 **URL:** [https://www.sunnfjord.kommune.no/](https://www.sunnfjord.kommune.no/)
 **Total Violations:** 2
 

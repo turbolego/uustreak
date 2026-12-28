@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lyngdal kommune
 
-**Timestamp:** 2026-12-28T12:28:21.695Z
+**Timestamp:** 2026-12-28T07:48:29.687Z
 **URL:** [https://lyngdal.kommune.no/](https://lyngdal.kommune.no/)
 **Total Violations:** 2
 

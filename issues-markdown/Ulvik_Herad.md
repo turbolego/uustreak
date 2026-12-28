@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ulvik Herad
 
-**Timestamp:** 2026-12-28T12:30:01.740Z
+**Timestamp:** 2026-12-28T07:50:41.492Z
 **URL:** [https://www.ulvik.kommune.no/](https://www.ulvik.kommune.no/)
 **Total Violations:** 2
 

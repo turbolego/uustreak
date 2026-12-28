@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nationaltheatret AS
 
-**Timestamp:** 2026-12-28T12:30:14.619Z
+**Timestamp:** 2026-12-28T07:50:21.954Z
 **URL:** [https://www.nationaltheatret.no/](https://www.nationaltheatret.no/)
 **Total Violations:** 1
 

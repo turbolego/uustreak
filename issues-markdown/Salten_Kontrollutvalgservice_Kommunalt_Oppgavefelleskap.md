@@ -1,6 +1,6 @@
 # WCAG Violations Report for Salten Kontrollutvalgservice Kommunalt Oppgavefelleskap
 
-**Timestamp:** 2026-12-28T12:23:25.840Z
+**Timestamp:** 2026-12-28T07:44:02.513Z
 **URL:** [https://www.sekretariatet.no/](https://www.sekretariatet.no/)
 **Total Violations:** 5
 

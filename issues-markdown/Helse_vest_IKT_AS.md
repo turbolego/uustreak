@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helse vest IKT AS
 
-**Timestamp:** 2026-12-28T12:22:09.037Z
+**Timestamp:** 2026-12-28T07:42:46.542Z
 **URL:** [https://www.helse-vest-ikt.no/](https://www.helse-vest-ikt.no/)
 **Total Violations:** 1
 

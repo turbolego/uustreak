@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lødingen kommune
 
-**Timestamp:** 2026-12-28T12:27:53.471Z
+**Timestamp:** 2026-12-28T07:48:05.663Z
 **URL:** [https://www.lodingen.kommune.no/](https://www.lodingen.kommune.no/)
 **Total Violations:** 2
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `html`
-  - **HTML:** `<html lang="nb" style="--innsyn-primary-theme-color: #235071; --innsyn-primary-contrast-color: #FFFFFF; --innsyn-primary-neutral-color: #E0E0E0; --innsyn-secondary-theme-color: #8FA4AA; --innsyn-secondary-contrast-color: #141423; --innsyn-…`
+  - **HTML:** `<html lang="nb" style="height: 100%; --innsyn-primary-theme-color: #235071; --innsyn-primary-contrast-color: #FFFFFF; --innsyn-primary-neutral-color: #E0E0E0; --innsyn-secondary-theme-color: #8FA4AA; --innsyn-secondary-contrast-color: #141…`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 

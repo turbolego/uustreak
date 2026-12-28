@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nedre Romerike vann- og avløpsselskap IKS
 
-**Timestamp:** 2026-12-28T12:30:20.539Z
+**Timestamp:** 2026-12-28T07:50:22.973Z
 **URL:** [https://www.nrva.no/](https://www.nrva.no/)
 **Total Violations:** 1
 

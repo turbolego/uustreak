@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nok. Gjøvik. IKS
 
-**Timestamp:** 2026-12-28T12:30:54.587Z
+**Timestamp:** 2026-12-28T10:01:31.284Z
 **URL:** [https://noknorge.no/gjovik](https://noknorge.no/gjovik)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norsk filminstitutt
 
-**Timestamp:** 2026-12-28T12:33:05.839Z
+**Timestamp:** 2026-12-28T07:52:20.579Z
 **URL:** [https://www.nfi.no/](https://www.nfi.no/)
 **Total Violations:** 1
 

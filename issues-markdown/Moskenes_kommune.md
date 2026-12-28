@@ -1,6 +1,6 @@
 # WCAG Violations Report for Moskenes kommune
 
-**Timestamp:** 2026-12-28T12:29:35.900Z
+**Timestamp:** 2026-12-28T07:49:43.480Z
 **URL:** [https://moskenes.kommune.no/](https://moskenes.kommune.no/)
 **Total Violations:** 3
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Oppdal kommune
 
-**Timestamp:** 2026-12-28T12:33:42.306Z
+**Timestamp:** 2026-12-28T07:52:50.614Z
 **URL:** [https://www.oppdal.kommune.no/](https://www.oppdal.kommune.no/)
 **Total Violations:** 1
 

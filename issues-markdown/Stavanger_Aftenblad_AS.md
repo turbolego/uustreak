@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stavanger Aftenblad AS
 
-**Timestamp:** 2026-12-28T12:26:06.065Z
+**Timestamp:** 2026-12-28T07:46:38.933Z
 **URL:** [https://www.aftenbladet.no/](https://www.aftenbladet.no/)
 **Total Violations:** 3
 
@@ -57,16 +57,16 @@
 
 #### Affected Elements:
 
-- **Target:** `track-element[data-track-id="teaser:114151"] > ._podcast_drfin_1 > ._meta_drfin_64 > ._root_me3cj_65._small_me3cj_88[vendor="sa"]`
-  - **HTML:** `<audio-play-button asset-id="114151" vendor="sa" provider="sa" title="De nedgravde pengene (1:2) Rave" class="label-medium _root_me3cj_65 _small_me3cj_88" role="button" tabindex="0" data-track-click="" data-state="idle">`
-  - **Failure summary:** Fix any of the following: Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden="true")
-
-- **Target:** `track-element[data-track-id="teaser:114152"] > ._podcast_drfin_1 > ._meta_drfin_64 > ._root_me3cj_65._small_me3cj_88[vendor="sa"]`
-  - **HTML:** `<audio-play-button asset-id="114152" vendor="sa" provider="sa" title="De nedgravde pengene (2:2) Breaking bad" class="label-medium _root_me3cj_65 _small_me3cj_88" role="button" tabindex="0" data-track-click="" data-state="idle">`
-  - **Failure summary:** Fix any of the following: Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden="true")
-
 - **Target:** `audio-play-button[title="KOMMER: De\a nedgravde pengene"]`
   - **HTML:** `<audio-play-button asset-id="114154" vendor="sa" provider="sa" title="KOMMER: De nedgravde pengene" class="label-medium _root_me3cj_65 _small_me3cj_88" role="button" tabindex="0" data-track-click="" data-state="idle">`
+  - **Failure summary:** Fix any of the following: Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden="true")
+
+- **Target:** `audio-play-button[title="Janne juleliste\a + moms"]`
+  - **HTML:** `<audio-play-button asset-id="114140" vendor="sa" provider="sa" title="Janne juleliste + moms" class="label-medium _root_me3cj_65 _small_me3cj_88" role="button" tabindex="0" data-track-click="" data-state="idle">`
+  - **Failure summary:** Fix any of the following: Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden="true")
+
+- **Target:** `track-element[data-track-id="teaser:114127"] > ._podcast_drfin_1 > ._meta_drfin_64 > ._root_me3cj_65._small_me3cj_88[vendor="sa"]`
+  - **HTML:** `<audio-play-button asset-id="114127" vendor="sa" provider="sa" title="Er jeg mer kristen enn jeg tror, Tor Magne Nesvik?" class="label-medium _root_me3cj_65 _small_me3cj_88" role="button" tabindex="0" data-track-click="" data-state="idle">`
   - **Failure summary:** Fix any of the following: Using a negative tabindex on an element inside an interactive control does not prevent assistive technologies from focusing the element (even with aria-hidden="true")
 
 

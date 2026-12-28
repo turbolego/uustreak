@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vesterålen interkommunale politiske råd
 
-**Timestamp:** 2026-12-28T12:31:27.217Z
+**Timestamp:** 2026-12-28T07:51:59.056Z
 **URL:** [https://vestreg.no/](https://vestreg.no/)
 **Total Violations:** 1
 

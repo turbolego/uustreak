@@ -1,8 +1,8 @@
 # WCAG Violations Report for Vik kommune
 
-**Timestamp:** 2026-12-28T12:32:08.721Z
+**Timestamp:** 2026-12-28T07:52:37.175Z
 **URL:** [https://www.vik.kommune.no/](https://www.vik.kommune.no/)
-**Total Violations:** 5
+**Total Violations:** 4
 
 ## Violation Details
 
@@ -29,12 +29,16 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
 
 - **Target:** `html`
   - **HTML:** `<html lang="nn" style="--bc-primary-color-5...">`
+  - **Failure summary:** Fix all of the following: Document does not have a main landmark
+
+- **Target:** `#vFact_audioFrame, html`
+  - **HTML:** `<html>`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 
@@ -54,22 +58,6 @@
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 
-### Page should contain a level-one heading
-
-- **Impact:** moderate
-- **Description:** Ensure that the page, or at least one of its frames contains a level-one heading
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright
-- **Tags:** cat.semantics, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `html`
-  - **HTML:** `<html lang="nn" style="--bc-primary-color-5...">`
-  - **Failure summary:** Fix all of the following: Page must have a level-one heading
-
-
 ### All page content should be contained by landmarks
 
 - **Impact:** moderate
@@ -77,7 +65,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 7
+- **Count:** 9
 
 #### Affected Elements:
 
@@ -107,5 +95,13 @@
 
 - **Target:** `.webPartBunnLink`
   - **HTML:** `<div class="webPartBunnLink"> <a id="ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_51_WebpartId_51_rptItems_ctl01_ucDisplayControl_hlLinkAlle" class="MargLink" href="/aktuelt/">Sjå fleire saker frå aktuelt</a> </div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#vFact_audioFrame, #vfact_testaudio`
+  - **HTML:** `<audio id="vfact_testaudio" controls=""> not supported</audio>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#vFact_audioFrame, h1`
+  - **HTML:** `<h1>Her er framen</h1>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stor-elvdal kommune
 
-**Timestamp:** 2026-12-28T12:26:59.190Z
+**Timestamp:** 2026-12-28T07:47:34.348Z
 **URL:** [https://www.stor-elvdal.kommune.no/](https://www.stor-elvdal.kommune.no/)
 **Total Violations:** 8
 
@@ -114,7 +114,7 @@
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(1) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
-  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/omattatt-paa-koppang-har-aapent-i-dag-og-fram-til-onsdag-i-romjula"></a>`
+  - **HTML:** `<a target="_blank" class="sc-3f5cf1a9-11 jxNMRG" href="https://stor-elvdal.kommune.frivis.com/articles/omattatt-paa-koppang-har-aapent-i-romjula-fra-mandag-til-onsdag-fra-kl"></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, article:nth-child(2) > .sc-3f5cf1a9-2.fPgjcH > .sc-3f5cf1a9-11.jxNMRG`
@@ -266,7 +266,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-4041ba8c-1 > .sc-92d550d1-0.cvszcc:nth-child(1) > .sc-92d550d1-2.dSiEdz > img[alt="Bildet er uten bildeforklaring"][loading="lazy"][width="400"]`
-  - **HTML:** `<img alt="Bildet er uten bilde..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
+  - **HTML:** `<img alt="Bildet er uten bilde..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-4041ba8c-1 > .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-1.kIMNTn`
@@ -282,7 +282,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-ffbea1fe-0 > .sc-92d550d1-0.cvszcc:nth-child(1) > .sc-92d550d1-2.dSiEdz > img[alt="Bildet er uten bildeforklaring"][loading="lazy"][width="400"]`
-  - **HTML:** `<img alt="Bildet er uten bilde..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="color: transparent;">`
+  - **HTML:** `<img alt="Bildet er uten bilde..." loading="lazy" width="400" height="250" decoding="async" data-nimg="1" srcset="/_next/image?url=htt..." src="/_next/image?url=htt..." style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-ffbea1fe-0 > .sc-92d550d1-0.cvszcc:nth-child(2) > .sc-92d550d1-1.kIMNTn`

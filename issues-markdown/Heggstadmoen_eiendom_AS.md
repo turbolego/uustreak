@@ -1,6 +1,6 @@
 # WCAG Violations Report for Heggstadmoen eiendom AS
 
-**Timestamp:** 2026-12-28T12:35:03.832Z
+**Timestamp:** 2026-12-28T08:14:57.500Z
 **URL:** [https://trv.no/](https://trv.no/)
 **Total Violations:** 1
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ås kommune
 
-**Timestamp:** 2026-12-28T12:23:36.183Z
+**Timestamp:** 2026-12-28T08:24:42.789Z
 **URL:** [https://www.as.kommune.no/](https://www.as.kommune.no/)
 **Total Violations:** 1
 

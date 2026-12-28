@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norges vassdrags- og energidirektorat (NVE)
 
-**Timestamp:** 2026-12-28T12:32:46.858Z
+**Timestamp:** 2026-12-28T07:52:06.693Z
 **URL:** [https://www.nve.no/](https://www.nve.no/)
 **Total Violations:** 4
 

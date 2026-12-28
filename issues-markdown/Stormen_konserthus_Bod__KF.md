@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stormen konserthus Bodø KF
 
-**Timestamp:** 2026-12-28T12:27:07.087Z
+**Timestamp:** 2026-12-28T07:47:42.511Z
 **URL:** [https://konserthus.stormen.no/](https://konserthus.stormen.no/)
 **Total Violations:** 1
 

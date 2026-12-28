@@ -1,6 +1,6 @@
 # WCAG Violations Report for Namsos kommune
 
-**Timestamp:** 2026-12-28T12:29:54.848Z
+**Timestamp:** 2026-12-28T07:49:58.406Z
 **URL:** [https://namsos.kommune.no/](https://namsos.kommune.no/)
 **Total Violations:** 3
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Luftambulansetjenesten HF
 
-**Timestamp:** 2026-12-28T12:28:14.908Z
+**Timestamp:** 2026-12-28T07:48:22.527Z
 **URL:** [https://www.luftambulanse.no/](https://www.luftambulanse.no/)
 **Total Violations:** 1
 

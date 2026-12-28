@@ -1,6 +1,6 @@
 # WCAG Violations Report for Krisesenter Vest IKS
 
-**Timestamp:** 2026-12-28T12:25:47.254Z
+**Timestamp:** 2026-12-28T07:46:06.064Z
 **URL:** [https://krisesentervest.no/](https://krisesentervest.no/)
 **Total Violations:** 4
 

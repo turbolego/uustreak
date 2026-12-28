@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sokkeldirektoratet
 
-**Timestamp:** 2026-12-28T12:24:52.948Z
+**Timestamp:** 2026-12-28T07:45:22.435Z
 **URL:** [https://www.sodir.no/](https://www.sodir.no/)
 **Total Violations:** 4
 
@@ -77,16 +77,16 @@
   - **HTML:** `<h1 class="visually-hidden">Sokkeldirektoratet</h1>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#chart-container-zing-oil-a1db9a96-a61c-4e56-8e2d-56acfcc34eb4-text-ruler`
-  - **HTML:** `<div style="white-space: nowrap; top: -9999px; left: -9999px; position: absolute; font-size: 18px; font-family: arial; font-weight: normal; line-height: 130%;" id="chart-container-zing-oil-a1db9a96-a61c-4e56-8e2d-56acfcc34eb4-text-ruler" c…`
+- **Target:** `#chart-container-zing-oil-28a9b45b-6f1d-417b-bb1e-d195f2118e1b-text-ruler`
+  - **HTML:** `<div id="chart-container-zing-oil-28a9b45b-6f1d-417b-bb1e-d195f2118e1b-text-ruler" class="zc-text-ruler" style="white-space: nowrap; top: -9999px; left: -9999px; position: absolute; font-size: 18px; font-family: arial; font-weight: normal;…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#chart-container-zing-liquid-3a1a7a2e-f47f-474e-ab50-38572ae484ea-text-ruler`
-  - **HTML:** `<div style="white-space: nowrap; top: -9999px; left: -9999px; position: absolute; font-size: 12px; font-family: Open Sans; font-weight: 600; line-height: 130%;" id="chart-container-zing-liquid-3a1a7a2e-f47f-474e-ab50-38572ae484ea-text-rule…`
+- **Target:** `#chart-container-zing-liquid-119fe360-a938-4e76-8b75-8f397d00c04b-text-ruler`
+  - **HTML:** `<div id="chart-container-zing-liquid-119fe360-a938-4e76-8b75-8f397d00c04b-text-ruler" class="zc-text-ruler" style="white-space: nowrap; top: -9999px; left: -9999px; position: absolute; font-size: 12px; font-family: &quot;Open Sans&quot;; f…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#chart-container-zing-gas-88c8c005-7975-4d77-bec8-93e1cca45ec8-text-ruler`
-  - **HTML:** `<div style="white-space: nowrap; top: -9999px; left: -9999px; position: absolute; font-size: 12px; font-family: Open Sans; font-weight: 600; line-height: 130%;" id="chart-container-zing-gas-88c8c005-7975-4d77-bec8-93e1cca45ec8-text-ruler" …`
+- **Target:** `#chart-container-zing-gas-1b87cd0a-8fc6-410c-a034-d4c66b2bd59a-text-ruler`
+  - **HTML:** `<div id="chart-container-zing-gas-1b87cd0a-8fc6-410c-a034-d4c66b2bd59a-text-ruler" class="zc-text-ruler" style="white-space: nowrap; top: -9999px; left: -9999px; position: absolute; font-size: 12px; font-family: &quot;Open Sans&quot;; font…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.cookie-consent-modal-header > h2`

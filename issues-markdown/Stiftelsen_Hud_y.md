@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stiftelsen Hudøy
 
-**Timestamp:** 2026-12-28T12:26:33.788Z
+**Timestamp:** 2026-12-28T07:47:07.823Z
 **URL:** [https://hudoy.no/](https://hudoy.no/)
 **Total Violations:** 5
 
@@ -50,7 +50,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe`
-  - **HTML:** `<iframe src="//player.vimeo.com/video/1035582714?portrait=0&amp;byline=0&amp;title=0&amp;badge=0&amp;loop=1&amp;autopause=0&amp;api=1&amp;rel=0&amp;player_id=player_330_335532170_1186108704&amp;color=00414f"></iframe>`
+  - **HTML:** `<iframe src="//player.vimeo.com/video/1035582714?portrait=0&amp;byline=0&amp;title=0&amp;badge=0&amp;loop=1&amp;autopause=0&amp;api=1&amp;rel=0&amp;player_id=player_330_904299071_527174129&amp;color=00414f"></iframe>`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
@@ -186,7 +186,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.avia-builder-el-20 > .av-rotator-container-inner > .av-rotation-active.av-rotator-text.av-rotator-multiline-off > .av-rotator-text-single-2.av-rotator-text-single`
-  - **HTML:** `<span class="av-rotator-text-single av-rotator-text-single-2" style="display: inline;">akka sho</span>`
+  - **HTML:** `<span class="av-rotator-text-single av-rotator-text-single-2" style="display: inline;">akka show</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#av_section_6 > .container > .template-page.content.av-content-full > .post-entry-type-page.post-entry-330.post-entry > .entry-content-wrapper.clearfix > .flex_column_table.av-equal-height-column-flextable.-flextable`

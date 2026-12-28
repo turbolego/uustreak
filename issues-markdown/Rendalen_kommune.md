@@ -1,6 +1,6 @@
 # WCAG Violations Report for Rendalen kommune
 
-**Timestamp:** 2026-12-28T12:22:19.997Z
+**Timestamp:** 2026-12-28T07:42:56.804Z
 **URL:** [https://www.rendalen.kommune.no/](https://www.rendalen.kommune.no/)
 **Total Violations:** 5
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Riddoduottarmuseat STI
 
-**Timestamp:** 2026-12-28T12:22:29.994Z
+**Timestamp:** 2026-12-28T07:43:04.080Z
 **URL:** [https://rdm.no/](https://rdm.no/)
 **Total Violations:** 4
 

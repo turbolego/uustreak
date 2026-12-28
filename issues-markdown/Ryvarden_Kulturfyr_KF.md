@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ryvarden Kulturfyr KF
 
-**Timestamp:** 2026-12-28T12:23:20.342Z
+**Timestamp:** 2026-12-28T07:43:54.059Z
 **URL:** [https://ryvarden.no/](https://ryvarden.no/)
 **Total Violations:** 3
 

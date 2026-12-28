@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vinje kommune
 
-**Timestamp:** 2026-12-28T12:32:12.147Z
+**Timestamp:** 2026-12-28T07:52:45.135Z
 **URL:** [https://www.vinje.kommune.no/](https://www.vinje.kommune.no/)
 **Total Violations:** 2
 
@@ -22,23 +22,23 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #ffffff, background color: #0084cb, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `.eventItem:nth-child(2) > .datetimeWrap > .env-ui-text-overline`
-  - **HTML:** `<p class="env-ui-text-overline">28. DESEMBER 2026 kl. 14:00</p>`
+  - **HTML:** `<p class="env-ui-text-overline">28. DESEMBER 2026 kl. 11:00</p>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #ffffff, background color: #0084cb, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `.eventItem:nth-child(3) > .datetimeWrap > .env-ui-text-overline`
-  - **HTML:** `<p class="env-ui-text-overline">28. DESEMBER 2026 kl. 17:00</p>`
+  - **HTML:** `<p class="env-ui-text-overline">28. DESEMBER 2026 kl. 14:00</p>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #ffffff, background color: #0084cb, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `.eventItem:nth-child(4) > .datetimeWrap > .env-ui-text-overline`
-  - **HTML:** `<p class="env-ui-text-overline">28. DESEMBER 2026 kl. 20:00</p>`
+  - **HTML:** `<p class="env-ui-text-overline">28. DESEMBER 2026 kl. 17:00</p>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #ffffff, background color: #0084cb, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `.eventItem:nth-child(5) > .datetimeWrap > .env-ui-text-overline`
-  - **HTML:** `<p class="env-ui-text-overline">29. DESEMBER 2026 kl. 12:00</p>`
+  - **HTML:** `<p class="env-ui-text-overline">28. DESEMBER 2026 kl. 20:00</p>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #ffffff, background color: #0084cb, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1
 
 - **Target:** `.eventItem:nth-child(6) > .datetimeWrap > .env-ui-text-overline`
-  - **HTML:** `<p class="env-ui-text-overline">31. DESEMBER 2026 kl. 23:15</p>`
+  - **HTML:** `<p class="env-ui-text-overline">29. DESEMBER 2026 kl. 12:00</p>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #ffffff, background color: #0084cb, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1
 
 

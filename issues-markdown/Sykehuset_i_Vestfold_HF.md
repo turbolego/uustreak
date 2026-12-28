@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sykehuset i Vestfold HF
 
-**Timestamp:** 2026-12-28T12:27:58.290Z
+**Timestamp:** 2026-12-28T07:48:32.656Z
 **URL:** [https://www.siv.no/](https://www.siv.no/)
 **Total Violations:** 1
 

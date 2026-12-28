@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vestfold og Telemark revisjon IKS
 
-**Timestamp:** 2026-12-28T12:31:34.127Z
+**Timestamp:** 2026-12-28T07:52:07.687Z
 **URL:** [https://vtrevisjon.no/](https://vtrevisjon.no/)
 **Total Violations:** 7
 

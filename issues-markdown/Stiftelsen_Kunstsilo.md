@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stiftelsen Kunstsilo
 
-**Timestamp:** 2026-12-28T12:26:38.136Z
+**Timestamp:** 2026-12-28T07:47:14.695Z
 **URL:** [https://www.kunstsilo.no/no](https://www.kunstsilo.no/no)
 **Total Violations:** 7
 
@@ -97,8 +97,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#\37 11714917790`
-  - **HTML:** `<iframe width="1" height="1" src="about:blank" id="711714917790" scrolling="no" marginwidth="0" marginheight="0" noresize="0" border="0" frameborder="0" framespacing="0" background="transparent" allowtransparency="allowTransparency" style=…`
+- **Target:** `#\32 18167538567`
+  - **HTML:** `<iframe width="1" height="1" src="about:blank" id="218167538567" scrolling="no" marginwidth="0" marginheight="0" noresize="0" border="0" frameborder="0" framespacing="0" background="transparent" allowtransparency="allowTransparency" style=…`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
@@ -109,12 +109,20 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
 - **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 42
+- **Count:** 44
 
 #### Affected Elements:
 
+- **Target:** `.active.svelte-15h5nnv.image > img[rounded="true"]`
+  - **HTML:** `<img src="https://cdn.kunstsilo.no/images/huq8coe7/production/76b64756667df1507ccf1f4e235365cfb5430c24-2160x2363.png?rect=0,440,2160,1485&amp;w=480&amp;h=330&amp;q=80&amp;fit=max&amp;auto=format" rounded="true">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
+- **Target:** `.svelte-15h5nnv.image:nth-child(2) > img[rounded="true"]`
+  - **HTML:** `<img src="https://cdn.kunstsilo.no/images/huq8coe7/production/551834ef130a462772bedc29557bc21eb42c2256-800x1067.jpg?rect=0,259,800,550&amp;w=480&amp;h=330&amp;q=80&amp;fit=max&amp;auto=format" rounded="true">`
+  - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
 - **Target:** `.svelte-15h5nnv.image:nth-child(3) > img[rounded="true"]`
-  - **HTML:** `<img src="https://cdn.kunstsilo.no/images/huq8coe7/production/9565b118dbba6940f1c66ac35e8dd01970d5889c-4000x2667.jpg?rect=61,0,3879,2667&amp;w=480&amp;h=330&amp;q=80&amp;fit=max&amp;auto=format" rounded="true">`
+  - **HTML:** `<img src="https://cdn.kunstsilo.no/images/huq8coe7/production/554986c7c7a134d100f0571f33e6e845584cbd5d-3750x5000.jpg?rect=0,1211,3750,2578&amp;w=480&amp;h=330&amp;q=80&amp;fit=max&amp;auto=format" rounded="true">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `.active.svelte-17ao828.auto > .page-slide-link.slide > .image-container.svelte-zryjwr > .image.svelte-zryjwr > picture > .contain[height="2400"][width="3200"]`
@@ -293,8 +301,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#my794bs9s4o5jigtyqn-contact\:email`
-  - **HTML:** `<input class="mhForm__input mhForm__input--email" id="my794bs9s4o5jigtyqn-contact:email" name="contact:email" type="email" aria-describedby="my794bs9s4o5jigtyqn-error-contact:email" autocomplete="email" placeholder="Din e-postadresse">`
+- **Target:** `#my6z508r3iqtcgpjwfv-contact\:email`
+  - **HTML:** `<input class="mhForm__input mhForm__input--email" id="my6z508r3iqtcgpjwfv-contact:email" name="contact:email" type="email" aria-describedby="my6z508r3iqtcgpjwfv-error-contact:email" autocomplete="email" placeholder="Din e-postadresse">`
   - **Failure summary:** Fix all of the following: Only title used to generate label for form element
 
 

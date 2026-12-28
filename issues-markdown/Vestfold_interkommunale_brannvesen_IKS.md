@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vestfold interkommunale brannvesen IKS
 
-**Timestamp:** 2026-12-28T12:31:40.325Z
+**Timestamp:** 2026-12-28T07:52:06.566Z
 **URL:** [https://www.vibr.no/](https://www.vibr.no/)
 **Total Violations:** 7
 
@@ -145,7 +145,7 @@
   - **HTML:** `<html style="height:100%">`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
-- **Target:** `iframe[name="f2ad2e126c0d634a7"], html`
+- **Target:** `iframe[name="ffd317d8d736b5d65"], html`
   - **HTML:** `<html dir="ltr" lang="en" subframe="">`
   - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
@@ -181,7 +181,7 @@
   - **HTML:** `<html style="height:100%">`
   - **Failure summary:** Fix all of the following: Page must have a level-one heading
 
-- **Target:** `iframe[name="f2ad2e126c0d634a7"], html`
+- **Target:** `iframe[name="ffd317d8d736b5d65"], html`
   - **HTML:** `<html dir="ltr" lang="en" subframe="">`
   - **Failure summary:** Fix all of the following: Page must have a level-one heading
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jæren Everk AS
 
-**Timestamp:** 2026-12-28T12:24:12.443Z
+**Timestamp:** 2026-12-28T07:44:44.162Z
 **URL:** [https://jev.no/](https://jev.no/)
 **Total Violations:** 2
 

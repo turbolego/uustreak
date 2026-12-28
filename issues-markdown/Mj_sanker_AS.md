@@ -1,6 +1,6 @@
 # WCAG Violations Report for Mjøsanker AS
 
-**Timestamp:** 2026-12-28T12:29:18.732Z
+**Timestamp:** 2026-12-28T07:49:24.234Z
 **URL:** [https://mjosanker.no/](https://mjosanker.no/)
 **Total Violations:** 4
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statens Sivilrettsforvaltning
 
-**Timestamp:** 2026-12-28T12:25:41.857Z
+**Timestamp:** 2026-12-28T07:46:11.610Z
 **URL:** [https://www.sivilrett.no/](https://www.sivilrett.no/)
 **Total Violations:** 1
 

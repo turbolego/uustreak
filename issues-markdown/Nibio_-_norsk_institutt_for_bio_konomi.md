@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nibio - norsk institutt for bioøkonomi
 
-**Timestamp:** 2026-12-28T12:30:30.284Z
+**Timestamp:** 2026-12-28T07:50:34.312Z
 **URL:** [https://nibio.no/](https://nibio.no/)
 **Total Violations:** 3
 

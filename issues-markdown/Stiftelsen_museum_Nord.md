@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stiftelsen museum Nord
 
-**Timestamp:** 2026-12-28T12:26:42.197Z
+**Timestamp:** 2026-12-28T07:47:17.028Z
 **URL:** [https://www.museumnord.no/](https://www.museumnord.no/)
 **Total Violations:** 5
 

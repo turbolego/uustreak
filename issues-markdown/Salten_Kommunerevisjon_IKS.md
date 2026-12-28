@@ -1,6 +1,6 @@
 # WCAG Violations Report for Salten Kommunerevisjon IKS
 
-**Timestamp:** 2026-12-28T12:23:18.963Z
+**Timestamp:** 2026-12-28T07:43:55.190Z
 **URL:** [https://salten-revisjon.no/](https://salten-revisjon.no/)
 **Total Violations:** 2
 

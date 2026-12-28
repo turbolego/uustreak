@@ -1,6 +1,6 @@
 # WCAG Violations Report for Utlendingsnemnda
 
-**Timestamp:** 2026-12-28T12:30:37.648Z
+**Timestamp:** 2026-12-28T07:51:12.965Z
 **URL:** [https://www.une.no/](https://www.une.no/)
 **Total Violations:** 3
 

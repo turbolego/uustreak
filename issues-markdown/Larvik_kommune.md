@@ -1,6 +1,6 @@
 # WCAG Violations Report for Larvik kommune
 
-**Timestamp:** 2026-12-28T12:26:54.798Z
+**Timestamp:** 2026-12-28T07:47:13.297Z
 **URL:** [https://www.larvik.kommune.no/](https://www.larvik.kommune.no/)
 **Total Violations:** 2
 

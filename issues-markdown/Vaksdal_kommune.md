@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vaksdal kommune
 
-**Timestamp:** 2026-12-28T12:30:49.295Z
+**Timestamp:** 2026-12-28T07:51:19.744Z
 **URL:** [https://www.vaksdal.kommune.no/](https://www.vaksdal.kommune.no/)
 **Total Violations:** 1
 

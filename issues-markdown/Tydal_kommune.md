@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tydal kommune
 
-**Timestamp:** 2026-12-28T12:29:45.402Z
+**Timestamp:** 2026-12-28T07:50:22.555Z
 **URL:** [https://www.tydal.kommune.no/](https://www.tydal.kommune.no/)
 **Total Violations:** 2
 

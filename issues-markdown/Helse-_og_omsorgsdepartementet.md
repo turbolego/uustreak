@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helse- og omsorgsdepartementet
 
-**Timestamp:** 2026-12-28T12:22:09.438Z
+**Timestamp:** 2026-12-28T07:42:47.613Z
 **URL:** [https://nettsteder.regjeringen.no/](https://nettsteder.regjeringen.no/)
 **Total Violations:** 1
 

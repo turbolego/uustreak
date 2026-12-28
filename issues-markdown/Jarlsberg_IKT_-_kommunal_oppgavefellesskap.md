@@ -1,6 +1,6 @@
 # WCAG Violations Report for Jarlsberg IKT - kommunal oppgavefellesskap
 
-**Timestamp:** 2026-12-28T12:24:20.501Z
+**Timestamp:** 2026-12-28T07:44:53.208Z
 **URL:** [https://www.jarlsberg-ikt.no/](https://www.jarlsberg-ikt.no/)
 **Total Violations:** 5
 

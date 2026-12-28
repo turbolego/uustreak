@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nasjonalbiblioteket
 
-**Timestamp:** 2026-12-28T12:30:02.612Z
+**Timestamp:** 2026-12-28T07:50:06.473Z
 **URL:** [https://www.nb.no/](https://www.nb.no/)
 **Total Violations:** 3
 

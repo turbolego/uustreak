@@ -1,6 +1,6 @@
 # WCAG Violations Report for Klagenemndssekretariatet (KNS)
 
-**Timestamp:** 2026-12-28T12:24:56.792Z
+**Timestamp:** 2026-12-28T07:45:27.070Z
 **URL:** [https://www.klagenemndssekretariatet.no/](https://www.klagenemndssekretariatet.no/)
 **Total Violations:** 3
 

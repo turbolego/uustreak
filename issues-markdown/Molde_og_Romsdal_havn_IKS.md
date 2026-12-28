@@ -1,6 +1,6 @@
 # WCAG Violations Report for Molde og Romsdal havn IKS
 
-**Timestamp:** 2026-12-28T12:29:28.863Z
+**Timestamp:** 2026-12-28T07:49:36.034Z
 **URL:** [https://www.molde-romsdalhavn.no/](https://www.molde-romsdalhavn.no/)
 **Total Violations:** 1
 

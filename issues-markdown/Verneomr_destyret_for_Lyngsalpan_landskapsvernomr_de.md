@@ -1,6 +1,6 @@
 # WCAG Violations Report for Verneområdestyret for Lyngsalpan landskapsvernområde
 
-**Timestamp:** 2026-12-28T12:31:19.964Z
+**Timestamp:** 2026-12-28T07:51:52.736Z
 **URL:** [https://lyngsalpanlvo.no/](https://lyngsalpanlvo.no/)
 **Total Violations:** 3
 

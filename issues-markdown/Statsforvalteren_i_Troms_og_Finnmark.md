@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statsforvalteren i Troms og Finnmark
 
-**Timestamp:** 2026-12-28T12:25:53.103Z
+**Timestamp:** 2026-12-28T07:46:24.452Z
 **URL:** [https://www.statsforvalteren.no/nb/portal/](https://www.statsforvalteren.no/nb/portal/)
 **Total Violations:** 1
 

@@ -1,8 +1,8 @@
 # WCAG Violations Report for Ovddos AS
 
-**Timestamp:** 2026-12-28T12:34:33.107Z
+**Timestamp:** 2026-12-28T07:53:40.533Z
 **URL:** [https://www.ovddos.com/](https://www.ovddos.com/)
-**Total Violations:** 1
+**Total Violations:** 2
 
 ## Violation Details
 
@@ -116,4 +116,24 @@
 - **Target:** `a[aria-label="Tilgjengelighetserklæring"] > .StylableButton2545352419__container > .StylableButton2545352419__label.wixui-button__label[data-testid="stylablebutton-label"]`
   - **HTML:** `<span class="StylableButton2545352419__label wixui-button__label" data-testid="stylablebutton-label">Tilgjengelighetserklæring</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.28 (foreground color: #3b8589, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1
+
+
+### Heading levels should only increase by one
+
+- **Impact:** moderate
+- **Description:** Ensure the order of headings is semantically correct
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 2
+
+#### Affected Elements:
+
+- **Target:** `h5`
+  - **HTML:** `<h5 class="font_5 wixui-rich-text__text" style="font-size:39px; line-height:normal; text-align:center;">`
+  - **Failure summary:** Fix any of the following: Heading order invalid
+
+- **Target:** `h6`
+  - **HTML:** `<h6 class="font_6 wixui-rich-text__text" style="font-size:23px; text-align:center;"><span style="font-weight:bold;" class="wixui-rich-text__text"><span style="font-size:23px;" class="wixui-rich-text__text">Omstillingsprogrammet er finansie…`
+  - **Failure summary:** Fix any of the following: Heading order invalid
 

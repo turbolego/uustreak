@@ -1,6 +1,6 @@
 # WCAG Violations Report for Marienlyst skole (Oslo)
 
-**Timestamp:** 2026-12-28T12:28:45.872Z
+**Timestamp:** 2026-12-28T07:48:51.236Z
 **URL:** [https://marienlyst.osloskolen.no/](https://marienlyst.osloskolen.no/)
 **Total Violations:** 1
 

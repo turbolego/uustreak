@@ -1,6 +1,6 @@
 # WCAG Violations Report for Medietilsynet
 
-**Timestamp:** 2026-12-28T12:28:53.983Z
+**Timestamp:** 2026-12-28T09:09:34.573Z
 **URL:** [https://www.medietilsynet.no/](https://www.medietilsynet.no/)
 **Total Violations:** 6
 

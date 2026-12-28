@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norges forskningsråd
 
-**Timestamp:** 2026-12-28T12:32:14.100Z
+**Timestamp:** 2026-12-28T07:51:45.422Z
 **URL:** [https://www.forskningsradet.no/](https://www.forskningsradet.no/)
 **Total Violations:** 7
 
@@ -33,7 +33,7 @@
 
 #### Affected Elements:
 
-- **Target:** `.message-global--open-button`
+- **Target:** `.message-global--theme-red > .message-global.content-container.content-container--theme-wide > .message-global--open-button[aria-label="Skjul"][type="button"]`
   - **HTML:** `<button aria-label="Skjul" aria-expanded="true" aria-controls="MG_510283d2-f869-48f7-8cb6-3a504cf7746a" type="button" class="button message-global--open-button button--has-children">`
   - **Failure summary:** Fix all of the following: Invalid ARIA attribute value: aria-controls="MG_510283d2-f869-48f7-8cb6-3a504cf7746a"
 
@@ -65,7 +65,7 @@
 
 #### Affected Elements:
 
-- **Target:** `.message-global--open-button`
+- **Target:** `.message-global--theme-red > .message-global.content-container.content-container--theme-wide > .message-global--open-button[aria-label="Skjul"][type="button"]`
   - **HTML:** `<button aria-label="Skjul" aria-expanded="true" aria-controls="MG_510283d2-f869-48f7-8cb6-3a504cf7746a" type="button" class="button message-global--open-button button--has-children">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -113,11 +113,15 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
 
-- **Target:** `.message-global--collapse`
-  - **HTML:** `<div class="message-global--collapse message-global--collapse--use-intrinsic-height">`
+- **Target:** `.message-global--theme-red > .message-global.content-container.content-container--theme-wide > .message-global--collapse.message-global--collapse--use-intrinsic-height > .message-global--collapse-inner > .html-string`
+  - **HTML:** `<div class="html-string"><p>Data fra søknader til Forskningsrådet er kommet på avveie etter et datainnbrudd hos en leverandør. <a href="/nyheter/2026/oppdateringer-datainnbruddet/">Les mer i nyhetssak</a>.</p></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.message-global--theme-red > .message-global.content-container.content-container--theme-wide > .message-global--collapse.message-global--collapse--use-intrinsic-height > .message-global--collapse-inner > .message-global--navigation > .message-global--navigation-of`
+  - **HTML:** `<span class="message-global--navigation-of">Av</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
