@@ -1,0 +1,32 @@
+{
+  "project": "Gausdal kommune",
+  "timestamp": "2026-12-28T21:03:09.427Z",
+  "url": "https://gausdal.kommune.no/",
+  "total_violations": 1,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img alt=\"Gausdal kommune\" src=\"/handlers/bv.ashx/id43b184b-09c8-49ba-bc44-56d8565c166d/f4005logo-black.svg\">",
+          "target": [
+            "img[alt=\"Gausdal kommune\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    }
+  ]
+}

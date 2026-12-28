@@ -1,0 +1,63 @@
+{
+  "project": "KappAhl AS",
+  "timestamp": "2026-12-28T20:54:35.540Z",
+  "url": "https://www.kappahl.com/nb-no",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "aria-valid-attr-value",
+      "impact": "critical",
+      "description": "Ensure all ARIA attributes have valid values",
+      "help": "ARIA attributes must conform to valid values",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<button role=\"tab\" id=\"flyout-menu-item-dame-button\" aria-controls=\"flyout-menu-item-dame\" aria-selected=\"true\" tabindex=\"0\" type=\"button\" class=\"a3 a4 a5 a6 a7 a8 bg if bc bd be bf p g1 t bi u bk ig ai eh bn bo e6 d2 br bs ab bt bu bv bw bx by bz c0 c1 c2\">",
+          "target": [
+            "#flyout-menu-item-dame-button"
+          ],
+          "failureSummary": "Fix all of the following:\n  Invalid ARIA attribute value: aria-controls=\"flyout-menu-item-dame\""
+        }
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<button aria-label=\"Åpne handlekurven. Handlekurven er tom.\" aria-haspopup=\"dialog\" data-test-id=\"minicart-button\" type=\"button\" class=\"ba bb bc bd be bf b7 a3 a4 a5 a6 a7 a8 bg bh t bi bj bk bl ah ai bm bn bo bp bq br bs ab bt bu bv a2 bw bx by bz c0 c1 c2\">",
+          "target": [
+            "button[data-test-id=\"minicart-button\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    }
+  ]
+}
