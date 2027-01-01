@@ -1,23 +1,20 @@
 # WCAG Violations Report for Kvam Herad
 
-**Timestamp:** 2026-12-28T07:46:53.528Z
+**Timestamp:** 2027-01-01T20:05:58.095Z
 **URL:** [https://transponder.no/](https://transponder.no/)
 **Total Violations:** 1
 
 ## Violation Details
 
-### Elements must have their visible text as part of their accessible name
+### Links must have discernible text
 
 - **Impact:** serious
-- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
-- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 1
+- **Description:** Ensure links have discernible text
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
+- **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
+- **Count:** 2
 
 #### Affected Elements:
 
-- **Target:** `.tj-calendar`
-  - **HTML:** `<button class="tj-calendar" type="button" aria-label="Åpne julegaven fra Transponder" aria-expanded="false" aria-controls="tj-surprise">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
+- `#block-yui_3_17_2_1_1798826246502_1140 > .sqs-block-content > .image-component-container-fit.fluid-image-component-root[data-is-image-stretched="false"] > .fluid-image-animation-wrapper.sqs-image.sqs-block-alignment-wrapper > .fluid-image-container.sqs-image-content.js-image-container > .js-content-mode-element-wrapper.js-content-mode-element-system_desktop > .sqs-block-image-link.content-fit[data-sqsp-image-block-link=""]`
+- `div[data-component-id="251749cc184a1dcf57c6"] > .fluid-image-animation-wrapper.sqs-image.sqs-block-alignment-wrapper > .fluid-image-container.sqs-image-content.js-image-container > .js-content-mode-element-wrapper.js-content-mode-element-system_desktop > .sqs-block-image-link.content-fit[data-sqsp-image-block-link=""]`

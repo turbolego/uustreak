@@ -1,6 +1,6 @@
 # WCAG Violations Report for Osen kommune
 
-**Timestamp:** 2026-12-28T07:53:12.795Z
+**Timestamp:** 2027-01-01T20:17:01.286Z
 **URL:** [https://www.osen.kommune.no/](https://www.osen.kommune.no/)
 **Total Violations:** 2
 
@@ -10,30 +10,22 @@
 
 - **Impact:** minor
 - **Description:** Ensure image alternative is not repeated as text
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright
 - **Tags:** cat.text-alternatives, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `img[alt="Osen kommune"]`
-  - **HTML:** `<img alt="Osen kommune" src="/handlers/bv.ashx/i4e3482c7-2b91-4343-a534-451c8e1add43/osen_logo.png">`
-  - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
-
+- `img[alt="Osen kommune"]`
 
 ### All page content should be contained by landmarks
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `.back-to-top-button-wrapper`
-  - **HTML:** `<div class="back-to-top-button-wrapper"> <a class="back-to-top-button js-back-to-top-button" href="#header"> <span>Til toppen</span> </a> </div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
+- `.back-to-top-button-wrapper`

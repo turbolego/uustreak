@@ -1,0 +1,231 @@
+{
+  "project": "Follo Ren IKS",
+  "timestamp": "2027-01-01T19:56:43.709Z",
+  "url": "https://folloren.no/",
+  "total_violations": 4,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "button-name",
+      "impact": "critical",
+      "description": "Ensure buttons have discernible text",
+      "help": "Buttons must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<button class=\"chatbot-button fixed bottom-6 right-6 w-14 h-14 bg-dark-orange text-white rounded-full flex items-center justify-center !border-transparent\">",
+          "target": [
+            ".chatbot-button"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a href=\"#page-title\" class=\"back-to-top\">",
+          "target": [
+            ".back-to-top"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "description": "Ensure that the page, or at least one of its frames contains a level-one heading",
+      "help": "Page should contain a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html lang=\"nb-NO\" class=\"\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 17,
+      "nodes": [
+        {
+          "html": "<a class=\"skip-link screen-reader-text\" href=\"#primary\">Skip to content</a>",
+          "target": [
+            ".skip-link"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"information-wrapper__title\">Gjenvinningsstasjoner</h2>",
+          "target": [
+            ".information-wrapper__title"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a class=\"single-station__link\" href=\"https://folloren.no/gjenvinningsstasjonene/?station=bolstad\"><h3>Bølstad</h3> </a>",
+          "target": [
+            ".single-station:nth-child(2) > .single-station__link"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"single-station__hours desktop\"><div class=\"today\">I dag <span class=\"closed\">Stengt</span></div><div class=\"tomorrow\">I morgen <span>10 - 16</span></div></div>",
+          "target": [
+            ".single-station:nth-child(2) > .desktop.single-station__hours"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span>Se køen nå</span>",
+          "target": [
+            ".single-station:nth-child(2) > .single-station__buttons > .btn-camera.btn-green > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span>Åpningstider Bølstad</span>",
+          "target": [
+            ".single-station:nth-child(2) > .single-station__buttons > .btn-hours.btn.btn-green > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a class=\"single-station__link\" href=\"https://folloren.no/gjenvinningsstasjonene/?station=oppegard\"><h3>Oppegård</h3> </a>",
+          "target": [
+            ".single-station:nth-child(3) > .single-station__link"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"single-station__hours desktop\"><div class=\"today\">I dag <span class=\"closed\">Stengt</span></div><div class=\"tomorrow\">I morgen <span>10 - 16</span></div></div>",
+          "target": [
+            ".single-station:nth-child(3) > .desktop.single-station__hours"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span>Se køen nå</span>",
+          "target": [
+            ".single-station:nth-child(3) > .single-station__buttons > .btn-camera.btn-green > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span>Åpningstider Oppegård</span>",
+          "target": [
+            ".single-station:nth-child(3) > .single-station__buttons > .btn-hours.btn.btn-green > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a class=\"single-station__link\" href=\"https://folloren.no/gjenvinningsstasjonene/?station=teigen\"><h3>Teigen</h3> </a>",
+          "target": [
+            ".single-station:nth-child(4) > .single-station__link"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"single-station__hours desktop\"><div class=\"today\">I dag <span class=\"closed\">Stengt</span></div><div class=\"tomorrow\">I morgen <span>10 - 16</span></div></div>",
+          "target": [
+            ".single-station:nth-child(4) > .desktop.single-station__hours"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span>Se køen nå</span>",
+          "target": [
+            ".single-station:nth-child(4) > .single-station__buttons > .btn-camera.btn-green > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span>Åpningstider Teigen</span>",
+          "target": [
+            ".single-station:nth-child(4) > .single-station__buttons > .btn-hours.btn.btn-green > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h3 class=\"single-station__title\">Miljøbilen kjører ikke i dag</h3>",
+          "target": [
+            ".single-station__title"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<p class=\"single-station__info\"> Miljøbilen kjører ikke på fredager, lørdager, søndager og høytidsdager. God helg :)</p>",
+          "target": [
+            ".single-station__info"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span>Les mer om Miljøbilen</span>",
+          "target": [
+            ".btn.btn-green[target=\"\"] > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

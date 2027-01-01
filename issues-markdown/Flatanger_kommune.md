@@ -1,6 +1,6 @@
 # WCAG Violations Report for Flatanger kommune
 
-**Timestamp:** 2026-12-27T05:14:40.735Z
+**Timestamp:** 2027-01-01T19:56:59.925Z
 **URL:** [https://www.flatanger.kommune.no/](https://www.flatanger.kommune.no/)
 **Total Violations:** 1
 

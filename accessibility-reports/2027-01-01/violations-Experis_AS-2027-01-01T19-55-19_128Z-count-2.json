@@ -1,0 +1,196 @@
+{
+  "project": "Experis AS",
+  "timestamp": "2027-01-01T19:55:19.128Z",
+  "url": "https://www.experis.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
+        "EN-301-549",
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<button class=\"country\" aria-label=\"(Manpower-Global) pop up opens\"><div class=\"title\">Norway</div>(Norsk)</button>",
+          "target": [
+            ".main-nav > .country-links > .lang-nav > .language-wrapper > .country[aria-label=\"(Manpower-Global) pop up opens\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "html": "<button class=\"country\" aria-label=\"(Manpower-Global) pop up opens\"><div class=\"title\">Norway</div>(Norsk)</button>",
+          "target": [
+            ".sub-footer-disclaimer-inner > .country-links > .lang-nav > .language-wrapper > .country[aria-label=\"(Manpower-Global) pop up opens\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 18,
+      "nodes": [
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/12/23/experis-ansetter-70-nye-konsulenter\"></a>",
+          "target": [
+            ".card-scroll:nth-child(1) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-current[data-index=\"0\"][aria-hidden=\"false\"] > div > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/12/23/experis-ansetter-70-nye-konsulenter\"></a>",
+          "target": [
+            ".card-scroll:nth-child(1) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-current[data-index=\"0\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/12/23/experis-ansetter-70-nye-konsulenter\"></a>",
+          "target": [
+            ".card-scroll:nth-child(1) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-current[data-index=\"0\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .text-link > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/12/09/fra-ai-investering-til-forretningsverdi\"></a>",
+          "target": [
+            ".card-scroll:nth-child(1) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"1\"][aria-hidden=\"false\"] > div > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/12/09/fra-ai-investering-til-forretningsverdi\"></a>",
+          "target": [
+            ".card-scroll:nth-child(1) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"1\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/12/09/fra-ai-investering-til-forretningsverdi\"></a>",
+          "target": [
+            ".card-scroll:nth-child(1) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"1\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .text-link > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/12/09/sikker-skalering-av-ai\"></a>",
+          "target": [
+            ".card-scroll:nth-child(1) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"2\"][aria-hidden=\"false\"] > div > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/12/09/sikker-skalering-av-ai\"></a>",
+          "target": [
+            ".card-scroll:nth-child(1) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"2\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/12/09/sikker-skalering-av-ai\"></a>",
+          "target": [
+            ".card-scroll:nth-child(1) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"2\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .text-link > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/04/22/traumebevisst-praksis-i-arbeidslivet\"></a>",
+          "target": [
+            ".card-scroll:nth-child(2) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-current[data-index=\"0\"][aria-hidden=\"false\"] > div > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/04/22/traumebevisst-praksis-i-arbeidslivet\"></a>",
+          "target": [
+            ".card-scroll:nth-child(2) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-current[data-index=\"0\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/04/22/traumebevisst-praksis-i-arbeidslivet\"></a>",
+          "target": [
+            ".card-scroll:nth-child(2) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-current[data-index=\"0\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .text-link > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/01/13/kommune-tar-i-bruk-generativ-ki-for-smartere-tilgang-til-juridisk-informasjon\"></a>",
+          "target": [
+            ".card-scroll:nth-child(2) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"1\"][aria-hidden=\"false\"] > div > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/01/13/kommune-tar-i-bruk-generativ-ki-for-smartere-tilgang-til-juridisk-informasjon\"></a>",
+          "target": [
+            ".card-scroll:nth-child(2) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"1\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/01/13/kommune-tar-i-bruk-generativ-ki-for-smartere-tilgang-til-juridisk-informasjon\"></a>",
+          "target": [
+            ".card-scroll:nth-child(2) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"1\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .text-link > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/01/09/moderniserer-dataplattformen-sammen-med-experis\"></a>",
+          "target": [
+            ".card-scroll:nth-child(2) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"2\"][aria-hidden=\"false\"] > div > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/01/09/moderniserer-dataplattformen-sammen-med-experis\"></a>",
+          "target": [
+            ".card-scroll:nth-child(2) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"2\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"card-link-wrapper\" href=\"/nb/aktuelt/articles/2026/01/09/moderniserer-dataplattformen-sammen-med-experis\"></a>",
+          "target": [
+            ".card-scroll:nth-child(2) > .container > .slick-slider.slick-initialized[dir=\"ltr\"] > .slick-list > .slick-track > .slick-active[data-index=\"2\"][aria-hidden=\"false\"] > div > article > .cta__wrap.card-footer > .text-link > .card-link-wrapper"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    }
+  ]
+}

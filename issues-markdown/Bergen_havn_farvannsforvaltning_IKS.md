@@ -1,55 +1,19 @@
 # WCAG Violations Report for Bergen havn farvannsforvaltning IKS
 
-**Timestamp:** 2026-12-28T07:53:49.817Z
+**Timestamp:** 2027-01-01T19:48:32.889Z
 **URL:** [https://www.bergenhavn.no/](https://www.bergenhavn.no/)
-**Total Violations:** 3
+**Total Violations:** 1
 
 ## Violation Details
-
-### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
-
-- **Impact:** moderate
-- **Description:** Ensure landmarks are unique
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
-- **Tags:** cat.semantics, best-practice
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#main`
-  - **HTML:** `<main id="main">`
-  - **Failure summary:** Fix any of the following: The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable
-
 
 ### All page content should be contained by landmarks
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `.focus\:not-sr-only`
-  - **HTML:** `<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:text-primary focus:underline">Hopp til hovedinnhold</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-
-### [role="img"] and [role="image"] elements must have alternative text
-
-- **Impact:** serious
-- **Description:** Ensure [role="img"] and [role="image"] elements have alternative text
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=playwright
-- **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `iframe[width="100%"], #plug-widget`
-  - **HTML:** `<div class="widget landscape noselect" id="plug-widget" role="img" aria-describedby="Live data of delivery of shorepower in kilowatts and savings of CO2 compared to equivalent litres of gas used driving around the world">`
-  - **Failure summary:** Fix any of the following: aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute
-
+- `.focus\:not-sr-only`

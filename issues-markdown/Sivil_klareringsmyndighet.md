@@ -1,0 +1,19 @@
+# WCAG Violations Report for Sivil klareringsmyndighet
+
+**Timestamp:** 2027-01-01T20:18:14.842Z
+**URL:** [https://kdir.no/](https://kdir.no/)
+**Total Violations:** 1
+
+## Violation Details
+
+### Heading levels should only increase by one
+
+- **Impact:** moderate
+- **Description:** Ensure the order of headings is semantically correct
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- `.has-background-100-background-color.wp-block-column.wp-block-column-is-layout-flow:nth-child(1) > h3`

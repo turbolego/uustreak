@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stryn kommune
 
-**Timestamp:** 2026-12-28T07:47:55.728Z
+**Timestamp:** 2027-01-01T20:24:18.270Z
 **URL:** [https://www.stryn.kommune.no/](https://www.stryn.kommune.no/)
 **Total Violations:** 1
 
@@ -10,18 +10,11 @@
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
-- **Source:** Embedded code from Innhold i iframe
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 2
 
 #### Affected Elements:
 
-- **Target:** `#vFact_audioFrame, #vfact_testaudio`
-  - **HTML:** `<audio id="vfact_testaudio" controls=""> not supported</audio>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#vFact_audioFrame, h1`
-  - **HTML:** `<h1>Her er framen</h1>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
+- `#vFact_audioFrame, #vfact_testaudio`
+- `#vFact_audioFrame, h1`

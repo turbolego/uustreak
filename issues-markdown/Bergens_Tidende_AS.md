@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergens Tidende AS
 
-**Timestamp:** 2026-12-28T07:54:22.613Z
+**Timestamp:** 2027-01-01T19:48:41.551Z
 **URL:** [https://www.bt.no/](https://www.bt.no/)
 **Total Violations:** 1
 
@@ -10,14 +10,10 @@
 
 - **Impact:** moderate
 - **Description:** Ensure all page content is contained by landmarks
-- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
 - **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `.sch-datacontroller__text`
-  - **HTML:** `<span class="sch-datacontroller__text">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
+- `.sch-datacontroller__text`

@@ -1,0 +1,244 @@
+{
+  "project": "Tolga kommune",
+  "timestamp": "2027-01-01T20:25:06.605Z",
+  "url": "https://www.tolga.kommune.no/",
+  "total_violations": 4,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "empty-heading",
+      "impact": "minor",
+      "description": "Ensure headings have discernible text",
+      "help": "Headings should not be empty",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h2 class=\"il-heading il-heading--h2\">&nbsp;</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl02_WebpartId_120 > .webPartInnhold > .il-heading.il-heading--h2:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h4 class=\"artikkelTittel\">\n                                        <a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl03_WebpartId_51_WebpartId_51_rptArtikler_ctl01_hlLenke\" href=\"/fokusnyhet/\" tabindex=\"0\" aria-hidden=\"false\">Ny i Tolga?</a>\n                                    </h4>",
+          "target": [
+            "h4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "image-redundant-alt",
+      "impact": "minor",
+      "description": "Ensure image alternative is not repeated as text",
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img class=\"logo\" src=\"/design/fartt/fartt/v2017/assets/images/tolga-logo.svg\" alt=\"Tolga kommune\">",
+          "target": [
+            ".logo"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 22,
+      "nodes": [
+        {
+          "html": "<input name=\"ctl00$ctl00$ctl00$innhold$ctl11$WebpartId_48$WebpartId_48$txtSearch\" type=\"text\" id=\"ctl00_ctl00_ctl00_innhold_ctl11_WebpartId_48_WebpartId_48_txtSearch\" class=\"js-liten-trigger-search\" aria-label=\"Søketekst\" data-handled=\"true\" placeholder=\"Hva leter du etter?\">",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_ctl11_WebpartId_48_WebpartId_48_txtSearch"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Booking saksbehandler</span>",
+          "target": [
+            "a[data-id=\"6816\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Booking Tolga kulturhus-Vidarheim, idrettsbygget og svømmehallen (Vidarheim.no)</span>",
+          "target": [
+            "a[href$=\"vidarheim.no/\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Skole og barnehage</span>",
+          "target": [
+            "a[data-id=\"13\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Skole, SFO, kulturskole, barnehage</span>",
+          "target": [
+            "a[data-id=\"13\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Kart, planer, bygg og eiendom</span>",
+          "target": [
+            "a[data-id=\"22\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Byggesak, planer, matrikkel</span>",
+          "target": [
+            "a[data-id=\"22\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Helse, omsorg, sosiale tjenester, krisesenter og barnevern</span>",
+          "target": [
+            "a[data-id=\"20\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Institusjon, NAV, barnevern, omsorg, krisesenter</span>",
+          "target": [
+            "a[data-id=\"20\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Kultur, idrett og fritid</span>",
+          "target": [
+            "a[data-id=\"24\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"description\">Bibliotek, fritidsklubb, svømmehall, museer</span>",
+          "target": [
+            "a[data-id=\"24\"] > span > .description"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Landbruk, næring, miljø, klima og energi</span>",
+          "target": [
+            "a[data-id=\"285\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Kommunaltekniske tjenester</span>",
+          "target": [
+            "a[data-id=\"644\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Økonomi, skatt, gebyrer og budsjett</span>",
+          "target": [
+            "a[data-id=\"745\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Om Tolga kommune</span>",
+          "target": [
+            "a[data-id=\"920\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Ledige stillinger</span>",
+          "target": [
+            "a[data-id=\"2158\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"text\" role=\"heading\" aria-level=\"2\">Sjølbetjening, skjema</span>",
+          "target": [
+            "a[data-id=\"2832\"] > span > .text[role=\"heading\"][aria-level=\"2\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"Sone6000\" class=\"zone Zone webPartZoneVertical\">",
+          "target": [
+            "#Sone6000"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"Sone7000\" class=\"zone Zone webPartZoneVertical\">",
+          "target": [
+            "#Sone7000"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h2 class=\"webPartTittel\">\n\t\t\t<span>Aktuelt i kommunen</span>\n\t\t</h2>",
+          "target": [
+            "#ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_116 > .webPartTittel"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<ul>",
+          "target": [
+            ".container > ul"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"webPartBunnLink\">\n            <a id=\"ctl00_ctl00_ctl00_innhold_MidtSone_ctl05_WebpartId_116_WebpartId_116_hlLinkAlle\" class=\"MargLink\" href=\"/aktuelt/\">Gå til nyhetsarkiv</a>\n        </div>",
+          "target": [
+            ".webPartBunnLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "project": "Indre Agder og Telemark avfallsselskap IKS",
+  "timestamp": "2027-01-01T20:02:19.091Z",
+  "url": "https://www.iata.no/?lang=no_NO",
+  "total_violations": 9,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "aria-input-field-name",
+      "impact": "serious",
+      "description": "Ensure every ARIA input field has an accessible name",
+      "help": "ARIA input fields must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=playwright",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<div class=\"slick-track\" role=\"listbox\" style=\"opacity: 1; width: 1280px; transform: translate3d(0px, 0px, 0px);\">",
+          "target": [
+            ".slick-track"
+          ],
+          "failureSummary": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 4,
+      "nodes": [
+        {
+          "html": "<a href=\"https://www.iata.no/vare-gjenvinningsstasjonar/langmoen-avfallsanlegg-article201-857.html\"><svg shape-rendering=\"auto\" aria-hidden=\"true\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\"><use xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"#info\"></use></svg><br>Mer info</a>",
+          "target": [
+            ".tile:nth-child(2) > .infoCircle > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.3 (foreground color: #00a350, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/vare-gjenvinningsstasjonar/stormo-avfallspark-article202-857.html\"><svg shape-rendering=\"auto\" aria-hidden=\"true\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\"><use xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"#info\"></use></svg><br>Mer info</a>",
+          "target": [
+            ".tile:nth-child(3) > .infoCircle > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.3 (foreground color: #00a350, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/vare-gjenvinningsstasjonar/stemmen-gjenvinningsstasjon-article203-857.html\">",
+          "target": [
+            ".tile:nth-child(4) > .infoCircle > a"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.3 (foreground color: #00a350, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/nyhetsarkiv/\" target=\"_self\" class=\"btn btn-primary btn-sm col-xs-10 offset-xs-1 col-lg-2 offset-lg-5\">Se arkivsaker</a>",
+          "target": [
+            ".btn"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.3 (foreground color: #ffffff, background color: #00a350, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h3 itemprop=\"headline\">Vegar gror igjen</h3>",
+          "target": [
+            "article[data-articleid=\"401\"] > a[target=\"_self\"] > div > h3"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img src=\"https://www.iata.no/getfile.php/13619-1493378662/SVG/logo_emblem_iata.svg%20%28thumbnail%29.svg\" loading=\"lazy\">",
+          "target": [
+            ".companyLogo > img"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": "moderate",
+      "description": "Ensure the document has a main landmark",
+      "help": "Document should have one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html lang=\"no\" prefix=\"dcterms: http://purl.org/dc/terms/#; og: http://ogp.me/ns/website#\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "description": "Ensure landmarks are unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<nav class=\"tile-common standard-menu hidden-print float-xs-right nav-inline hidden-md-down quick-mode\">",
+          "target": [
+            ".container > .quick-mode.nav-inline.standard-menu"
+          ],
+          "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 10,
+      "nodes": [
+        {
+          "html": "<a href=\"#placeholder-collapse-top-1\" data-toggle=\"collapse\" class=\"toggler collapsed\" aria-expanded=\"false\" onclick=\"setTimeout(function() { document.getElementById('searchBar').focus(); });\">",
+          "target": [
+            "a[href=\"#placeholder-collapse-top-1\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/ta-kontakt-angaende-kjop-av-kompostjord/category822.html\" target=\"_self\" class=\"col-xs-12\">",
+          "target": [
+            ".col-xs-6.col-md-3.shortcut_button:nth-child(1) > .button-wrapper > .col-xs-12[target=\"_self\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/slam/category824.html\" target=\"_self\" class=\"col-xs-12\">\n                            <svg shape-rendering=\"auto\" aria-hidden=\"true\" role=\"presentation\" xmlns=\"http://www.w3.org/2000/svg\"><use xlink:href=\"#icon_shortcut_sludge\"></use></svg>\n                        </a>",
+          "target": [
+            ".col-xs-6.col-md-3.shortcut_button:nth-child(2) > .button-wrapper > .col-xs-12[target=\"_self\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/abc-for-kjeldesortering-og-sorteringsguide/category826.html\" target=\"_self\" class=\"col-xs-12\">",
+          "target": [
+            ".col-xs-6.col-md-3.shortcut_button:nth-child(3) > .button-wrapper > .col-xs-12[target=\"_self\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/endre-behaldar/category828.html\" target=\"_self\" class=\"col-xs-12\">",
+          "target": [
+            ".col-xs-6.col-md-3.shortcut_button:nth-child(4) > .button-wrapper > .col-xs-12[target=\"_self\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/henting-farleg-avfall/category853.html\" target=\"_self\" class=\"col-xs-12\">",
+          "target": [
+            ".col-xs-6.col-md-3.shortcut_button:nth-child(5) > .button-wrapper > .col-xs-12[target=\"_self\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/info-til-smabarnsfamiliar/category855.html\" target=\"_self\" class=\"col-xs-12\">",
+          "target": [
+            ".col-xs-6.col-md-3.shortcut_button:nth-child(6) > .button-wrapper > .col-xs-12[target=\"_self\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/for-hytteeigarar/category876.html\" target=\"_self\" class=\"col-xs-12\">",
+          "target": [
+            ".col-xs-6.col-md-3.shortcut_button:nth-child(7) > .button-wrapper > .col-xs-12[target=\"_self\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.facebook.com/iataiks\" class=\"facebook_link\">",
+          "target": [
+            ".facebook_link"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"https://www.iata.no/bunntekst/logo-article245-112.html\" itemprop=\"url\">",
+          "target": [
+            "a[itemprop=\"url\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "nested-interactive",
+      "impact": "serious",
+      "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+      "help": "Interactive controls must not be nested",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<div class=\"article-wrapper dark slick-slide slick-current slick-active\" data-slick-index=\"0\" aria-hidden=\"false\" tabindex=\"-1\" role=\"option\" aria-describedby=\"slick-slide00\" style=\"width: 1280px;\">",
+          "target": [
+            ".article-wrapper"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 17,
+      "nodes": [
+        {
+          "html": "<div class=\"tile-common logo navbar-brand col-xs-8 col-lg-3 \">",
+          "target": [
+            ".logo"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"openingHours\" class=\"tile-common articlelist full-list ordinary-list col-xs-12\" data-autocollapse=\"true\">",
+          "target": [
+            "#openingHours"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"shortcut_header\"><h1>Kva ser du etter?</h1></div>",
+          "target": [
+            "#shortcut_header"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"top-content\">\n            <div class=\"headercontent\">\n                                            <h1><span>Informasjon</span></h1>\n                    \n\n                            </div>\n        </div>",
+          "target": [
+            "#tile-2078 > .tile-content > .top-content"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<figure class=\"thumbnail list-thumbnail-default \">",
+          "target": [
+            "article[data-articleid=\"401\"] > a[target=\"_self\"] > figure"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h3 itemprop=\"headline\">Vegar gror igjen</h3>",
+          "target": [
+            "article[data-articleid=\"401\"] > a[target=\"_self\"] > div > h3"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"digest\" itemprop=\"description\"><p>Buskar og tre veks godt no. For at vi skal kunne kome fram til dykk utan skade på køyretøya våre, er det viktig at det ikkje heng greiner eller buskar ut i vegen eller vegskuldra.</p></div>",
+          "target": [
+            "article[data-articleid=\"401\"] > a[target=\"_self\"] > div > .digest[itemprop=\"description\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<figure class=\"thumbnail list-thumbnail-default \">",
+          "target": [
+            "article[data-articleid=\"346\"] > a[target=\"_self\"] > figure"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h3 itemprop=\"headline\">Sortering av glas- og metallemballasje</h3>",
+          "target": [
+            "article[data-articleid=\"346\"] > a[target=\"_self\"] > div > h3"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"digest\" itemprop=\"description\"><p>Sorting of glass and metal packaging</p></div>",
+          "target": [
+            "article[data-articleid=\"346\"] > a[target=\"_self\"] > div > .digest[itemprop=\"description\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<figure class=\"thumbnail list-thumbnail-default \">",
+          "target": [
+            "article[data-articleid=\"320\"] > a[target=\"_self\"] > figure"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<h3 itemprop=\"headline\">Hytterenovasjon og kjeldesortering</h3>",
+          "target": [
+            "article[data-articleid=\"320\"] > a[target=\"_self\"] > div > h3"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"digest\" itemprop=\"description\"><p>Dei siste åra kan vi gledeleg sjå tilbake på auka og stor aktivitet i hyttefelta rundt om i kommunane våre. Mange har lange helger og feriar på hytta eller fritidsbustaden sin, sommar som vinter.</p></div>",
+          "target": [
+            "article[data-articleid=\"320\"] > a[target=\"_self\"] > div > .digest[itemprop=\"description\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"bottomlink hidden-print\">\n                <a href=\"https://www.iata.no/nyhetsarkiv/\" target=\"_self\" class=\"btn btn-primary btn-sm col-xs-10 offset-xs-1 col-lg-2 offset-lg-5\">Se arkivsaker</a>\n            </div>",
+          "target": [
+            ".bottomlink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"clickable main-content-only tile-common article-banner col-lg-6 stripped-design companyLogoBannerTile \">",
+          "target": [
+            ".clickable"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"main-content-only tile-common article-banner col-lg-6 stripped-design contactInfoBannerTile \">",
+          "target": [
+            ".contactInfoBannerTile"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div id=\"coretrek-footer\">",
+          "target": [
+            "#coretrek-footer"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}
