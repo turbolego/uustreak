@@ -1,9 +1,25 @@
 import json
 import os
+import re
 
-def create_spec_file(project_name, project_url):
-    # Convert spaces to underscores in filename
-    filename = f"{project_name.replace(' ', '_')}.spec.ts"
+def create_spec_file(project_name, project_url, used_filenames=None):
+    # Build a spec filename that is always a single path segment. Project
+    # names are free text and may contain "/" ("Deanu Gielda / Tana kommune"),
+    # which used to be written verbatim into tests/<name>.spec.ts and abort
+    # generation with FileNotFoundError. De-duplicate so two names can't
+    # overwrite each other's spec.
+    raw_stem = project_name.replace(' ', '_')
+    stem = re.sub(r'[/\<>:"|?*\x00-\x1f\\]', '_', raw_stem).strip('. ') or 'page'
+    if stem != raw_stem:
+        print(f"Note: sanitized filename for project {project_name!r} -> {stem!r}")
+    escaped_safe_name = stem.replace('\\', '\\\\').replace("'", "\\'")
+    filename = f"{stem}.spec.ts"
+    if used_filenames is not None:
+        suffix = 1
+        while filename.lower() in used_filenames:
+            suffix += 1
+            filename = f"{stem}-{suffix}.spec.ts"
+        used_filenames.add(filename.lower())
     
     # Escape single quotes and backslashes in project name for JavaScript strings
     escaped_project_name = project_name.replace('\\', '\\\\').replace("'", "\\'")
@@ -44,6 +60,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         console.log(`Trying navigation strategies for URLs: ${{urlCandidates.join(', ')}}`);
         
         let navigationSuccess = false;
+        let forbiddenAttempts = 0;
         let lastError = null;
         let browserUsed = 'chromium';
         let navigationStatus = null;
@@ -116,8 +133,12 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         ];
         
         // Try each strategy with all URL candidates
-        for (const [strategyIndex, strategy] of fallbackStrategies.entries()) {{
-            if (navigationSuccess) break;
+                for (const [strategyIndex, strategy] of fallbackStrategies.entries()) {{
+            // A 401/403 can be a WAF challenge for one engine and the real
+            // document for another (Chromium gets "Vent litt", Firefox gets
+            // the real page on norwegian.com), so try a few engines before
+            // giving up. Cap it so a real 403 does not cost every engine.
+            if (navigationSuccess && (navigationStatus !== 401 && navigationStatus !== 403 || forbiddenAttempts >= 3)) break;
             
             console.log(`🔄 Trying strategy ${{strategyIndex + 1}}/${{fallbackStrategies.length}}: ${{strategy.name}}`);
             
@@ -169,7 +190,13 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                             ...strategy.extraArgs
                         ]
                     }};
-                    
+
+                                        const proxyServer = process.env.PLAYWRIGHT_PROXY;
+                    if (proxyServer) {{
+                        launchOptions.proxy = {{ server: proxyServer }};
+                        console.log(`Using proxy: ${{proxyServer}}`);
+                    }}
+
                     // Add executable path for self-hosted runners if specified
                     if (process.env.PLAYWRIGHT_BROWSERS_PATH) {{
                         console.log(`Using custom browser path: ${{process.env.PLAYWRIGHT_BROWSERS_PATH}}`);
@@ -192,25 +219,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                         // Stealth mode settings
                         locale: 'nb-NO',
                         timezoneId: 'Europe/Oslo',
-                        permissions: ['geolocation'],
-                        geolocation: {{ latitude: 59.9139, longitude: 10.7522 }}, // Oslo coordinates
-                        // Extra headers for better compatibility
-                        extraHTTPHeaders: {{
-                            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8',
-                            'Accept-Language': 'nb-NO,nb;q=0.9,no;q=0.8,nn;q=0.7,en-US;q=0.6,en;q=0.5',
-                            'Accept-Encoding': 'gzip, deflate, br',
-                            'Cache-Control': 'max-age=0',
-                            'Sec-Ch-Ua': '"Not_A Brand";v="8", "Chromium";v="120", "Google Chrome";v="120"',
-                            'Sec-Ch-Ua-Mobile': '?0',
-                            'Sec-Ch-Ua-Platform': '"Windows"',
-                            'Sec-Fetch-Dest': 'document',
-                            'Sec-Fetch-Mode': 'navigate',
-                            'Sec-Fetch-Site': 'none',
-                            'Sec-Fetch-User': '?1',
-                            'Upgrade-Insecure-Requests': '1'
-                        }}
                     }};
-                    
                     // Add mobile viewport for mobile user agent (only for Chromium-based browsers)
                     if (strategy.userAgent && strategy.userAgent.includes('iPhone') && strategy.browser === 'chromium') {{
                         contextOptions.viewport = {{ width: 390, height: 844 }}; // iPhone 14 Pro
@@ -278,13 +287,10 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                                 ) {{
                                     await route.abort();
                                 }} else {{
-                                    // Continue with modified headers for better compatibility
-                                    const headers = {{
-                                        ...request.headers(),
-                                        'Cache-Control': 'no-cache',
-                                        'Pragma': 'no-cache'
-                                    }};
-                                    await route.continue({{ headers }});
+                                    // Continue without touching headers: rewriting Cache-Control on the
+                                    // document request made Cloudflare challenge
+                                    // norwegian.com with a "Just a moment" page.
+                                    await route.continue();
                                 }}
                             }});
                         }} catch (routeError) {{
@@ -320,6 +326,9 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                         console.log(`✅ ${{strategy.name}} navigation successful`);
                         navigationSuccess = true;
                         browserUsed = strategy.browser;
+                        if (navigationStatus === 401 || navigationStatus === 403) {{
+                            forbiddenAttempts += 1;
+                        }}
                         break;
                         
                     }} catch (attemptError) {{
@@ -368,7 +377,22 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         
         if (!navigationSuccess) {{
             console.log('🚨 All navigation strategies failed - site may be blocking automated traffic');
-            
+
+            let challengeDetected = false;
+            try {{
+                if (currentPage && !currentPage.isClosed()) {{
+                    const challengeTitle = (await currentPage.title().catch(() => '')).toLowerCase();
+                    const challengeBody = (await currentPage.textContent('body').catch(() => '')).toLowerCase();
+                    const challengeMarkers = ['just a moment', 'attention required', 'cf-chl', 'captcha', 'cf-browser-verification', 'access denied', 'forbidden'];
+                    challengeDetected = challengeMarkers.some((marker) =>
+                        challengeTitle.includes(marker) ||
+                        (challengeBody.length < 3000 && challengeBody.includes(marker))
+                    );
+                }}
+            }} catch (challengeError) {{
+                console.log(`Could not inspect final page for challenge: ${{challengeError.message}}`);
+            }}
+
             // Create a comprehensive failure report for blocked sites
             const timestamp = new Date().toISOString()
                 .replace(/:/g, '-')
@@ -386,8 +410,11 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                 attempted_urls: urlCandidates,
                 navigation_failure: true,
                 blocked_by_bot_protection: true,
+                blocked_by_challenge: challengeDetected,
                 error: {{
-                    message: `Site appears to be blocking automated traffic. Consider using a self-hosted runner or proxy.`,
+                    message: challengeDetected
+                        ? `Site is presenting a bot/challenge document; a proxy or self-hosted runner may be required.`
+                        : `Site appears to be blocking automated traffic. Consider using a self-hosted runner or proxy.`,
                     last_error: lastError?.message || 'Unknown error',
                     details: 'The site may be using WAF/Cloudflare/bot protection that blocks datacenter IPs. All ${{fallbackStrategies.length}} strategies failed.',
                     recommendation: 'Use a self-hosted GitHub runner or residential proxy to bypass IP-based blocking.'
@@ -396,7 +423,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
 
             const failureReportPath = path.join(
                 outputDir,
-                `violations-{escaped_project_name}-${{timestamp}}-FAILED.json`
+                `violations-{escaped_safe_name}-${{timestamp}}-FAILED.json`
             );
 
             fs.writeFileSync(failureReportPath, JSON.stringify(failureReport, null, 2));
@@ -417,10 +444,86 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
         console.log(`Page title: ${{await currentPage.title()}}`);
         console.log(`Browser used: ${{browserUsed}}`);
 
+        // Classify by status semantics + document content, not a per-page
+        // list: 404/410/405 is an error document by definition, 429/5xx is
+        // transient (retry once), and 401/403 may still carry the real app
+        // document (norwegian.com answers 403 with the homepage HTML).
         // Skip outage/error pages so they do not affect score or streak.
-        const pageTitle = ((await currentPage.title()) || '').toLowerCase();
+        let pageStatus = typeof navigationStatus === 'number' ? navigationStatus : null;
+        const errorDocumentMarkers = [
+            'just a moment', 'attention required', 'captcha', 'cf-chl',
+            'access denied', 'forbidden', 'page not found', 'not found',
+            'method not allowed', 'too many requests', 'something went wrong',
+            'server error', 'bad gateway', 'gateway timeout', 'error 403',
+            'error 404', 'error 405', 'error 429', 'error 500', 'error 503'
+        ];
+        // Challenge titles are the reliable signal: the real norwegian.com
+        // page contains cf-chl / "enable javascript" strings in its scripts,
+        // so matching those in the body would reject a valid page.
+        const challengeTitleMarkers = [
+            'just a moment', 'attention required', 'cf-chl', 'captcha',
+            'cf-browser-verification'
+        ];
+        const originalStatus = pageStatus;
+        const isTransient = originalStatus === 429 || (originalStatus !== null && originalStatus >= 500);
+        if (isTransient) {{
+            // Rate limit / server error: back off and retry once; a 2xx on
+            // the retry is audited like any other page.
+            console.log(`HTTP ${{pageStatus}} - retrying once after backoff...`);
+            await currentPage.waitForTimeout(8000);
+            const retry = await currentPage.reload({{ waitUntil: 'domcontentloaded', timeout: 45000 }}).catch(() => null);
+            if (retry) {{
+                pageStatus = retry.status();
+                navigationStatus = retry.status();
+            }}
+            await currentPage.waitForTimeout(2000);
+        }}
+        const status = navigationStatus;
+        const isPermanentError = status === 404 || status === 410 || status === 405;
+        const stillForbidden = status === 401 || status === 403;
+        const stillTransient = status === 429 || (status !== null && status >= 500);
+
+        // A 403 can answer with a JS-required interstitial or challenge
+        // before the real document arrives (norwegian.com: 403 + a 2.8k
+        // shell, real 17k page after ~4s). Give forbidden pages a bounded
+        // moment to settle, then judge.
+        let errorPageReal = false;
+        if (stillForbidden) {{
+            const settle = async () => {{
+                const waitStart = Date.now();
+                while (Date.now() - waitStart < 10000) {{
+                    const maybeTitle = ((await currentPage.title().catch(() => '')) || '').toLowerCase();
+                    const maybeBody = ((await currentPage.textContent('body')) || '').toLowerCase();
+                    const settled = maybeTitle.trim()
+                        && !challengeTitleMarkers.some((marker) => maybeTitle.includes(marker))
+                        && maybeBody.length >= 8000;
+                    if (settled) return true;
+                    await currentPage.waitForTimeout(300);
+                }}
+                return false;
+            }};
+            errorPageReal = await settle();
+            if (!errorPageReal) {{
+                // One reload: a WAF challenge or slow document can clear.
+                console.log('403 document not settled - reloading once...');
+                const reload = await currentPage.reload({{ waitUntil: 'domcontentloaded', timeout: 45000 }}).catch(() => null);
+                if (reload) {{
+                    pageStatus = reload.status();
+                    navigationStatus = reload.status();
+                }}
+                await currentPage.waitForTimeout(2000);
+                errorPageReal = await settle();
+            }}
+        }}
+        const pageTitle = ((await currentPage.title().catch(() => '')) || '').toLowerCase();
         const bodyText = ((await currentPage.textContent('body')) || '').toLowerCase();
-        const statusBasedSkip = typeof navigationStatus === 'number' && navigationStatus >= 400;
+        const looksLikeErrorDocument = errorDocumentMarkers.some((marker) => pageTitle.includes(marker))
+            || bodyText.length < 1500
+            || (status !== null && status >= 400 && !errorPageReal);
+        // 404/410/405 skip outright (resource does not exist); 429/5xx skip
+        // when still transient after the retry; 401/403 skip only when the
+        // document is a challenge/error rather than the real app page.
+        const statusBasedSkip = isPermanentError || stillTransient || (stillForbidden && looksLikeErrorDocument);
         const outageMarkers = [
             'maintenance',
             'under maintenance',
@@ -452,9 +555,23 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
             'web server is down',
             'ddos protection',
             'request blocked',
-            'site is temporarily unavailable'
+            'site is temporarily unavailable',
+            'website parked',
+            'domain parked',
+            'this domain is parked',
+            'parked domain',
+            'domain for sale',
+            'this domain may be for sale',
+            'buy this domain',
+            'parked free'
         ];
-        const markerBasedSkip = outageMarkers.some((marker) => pageTitle.includes(marker) || bodyText.includes(marker));
+        // Outage pages are small and/or say so in the <title>. Matching the
+        // whole body was wrong: full-size pages mention "maintenance" or
+        // "temporarily unavailable" in footers/widgets, which skipped 34
+        // healthy pages in the 2026-12-28 run (plantasjen.no among them).
+        const titleMarker = outageMarkers.some((marker) => pageTitle.includes(marker));
+        const bodyMarker = outageMarkers.some((marker) => bodyText.includes(marker));
+        const markerBasedSkip = titleMarker || (bodyMarker && bodyText.length < 1500);
 
         if (statusBasedSkip || markerBasedSkip) {{
             const timestamp = new Date().toISOString()
@@ -462,10 +579,12 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
                 .replace(/\./g, '_');
             const skipReason = statusBasedSkip
                 ? `HTTP status ${{navigationStatus}}`
-                : 'Detected outage/error page marker in content';
+                : titleMarker
+                  ? 'Outage/error marker in page title'
+                  : 'Outage/error marker in short page body';
             const skippedReportPath = path.join(
                 outputDir,
-                `violations-{escaped_project_name}-${{timestamp}}-SKIPPED.json`
+                `violations-{escaped_safe_name}-${{timestamp}}-SKIPPED.json`
             );
 
             const skippedReport = {{
@@ -580,7 +699,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
 
         const filePath = path.join(
             outputDir,
-            `violations-{escaped_project_name}-${{timestamp}}-count-${{accessibilityResults.violations.length}}.json`
+            `violations-{escaped_safe_name}-${{timestamp}}-count-${{accessibilityResults.violations.length}}.json`
         );
 
         const report = {{
@@ -590,6 +709,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
             total_violations: accessibilityResults.violations.length,
             browser_used: browserUsed,
             fallback_used: usingFallback,
+            http_status: pageStatus,
             violations: accessibilityResults.violations.map(violation => ({{
                 id: violation.id,
                 impact: violation.impact,
@@ -629,7 +749,7 @@ test('WCAG accessibility check for {escaped_project_name}', async ({{ page, brow
 
         const fallbackReportPath = path.join(
             outputDir,
-            `violations-{escaped_project_name}-${{timestamp}}-FAILED.json`
+            `violations-{escaped_safe_name}-${{timestamp}}-FAILED.json`
         );
 
         const fallbackReport = {{
@@ -672,8 +792,9 @@ def main():
         projects = json.load(f)
 
     # Generate spec files for each project
+    used_filenames = set()
     for project in projects:
-        filename, content = create_spec_file(project['name'], project['baseURL'])
+        filename, content = create_spec_file(project['name'], project['baseURL'], used_filenames)
         file_path = os.path.join(tests_dir, filename)
 
         with open(file_path, 'w', encoding='utf-8') as f:
