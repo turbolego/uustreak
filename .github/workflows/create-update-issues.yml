@@ -8,16 +8,32 @@ on:
         required: false
         default: ''
         type: string
+      dry_run:
+        description: 'Log planned issue changes without writing issues or pushing to gh-pages'
+        required: false
+        default: false
+        type: boolean
   workflow_call:
     inputs:
       report_date:
         required: false
         default: ''
         type: string
+      dry_run:
+        required: false
+        default: false
+        type: boolean
+
+# One upsert run at a time: overlapping runs used to race each other and every
+# run saw a stale issue list, which produced one issue per run per project.
+concurrency:
+  group: wcag-issue-upsert
+  cancel-in-progress: false
 
 jobs:
   create-or-update-issues:
     runs-on: ubuntu-26.04
+    timeout-minutes: 120
     permissions:
       contents: write
       issues: write
@@ -29,25 +45,50 @@ jobs:
           ref: gh-pages
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Create issues-markdown directory
-        run: |
-          mkdir -p issues-markdown
-          echo "Created issues-markdown directory"
-
       - name: Create or Update GitHub Issues for Violations
+        id: issues
         uses: actions/github-script@v9
         env:
           REPORT_DATE: ${{ inputs.report_date }}
+          DRY_RUN: ${{ inputs.dry_run }}
         with:
           script: |
             const fs = require('fs');
             const path = require('path');
             const embeddedCode = require(path.join(process.cwd(), 'js', 'embedded-code.js'));
+
             const API_VERSION_HEADERS = { 'X-GitHub-Api-Version': '2026-03-10' };
+            const WRITE_DELAY_MS = 250; // stay below secondary rate limits for content writes
+            const MAX_BODY_LENGTH = 65000; // GitHub limit is 65536
+            const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+            const VIOLATION_LABEL = 'wcag-violation';
+            const SUMMARY_LABEL = 'wcag-summary';
+            const AUTOMATED_LABEL = 'automated-report';
+            const SUMMARY_TITLE = 'WCAG Daily Summary Report';
 
+            const dryRun = (process.env.DRY_RUN || '').toLowerCase() === 'true';
             const requestedDate = (process.env.REPORT_DATE || '').trim();
+            const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+            const stats = { created: 0, updated: 0, unchanged: 0, closed: 0, skipped: 0, errors: [] };
 
-            console.log("Starting WCAG violation issue creation workflow...");
+            console.log(`Starting WCAG violation issue upsert (dry run: ${dryRun})...`);
+
+            async function withRetry(description, fn, maxAttempts = 4) {
+              for (let attempt = 1; ; attempt++) {
+                try {
+                  return await fn();
+                } catch (error) {
+                  const status = error.status;
+                  const rateLimited = (status === 403 || status === 429) && /rate limit/i.test(error.message || '');
+                  const retryable = rateLimited || (typeof status === 'number' && status >= 500);
+                  if (!retryable || attempt >= maxAttempts) throw error;
+                  const retryAfter = Number(error.response?.headers?.['retry-after']);
+                  const waitSeconds = Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter : 30 * attempt;
+                  core.warning(`${description} failed (${status}); retrying in ${waitSeconds}s (attempt ${attempt}/${maxAttempts})`);
+                  await sleep(waitSeconds * 1000);
+                }
+              }
+            }
 
             function getReportFolder(baseDir, reportDate) {
               console.log(`Checking for the report folder in: ${baseDir}`);
@@ -60,7 +101,7 @@ jobs:
               const subdirs = fs.readdirSync(baseDir)
                 .filter(name => {
                   const fullPath = path.join(baseDir, name);
-                  return fs.statSync(fullPath).isDirectory() && 
+                  return fs.statSync(fullPath).isDirectory() &&
                          name !== 'summaries' && // Exclude summaries folder
                          /^\d{4}-\d{2}-\d{2}$/.test(name); // Only include date-formatted folders
                 })
@@ -114,7 +155,7 @@ jobs:
 
               const latestSummaryFolder = subdirs[0];
               const summaryFile = path.join(summariesDir, latestSummaryFolder, 'daily_summary.json');
-              
+
               if (fs.existsSync(summaryFile)) {
                 console.log(`Latest daily summary file found: ${summaryFile}`);
                 return summaryFile;
@@ -161,79 +202,15 @@ jobs:
               return collapsed.length > maxLength ? `${collapsed.slice(0, maxLength - 1)}…` : collapsed;
             };
 
-            async function findExistingIssue(projectName) {
-              console.log(`Checking for existing issue with title format: [${projectName}] WCAG Violations Report`);
-
-              try {
-                const issues = await github.paginate(github.rest.issues.listForRepo, {
-                  owner: context.repo.owner,
-                  repo: context.repo.repo,
-                  state: "all", // Includes closed issues
-                  labels: "wcag-violation",
-                  per_page: 100,
-                  headers: API_VERSION_HEADERS
-                });
-
-                if (!issues || !Array.isArray(issues)) {
-                  console.warn("No issues found or response format is unexpected.");
-                  return null;
-                }
-
-                return issues.find(issue => issue.title === `[${projectName}] WCAG Violations Report`) || null;
-              } catch (error) {
-                console.error("Error fetching issues:", error);
-                return null;
-              }
-            }
-
-            async function closeResolvedIssue(projectName) {
-              console.log(`Closing issue for project with 0 violations: ${projectName}`);
-
-              try {
-                const existingIssue = await findExistingIssue(projectName);
-
-                if (!existingIssue) {
-                  console.log(`No existing issue found for ${projectName}`);
-                  return false;
-                }
-
-                if (existingIssue.state !== 'open') {
-                  console.log(`Issue #${existingIssue.number} for ${projectName} is already closed.`);
-                  return false;
-                }
-
-                // The REST API cannot delete issues, so resolved issues are closed instead.
-                await github.rest.issues.update({
-                  owner: context.repo.owner,
-                  repo: context.repo.repo,
-                  issue_number: existingIssue.number,
-                  state: 'closed',
-                  state_reason: 'completed',
-                  headers: API_VERSION_HEADERS
-                });
-
-                console.log(`Closed issue #${existingIssue.number} for ${projectName}`);
-                return true;
-              } catch (error) {
-                console.error(`Error closing issue for ${projectName}:`, error);
-                return false;
-              }
-            }
-
-            function sanitizeFilename(name) {
-              // Replace invalid filename characters with underscores
-              return name.replace(/[^a-z0-9_\-]/gi, '_');
-            }
-
-            function truncateIssueBody(body, maxLength = 65000) {
+            function truncateIssueBody(body, maxLength = MAX_BODY_LENGTH) {
               // GitHub's limit is 65536, use 65000 to be safe
               if (body.length <= maxLength) {
                 return body;
               }
-              
+
               const truncateMessage = '\n\n---\n\n**⚠️ This issue body was truncated due to size limitations.**\n\nThe full report is available in the markdown file linked above.';
               const availableLength = maxLength - truncateMessage.length;
-              
+
               return body.substring(0, availableLength) + truncateMessage;
             }
 
@@ -243,13 +220,13 @@ jobs:
                 if (!fs.existsSync(markdownDir)) {
                   fs.mkdirSync(markdownDir, { recursive: true });
                 }
-                
-                const filename = sanitizeFilename(projectName) + '.md';
+
+                const filename = projectName.replace(/[^a-z0-9_\-]/gi, '_') + '.md';
                 const filepath = path.join(markdownDir, filename);
-                
+
                 fs.writeFileSync(filepath, content, 'utf8');
                 console.log(`Markdown file saved: ${filepath}`);
-                
+
                 return filename;
               } catch (error) {
                 console.error(`Error saving markdown file for ${projectName}:`, error);
@@ -257,32 +234,150 @@ jobs:
               }
             }
 
-            async function findExistingSummaryIssue() {
-              console.log(`Checking for existing daily summary issue`);
+            function labelNames(issue) {
+              return (issue.labels || [])
+                .map(label => (typeof label === 'string' ? label : label.name))
+                .sort();
+            }
 
-              try {
-                const issues = await github.paginate(github.rest.issues.listForRepo, {
+            // Load every issue for a label exactly once. Looking the project up per
+            // project re-paged the whole list each time (~40 requests/project) and
+            // ran into the API rate limit, so the lookup failed and a new issue was
+            // created for every project.
+            async function listIssues(label) {
+              return withRetry(`list issues labeled ${label}`, () =>
+                github.paginate(github.rest.issues.listForRepo, {
                   owner: context.repo.owner,
                   repo: context.repo.repo,
                   state: "all", // Includes closed issues
-                  labels: "wcag-summary",
+                  labels: label,
                   per_page: 100,
                   headers: API_VERSION_HEADERS
-                });
-
-                if (!issues || !Array.isArray(issues)) {
-                  console.warn("No issues found or response format is unexpected.");
-                  return null;
-                }
-
-                return issues.find(issue => issue.title === `WCAG Daily Summary Report`) || null;
-              } catch (error) {
-                console.error("Error fetching issues:", error);
-                return null;
-              }
+                })
+              );
             }
 
-            async function processDailySummary(summaryFile) {
+            function buildIssueIndex(issues) {
+              const byTitle = new Map();   // title -> issue we will write to
+              const allByTitle = new Map(); // title -> all matches, for duplicate warnings
+              const duplicateTitles = [];
+
+              for (const issue of issues) {
+                if (!issue || issue.pull_request || !issue.title) continue;
+                const matches = allByTitle.get(issue.title) || [];
+                matches.push(issue);
+                allByTitle.set(issue.title, matches);
+              }
+
+              for (const [title, matches] of allByTitle) {
+                const open = matches.filter(issue => issue.state === 'open');
+                const pool = open.length > 0 ? open : matches;
+                const newest = pool.slice().sort((a, b) => b.number - a.number)[0];
+                byTitle.set(title, newest);
+
+                if (matches.length > 1) duplicateTitles.push({ title, matches, newest });
+              }
+
+              if (duplicateTitles.length > 0) {
+                core.warning(`${duplicateTitles.length} titles still have multiple issues (e.g. "${duplicateTitles[0].title}" #${duplicateTitles[0].matches.map(i => i.number).join(', ')}). Cleanup should close all but the newest; this run keeps writing to the newest one.`);
+              }
+
+              return byTitle;
+            }
+
+            // holder.value is the issue this title currently points at (updated in place).
+            async function upsertIssue(title, body, labels, holder) {
+              const existing = holder.value;
+              const sortedLabels = [...new Set(labels)].sort();
+
+              if (existing) {
+                const sameBody = (existing.body || '') === body;
+                const sameLabels = JSON.stringify(labelNames(existing)) === JSON.stringify(sortedLabels);
+
+                if (existing.state === 'open' && sameBody && sameLabels) {
+                  stats.unchanged++;
+                  core.info(`Unchanged: ${title}`);
+                  return;
+                }
+
+                if (dryRun) {
+                  core.info(`[dry-run] would update #${existing.number}: ${title}`);
+                  stats.updated++;
+                  return;
+                }
+
+                const updated = await withRetry(`update issue #${existing.number}`, () => github.rest.issues.update({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: existing.number,
+                  body: body,
+                  state: "open", // Reopen if closed
+                  headers: API_VERSION_HEADERS,
+                  labels: sortedLabels
+                }));
+
+                holder.value = updated.data;
+                stats.updated++;
+                core.info(`Updated #${updated.data.number}: ${title}`);
+                return;
+              }
+
+              if (dryRun) {
+                core.info(`[dry-run] would create: ${title}`);
+                stats.created++;
+                return;
+              }
+
+              const created = await withRetry(`create issue for ${title}`, () => github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title: title,
+                body: body,
+                labels: sortedLabels,
+                headers: API_VERSION_HEADERS
+              }));
+
+              holder.value = created.data;
+              stats.created++;
+              core.info(`Created #${created.data.number}: ${title}`);
+            }
+
+            async function closeResolvedIssue(project, holder) {
+              const title = `[${project}] WCAG Violations Report`;
+              const existing = holder.value;
+
+              if (!existing) {
+                core.info(`No existing issue for ${project}; nothing to close.`);
+                return;
+              }
+
+              if (existing.state !== 'open') {
+                core.info(`Issue #${existing.number} for ${project} is already closed.`);
+                return;
+              }
+
+              if (dryRun) {
+                core.info(`[dry-run] would close #${existing.number}: ${title}`);
+                stats.closed++;
+                return;
+              }
+
+              // The REST API cannot delete issues, so resolved issues are closed instead.
+              const closed = await withRetry(`close issue #${existing.number}`, () => github.rest.issues.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                state: 'closed',
+                state_reason: 'completed',
+                headers: API_VERSION_HEADERS
+              }));
+
+              holder.value = closed.data;
+              stats.closed++;
+              core.info(`Closed #${closed.data.number}: ${title} (0 violations)`);
+            }
+
+            async function processDailySummary(summaryFile, summaryHolder) {
               console.log(`Processing daily summary: ${summaryFile}`);
 
               try {
@@ -295,8 +390,6 @@ jobs:
                 }
 
                 const { date, total_projects, total_violations, projects_with_violations, summary_stats } = summary;
-
-                const issueTitle = `WCAG Daily Summary Report`;
 
                 const body = [
                   `## WCAG Daily Summary Report`,
@@ -322,236 +415,213 @@ jobs:
                   ]).flat()
                 ].join('\n');
 
-                const existingIssue = await findExistingSummaryIssue();
-
-                if (existingIssue) {
-                  console.log(`Updating existing daily summary issue: ${existingIssue.html_url}`);
-
-                  await github.rest.issues.update({
-                    owner: context.repo.owner,
-                    repo: context.repo.repo,
-                    issue_number: existingIssue.number,
-                    body: body,
-                    state: "open", // Reopen if closed
-                    headers: API_VERSION_HEADERS
-                  });
-
-                  console.log(`Daily summary issue updated and reopened successfully.`);
-                } else {
-                  console.log(`Creating new daily summary issue`);
-
-                  await github.rest.issues.create({
-                    owner: context.repo.owner,
-                    repo: context.repo.repo,
-                    title: issueTitle,
-                    body: body,
-                    labels: ['wcag-summary', 'automated-report'],
-                    headers: API_VERSION_HEADERS
-                  });
-
-                  console.log(`New daily summary issue created.`);
-                }
+                await upsertIssue(SUMMARY_TITLE, body, [SUMMARY_LABEL, AUTOMATED_LABEL], summaryHolder);
               } catch (error) {
                 console.error(`Error processing daily summary file: ${summaryFile}`, error);
+                stats.errors.push(`daily summary: ${error.message}`);
               }
             }
+
+            // Load the issue index once, then work only from memory.
+            const issuesByTitle = buildIssueIndex(await listIssues(VIOLATION_LABEL));
+
+            const summaryMatches = (await listIssues(SUMMARY_LABEL)).filter(issue => issue.title === SUMMARY_TITLE);
+            const summaryHolder = { value: summaryMatches.slice().sort((a, b) => b.number - a.number)[0] || null };
+
+            let processedProjectCount = 0;
 
             // Process daily summary first
             const summaryFile = getSummaryFile('accessibility-reports/summaries', requestedDate);
             if (summaryFile) {
-              await processDailySummary(summaryFile);
+              await processDailySummary(summaryFile, summaryHolder);
             } else {
               console.log("No daily summary file found.");
             }
 
-            // Process individual violation reports
+            // Process the newest report per project. A run folder can contain several
+            // scans of the same project (retries/re-runs); only the newest one may
+            // update the issue, otherwise an old scan would overwrite a newer report.
             const latestFolder = getReportFolder('accessibility-reports', requestedDate);
             if (!latestFolder) {
               console.log("No valid report folder found. Skipping individual reports.");
             } else {
-              const reportFiles = getReportsFromFolder(latestFolder);
-              if (reportFiles.length === 0) {
-                console.log("No valid individual reports found.");
-              } else {
-                // Track projects that have already been processed to prevent duplicates
-                const processedProjects = new Set();
+              const latestByProject = new Map();
+              const skippedProjects = new Set();
 
-                for (const file of reportFiles) {
-                  console.log(`Processing file: ${file}`);
-
-                  try {
-                    const content = fs.readFileSync(file, 'utf8');
-                    const report = JSON.parse(content);
-
-                    if (!report || typeof report !== 'object' || !Array.isArray(report.violations)) {
-                      console.warn(`Skipping ${file} - Invalid structure`);
-                      continue;
-                    }
-
-                    const { project, timestamp, url, total_violations, violations } = report;
-                    
-                    // Skip if this project has already been processed in this run
-                    if (processedProjects.has(project)) {
-                      console.log(`Project "${project}" has already been processed in this run. Skipping to prevent duplicates.`);
-                      continue;
-                    }
-
-                    console.log(`File read successfully: ${file}`);
-                    console.log(`Project: ${project}, Timestamp: ${timestamp}, URL: ${url}`);
-                    console.log(`Total Violations Reported: ${total_violations}`);
-
-                    const violationsWithCount = violations.filter(v => v && typeof v === 'object' && v.violation_count > 0);
-                    if (violationsWithCount.length === 0) {
-                      console.log(`Project ${project} has 0 violations. Closing issue if it exists.`);
-                      await closeResolvedIssue(project);
-                      processedProjects.add(project);
-                      continue;
-                    }
-
-                    const issueTitle = `[${project}] WCAG Violations Report`;
-
-                // Create full markdown content
-                const fullMarkdownContent = [
-                  `# WCAG Violations Report for ${project}`,
-                  '',
-                  `**Timestamp:** ${timestamp}`,
-                  `**URL:** [${url}](${url})`,
-                  `**Total Violations:** ${total_violations}`,
-                  '',
-                  '## Violation Details',
-                  '',
-                  ...violationsWithCount.map(violation => [
-                    `### ${violation.help || 'Violation'}`,
-                    '',
-                    `- **Impact:** ${violation.impact || 'N/A'}`,
-                    `- **Description:** ${violation.description || 'N/A'}`,
-                    `- **Source:** ${getViolationSource(violation, url)}`,
-                    `- **Help URL:** ${violation.helpUrl || 'N/A'}`,
-                    `- **Tags:** ${violation.tags ? violation.tags.join(', ') : 'N/A'}`,
-                    `- **Count:** ${violation.violation_count}`,
-                    '',
-                    '#### Affected Elements:',
-                    '',
-                    ...((violation.nodes || []).length
-                      ? (violation.nodes || []).flatMap((node) => [
-                          `- **Target:** ${formatTarget(node)}`,
-                          `  - **HTML:** \`${normalizeSnippet(node.html)}\``,
-                          `  - **Failure summary:** ${normalizeSnippet(node.failureSummary)}`,
-                          '',
-                        ])
-                      : ['- N/A']),
-                    ''
-                  ]).flat()
-                ].join('\n');
-                
-                // Save markdown file
-                const markdownFilename = saveMarkdownFile(project, fullMarkdownContent);
-                const markdownUrl = markdownFilename 
-                  ? `https://turbolego.github.io/uustreak/issues-markdown/${markdownFilename}`
-                  : null;
-                
-                // Create issue body with markdown link
-                const bodyParts = [
-                  `## WCAG Violations Report for ${project}`,
-                  '',
-                  markdownUrl ? `📥 **[Download Full Report (Markdown)](${markdownUrl})**` : '',
-                  '',
-                  `**Timestamp:** ${timestamp}`,
-                  `**URL:** [${url}](${url})`,
-                  `**Total Violations:** ${total_violations}`,
-                  '',
-                  '### Violation Details:',
-                  '',
-                  ...violationsWithCount.map(violation => [
-                    `- **Impact:** ${violation.impact || 'N/A'}`,
-                    `- **Description:** ${violation.description || 'N/A'}`,
-                    `- **Source:** ${getViolationSource(violation, url)}`,
-                    `- **Help:** ${violation.help || 'N/A'}`,
-                    `- **Help URL:** ${violation.helpUrl || 'N/A'}`,
-                    `- **Tags:** ${violation.tags ? violation.tags.join(', ') : 'N/A'}`,
-                    `- **Count:** ${violation.violation_count}`,
-                    `- **Affected Elements:**`,
-                    ...((violation.nodes || []).length
-                      ? (violation.nodes || []).flatMap((node) => [
-                          `  - **Target:** ${formatTarget(node)}`,
-                          `    - **HTML:** \`${normalizeSnippet(node.html)}\``,
-                          `    - **Failure summary:** ${normalizeSnippet(node.failureSummary)}`,
-                          '',
-                        ])
-                      : ['  - N/A']),
-                    ''
-                  ]).flat()
-                ];
-                
-                const fullBody = bodyParts.join('\n');
-                const body = truncateIssueBody(fullBody);
-
-                // Collect all unique tags from violations for this project
-                const allTags = new Set(['wcag-violation', 'automated-report']);
-                violationsWithCount.forEach(violation => {
-                  if (violation.tags && Array.isArray(violation.tags)) {
-                    violation.tags.forEach(tag => allTags.add(tag));
-                  }
-                });
-
-                // Convert Set to array for the GitHub API
-                const labels = Array.from(allTags);
-
-                    const existingIssue = await findExistingIssue(project);
-
-                    if (existingIssue) {
-                      console.log(`Updating existing issue: ${existingIssue.html_url}`);
-
-                  await github.rest.issues.update({
-                    owner: context.repo.owner,
-                    repo: context.repo.repo,
-                    issue_number: existingIssue.number,
-                    body: body,
-                    state: "open", // Reopen if closed
-                    headers: API_VERSION_HEADERS,
-                    labels: labels
-                  });
-
-                      console.log(`Issue updated and reopened successfully.`);
-                    } else {
-                      console.log(`Creating new issue for ${project}`);
-
-                  await github.rest.issues.create({
-                    owner: context.repo.owner,
-                    repo: context.repo.repo,
-                    title: issueTitle,
-                    body: body,
-                    labels: labels,
-                    headers: API_VERSION_HEADERS
-                  });
-
-                      console.log(`New issue created for ${project}.`);
-                    }
-                    
-                    // Mark this project as processed
-                    processedProjects.add(project);
-                    
-                  } catch (error) {
-                    console.error(`Error processing file: ${file}`, error);
-                  }
+              for (const file of getReportsFromFolder(latestFolder)) {
+                let report;
+                try {
+                  report = JSON.parse(fs.readFileSync(file, 'utf8'));
+                } catch (error) {
+                  core.warning(`Skipping unreadable report ${file}: ${error.message}`);
+                  continue;
                 }
 
-                console.log(`Projects processed in this run: ${Array.from(processedProjects).join(', ')}`);
+                if (!report || typeof report !== 'object' || !Array.isArray(report.violations) || typeof report.project !== 'string') {
+                  core.warning(`Skipping ${file} - Invalid structure`);
+                  continue;
+                }
+
+                if (report.skipped || report.failed || report.total_violations == null || /-(SKIPPED|FAILED)\.json$/.test(file)) {
+                  skippedProjects.add(report.project);
+                  continue;
+                }
+
+                const current = latestByProject.get(report.project);
+                if (!current || String(report.timestamp) > String(current.timestamp)) {
+                  latestByProject.set(report.project, report);
+                }
               }
+
+              stats.skipped = skippedProjects.size;
+              if (skippedProjects.size > 0) {
+                core.info(`Leaving issues untouched for skipped/failed scans: ${[...skippedProjects].join(', ')}`);
+              }
+
+              console.log(`Projects with a usable report: ${latestByProject.size} (from ${latestFolder})`);
+              processedProjectCount = latestByProject.size;
+
+              for (const report of [...latestByProject.values()].sort((a, b) => a.project.localeCompare(b.project))) {
+                const { project, timestamp, url, total_violations } = report;
+
+                try {
+                  const violationsWithCount = report.violations.filter(v => v && typeof v === 'object' && v.violation_count > 0);
+                  if (violationsWithCount.length === 0) {
+                    await closeResolvedIssue(project, { value: issuesByTitle.get(`[${project}] WCAG Violations Report`) || null });
+                    continue;
+                  }
+
+                  const issueTitle = `[${project}] WCAG Violations Report`;
+
+                  // Create full markdown content
+                  const fullMarkdownContent = [
+                    `# WCAG Violations Report for ${project}`,
+                    '',
+                    `**Timestamp:** ${timestamp}`,
+                    `**URL:** [${url}](${url})`,
+                    `**Total Violations:** ${total_violations}`,
+                    '',
+                    '## Violation Details',
+                    '',
+                    ...violationsWithCount.map(violation => [
+                      `### ${violation.help || 'Violation'}`,
+                      '',
+                      `- **Impact:** ${violation.impact || 'N/A'}`,
+                      `- **Description:** ${violation.description || 'N/A'}`,
+                      `- **Source:** ${getViolationSource(violation, url)}`,
+                      `- **Help URL:** ${violation.helpUrl || 'N/A'}`,
+                      `- **Tags:** ${violation.tags ? violation.tags.join(', ') : 'N/A'}`,
+                      `- **Count:** ${violation.violation_count}`,
+                      '',
+                      '#### Affected Elements:',
+                      '',
+                      ...((violation.nodes || []).length
+                        ? (violation.nodes || []).flatMap((node) => [
+                            `- **Target:** ${formatTarget(node)}`,
+                            `  - **HTML:** \`${normalizeSnippet(node.html)}\``,
+                            `  - **Failure summary:** ${normalizeSnippet(node.failureSummary)}`,
+                            '',
+                          ])
+                        : ['- N/A']),
+                      ''
+                    ]).flat()
+                  ].join('\n');
+
+                  // Save markdown file
+                  const markdownFilename = saveMarkdownFile(project, fullMarkdownContent);
+                  const markdownUrl = markdownFilename
+                    ? `https://turbolego.github.io/uustreak/issues-markdown/${markdownFilename}`
+                    : null;
+
+                  // Create issue body with markdown link
+                  const bodyParts = [
+                    `## WCAG Violations Report for ${project}`,
+                    '',
+                    markdownUrl ? `📥 **[Download Full Report (Markdown)](${markdownUrl})**` : '',
+                    '',
+                    `**Timestamp:** ${timestamp}`,
+                    `**URL:** [${url}](${url})`,
+                    `**Total Violations:** ${total_violations}`,
+                    '',
+                    '### Violation Details:',
+                    '',
+                    ...violationsWithCount.map(violation => [
+                      `- **Impact:** ${violation.impact || 'N/A'}`,
+                      `- **Description:** ${violation.description || 'N/A'}`,
+                      `- **Source:** ${getViolationSource(violation, url)}`,
+                      `- **Help:** ${violation.help || 'N/A'}`,
+                      `- **Help URL:** ${violation.helpUrl || 'N/A'}`,
+                      `- **Tags:** ${violation.tags ? violation.tags.join(', ') : 'N/A'}`,
+                      `- **Count:** ${violation.violation_count}`,
+                      `- **Affected Elements:**`,
+                      ...((violation.nodes || []).length
+                        ? (violation.nodes || []).flatMap((node) => [
+                            `  - **Target:** ${formatTarget(node)}`,
+                            `    - **HTML:** \`${normalizeSnippet(node.html)}\``,
+                            `    - **Failure summary:** ${normalizeSnippet(node.failureSummary)}`,
+                            '',
+                          ])
+                        : ['  - N/A']),
+                      ''
+                    ]).flat()
+                  ];
+
+                  const body = truncateIssueBody(bodyParts.join('\n'));
+
+                  // Collect all unique tags from violations for this project
+                  const allTags = new Set([VIOLATION_LABEL, AUTOMATED_LABEL]);
+                  violationsWithCount.forEach(violation => {
+                    if (violation.tags && Array.isArray(violation.tags)) {
+                      violation.tags.forEach(tag => allTags.add(tag));
+                    }
+                  });
+
+                  const holder = { value: issuesByTitle.get(issueTitle) || null };
+                  await upsertIssue(issueTitle, body, Array.from(allTags), holder);
+                  issuesByTitle.set(issueTitle, holder.value);
+                } catch (error) {
+                  stats.errors.push(`${project}: ${error.message}`);
+                  core.error(`Failed to process ${project}: ${error.message}`);
+                }
+
+                if (stats.created + stats.updated + stats.closed > 0 && !dryRun) {
+                  await sleep(WRITE_DELAY_MS);
+                }
+              }
+
+              console.log(`Projects processed in this run: ${latestByProject.size}`);
             }
 
-            console.log("WCAG violation issue creation workflow completed.");
-      
+            console.log("WCAG violation issue upsert completed.");
+            core.summary.addHeading(`WCAG issue upsert for ${requestedDate || 'latest report'}${dryRun ? ' (dry run)' : ''}`);
+            await core.summary.addTable([
+              [{ data: 'Result', header: true }, { data: 'Count', header: true }],
+              ['Projects with a usable report', String(processedProjectCount)],
+              ['Issues created', String(stats.created)],
+              ['Issues updated', String(stats.updated)],
+              ['Issues unchanged', String(stats.unchanged)],
+              ['Issues closed (0 violations)', String(stats.closed)],
+              ['Projects skipped (skipped/failed scan)', String(stats.skipped)],
+              ['Errors', String(stats.errors.length)],
+            ]).write();
+
+            if (stats.errors.length > 0) {
+              core.setFailed(`${stats.errors.length} error(s):\n${stats.errors.join('\n')}`);
+            }
+
+            core.setOutput('dry_run', dryRun ? 'true' : 'false');
+
       - name: Commit and Push Markdown Files to gh-pages
+        if: ${{ steps.issues.outputs.dry_run != 'true' && success() && !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          
+
           # Check if there are any changes to commit
           if [ -d "issues-markdown" ] && [ -n "$(ls -A issues-markdown 2>/dev/null)" ]; then
             echo "Found markdown files to commit"
             git add issues-markdown/
-            
+
             # Check if there are actually changes to commit
             if git diff --staged --quiet; then
               echo "No changes to commit"
