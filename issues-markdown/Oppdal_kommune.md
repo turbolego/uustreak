@@ -10,10 +10,14 @@
 
 - **Impact:** minor
 - **Description:** Ensure image alternative is not repeated as text
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=playwright
 - **Tags:** cat.text-alternatives, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- `img[alt="Oppdal kommune"]`
+- **Target:** `img[alt="Oppdal kommune"]`
+  - **HTML:** `<img alt="Oppdal kommune" src="/handlers/bv.ashx/i18f2ebae-8326-4499-bf0b-4ad8b7e40ff1/ed559kommunelogo-oppdal_tolinjer-1.svg">`
+  - **Failure summary:** Fix all of the following: Element contains <img> element with alt text that duplicates existing text
+

@@ -10,10 +10,14 @@
 
 - **Impact:** moderate
 - **Description:** Ensure the main landmark is at top level
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=playwright
 - **Tags:** cat.semantics, best-practice
 - **Count:** 1
 
 #### Affected Elements:
 
-- `#main`
+- **Target:** `#main`
+  - **HTML:** `<main id="main" class="css-1ydscum">`
+  - **Failure summary:** Fix any of the following: The main landmark is contained in another landmark.
+
