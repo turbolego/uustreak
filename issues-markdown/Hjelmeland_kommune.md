@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hjelmeland kommune
 
-**Timestamp:** 2027-01-02T05:22:26.721Z
+**Timestamp:** 2027-01-02T08:47:23.284Z
 **URL:** [https://sykkeldyktig.no/](https://sykkeldyktig.no/)
 **Total Violations:** 1
 

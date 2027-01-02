@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lesja kommune
 
-**Timestamp:** 2027-01-02T05:29:56.708Z
+**Timestamp:** 2027-01-02T08:59:31.954Z
 **URL:** [https://www.lesja.kommune.no/](https://www.lesja.kommune.no/)
 **Total Violations:** 3
 

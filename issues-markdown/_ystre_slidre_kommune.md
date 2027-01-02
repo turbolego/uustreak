@@ -1,6 +1,6 @@
 # WCAG Violations Report for Øystre slidre kommune
 
-**Timestamp:** 2027-01-02T05:37:16.134Z
+**Timestamp:** 2027-01-02T09:09:49.698Z
 **URL:** [https://www.oystre-slidre.kommune.no/](https://www.oystre-slidre.kommune.no/)
 **Total Violations:** 5
 

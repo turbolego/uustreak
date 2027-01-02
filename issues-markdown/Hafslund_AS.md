@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hafslund AS
 
-**Timestamp:** 2027-01-02T05:20:47.013Z
+**Timestamp:** 2027-01-02T08:58:53.674Z
 **URL:** [https://www.hafslund.no/no](https://www.hafslund.no/no)
 **Total Violations:** 2
 

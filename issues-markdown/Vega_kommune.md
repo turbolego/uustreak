@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vega kommune
 
-**Timestamp:** 2027-01-02T05:51:43.182Z
+**Timestamp:** 2027-01-02T08:56:37.993Z
 **URL:** [https://www.vega.kommune.no/](https://www.vega.kommune.no/)
 **Total Violations:** 2
 

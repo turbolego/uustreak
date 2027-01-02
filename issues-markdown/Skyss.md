@@ -1,6 +1,6 @@
 # WCAG Violations Report for Skyss
 
-**Timestamp:** 2027-01-02T05:41:28.632Z
+**Timestamp:** 2027-01-02T08:49:47.032Z
 **URL:** [https://www.skyss.no/](https://www.skyss.no/)
 **Total Violations:** 3
 

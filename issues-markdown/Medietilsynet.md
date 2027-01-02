@@ -1,6 +1,6 @@
 # WCAG Violations Report for Medietilsynet
 
-**Timestamp:** 2027-01-02T05:29:53.735Z
+**Timestamp:** 2027-01-02T09:02:12.751Z
 **URL:** [https://www.medietilsynet.no/](https://www.medietilsynet.no/)
 **Total Violations:** 6
 
@@ -130,6 +130,6 @@
   - **Failure summary:** Fix all of the following: Page must have a level-one heading
 
 - **Target:** `#userneeds-unc, html`
-  - **HTML:** `<html dir="ltr" lang="nb" subframe="">`
+  - **HTML:** `<html dir="ltr" lang="en" subframe="">`
   - **Failure summary:** Fix all of the following: Page must have a level-one heading
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bybanen AS
 
-**Timestamp:** 2027-01-02T05:12:00.940Z
+**Timestamp:** 2027-01-02T08:50:22.548Z
 **URL:** [https://www.bybanen.no/](https://www.bybanen.no/)
 **Total Violations:** 4
 

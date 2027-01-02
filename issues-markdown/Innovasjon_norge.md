@@ -1,6 +1,6 @@
 # WCAG Violations Report for Innovasjon norge
 
-**Timestamp:** 2027-01-02T05:24:24.579Z
+**Timestamp:** 2027-01-02T08:49:20.589Z
 **URL:** [https://www.innovasjonnorge.no/](https://www.innovasjonnorge.no/)
 **Total Violations:** 1
 

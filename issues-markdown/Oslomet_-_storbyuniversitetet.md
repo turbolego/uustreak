@@ -1,6 +1,6 @@
 # WCAG Violations Report for Oslomet - storbyuniversitetet
 
-**Timestamp:** 2027-01-02T05:36:55.272Z
+**Timestamp:** 2027-01-02T09:09:20.330Z
 **URL:** [https://www.oslomet.no/](https://www.oslomet.no/)
 **Total Violations:** 1
 

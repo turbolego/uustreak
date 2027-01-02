@@ -1,6 +1,6 @@
 # WCAG Violations Report for Byggmakker
 
-**Timestamp:** 2027-01-02T05:12:21.735Z
+**Timestamp:** 2027-01-02T08:50:24.329Z
 **URL:** [https://www.byggmakker.no/](https://www.byggmakker.no/)
 **Total Violations:** 4
 

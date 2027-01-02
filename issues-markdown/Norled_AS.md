@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norled AS
 
-**Timestamp:** 2027-01-02T05:35:10.201Z
+**Timestamp:** 2027-01-02T09:07:31.587Z
 **URL:** [https://www.norled.no/](https://www.norled.no/)
 **Total Violations:** 2
 

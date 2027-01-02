@@ -1,6 +1,6 @@
 # WCAG Violations Report for Time kommune tenesteområde samfunn
 
-**Timestamp:** 2027-01-02T05:48:47.490Z
+**Timestamp:** 2027-01-02T08:53:36.122Z
 **URL:** [https://www.time.kommune.no/](https://www.time.kommune.no/)
 **Total Violations:** 4
 

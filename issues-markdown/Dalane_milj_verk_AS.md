@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dalane miljøverk AS
 
-**Timestamp:** 2027-01-02T05:14:52.069Z
+**Timestamp:** 2027-01-02T08:51:28.986Z
 **URL:** [https://www.dim.no/](https://www.dim.no/)
 **Total Violations:** 8
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `#mainmenu`
-  - **HTML:** `<ul class="navigation dropdown align-center menulevel0" id="mainmenu" data-dropdown-menu="2mw9eq-dropdown-menu" aria-busy="true" role="menubar">`
+  - **HTML:** `<ul class="navigation dropdown align-center menulevel0" id="mainmenu" data-dropdown-menu="uubci8-dropdown-menu" aria-busy="true" role="menubar">`
   - **Failure summary:** Fix any of the following: Element has children which are not allowed: [role=none][aria-haspopup]; Having aria-busy="true" does not allow children with roles that are not allowed
 
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Forbrukertilsynet
 
-**Timestamp:** 2027-01-02T05:19:34.413Z
+**Timestamp:** 2027-01-02T08:57:22.654Z
 **URL:** [https://www.forbrukertilsynet.no/](https://www.forbrukertilsynet.no/)
 **Total Violations:** 2
 

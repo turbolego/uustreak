@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fellesforbundet
 
-**Timestamp:** 2027-01-02T05:17:31.353Z
+**Timestamp:** 2027-01-02T08:56:20.698Z
 **URL:** [https://www.fellesforbundet.no/](https://www.fellesforbundet.no/)
 **Total Violations:** 4
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Den norske kirke
 
-**Timestamp:** 2027-01-02T05:13:58.345Z
+**Timestamp:** 2027-01-02T08:53:04.213Z
 **URL:** [https://www.kirken.no/](https://www.kirken.no/)
 **Total Violations:** 4
 

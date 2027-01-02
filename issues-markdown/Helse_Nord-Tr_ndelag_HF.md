@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helse Nord-Trøndelag HF
 
-**Timestamp:** 2027-01-02T05:23:36.093Z
+**Timestamp:** 2027-01-02T08:47:04.427Z
 **URL:** [https://www.hnt.no/](https://www.hnt.no/)
 **Total Violations:** 1
 

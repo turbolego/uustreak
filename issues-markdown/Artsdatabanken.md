@@ -1,6 +1,6 @@
 # WCAG Violations Report for Artsdatabanken
 
-**Timestamp:** 2027-01-02T05:09:15.797Z
+**Timestamp:** 2027-01-02T08:47:59.315Z
 **URL:** [https://artsdatabanken.no/](https://artsdatabanken.no/)
 **Total Violations:** 4
 

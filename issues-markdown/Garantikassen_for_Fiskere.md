@@ -1,6 +1,6 @@
 # WCAG Violations Report for Garantikassen for Fiskere
 
-**Timestamp:** 2027-01-02T05:19:13.235Z
+**Timestamp:** 2027-01-02T08:58:14.002Z
 **URL:** [https://www.garantikassen.no/](https://www.garantikassen.no/)
 **Total Violations:** 5
 

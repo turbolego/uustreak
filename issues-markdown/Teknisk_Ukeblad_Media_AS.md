@@ -1,33 +1,57 @@
 # WCAG Violations Report for Teknisk Ukeblad Media AS
 
-**Timestamp:** 2027-01-02T05:48:17.659Z
+**Timestamp:** 2027-01-02T08:53:17.334Z
 **URL:** [https://www.tu.no/](https://www.tu.no/)
-**Total Violations:** 4
+**Total Violations:** 7
 
 ## Violation Details
+
+### ARIA commands must have an accessible name
+
+- **Impact:** serious
+- **Description:** Ensure every ARIA button, link and menuitem has an accessible name
+- **Source:** Embedded code from Annonser
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=playwright
+- **Tags:** cat.aria, wcag2a, wcag412, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#google_ads_iframe_\/33423651\/tu_f_toppbanner_0, #cbb`
+  - **HTML:** `<div id="cbb" class="cbb" tabindex="0" role="button">`
+  - **Failure summary:** Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements t…
+
 
 ### Elements must meet minimum color contrast ratio thresholds
 
 - **Impact:** serious
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Source:** Embedded code from Innhold i iframe
+- **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 3
+- **Count:** 1
 
 #### Affected Elements:
 
-- **Target:** `#sp_message_iframe_1517700, .acceptButton`
-  - **HTML:** `<button title="Godta" aria-label="Godta" class="message-component me..." style="opacity: 1; padding:...">`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.24 (foreground color: #ffffff, background color: #1890ff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
+- **Target:** `.placement-top > .google-ad.display-label.disable-initial-load > .ad-label`
+  - **HTML:** `<span class="ad-label">Annonse</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#sp_message_iframe_1517700, .rejectButton`
-  - **HTML:** `<button title="Avvis alle" aria-label="Avvis alle" class="message-component me..." style="opacity: 1; padding:...">`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.24 (foreground color: #ffffff, background color: #1890ff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
 
-- **Target:** `#sp_message_iframe_1517700, .customiseButton`
-  - **HTML:** `<button title="Tilpass" aria-label="Tilpass" class="message-component me..." style="opacity: 1; padding:...">`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.24 (foreground color: #ffffff, background color: #1890ff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1
+### Frames must have an accessible name
+
+- **Impact:** serious
+- **Description:** Ensure <iframe> and <frame> elements have an accessible name
+- **Source:** Embedded code from Annonser
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright
+- **Tags:** cat.text-alternatives, wcag2a, wcag412, section508, section508.22.i, TTv5, TT12.d, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-2.1.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#google_ads_iframe_\/33423651\/tu_f_toppbanner_0, #\32 00_268_dfa7banner_html_inpage_0\.if`
+  - **HTML:** `<iframe id="200_268_dfa7banner_html_inpage_0.if" src="//s0.2mdn.net/dfp/360371/5302991425/1773919220915/index.html" width="1000" height="300" frameborder="0" scrolling="no" allowfullscreen="true" style="width: 1000px; height: 300px;"></ifr…`
+  - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
 ### Images must have alternative text
@@ -41,20 +65,20 @@
 
 #### Affected Elements:
 
-- **Target:** `a[data-k5a-url="https://www.tu.no/a/7198798"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"]`
-  - **HTML:** `<img itemprop="image" src="https://image.tu.no/?imageId=7142466&amp;y=22.94&amp;cropw=66&amp;whRatio=0.67&amp;x=18.58&amp;bbRatio=1&amp;croph=66.01&amp;width=90&amp;height=90">`
+- **Target:** `a[data-k5a-url="https://www.tu.no/a/7198798"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"][pinger-seen="true"]`
+  - **HTML:** `<img itemprop="image" src="https://image.tu.no/?imageId=7142466&amp;y=22.94&amp;cropw=66&amp;whRatio=0.67&amp;x=18.58&amp;bbRatio=1&amp;croph=66.01&amp;width=90&amp;height=90" pinger-seen="true">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `a[data-k5a-url="https://www.tu.no/a/7198008"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"]`
-  - **HTML:** `<img itemprop="image" src="https://image.tu.no/?imageId=3262882&amp;whRatio=0.652055&amp;width=90&amp;height=90">`
+- **Target:** `a[data-k5a-url="https://www.tu.no/a/7198008"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"][pinger-seen="true"]`
+  - **HTML:** `<img itemprop="image" src="https://image.tu.no/?imageId=3262882&amp;whRatio=0.652055&amp;width=90&amp;height=90" pinger-seen="true">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `a[data-k5a-url="https://www.tu.no/a/7189548"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"]`
-  - **HTML:** `<img itemprop="image" src="https://image.tu.no/?imageId=222933&amp;whRatio=1&amp;width=90&amp;height=90">`
+- **Target:** `a[data-k5a-url="https://www.tu.no/a/7189548"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"][pinger-seen="true"]`
+  - **HTML:** `<img itemprop="image" src="https://image.tu.no/?imageId=222933&amp;whRatio=1&amp;width=90&amp;height=90" pinger-seen="true">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `a[data-k5a-url="https://www.tu.no/a/7190800"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"]`
-  - **HTML:** `<img itemprop="image" src="https://image.tu.no/?imageId=222933&amp;whRatio=1&amp;width=90&amp;height=90">`
+- **Target:** `a[data-k5a-url="https://www.tu.no/a/7190800"] > .bylines > .byline[itemtype="http://schema.org/Person"][itemscope=""] > .content > figure > img[itemprop="image"][pinger-seen="true"]`
+  - **HTML:** `<img itemprop="image" src="https://image.tu.no/?imageId=222933&amp;whRatio=1&amp;width=90&amp;height=90" pinger-seen="true">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 - **Target:** `img[width="80"]`
@@ -64,6 +88,34 @@
 - **Target:** `img[width="128"]`
   - **HTML:** `<img src="https://beta.tu.no/files/2026/09/01/TUM-logo-RGB-hvit.svg" width="128" height="28">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
+
+
+### Document should have one main landmark
+
+- **Impact:** moderate
+- **Description:** Ensure the document has a main landmark
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 4
+
+#### Affected Elements:
+
+- **Target:** `html`
+  - **HTML:** `<html lang="nb-NO" dir="ltr" class="resp_fonts" data-hostpath="index" data-unite-user-state="not-authenticated not-subscribed" style="--lab-scrollbar-width: 0px;">`
+  - **Failure summary:** Fix all of the following: Document does not have a main landmark
+
+- **Target:** `#google_ads_iframe_\/33423651\/tu_f_toppbanner_0, html`
+  - **HTML:** `<html>`
+  - **Failure summary:** Fix all of the following: Document does not have a main landmark
+
+- **Target:** `#google_ads_iframe_\/33423651\/tu_f_toppbanner_0, #\32 00_268_dfa7banner_html_inpage_0\.if, html`
+  - **HTML:** `<html lang="no">`
+  - **Failure summary:** Fix all of the following: Document does not have a main landmark
+
+- **Target:** `iframe[title="Tekjobb carousel"], html`
+  - **HTML:** `<html><head></head><body></body></html>`
+  - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
@@ -89,7 +141,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 326
+- **Count:** 322
 
 #### Affected Elements:
 
@@ -101,12 +153,20 @@
   - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
+- **Target:** `#google_ads_iframe_\/33423651\/tu_f_toppbanner_0, #\32 00_268_dfa7banner_html_inpage_0\.if, .left`
+  - **HTML:** `<div class="left">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `#google_ads_iframe_\/33423651\/tu_f_toppbanner_0, #\32 00_268_dfa7banner_html_inpage_0\.if, #ctaLink`
+  - **HTML:** `<a class="cta-btn" id="ctaLink" href="https://tekjobb.no"> <span class="cta-arrow">→</span> Se alle ledige stillinger </a>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7195484"] > .t24.below.kicker`
   - **HTML:** `<div style="" class="kicker below t24"> Sjøminene returnerer til Sjøforsvaret: </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.t80`
-  - **HTML:** `<h2 itemprop="headline" class="headline t80 tm34" style="">– Sikrer vår nasjonale evne til å beskytte kysten </h2>`
+  - **HTML:** `<h2 itemprop="headline" class="headline t80 tm29" style="">– Sikrer vår nasjonale evne til å beskytte kysten</h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(2)`
@@ -133,10 +193,6 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t35 tm35" style="">Vil signere fregatt-kontrakt i april </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(7) > .google-ad.display-label.disable-initial-load > .ad-label`
-  - **HTML:** `<span class="ad-label">Annonse</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7196927"] > .below.kicker`
   - **HTML:** `<div style="" class="kicker below "> Bildespesial:&nbsp; </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
@@ -154,7 +210,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7196683"]`
-  - **HTML:** `<article data-element-guid="51bcf105-4f98-4541-b402-98da2cdb7656" class="column small-12 large-5 small-abs-12 large-abs-5 " data-site-alias="tu" data-section="analyse" data-tag="spåkula,analyse,spåkule,spåkula 2027" data-instance="7196683"…`
+  - **HTML:** `<article data-element-guid="51bcf105-4f98-4541-b402-98da2cdb7656" class="column small-12 large-5 small-abs-12 large-abs-5 " data-site-alias="tu" data-section="analyse" data-tag="spåkula,analyse,spåkula 2027,spåkule" data-instance="7196683"…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7196872"]`
@@ -173,8 +229,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t36 tm22" style="">NTNU-forskere bruker samme type drone selv: – En hobbydrone </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="miljø,fra forskning,bygg,klima"]`
-  - **HTML:** `<article data-element-guid="832e7154-c594-4b20-93d3-e80875b4635d" class="column small-12 large-7 small-abs-12 large-abs-7 " data-site-alias="tu" data-section="bygg" data-tag="miljø,fra forskning,bygg,klima" data-instance="7192528" itemscop…`
+- **Target:** `article[data-tag="fra forskning,bygg,miljø,klima"]`
+  - **HTML:** `<article data-element-guid="832e7154-c594-4b20-93d3-e80875b4635d" class="column small-12 large-7 small-abs-12 large-abs-7 " data-site-alias="tu" data-section="bygg" data-tag="fra forskning,bygg,miljø,klima" data-instance="7192528" itemscop…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7198689"] > .mobile-floatLeft.media`
@@ -185,8 +241,12 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t42 tm33" style="">Kraftig brann etter F-16-krasj på bakken i USA </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="co2,fra forskning,energi"]`
-  - **HTML:** `<article data-element-guid="87c59951-3394-4f05-9a91-222a74b142ce" class="column small-12 large-3 small-abs-12 large-abs-3 " data-site-alias="tu" data-section="energi" data-tag="co2,fra forskning,energi" data-instance="7194893" itemscope="">`
+- **Target:** `.row.large-12.small-12:nth-child(15)`
+  - **HTML:** `<div data-element-guid="033d3d63-4a12-4008-959d-3e4b2faabfb8" class="row small-12 large-12" style="">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `article[data-tag="co2,energi,fra forskning"]`
+  - **HTML:** `<article data-element-guid="87c59951-3394-4f05-9a91-222a74b142ce" class="column small-12 large-3 small-abs-12 large-abs-3 " data-site-alias="tu" data-section="energi" data-tag="co2,energi,fra forskning" data-instance="7194893" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7195464"] > .below.kicker`
@@ -197,10 +257,6 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t59 tm27" style="">– Vi har funnet et marked hvor vi har en fot innenfor </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(14) > .google-ad.display-label.disable-initial-load > .ad-label`
-  - **HTML:** `<span class="ad-label">Annonse</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7198241"] > .mobile-floatLeft.desktop-floatLeft.media`
   - **HTML:** `<div class="media desktop-floatLeft mobile-floatLeft" style="--lab-aligned-ratio-desktop:0.36;--lab-aligned-ratio-mobile:0.39;">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
@@ -209,32 +265,20 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t48 tm23" style="">Her skal de norske Merlin-pilotene få sin opplæring </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.adZone-parallax > .ad-label`
-  - **HTML:** `<span class="ad-label">Annonse</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(19)`
-  - **HTML:** `<div data-element-guid="696d29cf-229b-4948-b375-86536dd4dde8" class="row small-12 large-12" style="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
 - **Target:** `.row.large-12.small-12:nth-child(20)`
-  - **HTML:** `<div data-element-guid="033d3d63-4a12-4008-959d-3e4b2faabfb8" class="row small-12 large-12" style="">`
+  - **HTML:** `<div data-element-guid="696d29cf-229b-4948-b375-86536dd4dde8" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7198268"] > .media`
   - **HTML:** `<div class="media ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[data-k5a-url="https://www.tu.no/a/7198268"] > .t45.tm24.headline`
+- **Target:** `.t45.tm24.headline`
   - **HTML:** `<h2 itemprop="headline" class="headline t45 tm24" style="">Foreslår å kjøpe F-16-motorer fra amerikansk flykirkegård </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.t33.tm23.headline`
   - **HTML:** `<h2 itemprop="headline" class="headline t33 tm23" style="">Derfor haster det med kvantesikker kryptering </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(22) > .google-ad.display-label.disable-initial-load > .ad-label`
-  - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(23)`
@@ -245,12 +289,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t46 tm23" style="">Frykter selvutviklende KI i 2027: – Kan miste kontrollen </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.row.large-12.small-12:nth-child(25) > .google-ad.display-label.disable-initial-load > .ad-label`
-  - **HTML:** `<span class="ad-label">Annonse</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `article[data-tag="bygg,debatt"]`
-  - **HTML:** `<article data-element-guid="8dfdb394-9bd0-486c-bfc4-be4982002c31" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="debatt" data-tag="bygg,debatt" data-instance="7196453" itemscope="">`
+- **Target:** `article[data-tag="debatt,bygg"]`
+  - **HTML:** `<article data-element-guid="8dfdb394-9bd0-486c-bfc4-be4982002c31" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="debatt" data-tag="debatt,bygg" data-instance="7196453" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7195242"] > .below.kicker`
@@ -291,10 +331,6 @@
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7198399"] > .t37.tm26.headline`
   - **HTML:** `<h2 itemprop="headline" class="headline t37 tm26" style="">Førde mistet alle søppelbilene i flammehav </h2>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.row.large-12.small-12:nth-child(29) > .google-ad.display-label.disable-initial-load > .ad-label`
-  - **HTML:** `<span class="ad-label">Annonse</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(30)`
@@ -353,8 +389,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t46" style="">Den myldrende maurtua under fjorden </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="energi,drivstoff,økonomi"]`
-  - **HTML:** `<article data-element-guid="1496127a-b67d-4b08-b60f-8fe6851f9087" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="energi" data-tag="energi,drivstoff,økonomi" data-instance="7194694" itemscope="">`
+- **Target:** `article[data-tag="økonomi,drivstoff,energi"]`
+  - **HTML:** `<article data-element-guid="1496127a-b67d-4b08-b60f-8fe6851f9087" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="energi" data-tag="økonomi,drivstoff,energi" data-instance="7194694" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/5703105"] > .media`
@@ -398,7 +434,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7197634"]`
-  - **HTML:** `<article data-element-guid="daf8facb-ed27-419f-9723-7f75295dab56" class="column small-12 large-5 small-abs-12 large-abs-5 " data-site-alias="tu" data-section="forsvar" data-tag="forsvar,forsvarsmateriell,maritim,verft,sjøforsvaret" data-in…`
+  - **HTML:** `<article data-element-guid="daf8facb-ed27-419f-9723-7f75295dab56" class="column small-12 large-5 small-abs-12 large-abs-5 " data-site-alias="tu" data-section="forsvar" data-tag="sjøforsvaret,maritim,forsvarsmateriell,forsvar,verft" data-in…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.digi.no/a/7197506"] > .t22.below.kicker`
@@ -457,8 +493,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t31 tm35" style="">– Staten har tapt på alle viktige punkter </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="debatt,co2,ccs,bygg,klima"]`
-  - **HTML:** `<article data-element-guid="be959d51-c5f2-490a-b344-1e096a6d6e4e" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="debatt" data-tag="debatt,co2,ccs,bygg,klima" data-instance="7195387" itemscope="…`
+- **Target:** `article[data-tag="ccs,debatt,co2,bygg,klima"]`
+  - **HTML:** `<article data-element-guid="be959d51-c5f2-490a-b344-1e096a6d6e4e" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="debatt" data-tag="ccs,debatt,co2,bygg,klima" data-instance="7195387" itemscope="…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(48)`
@@ -522,7 +558,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7197332"]`
-  - **HTML:** `<article data-element-guid="10ac254c-76bc-47ba-8319-29a3c4515a47" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="samferdsel" data-tag="innenriks,vy,bergensbanen,sørlandsbanen,ntb,samferdsel" da…`
+  - **HTML:** `<article data-element-guid="10ac254c-76bc-47ba-8319-29a3c4515a47" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="samferdsel" data-tag="innenriks,vy,sørlandsbanen,samferdsel,ntb,bergensbanen" da…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(57)`
@@ -565,7 +601,7 @@
   - **HTML:** `<div class="media ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.t31.tm23.headline`
+- **Target:** `a[data-k5a-url="https://www.tu.no/a/7195553"] > .t31.tm23.headline`
   - **HTML:** `<h2 itemprop="headline" class="headline t31 tm23" style="">Har tapt over en halv milliard – nå kan Beyonder få nye eiere </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -617,8 +653,8 @@
   - **HTML:** `<article data-element-guid="85f8a7d8-7194-4fd2-a1a0-895932ef34a0" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="elbil" data-tag="elbil" data-instance="7193662" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="luftfart,industri,brann"]`
-  - **HTML:** `<article data-element-guid="5aef0479-4f65-4b5c-b27b-8f952fe55d53" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="industri" data-tag="luftfart,industri,brann" data-instance="7196527" itemscope="…`
+- **Target:** `article[data-tag="industri,brann,luftfart"]`
+  - **HTML:** `<article data-element-guid="5aef0479-4f65-4b5c-b27b-8f952fe55d53" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="industri" data-tag="industri,brann,luftfart" data-instance="7196527" itemscope="…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7196049"] > .media`
@@ -637,8 +673,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t45" style="">Krafttilgangen kan avgjøre Morrow-salget </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="samferdsel,infrastruktur"]`
-  - **HTML:** `<article data-element-guid="d3fd3ec9-32d8-4482-a8fb-560f14fb22a8" class="column small-12 large-6 small-abs-12 large-abs-6 " data-site-alias="tu" data-section="samferdsel" data-tag="samferdsel,infrastruktur" data-instance="7196378" itemscop…`
+- **Target:** `article[data-tag="infrastruktur,samferdsel"]`
+  - **HTML:** `<article data-element-guid="d3fd3ec9-32d8-4482-a8fb-560f14fb22a8" class="column small-12 large-6 small-abs-12 large-abs-6 " data-site-alias="tu" data-section="samferdsel" data-tag="infrastruktur,samferdsel" data-instance="7196378" itemscop…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7196325"] > .t41.headline[itemprop="headline"]`
@@ -646,7 +682,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-section="it"]`
-  - **HTML:** `<article data-element-guid="b5efe23d-4ecc-4e42-844d-37cea89fadd9" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="it" data-tag="skianlegg,energi,alpint,it" data-instance="7195643" itemscope="">`
+  - **HTML:** `<article data-element-guid="b5efe23d-4ecc-4e42-844d-37cea89fadd9" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="it" data-tag="energi,alpint,skianlegg,it" data-instance="7195643" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(73)`
@@ -701,16 +737,16 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t38 tm27" style="">Usikkerhet om busstilgang når 12.000 togpendlere må bytte reisemåte </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="industri,gruvedrift"]`
-  - **HTML:** `<article data-element-guid="bcf75869-e5d6-4336-88d0-4065f29cb0f6" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="industri" data-tag="industri,gruvedrift" data-instance="7195985" itemscope="">`
+- **Target:** `article[data-tag="gruvedrift,industri"]`
+  - **HTML:** `<article data-element-guid="bcf75869-e5d6-4336-88d0-4065f29cb0f6" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="industri" data-tag="gruvedrift,industri" data-instance="7195985" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7195700"] > .t34.headline[itemprop="headline"]`
   - **HTML:** `<h2 itemprop="headline" class="headline t34" style="">Dansk etterretning: Russland har planlagt likvideringer </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="olje og gass,energi,arktis"]`
-  - **HTML:** `<article data-element-guid="8b3abcc4-1852-4aec-8a3d-5ad3217ae943" class="column small-12 large-6 small-abs-12 large-abs-6 " data-site-alias="tu" data-section="energi" data-tag="olje og gass,energi,arktis" data-instance="7195937" itemscope=…`
+- **Target:** `article[data-tag="energi,olje og gass,arktis"]`
+  - **HTML:** `<article data-element-guid="8b3abcc4-1852-4aec-8a3d-5ad3217ae943" class="column small-12 large-6 small-abs-12 large-abs-6 " data-site-alias="tu" data-section="energi" data-tag="energi,olje og gass,arktis" data-instance="7195937" itemscope=…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7195628"] > .t20.below.kicker`
@@ -729,7 +765,7 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t41 tm29" style="">– Naturlig å se dem i sammenheng </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.t32.tm24.headline`
+- **Target:** `.tm24.t32.headline`
   - **HTML:** `<h2 itemprop="headline" class="headline t32 tm24" style="">Etter dramaet: Har satt opp ny kran midt på byggetomten </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -745,8 +781,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t31 tm24" style="">Anklager regjeringen for å lure endringer inn bakveien: – Kan skade norsk forsvarsindustri </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="samferdsel,debatt"]`
-  - **HTML:** `<article data-element-guid="78e111dd-7dd8-41c1-986a-56d696b64c44" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="debatt" data-tag="samferdsel,debatt" data-instance="7193540" data-image-float="f…`
+- **Target:** `article[data-tag="debatt,samferdsel"]`
+  - **HTML:** `<article data-element-guid="78e111dd-7dd8-41c1-986a-56d696b64c44" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="debatt" data-tag="debatt,samferdsel" data-instance="7193540" data-image-float="f…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.t56`
@@ -785,8 +821,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t45 tm27" style="">Danmark kjøper norske missiler til F-35-flyene </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-instance="7195027"]`
-  - **HTML:** `<article data-element-guid="e34b22ef-57c0-4e77-a191-f9e2511715b2" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="samferdsel" data-tag="jernbane,samferdsel" data-instance="7195027" itemscope="">`
+- **Target:** `article[data-tag="samferdsel,jernbane"]`
+  - **HTML:** `<article data-element-guid="e34b22ef-57c0-4e77-a191-f9e2511715b2" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="samferdsel" data-tag="samferdsel,jernbane" data-instance="7195027" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7194615"] > .mobile-floatLeft.media`
@@ -809,8 +845,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t53" style="">Nettleien skal opp – det skal også prisforskjellene </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="energi,debatt,elbil"]`
-  - **HTML:** `<article data-element-guid="c560f100-dd88-4672-8e6d-fc07a44fef77" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="debatt" data-tag="energi,debatt,elbil" data-instance="7193423" data-image-float=…`
+- **Target:** `article[data-tag="debatt,elbil,energi"]`
+  - **HTML:** `<article data-element-guid="c560f100-dd88-4672-8e6d-fc07a44fef77" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="debatt" data-tag="debatt,elbil,energi" data-instance="7193423" data-image-float=…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7194485"] > .media`
@@ -857,8 +893,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t47 tm39" style="">Sverige har fått en helt ny stridsbåt </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="sikkerhet,hacking,energi"]`
-  - **HTML:** `<article data-element-guid="4a59c509-bd72-4265-85f0-7cc800c73832" class="column small-12 large-9 small-abs-12 large-abs-9 " data-site-alias="tu" data-section="energi" data-tag="sikkerhet,hacking,energi" data-instance="7194805" data-image-f…`
+- **Target:** `article[data-tag="sikkerhet,energi,hacking"]`
+  - **HTML:** `<article data-element-guid="4a59c509-bd72-4265-85f0-7cc800c73832" class="column small-12 large-9 small-abs-12 large-abs-9 " data-site-alias="tu" data-section="energi" data-tag="sikkerhet,energi,hacking" data-instance="7194805" data-image-f…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7194531"] > .media`
@@ -870,7 +906,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7194459"]`
-  - **HTML:** `<article data-element-guid="28c556ca-f763-4ebc-85a1-c090792c9df7" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="forsvar" data-tag="forsvar,sjøforsvaret,forsvarsmateriell" data-instance="719445…`
+  - **HTML:** `<article data-element-guid="28c556ca-f763-4ebc-85a1-c090792c9df7" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="forsvar" data-tag="forsvar,forsvarsmateriell,sjøforsvaret" data-instance="719445…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-tag="atomkraft,energi"]`
@@ -962,7 +998,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7193285"]`
-  - **HTML:** `<article data-element-guid="00acb7bf-6906-4408-8991-df6c8c9f4a9e" class="column small-12 large-3 small-abs-12 large-abs-3 " data-site-alias="digi" data-section="telekom" data-tag="telia,innenriks,lyse,telekom,ntb" data-instance="7193285" i…`
+  - **HTML:** `<article data-element-guid="00acb7bf-6906-4408-8991-df6c8c9f4a9e" class="column small-12 large-3 small-abs-12 large-abs-3 " data-site-alias="digi" data-section="telekom" data-tag="ntb,lyse,innenriks,telekom,telia" data-instance="7193285" i…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7192708"] > .t24.below.kicker`
@@ -977,7 +1013,7 @@
   - **HTML:** `<div data-element-guid="eca42e71-5225-4606-8a6d-be8130bd77d7" class="row small-12 large-12" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-instance="7192353"]`
+- **Target:** `article[data-tag="datasenter,debatt,energi"]`
   - **HTML:** `<article data-element-guid="c6986b65-be23-4032-9367-573be6652c1a" class="column small-12 large-6 small-abs-12 large-abs-6 " data-site-alias="tu" data-section="debatt" data-tag="datasenter,debatt,energi" data-instance="7192353" data-image-f…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -1013,8 +1049,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t46 tm25" style="">Norge kjøper artilleri-simulatorer til halv milliard&nbsp; </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="elbil,sikkerhet,forsvar"]`
-  - **HTML:** `<article data-element-guid="d62f05c5-a724-4ce3-8c1f-64adc97b46dd" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="elbil" data-tag="elbil,sikkerhet,forsvar" data-instance="7193162" itemscope="">`
+- **Target:** `article[data-tag="elbil,forsvar,sikkerhet"]`
+  - **HTML:** `<article data-element-guid="d62f05c5-a724-4ce3-8c1f-64adc97b46dd" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="elbil" data-tag="elbil,forsvar,sikkerhet" data-instance="7193162" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.digi.no/a/7192695"] > .below.kicker`
@@ -1026,7 +1062,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7192909"]`
-  - **HTML:** `<article data-element-guid="f6e9da0b-f0ae-4e69-b058-1918b9fc036c" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="industri" data-tag="innenriks,industri,datasenter,ntb" data-instance="7192909" i…`
+  - **HTML:** `<article data-element-guid="f6e9da0b-f0ae-4e69-b058-1918b9fc036c" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="industri" data-tag="industri,datasenter,ntb,innenriks" data-instance="7192909" i…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7192917"] > .t51.tm22.headline`
@@ -1102,7 +1138,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7192741"]`
-  - **HTML:** `<article data-element-guid="d5b667cb-0678-4fce-8570-01712baabca5" class="column small-12 large-6 small-abs-12 large-abs-6 " data-site-alias="tu" data-section="forsvar" data-tag="krigen i ukraina,riksrevisjonen,ntb,luftfart,innenriks,forsva…`
+  - **HTML:** `<article data-element-guid="d5b667cb-0678-4fce-8570-01712baabca5" class="column small-12 large-6 small-abs-12 large-abs-6 " data-site-alias="tu" data-section="forsvar" data-tag="forsvar,luftfart,innenriks,krigen i ukraina,ntb,riksrevisjone…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7192576"] > .t30.tm23.headline`
@@ -1110,7 +1146,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7190800"]`
-  - **HTML:** `<article data-element-guid="2b627f70-fcd3-4faf-831a-20a9ca8c678c" class="column small-12 large-8 small-abs-12 large-abs-8 " data-site-alias="tu" data-section="kommentar" data-tag="juss og samfunn,svalbard,sikkerhet,kommentar,forsvar,arktis…`
+  - **HTML:** `<article data-element-guid="2b627f70-fcd3-4faf-831a-20a9ca8c678c" class="column small-12 large-8 small-abs-12 large-abs-8 " data-site-alias="tu" data-section="kommentar" data-tag="arktis,juss og samfunn,forsvar,kommentar,svalbard,sikkerhet…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.t43.tm22.color_mobile_no_bg_color`
@@ -1118,15 +1154,15 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7192394"]`
-  - **HTML:** `<article data-element-guid="085d1cb0-6c96-486a-934e-0459a7bfaa42" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="debatt" data-tag="energi,debatt,strøm,nettverk og infrastruktur" data-instance="…`
+  - **HTML:** `<article data-element-guid="085d1cb0-6c96-486a-934e-0459a7bfaa42" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="debatt" data-tag="strøm,nettverk og infrastruktur,energi,debatt" data-instance="…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.tm31.t27.color_mobile_no_bg_color`
   - **HTML:** `<h2 itemprop="headline" class="headline t27 tm31 color_mobile_no_bg_color" style="">Dropper millionkrav mot statlig IT-leverandør </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="innenriks,ntb,industri,equinor"]`
-  - **HTML:** `<article data-element-guid="1506546c-74f3-4216-a1c5-ca3046a04014" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="industri" data-tag="innenriks,ntb,industri,equinor" data-instance="7192608" item…`
+- **Target:** `article[data-tag="industri,ntb,innenriks,equinor"]`
+  - **HTML:** `<article data-element-guid="1506546c-74f3-4216-a1c5-ca3046a04014" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="industri" data-tag="industri,ntb,innenriks,equinor" data-instance="7192608" item…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7191396"] > .media`
@@ -1142,7 +1178,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-section="politikk"]`
-  - **HTML:** `<article data-element-guid="cb132851-b524-479f-8d9b-a157e2434bce" class="column small-12 large-5 small-abs-12 large-abs-5 " data-site-alias="tu" data-section="politikk" data-tag="politikk,strømpris,ntb,kraft,innenriks" data-instance="71925…`
+  - **HTML:** `<article data-element-guid="cb132851-b524-479f-8d9b-a157e2434bce" class="column small-12 large-5 small-abs-12 large-abs-5 " data-site-alias="tu" data-section="politikk" data-tag="ntb,kraft,innenriks,politikk,strømpris" data-instance="71925…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7192310"] > .below.kicker`
@@ -1189,8 +1225,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t45 tm28" style="">Stø skrur opp tempoet for kvantesikker BankID </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="krigen i ukraina,energi"]`
-  - **HTML:** `<article data-element-guid="f31950b2-5c02-47e0-a04a-0356e0d8352d" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="energi" data-tag="krigen i ukraina,energi" data-instance="7192407" itemscope="">`
+- **Target:** `article[data-tag="energi,krigen i ukraina"]`
+  - **HTML:** `<article data-element-guid="f31950b2-5c02-47e0-a04a-0356e0d8352d" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="energi" data-tag="energi,krigen i ukraina" data-instance="7192407" itemscope="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7192084"] > .t29.headline[itemprop="headline"]`
@@ -1198,7 +1234,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7192072"]`
-  - **HTML:** `<article data-element-guid="85c2abc7-be3b-4c18-a88f-9ab716f938ce" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="energi" data-tag="vindkraft,vindturbin,ntb,energi,vestas,utenriks" data-instance…`
+  - **HTML:** `<article data-element-guid="85c2abc7-be3b-4c18-a88f-9ab716f938ce" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="energi" data-tag="vindturbin,vestas,utenriks,ntb,energi,vindkraft" data-instance…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7192118"] > .tm19.headline[itemprop="headline"]`
@@ -1221,8 +1257,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t51 tm45" style="">– Det er ikke ren science fiction </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="elbil,industri,mercedes benz"]`
-  - **HTML:** `<article data-element-guid="de31dfe9-9428-457a-bf44-210d78330d0a" class="column small-12 large-3 small-abs-12 large-abs-3 " data-site-alias="tu" data-section="industri" data-tag="elbil,industri,mercedes benz" data-instance="7191976" itemsc…`
+- **Target:** `article[data-tag="elbil,mercedes benz,industri"]`
+  - **HTML:** `<article data-element-guid="de31dfe9-9428-457a-bf44-210d78330d0a" class="column small-12 large-3 small-abs-12 large-abs-3 " data-site-alias="tu" data-section="industri" data-tag="elbil,mercedes benz,industri" data-instance="7191976" itemsc…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.row.large-12.small-12:nth-child(131)`
@@ -1234,7 +1270,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-instance="7191948"]`
-  - **HTML:** `<article data-element-guid="589f30d4-c84d-4efb-b7aa-ee5162456cba" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="energi" data-tag="batteri,scatec,energilagring,energi" data-instance="7191948" i…`
+  - **HTML:** `<article data-element-guid="589f30d4-c84d-4efb-b7aa-ee5162456cba" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="tu" data-section="energi" data-tag="energi,batteri,energilagring,scatec" data-instance="7191948" i…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.digi.no/a/7191519"] > .below.kicker`
@@ -1301,8 +1337,8 @@
   - **HTML:** `<h2 itemprop="headline" class="headline t23 tm26" style="">– Alle i Norge stoler på Microsoft. Ingen snakker om alternative programmer </h2>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `article[data-tag="kryptering,sikkerhet,nsm"]`
-  - **HTML:** `<article data-element-guid="6ebbafa1-fbec-4190-9ff2-bd6515df3c0a" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="digi" data-section="sikkerhet" data-tag="kryptering,sikkerhet,nsm" data-instance="7191527" itemsco…`
+- **Target:** `article[data-tag="sikkerhet,nsm,kryptering"]`
+  - **HTML:** `<article data-element-guid="6ebbafa1-fbec-4190-9ff2-bd6515df3c0a" class="column small-12 large-4 small-abs-12 large-abs-4 " data-site-alias="digi" data-section="sikkerhet" data-tag="sikkerhet,nsm,kryptering" data-instance="7191527" itemsco…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-k5a-url="https://www.tu.no/a/7189096"] > .media`
@@ -1314,7 +1350,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `article[data-section="podkast"]`
-  - **HTML:** `<article data-element-guid="7fd82220-000f-421e-bdf9-dad83d58c116" class="column small-12 large-6 small-abs-12 large-abs-6 " data-site-alias="tu" data-section="podkast" data-tag="kina,huawei,podkast,bilteknologi,teknisk sett" data-instance=…`
+  - **HTML:** `<article data-element-guid="7fd82220-000f-421e-bdf9-dad83d58c116" class="column small-12 large-6 small-abs-12 large-abs-6 " data-site-alias="tu" data-section="podkast" data-tag="huawei,kina,podkast,teknisk sett,bilteknologi" data-instance=…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.t28.tm19.headline`

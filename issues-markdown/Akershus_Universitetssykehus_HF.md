@@ -1,6 +1,6 @@
 # WCAG Violations Report for Akershus Universitetssykehus HF
 
-**Timestamp:** 2027-01-02T05:06:46.325Z
+**Timestamp:** 2027-01-02T08:46:49.939Z
 **URL:** [https://ocher.no/](https://ocher.no/)
 **Total Violations:** 2
 

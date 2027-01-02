@@ -1,6 +1,6 @@
 # WCAG Violations Report for Etablerersenteret Agder IKS
 
-**Timestamp:** 2027-01-02T05:16:32.652Z
+**Timestamp:** 2027-01-02T08:55:44.213Z
 **URL:** [https://www.drivagder.no/](https://www.drivagder.no/)
 **Total Violations:** 4
 

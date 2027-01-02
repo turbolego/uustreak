@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nordmøre og Romsdal brann og redning IKS
 
-**Timestamp:** 2027-01-02T05:35:20.361Z
+**Timestamp:** 2027-01-02T09:05:49.942Z
 **URL:** [https://www.norbr.no//](https://www.norbr.no//)
 **Total Violations:** 3
 

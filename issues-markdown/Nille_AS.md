@@ -1,8 +1,8 @@
 # WCAG Violations Report for Nille AS
 
-**Timestamp:** 2027-01-02T05:34:21.552Z
+**Timestamp:** 2027-01-02T09:04:03.435Z
 **URL:** [https://www.nille.no/](https://www.nille.no/)
-**Total Violations:** 6
+**Total Violations:** 5
 
 ## Violation Details
 
@@ -20,22 +20,6 @@
 - **Target:** `#declineButton`
   - **HTML:** `<button tabindex="0" onclick="CookieInformation.declineAllCategories()" aria-label="Avvis alle" id="declineButton" class="coi-banner__decline" role="alert" aria-atomic="true" style="display: flex;">Avvis alle</button>`
   - **Failure summary:** Fix any of the following: ARIA role alert is not allowed for given element
-
-
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `.placeholderLoop--YO0Hdym > span:nth-child(2)`
-  - **HTML:** `<span>Festartikler</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 1.34 (foreground color: #d5d5d5, background color: #f5f5f5, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
 
 
 ### Document should not have more than one banner landmark

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tolga kommune
 
-**Timestamp:** 2027-01-02T05:48:02.156Z
+**Timestamp:** 2027-01-02T08:53:37.187Z
 **URL:** [https://www.tolga.kommune.no/](https://www.tolga.kommune.no/)
 **Total Violations:** 4
 

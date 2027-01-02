@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lyse Elnett AS
 
-**Timestamp:** 2027-01-02T05:29:04.969Z
+**Timestamp:** 2027-01-02T09:01:38.246Z
 **URL:** [https://www.l-nett.no/](https://www.l-nett.no/)
 **Total Violations:** 6
 
@@ -69,8 +69,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#searchBar_element_accc1af9_2`
-  - **HTML:** `<input placeholder="Søk" title="Hva leter du etter?" id="searchBar_element_accc1af9_2" class="searchBar col-md-8" tabindex="-1" type="text" name="q" value="">`
+- **Target:** `#searchBar_element_8eb42429_2`
+  - **HTML:** `<input placeholder="Søk" title="Hva leter du etter?" id="searchBar_element_8eb42429_2" class="searchBar col-md-8" tabindex="-1" type="text" name="q" value="">`
   - **Failure summary:** Fix all of the following: Only title used to generate label for form element
 
 
@@ -145,8 +145,8 @@
   - **HTML:** `<div class="row ctwebform-elementgroup row2 even elementamount1" id="ctwebform-elementgroup-group-275">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#AOKUFATSUAXEQNGQLETSUHTWJI`
-  - **HTML:** `<span id="AOKUFATSUAXEQNGQLETSUHTWJI">Skriv svaret med tall: Hva er 9 pluss 1?</span>`
+- **Target:** `#ILZUFFGDLG`
+  - **HTML:** `<span id="ILZUFFGDLG">Skriv svaret med tall: Hva er 9 pluss 8?</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.ctwebform-element-type-captcha > div > div`
@@ -165,8 +165,8 @@
   - **HTML:** `<h1><span>Noe du ikke fant?</span></h1>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#searchBar_element_accc1af9_2`
-  - **HTML:** `<input placeholder="Søk" title="Hva leter du etter?" id="searchBar_element_accc1af9_2" class="searchBar col-md-8" tabindex="-1" type="text" name="q" value="">`
+- **Target:** `#searchBar_element_8eb42429_2`
+  - **HTML:** `<input placeholder="Søk" title="Hva leter du etter?" id="searchBar_element_8eb42429_2" class="searchBar col-md-8" tabindex="-1" type="text" name="q" value="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.privacy-link > a[target="_self"]`

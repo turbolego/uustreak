@@ -1,6 +1,6 @@
 # WCAG Violations Report for Geopark Sunnhordland AS
 
-**Timestamp:** 2027-01-02T05:19:37.154Z
+**Timestamp:** 2027-01-02T08:58:25.544Z
 **URL:** [https://www.geoparksunnhordland.no/](https://www.geoparksunnhordland.no/)
 **Total Violations:** 4
 

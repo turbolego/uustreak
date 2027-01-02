@@ -1,6 +1,6 @@
 # WCAG Violations Report for Deichman
 
-**Timestamp:** 2027-01-02T05:13:46.733Z
+**Timestamp:** 2027-01-02T08:52:38.496Z
 **URL:** [https://deichman.no/](https://deichman.no/)
 **Total Violations:** 4
 

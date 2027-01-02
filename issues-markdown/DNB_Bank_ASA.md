@@ -1,6 +1,6 @@
 # WCAG Violations Report for DNB Bank ASA
 
-**Timestamp:** 2027-01-02T05:14:49.161Z
+**Timestamp:** 2027-01-02T08:54:01.333Z
 **URL:** [https://www.dnb.no/](https://www.dnb.no/)
 **Total Violations:** 2
 

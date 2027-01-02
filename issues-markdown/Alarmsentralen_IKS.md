@@ -1,6 +1,6 @@
 # WCAG Violations Report for Alarmsentralen IKS
 
-**Timestamp:** 2027-01-02T05:07:51.318Z
+**Timestamp:** 2027-01-02T08:47:01.266Z
 **URL:** [https://www.alarmsentralen.com/](https://www.alarmsentralen.com/)
 **Total Violations:** 3
 

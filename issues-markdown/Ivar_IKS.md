@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ivar IKS
 
-**Timestamp:** 2027-01-02T05:24:23.941Z
+**Timestamp:** 2027-01-02T08:50:04.412Z
 **URL:** [https://www.ivar.no/](https://www.ivar.no/)
 **Total Violations:** 6
 
@@ -65,8 +65,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#element_ecfe12fa_2`
-  - **HTML:** `<a href="#placeholder-collapse-top-1" id="element_ecfe12fa_2" data-toggle="collapse" class="search toggler collapsed" aria-label="Åpne søkefelt" aria-expanded="false">`
+- **Target:** `#element_210f1c01_2`
+  - **HTML:** `<a href="#placeholder-collapse-top-1" id="element_210f1c01_2" data-toggle="collapse" class="search toggler collapsed" aria-label="Åpne søkefelt" aria-expanded="false">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

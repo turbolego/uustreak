@@ -1,6 +1,6 @@
 # WCAG Violations Report for Osen kommune
 
-**Timestamp:** 2027-01-02T05:37:42.927Z
+**Timestamp:** 2027-01-02T09:09:03.818Z
 **URL:** [https://www.osen.kommune.no/](https://www.osen.kommune.no/)
 **Total Violations:** 2
 

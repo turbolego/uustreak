@@ -1,6 +1,6 @@
 # WCAG Violations Report for Moss kommune
 
-**Timestamp:** 2027-01-02T05:33:09.074Z
+**Timestamp:** 2027-01-02T09:02:58.030Z
 **URL:** [https://www.moss.kommune.no/](https://www.moss.kommune.no/)
 **Total Violations:** 3
 

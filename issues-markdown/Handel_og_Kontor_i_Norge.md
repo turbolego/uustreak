@@ -1,6 +1,6 @@
 # WCAG Violations Report for Handel og Kontor i Norge
 
-**Timestamp:** 2027-01-02T05:21:56.134Z
+**Timestamp:** 2027-01-02T08:59:09.411Z
 **URL:** [https://hk.no/](https://hk.no/)
 **Total Violations:** 5
 
@@ -53,11 +53,11 @@
 
 #### Affected Elements:
 
-- **Target:** `#slick-slide10 > div > .uagb-post__inner-wrap > h5`
+- **Target:** `#slick-slide00 > div > .uagb-post__inner-wrap > h5`
   - **HTML:** `<h5 class="uagb-post__title uagb-post__text"> <a href="https://hk.no/2026/12/til-minne-om-stein-kristiansen-1953-2026/" target="_self" rel="bookmark noopener noreferrer" tabindex="0">Til minne om Stein Kristiansen (1953 – 2026)</a> </h5>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
-- **Target:** `#slick-slide00 > div > .uagb-post__inner-wrap > h5`
+- **Target:** `#slick-slide10 > div > .uagb-post__inner-wrap > h5`
   - **HTML:** `<h5 class="uagb-post__title uagb-post__text"> <a href="https://hk.no/bransjer/handel-og-service/" target="_self" rel="bookmark noopener noreferrer" tabindex="0">Handel og service</a> </h5>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
@@ -73,19 +73,19 @@
 
 #### Affected Elements:
 
-- **Target:** `#slick-slide10 > div > .uagb-post__inner-wrap > .uagb-post__image > a[rel="bookmark noopener noreferrer"][target="_self"]`
+- **Target:** `#slick-slide00 > div > .uagb-post__inner-wrap > .uagb-post__image > a[rel="bookmark noopener noreferrer"][target="_self"]`
   - **HTML:** `<a href="https://hk.no/2026/12/til-minne-om-stein-kristiansen-1953-2026/" target="_self" rel="bookmark noopener noreferrer" tabindex="0">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `#slick-slide11 > div > .uagb-post__inner-wrap > .uagb-post__image > a[rel="bookmark noopener noreferrer"][target="_self"]`
+- **Target:** `#slick-slide01 > div > .uagb-post__inner-wrap > .uagb-post__image > a[rel="bookmark noopener noreferrer"][target="_self"]`
   - **HTML:** `<a href="https://hk.no/2026/12/har-du-en-ledende-eller-saerlig-uavhengig-stilling-hoyesterettsdom-gjor-grensene-tydeligere/" target="_self" rel="bookmark noopener noreferrer" tabindex="0">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `#slick-slide12 > div > .uagb-post__inner-wrap > .uagb-post__image > a[rel="bookmark noopener noreferrer"][target="_self"]`
+- **Target:** `#slick-slide02 > div > .uagb-post__inner-wrap > .uagb-post__image > a[rel="bookmark noopener noreferrer"][target="_self"]`
   - **HTML:** `<a href="https://hk.no/2026/12/lo-og-nho-fortsetter-afp-samtalene-i-januar/" target="_self" rel="bookmark noopener noreferrer" tabindex="0">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `#slick-slide01 > div > .uagb-post__inner-wrap > .uagb-post__image > a[rel="bookmark noopener noreferrer"][target="_self"]`
+- **Target:** `#slick-slide11 > div > .uagb-post__inner-wrap > .uagb-post__image > a[rel="bookmark noopener noreferrer"][target="_self"]`
   - **HTML:** `<a href="https://hk.no/bransjer/media-samferdsel-og-administrasjon/" target="_self" rel="bookmark noopener noreferrer" tabindex="0">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 

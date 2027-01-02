@@ -1,6 +1,6 @@
 # WCAG Violations Report for Brakar AS
 
-**Timestamp:** 2027-01-02T05:12:52.355Z
+**Timestamp:** 2027-01-02T08:50:09.535Z
 **URL:** [https://brakar.no/](https://brakar.no/)
 **Total Violations:** 1
 

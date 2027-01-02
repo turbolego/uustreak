@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nord-Trøndelag havn Rørvik IKS
 
-**Timestamp:** 2027-01-02T05:34:02.787Z
+**Timestamp:** 2027-01-02T09:05:20.965Z
 **URL:** [https://nthr.no/](https://nthr.no/)
 **Total Violations:** 4
 

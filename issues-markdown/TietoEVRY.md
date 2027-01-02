@@ -1,6 +1,6 @@
 # WCAG Violations Report for TietoEVRY
 
-**Timestamp:** 2027-01-02T05:45:47.225Z
+**Timestamp:** 2027-01-02T08:53:32.148Z
 **URL:** [https://www.tieto.com/no/](https://www.tieto.com/no/)
 **Total Violations:** 3
 
@@ -22,7 +22,7 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.ai-prompt-suggestion.svelte-1ac6c19[type="button"]:nth-child(3)`
-  - **HTML:** `<button type="button" class="ai-prompt-suggestion svelte-1ac6c19" aria-label="Suggestion: Har Tieto kompetanse innen KI, og tilbyr de KI‑tjenester?" tabindex="-1"><span class="ai-prompt-suggestion__text">Har Tieto kompetanse innen KI, og t…`
+  - **HTML:** `<button type="button" class="ai-prompt-suggestion svelte-1ac6c19" aria-label="Suggestion: Har Tieto kompetanse innen KI, og tilbyr de KI‑tjenester?" tabindex="-1"><span class="ai-prompt-suggestion__text">Har Tieto kompetanse innen KI, d <!…`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `.static-col.content-start.outline-0:nth-child(1)`

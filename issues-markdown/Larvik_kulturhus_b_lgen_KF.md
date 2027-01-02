@@ -1,8 +1,8 @@
 # WCAG Violations Report for Larvik kulturhus bølgen KF
 
-**Timestamp:** 2027-01-02T05:27:57.342Z
+**Timestamp:** 2027-01-02T08:59:25.324Z
 **URL:** [https://www.bolgenkulturhus.no/](https://www.bolgenkulturhus.no/)
-**Total Violations:** 7
+**Total Violations:** 6
 
 ## Violation Details
 
@@ -180,20 +180,4 @@
 - **Target:** `.elementor-repeater-item-f4393ba`
   - **HTML:** `<a class="elementor-icon elementor-social-icon elementor-social-icon- elementor-animation-grow elementor-repeater-item-f4393ba" href="https://www.instagram.com/bolgenkulturhus" target="_blank">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
-
-
-### All page content should be contained by landmarks
-
-- **Impact:** moderate
-- **Description:** Ensure all page content is contained by landmarks
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
-- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `.skip-link`
-  - **HTML:** `<a class="skip-link screen-reader-text" href="#content">Skip to content</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

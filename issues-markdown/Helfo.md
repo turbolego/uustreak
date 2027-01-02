@@ -1,6 +1,6 @@
 # WCAG Violations Report for Helfo
 
-**Timestamp:** 2027-01-02T05:23:10.357Z
+**Timestamp:** 2027-01-02T08:59:38.157Z
 **URL:** [https://www.helfo.no/](https://www.helfo.no/)
 **Total Violations:** 3
 

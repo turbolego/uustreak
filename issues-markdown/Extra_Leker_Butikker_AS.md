@@ -1,6 +1,6 @@
 # WCAG Violations Report for Extra Leker Butikker AS
 
-**Timestamp:** 2027-01-02T05:16:48.027Z
+**Timestamp:** 2027-01-02T08:55:51.903Z
 **URL:** [https://www.extra-leker.no/](https://www.extra-leker.no/)
 **Total Violations:** 9
 
@@ -429,12 +429,12 @@
   - **HTML:** `<li class="level0 nav-4 category-item level-top ui-menu-item"><a href="https://www.extra-leker.no/leker-pa-tilbud" class="level-top ui-menu-item-wrapper" id="ui-id-121" tabindex="-1" role="menuitem"><span class="icon-text"><span>Tilbud</sp…`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
-- **Target:** `#ui-id-1 > .nav-5.level0.level-top`
-  - **HTML:** `<li class="level0 nav-5 category-item level-top ui-menu-item"><a href="https://www.extra-leker.no/lego-shop" class="level-top ui-menu-item-wrapper" id="ui-id-122" tabindex="-1" role="menuitem"><span class="icon-text"><span>LEGO </span></sp…`
+- **Target:** `.has-active`
+  - **HTML:** `<li class="level0 nav-5 category-item has-active level-top ui-menu-item"><a href="https://www.extra-leker.no/lego-shop" class="level-top ui-menu-item-wrapper" id="ui-id-122" tabindex="-1" role="menuitem"><span class="icon-text"><span>LEGO …`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
-- **Target:** `.nav-6.active.level0`
-  - **HTML:** `<li class="level0 nav-6 category-item active level-top ui-menu-item"><a href="https://www.extra-leker.no/gavetips" class="level-top ui-menu-item-wrapper" id="ui-id-123" tabindex="-1" role="menuitem"><span class="icon-text"><span>Gavetips</…`
+- **Target:** `#ui-id-1 > .nav-6.level0.level-top`
+  - **HTML:** `<li class="level0 nav-6 category-item level-top ui-menu-item"><a href="https://www.extra-leker.no/gavetips" class="level-top ui-menu-item-wrapper" id="ui-id-123" tabindex="-1" role="menuitem"><span class="icon-text"><span>Gavetips</span></…`
   - **Failure summary:** Fix any of the following: List item parent element has a role that is not role="list". Ensure the parent element has role="list", or move the <li> inside a <ul> or <ol>.
 
 - **Target:** `#ui-id-1 > .nav-7.level0.level-top`

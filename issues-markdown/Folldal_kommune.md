@@ -1,6 +1,6 @@
 # WCAG Violations Report for Folldal kommune
 
-**Timestamp:** 2027-01-02T05:18:44.260Z
+**Timestamp:** 2027-01-02T08:57:19.909Z
 **URL:** [https://www.folldal.kommune.no/](https://www.folldal.kommune.no/)
 **Total Violations:** 4
 

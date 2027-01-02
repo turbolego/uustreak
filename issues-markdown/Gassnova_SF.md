@@ -1,6 +1,6 @@
 # WCAG Violations Report for Gassnova SF
 
-**Timestamp:** 2027-01-02T05:21:03.915Z
+**Timestamp:** 2027-01-02T08:58:17.422Z
 **URL:** [https://gassnova.no/](https://gassnova.no/)
 **Total Violations:** 6
 

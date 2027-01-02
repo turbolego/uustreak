@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vestkontroll kommunalt oppgåvefellesskap
 
-**Timestamp:** 2027-01-02T05:49:50.963Z
+**Timestamp:** 2027-01-02T08:57:08.712Z
 **URL:** [https://www.vestkontroll.no/](https://www.vestkontroll.no/)
 **Total Violations:** 2
 

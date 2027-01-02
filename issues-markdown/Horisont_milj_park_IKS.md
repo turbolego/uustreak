@@ -1,26 +1,10 @@
 # WCAG Violations Report for Horisont miljøpark IKS
 
-**Timestamp:** 2027-01-02T05:23:55.316Z
+**Timestamp:** 2027-01-02T08:47:53.589Z
 **URL:** [https://www.hiks.no/](https://www.hiks.no/)
-**Total Violations:** 11
+**Total Violations:** 9
 
 ## Violation Details
-
-### Elements must only use supported ARIA attributes
-
-- **Impact:** critical
-- **Description:** Ensure an element's role supports its ARIA attributes
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright
-- **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `iframe[width="1555.5555555555554"], .ytmVideoInfoVideoTitle`
-  - **HTML:** `<a class="ytmVideoInfoVideoTitle" aria-level="2" href="https://www.youtube.com/watch?v=JzHbKCXZz7k"><span class="ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap" style="">horisont ny billboard nett</span></a>`
-  - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-level="2"
-
 
 ### ARIA role should be appropriate for the element
 
@@ -61,7 +45,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright
 - **Tags:** cat.name-role-value, wcag2a, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
-- **Count:** 3
+- **Count:** 2
 
 #### Affected Elements:
 
@@ -69,29 +53,9 @@
   - **HTML:** `<button type="submit" class="search-btn"> <i class="icon zmdi zmdi-search" aria-hidden="true"></i> </button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
 
-- **Target:** `iframe[width="1555.5555555555554"], .ytmVideoInfoChannelAvatar`
-  - **HTML:** `<button class="ytmVideoInfoLink ytmVideoInfoChannelAvatar"><img class="ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill" alt="thumbnail-image" style="backg…`
-  - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
-
 - **Target:** `.sortsearchquery > .search-content > .searchfield > .input-wrapper.has-clear-input > .btn-wrapper > .search-btn[type="submit"]`
   - **HTML:** `<button type="submit" class="search-btn"> <span><i class="icon zmdi zmdi-search" aria-hidden="true"></i></span> </button>`
   - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
-
-
-### Frames with focusable content must not have tabindex=-1
-
-- **Impact:** serious
-- **Description:** Ensure <frame> and <iframe> elements with focusable content do not have tabindex=-1
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/frame-focusable-content?application=playwright
-- **Tags:** cat.keyboard, wcag2a, wcag211, TTv5, TT4.a, EN-301-549, EN-9.2.1.1, RGAAv4, RGAA-7.3.2
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `iframe[width="1555.5555555555554"], html`
-  - **HTML:** `<html lang="no" dir="ltr" data-cast-api-enabled="true">`
-  - **Failure summary:** Fix any of the following: Element has focusable descendants
 
 
 ### Heading levels should only increase by one
@@ -101,13 +65,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 3
+- **Count:** 2
 
 #### Affected Elements:
-
-- **Target:** `iframe[width="1555.5555555555554"], .ytFullscreenVideoRecommendationsRecommendation:nth-child(1) > ytm-endscreen-video-renderer > ytm-video-with-context-renderer > ytm-media-item > .media-item-details > .media-item-info[no-channel-avatar="true"] > .media-item-metadata > a[target="_blank"] > h3`
-  - **HTML:** `<h3 class="media-item-headline"><span class="ytAttributedStringHost" role="text" style="">They Cut Open a Giant Timber — What Was Hidden Inside Shocked Everyone</span></h3>`
-  - **Failure summary:** Fix any of the following: Heading order invalid
 
 - **Target:** `article[data-articleid="281"] > a[target="_self"] > .card-body > h3`
   - **HTML:** `<h3>Åmot miljøstasjon</h3>`
@@ -129,8 +89,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#searchBar_element_f18ca969_2`
-  - **HTML:** `<input autocomplete="off" placeholder="Skriv inn hele adressen" title="Hva leter du etter?" id="searchBar_element_f18ca969_2" class="searchBar has-clear" type="text" name="address" value="">`
+- **Target:** `#searchBar_element_7d8380fe_2`
+  - **HTML:** `<input autocomplete="off" placeholder="Skriv inn hele adressen" title="Hva leter du etter?" id="searchBar_element_7d8380fe_2" class="searchBar has-clear" type="text" name="address" value="">`
   - **Failure summary:** Fix all of the following: Only title used to generate label for form element
 
 - **Target:** `#searchBar`

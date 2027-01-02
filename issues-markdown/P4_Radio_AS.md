@@ -1,6 +1,6 @@
 # WCAG Violations Report for P4 Radio AS
 
-**Timestamp:** 2027-01-02T05:36:03.463Z
+**Timestamp:** 2027-01-02T09:09:54.025Z
 **URL:** [https://www.lydenavradio.no/p4/](https://www.lydenavradio.no/p4/)
 **Total Violations:** 7
 
@@ -178,7 +178,7 @@
 #### Affected Elements:
 
 - **Target:** `img[width="100"]`
-  - **HTML:** `<img data-v-1d53f05b="" src="https://ddjh0q34m0xak.cloudfront.net/mmo/MusicLibrary/fea6e6aa-5c15-41bc-84bd-2c892229085e.jpg?w=200&amp;ar=1x1" width="100" height="100" style="opacity: 1;">`
+  - **HTML:** `<img data-v-1d53f05b="" src="https://ddjh0q34m0xak.cloudfront.net/mmo/MusicLibrary/3f8a83d9-7f38-4696-9b01-529e436ca0fb.jpg?w=200&amp;ar=1x1" width="100" height="100" style="opacity: 1;">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
 

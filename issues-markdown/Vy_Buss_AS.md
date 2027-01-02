@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vy Buss AS
 
-**Timestamp:** 2027-01-02T05:52:59.428Z
+**Timestamp:** 2027-01-02T08:58:17.881Z
 **URL:** [https://www.vybuss.no/#!/](https://www.vybuss.no/#!/)
 **Total Violations:** 6
 
@@ -18,19 +18,19 @@
 #### Affected Elements:
 
 - **Target:** `.expand-block__container:nth-child(1) > .expand-block__header[data-toggle="expand"]`
-  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#0c4886b5474a49fc972bff27f4418e77">Billettkjøp <span class="icon-plus"></span></div>`
+  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#02f3a56b00e348d9914f9da99f434915">Billettkjøp <span class="icon-plus"></span></div>`
   - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-expanded="false"
 
 - **Target:** `.expand-block__container:nth-child(2) > .expand-block__header[data-toggle="expand"]`
-  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#237d92c4d5ed455f8ca8fda56a9889b4">Reiseinformasjon <span class="icon-plus"></span></div>`
+  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#6a42c53491fc40219e1b9ff280cc97c4">Reiseinformasjon <span class="icon-plus"></span></div>`
   - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-expanded="false"
 
 - **Target:** `.expand-block__container:nth-child(3) > .expand-block__header[data-toggle="expand"]`
-  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#5959a520af6944c0807f8aa4ba6a5372">Endring og avbestilling <span class="icon-plus"></span></div>`
+  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#f6ea585d288e48cbb1c07b7716760991">Endring og avbestilling <span class="icon-plus"></span></div>`
   - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-expanded="false"
 
 - **Target:** `.expand-block__container:nth-child(4) > .expand-block__header[data-toggle="expand"]`
-  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#fdbd51f88c864e4ebd76205eb7be0ef5">Kundeservice <span class="icon-plus"></span></div>`
+  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#4818b3f93632452f94142aa774183ac6">Kundeservice <span class="icon-plus"></span></div>`
   - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-expanded="false"
 
 
@@ -154,19 +154,19 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.expand-block__container:nth-child(1) > .expand-block__header[data-toggle="expand"]`
-  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#0c4886b5474a49fc972bff27f4418e77">Billettkjøp <span class="icon-plus"></span></div>`
+  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#02f3a56b00e348d9914f9da99f434915">Billettkjøp <span class="icon-plus"></span></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.expand-block__container:nth-child(2) > .expand-block__header[data-toggle="expand"]`
-  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#237d92c4d5ed455f8ca8fda56a9889b4">Reiseinformasjon <span class="icon-plus"></span></div>`
+  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#6a42c53491fc40219e1b9ff280cc97c4">Reiseinformasjon <span class="icon-plus"></span></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.expand-block__container:nth-child(3) > .expand-block__header[data-toggle="expand"]`
-  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#5959a520af6944c0807f8aa4ba6a5372">Endring og avbestilling <span class="icon-plus"></span></div>`
+  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#f6ea585d288e48cbb1c07b7716760991">Endring og avbestilling <span class="icon-plus"></span></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.expand-block__container:nth-child(4) > .expand-block__header[data-toggle="expand"]`
-  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#fdbd51f88c864e4ebd76205eb7be0ef5">Kundeservice <span class="icon-plus"></span></div>`
+  - **HTML:** `<div class="expand-block__header" aria-expanded="false" data-toggle="expand" data-target="#4818b3f93632452f94142aa774183ac6">Kundeservice <span class="icon-plus"></span></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.js-group-block.block__wrapper:nth-child(4)`

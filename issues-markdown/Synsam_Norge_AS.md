@@ -1,6 +1,6 @@
 # WCAG Violations Report for Synsam Norge AS
 
-**Timestamp:** 2027-01-02T05:47:56.930Z
+**Timestamp:** 2027-01-02T08:52:58.809Z
 **URL:** [https://www.synsam.no/](https://www.synsam.no/)
 **Total Violations:** 3
 

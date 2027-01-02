@@ -1,6 +1,6 @@
 # WCAG Violations Report for Indre østfold kommune
 
-**Timestamp:** 2027-01-02T05:24:10.843Z
+**Timestamp:** 2027-01-02T08:48:55.601Z
 **URL:** [https://www.io.kommune.no/](https://www.io.kommune.no/)
 **Total Violations:** 3
 

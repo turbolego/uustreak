@@ -1,6 +1,6 @@
 # WCAG Violations Report for Experis AS
 
-**Timestamp:** 2027-01-02T05:16:09.865Z
+**Timestamp:** 2027-01-02T08:55:51.782Z
 **URL:** [https://www.experis.no/](https://www.experis.no/)
 **Total Violations:** 2
 

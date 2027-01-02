@@ -1,6 +1,6 @@
 # WCAG Violations Report for Universitetet i Innlandet
 
-**Timestamp:** 2027-01-02T05:50:38.795Z
+**Timestamp:** 2027-01-02T08:55:22.846Z
 **URL:** [https://www.inn.no/](https://www.inn.no/)
 **Total Violations:** 1
 

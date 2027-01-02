@@ -1,6 +1,6 @@
 # WCAG Violations Report for Givas IKS
 
-**Timestamp:** 2027-01-02T05:20:08.898Z
+**Timestamp:** 2027-01-02T08:58:24.242Z
 **URL:** [https://givas.no/](https://givas.no/)
 **Total Violations:** 2
 

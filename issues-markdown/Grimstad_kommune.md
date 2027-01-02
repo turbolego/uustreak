@@ -1,6 +1,6 @@
 # WCAG Violations Report for Grimstad kommune
 
-**Timestamp:** 2027-01-02T05:21:15.438Z
+**Timestamp:** 2027-01-02T08:58:39.701Z
 **URL:** [https://www.grimstad.kommune.no/](https://www.grimstad.kommune.no/)
 **Total Violations:** 1
 

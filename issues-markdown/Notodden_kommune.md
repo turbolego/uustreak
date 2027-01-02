@@ -1,6 +1,6 @@
 # WCAG Violations Report for Notodden kommune
 
-**Timestamp:** 2027-01-02T05:36:02.315Z
+**Timestamp:** 2027-01-02T09:08:08.005Z
 **URL:** [https://notodden.kommune.no/](https://notodden.kommune.no/)
 **Total Violations:** 1
 

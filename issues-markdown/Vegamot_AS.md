@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vegamot AS
 
-**Timestamp:** 2027-01-02T05:51:21.809Z
+**Timestamp:** 2027-01-02T08:56:42.033Z
 **URL:** [https://www.vegamot.no/](https://www.vegamot.no/)
 **Total Violations:** 3
 

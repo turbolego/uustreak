@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sykehusapotekene HF
 
-**Timestamp:** 2027-01-02T05:44:30.736Z
+**Timestamp:** 2027-01-02T08:52:40.312Z
 **URL:** [https://www.sykehusapotekene.no/](https://www.sykehusapotekene.no/)
 **Total Violations:** 1
 

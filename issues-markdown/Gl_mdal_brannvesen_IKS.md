@@ -1,6 +1,6 @@
 # WCAG Violations Report for Glåmdal brannvesen IKS
 
-**Timestamp:** 2027-01-02T05:21:01.009Z
+**Timestamp:** 2027-01-02T08:58:30.228Z
 **URL:** [https://gbi.no/](https://gbi.no/)
 **Total Violations:** 2
 

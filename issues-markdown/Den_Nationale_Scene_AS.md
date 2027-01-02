@@ -1,6 +1,6 @@
 # WCAG Violations Report for Den Nationale Scene AS
 
-**Timestamp:** 2027-01-02T05:15:18.884Z
+**Timestamp:** 2027-01-02T08:52:57.927Z
 **URL:** [https://dns.no/](https://dns.no/)
 **Total Violations:** 6
 
@@ -138,15 +138,15 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(5)`
-  - **HTML:** `<td><div time="1798780513562" data-tooltip="" class="day toMonth valid ">1</div></td>`
+  - **HTML:** `<td><div time="1798793574079" data-tooltip="" class="day toMonth valid ">1</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(6)`
-  - **HTML:** `<td><div time="1798866913562" data-tooltip="" class="day toMonth valid real-today">2</div></td>`
+  - **HTML:** `<td><div time="1798879974079" data-tooltip="" class="day toMonth valid real-today">2</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(1) > td:nth-child(7)`
-  - **HTML:** `<td><div time="1798953313562" data-tooltip="" class="day toMonth valid ">3</div></td>`
+  - **HTML:** `<td><div time="1798966374079" data-tooltip="" class="day toMonth valid ">3</div></td>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.month1 > tbody > tr:nth-child(2)`

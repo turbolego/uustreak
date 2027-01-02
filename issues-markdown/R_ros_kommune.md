@@ -1,6 +1,6 @@
 # WCAG Violations Report for Røros kommune
 
-**Timestamp:** 2027-01-02T05:38:03.872Z
+**Timestamp:** 2027-01-02T08:47:37.788Z
 **URL:** [https://www.roros.kommune.no/](https://www.roros.kommune.no/)
 **Total Violations:** 3
 

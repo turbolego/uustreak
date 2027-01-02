@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statens Arbeidsmiljøinstitutt
 
-**Timestamp:** 2027-01-02T05:42:34.513Z
+**Timestamp:** 2027-01-02T08:50:36.709Z
 **URL:** [https://stami.no/](https://stami.no/)
 **Total Violations:** 2
 
@@ -17,7 +17,7 @@
 
 #### Affected Elements:
 
-- **Target:** `.menu-toggle`
+- **Target:** `button`
   - **HTML:** `<button class="menu-toggle stami-button" aria-controls="primary-menu" aria-expanded="false" aria-haspopup="true" aria-label="Hovedmeny">Meny</button>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
@@ -29,13 +29,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 4
+- **Count:** 3
 
 #### Affected Elements:
-
-- **Target:** `.skip-link`
-  - **HTML:** `<a class="skip-link screen-reader-text" href="#content" tabindex="0">Gå videre til hovedinnholdet</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.site-logo`
   - **HTML:** `<div class="site-logo"> <a href="https://stami.no/" title="Gå til forsiden"> <img id="brand-logo" src="https://stami.no/wp-content/themes/stami/dist/images/stami-pos.svg" alt="STAMI"> </a> </div>`

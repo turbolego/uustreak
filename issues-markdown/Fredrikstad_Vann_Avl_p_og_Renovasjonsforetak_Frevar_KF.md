@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fredrikstad Vann Avløp og Renovasjonsforetak Frevar KF
 
-**Timestamp:** 2027-01-02T05:18:44.009Z
+**Timestamp:** 2027-01-02T08:57:50.045Z
 **URL:** [https://frevar.no/](https://frevar.no/)
 **Total Violations:** 7
 
@@ -41,12 +41,12 @@
 
 #### Affected Elements:
 
-- **Target:** `#text-393910020 > h4`
+- **Target:** `#text-212531808 > h4`
   - **HTML:** `<h4><strong>VIKTIG INFO</strong></h4>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 - **Target:** `li > h3`
-  - **HTML:** `<h3>Åpningstider:<span class="timeClosed"><b>Stengt</b></span><br>Åpner i dag kl. 08:00</h3>`
+  - **HTML:** `<h3>Åpningstider:<span class="time"><b>Åpen nå</b></span></h3>`
   - **Failure summary:** Fix any of the following: Heading order invalid
 
 - **Target:** `.post-item.col:nth-child(1) > .col-inner > .plain > .box.box-normal.box-text-bottom > .box-text.text-left > .box-text-inner.blog-post-inner > h5`
@@ -113,11 +113,11 @@
 
 #### Affected Elements:
 
-- **Target:** `#image_760614075 > a[rel="noopener noreferrer"][target="_blank"]`
+- **Target:** `#image_1422416562 > a[rel="noopener noreferrer"][target="_blank"]`
   - **HTML:** `<a class="" href="https://play.google.com/store/apps/details?id=no.vsp.frevar&hl=no" target="_blank" rel="noopener noreferrer">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
-- **Target:** `#image_223673016 > a[rel="noopener noreferrer"][target="_blank"]`
+- **Target:** `#image_2043316026 > a[rel="noopener noreferrer"][target="_blank"]`
   - **HTML:** `<a class="" href="https://apps.apple.com/no/app/frevar/id6747027847?l=nb" target="_blank" rel="noopener noreferrer">`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 

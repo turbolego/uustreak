@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stjørdal kommune
 
-**Timestamp:** 2027-01-02T05:44:31.742Z
+**Timestamp:** 2027-01-02T08:51:51.667Z
 **URL:** [https://www.stjordal.kommune.no/tjenester/varnesregionen-fellestjenester/varmed/](https://www.stjordal.kommune.no/tjenester/varnesregionen-fellestjenester/varmed/)
 **Total Violations:** 2
 

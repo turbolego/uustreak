@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norsk nukleær dekommisjonering
 
-**Timestamp:** 2027-01-02T05:35:24.114Z
+**Timestamp:** 2027-01-02T09:07:45.930Z
 **URL:** [https://www.norskdekommisjonering.no/](https://www.norskdekommisjonering.no/)
 **Total Violations:** 4
 

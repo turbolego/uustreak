@@ -1,6 +1,6 @@
 # WCAG Violations Report for Rogaland fylkeskommune
 
-**Timestamp:** 2027-01-02T05:37:47.674Z
+**Timestamp:** 2027-01-02T08:47:23.145Z
 **URL:** [https://www.rogfk.no/](https://www.rogfk.no/)
 **Total Violations:** 1
 

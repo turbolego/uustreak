@@ -1,6 +1,6 @@
 # WCAG Violations Report for Grep Grenland AS
 
-**Timestamp:** 2027-01-02T05:21:38.946Z
+**Timestamp:** 2027-01-02T08:58:44.643Z
 **URL:** [https://grepgrenland.no/](https://grepgrenland.no/)
 **Total Violations:** 6
 

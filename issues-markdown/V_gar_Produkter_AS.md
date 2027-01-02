@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vågar Produkter AS
 
-**Timestamp:** 2027-01-02T05:48:34.547Z
+**Timestamp:** 2027-01-02T08:56:04.438Z
 **URL:** [https://www.vagar-produkter.no/](https://www.vagar-produkter.no/)
 **Total Violations:** 5
 
@@ -17,24 +17,24 @@
 
 #### Affected Elements:
 
-- **Target:** `#sm-17988689095050706-1`
-  - **HTML:** `<a href="#" aria-label="åpne/lukke meny" class="elementor-item elementor-item-anchor has-submenu" role="link" id="sm-17988689095050706-1" aria-haspopup="true" aria-controls="sm-17988689095050706-2" aria-expanded="false">`
+- **Target:** `#sm-1798880160677265-1`
+  - **HTML:** `<a href="#" aria-label="åpne/lukke meny" class="elementor-item elementor-item-anchor has-submenu" role="link" id="sm-1798880160677265-1" aria-haspopup="true" aria-controls="sm-1798880160677265-2" aria-expanded="false">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#sm-17988689095050706-3`
-  - **HTML:** `<a href="#" aria-label="åpne/lukke meny" class="elementor-item elementor-item-anchor has-submenu" role="link" id="sm-17988689095050706-3" aria-haspopup="true" aria-controls="sm-17988689095050706-4" aria-expanded="false">`
+- **Target:** `#sm-1798880160677265-3`
+  - **HTML:** `<a href="#" aria-label="åpne/lukke meny" class="elementor-item elementor-item-anchor has-submenu" role="link" id="sm-1798880160677265-3" aria-haspopup="true" aria-controls="sm-1798880160677265-4" aria-expanded="false">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#sm-17988689095050706-5`
-  - **HTML:** `<a href="#" aria-label="åpne/lukke meny" class="elementor-item elementor-item-anchor has-submenu" role="link" id="sm-17988689095050706-5" aria-haspopup="true" aria-controls="sm-17988689095050706-6" aria-expanded="false">`
+- **Target:** `#sm-1798880160677265-5`
+  - **HTML:** `<a href="#" aria-label="åpne/lukke meny" class="elementor-item elementor-item-anchor has-submenu" role="link" id="sm-1798880160677265-5" aria-haspopup="true" aria-controls="sm-1798880160677265-6" aria-expanded="false">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#sm-17988689095050706-7`
-  - **HTML:** `<a href="#" aria-label="åpne/lukke meny" class="elementor-item elementor-item-anchor has-submenu" role="link" id="sm-17988689095050706-7" aria-haspopup="true" aria-controls="sm-17988689095050706-8" aria-expanded="false">`
+- **Target:** `#sm-1798880160677265-7`
+  - **HTML:** `<a href="#" aria-label="åpne/lukke meny" class="elementor-item elementor-item-anchor has-submenu" role="link" id="sm-1798880160677265-7" aria-haspopup="true" aria-controls="sm-1798880160677265-8" aria-expanded="false">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
-- **Target:** `#sm-17988689095050706-9`
-  - **HTML:** `<a href="#" aria-label="åpne/lukke meny" class="elementor-item elementor-item-anchor has-submenu" role="link" id="sm-17988689095050706-9" aria-haspopup="true" aria-controls="sm-17988689095050706-10" aria-expanded="false">`
+- **Target:** `#sm-1798880160677265-9`
+  - **HTML:** `<a href="#" aria-label="åpne/lukke meny" class="elementor-item elementor-item-anchor has-submenu" role="link" id="sm-1798880160677265-9" aria-haspopup="true" aria-controls="sm-1798880160677265-10" aria-expanded="false">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `a[href$="auroraborealis.no/"]`

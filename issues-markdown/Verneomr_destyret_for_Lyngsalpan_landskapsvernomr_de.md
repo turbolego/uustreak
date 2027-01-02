@@ -1,6 +1,6 @@
 # WCAG Violations Report for Verneområdestyret for Lyngsalpan landskapsvernområde
 
-**Timestamp:** 2027-01-02T05:51:34.174Z
+**Timestamp:** 2027-01-02T08:56:49.985Z
 **URL:** [https://lyngsalpanlvo.no/](https://lyngsalpanlvo.no/)
 **Total Violations:** 3
 
@@ -30,20 +30,24 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.79 (foreground color: #ffffff, background color: #089292, font size: 14.1pt (18.75px), font weight: normal). Expected contrast ratio of 4.5:1
 
 
-### Links must have discernible text
+### Document should have one main landmark
 
-- **Impact:** serious
-- **Description:** Ensure links have discernible text
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright
-- **Tags:** cat.name-role-value, wcag2a, wcag244, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.2.4.4, EN-9.4.1.2, ACT, RGAAv4, RGAA-6.2.1
-- **Count:** 1
+- **Impact:** moderate
+- **Description:** Ensure the document has a main landmark
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 2
 
 #### Affected Elements:
 
-- **Target:** `iframe, #u_0_1_2I`
-  - **HTML:** `<a href="https://www.facebook.com/Lyngsalpan?ref=embed_page" target="_blank" id="u_0_1_2I"></a>`
-  - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
+- **Target:** `html`
+  - **HTML:** `<html lang="nb-NO" class="js">`
+  - **Failure summary:** Fix all of the following: Document does not have a main landmark
+
+- **Target:** `iframe, html`
+  - **HTML:** `<html dir="ltr" lang="en" subframe="">`
+  - **Failure summary:** Fix all of the following: Document does not have a main landmark
 
 
 ### All page content should be contained by landmarks

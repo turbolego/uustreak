@@ -1,6 +1,6 @@
 # WCAG Violations Report for Roret Ørland kulturforetak KF
 
-**Timestamp:** 2027-01-02T05:39:27.966Z
+**Timestamp:** 2027-01-02T08:47:29.499Z
 **URL:** [https://orlandkultursenter.no/](https://orlandkultursenter.no/)
 **Total Violations:** 9
 

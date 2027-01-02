@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hammerfest parkering KF
 
-**Timestamp:** 2027-01-02T05:22:21.080Z
+**Timestamp:** 2027-01-02T08:59:07.221Z
 **URL:** [https://hammerfestparkering.no/](https://hammerfestparkering.no/)
 **Total Violations:** 6
 

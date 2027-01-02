@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sør-Fron kommune
 
-**Timestamp:** 2027-01-02T05:43:20.340Z
+**Timestamp:** 2027-01-02T08:50:13.385Z
 **URL:** [https://www.sor-fron.kommune.no/](https://www.sor-fron.kommune.no/)
 **Total Violations:** 6
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Visit helgeland AS
 
-**Timestamp:** 2027-01-02T05:52:48.340Z
+**Timestamp:** 2027-01-02T08:58:05.673Z
 **URL:** [https://visithelgeland.com/no/](https://visithelgeland.com/no/)
 **Total Violations:** 8
 
@@ -169,11 +169,19 @@
   - **HTML:** `<div class="big-teaser alignfull">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.card-6b3890a8d42c4 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- **Target:** `a[title="Snøscooter"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/02/Snowmobile-trip-in-the-winter-mountains_Kristin-Folsland-Olsen-_-Visit-Helgeland_20889250-scaled-e1697627536166-768x362.jpg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Snøscooter"] > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.card-6b38bc14dee49 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
   - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/05/Guidet-RIB_tur-med-Seloy-Kystferie_Kristoffer-Mollevik-_-Visit-Helgeland_3724962_1920-768x512.jpg" class="card-img-top card-img" alt="...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.card-6b3890a8d42c4 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-under.card-body`
+- **Target:** `.card-6b38bc14dee49 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-under.card-body`
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -181,35 +189,11 @@
   - **HTML:** `<a class="columns-4" href="https://visithelgeland.com/no/topics/vinteraktiviteter/alpinsenter/" title="Alpinsenter">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[title="Vinteraktiviteter"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2021/03/web-rana-rodassdalen_topptur_vinter_030319_foto-simon-fossheim_01-768x329.jpg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Vinteraktiviteter"] > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Topptur på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/02/akaskidor_topptur-001_20250426_foto_MartinOlson-768x328.jpg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Topptur på Helgeland"] > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Skitur, lysløyper og langrenn"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2023/02/Langrenn-pa-Sjamoen_Kristoffer-Mollevik-_-Visit-Helgeland_4638281_1920-768x432.jpg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Skitur, lysløyper og langrenn"] > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.card-6b3890a8d42c4 > .columns-4[title="Badstuer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- **Target:** `.card-6b38bc14dee49 > .columns-4[title="Badstuer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
   - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2023/10/traena-badstue-naust-fasade-foto-moa-bjornson_1-768x432.jpg" class="card-img-top card-img" alt="...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.card-6b3890a8d42c4 > .columns-4[title="Badstuer"] > .border-0.card > .card-under.card-body`
+- **Target:** `.card-6b38bc14dee49 > .columns-4[title="Badstuer"] > .border-0.card > .card-under.card-body`
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -221,19 +205,35 @@
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
+- **Target:** `a[title="Vinteraktiviteter"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2021/03/web-rana-rodassdalen_topptur_vinter_030319_foto-simon-fossheim_01-768x329.jpg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Vinteraktiviteter"] > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Skitur, lysløyper og langrenn"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2023/02/Langrenn-pa-Sjamoen_Kristoffer-Mollevik-_-Visit-Helgeland_4638281_1920-768x432.jpg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Skitur, lysløyper og langrenn"] > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Topptur på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/02/akaskidor_topptur-001_20250426_foto_MartinOlson-768x328.jpg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Topptur på Helgeland"] > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
 - **Target:** `a[title="Hundekjøring"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
   - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2021/11/web-011910_Hans-Petter-Soerensen-_Visit-Helgeland-e1638454952556-768x432.jpg" class="card-img-top card-img" alt="...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[title="Hundekjøring"] > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Snøscooter"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/02/Snowmobile-trip-in-the-winter-mountains_Kristin-Folsland-Olsen-_-Visit-Helgeland_20889250-scaled-e1697627536166-768x362.jpg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Snøscooter"] > .border-0.card > .card-under.card-body`
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -305,19 +305,11 @@
   - **HTML:** `<div class="big-teaser alignfull">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[title="Rafting og elvepadling"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2024/02/rivernorth-rafting_broadstone-_-visit-helgeland_3814232_1920-16-9-768x432.jpg" class="card-img-top card-img" alt="...">`
+- **Target:** `.card-6b38bc151183a > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/05/Guidet-RIB_tur-med-Seloy-Kystferie_Kristoffer-Mollevik-_-Visit-Helgeland_3724962_1920-768x512.jpg" class="card-img-top card-img" alt="...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[title="Rafting og elvepadling"] > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.card-6b3890a8f34e8 > .columns-4:nth-child(2) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2024/10/Brevandring-andres-duran-73-169-768x432.jpg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.card-6b3890a8f34e8 > .columns-4:nth-child(2) > .border-0.card > .card-under.card-body`
+- **Target:** `.card-6b38bc151183a > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-under.card-body`
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -329,75 +321,27 @@
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.card-6b3890a8f34e8 > .columns-4:nth-child(4) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- **Target:** `.card-6b38bc151183a > .columns-4:nth-child(3) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
   - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/05/Fishing-trip-with-Seloy-Kystferie-in-Heroy-Kristoffer-Mollevik-Visit-Helgeland_3724971_1920-1-768x432.jpg" class="card-img-top card-img" alt="...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.card-6b3890a8f34e8 > .columns-4:nth-child(4) > .border-0.card > .card-under.card-body`
+- **Target:** `.card-6b38bc151183a > .columns-4:nth-child(3) > .border-0.card > .card-under.card-body`
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.card-6b3890a8f34e8 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/05/Guidet-RIB_tur-med-Seloy-Kystferie_Kristoffer-Mollevik-_-Visit-Helgeland_3724962_1920-768x512.jpg" class="card-img-top card-img" alt="...">`
+- **Target:** `a[title="Rafting og elvepadling"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2024/02/rivernorth-rafting_broadstone-_-visit-helgeland_3814232_1920-16-9-768x432.jpg" class="card-img-top card-img" alt="...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.card-6b3890a8f34e8 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-under.card-body`
+- **Target:** `a[title="Rafting og elvepadling"] > .border-0.card > .card-under.card-body`
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.card-6b3890a8f34e8 > .columns-4:nth-child(6) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2020/07/b6744ac4-0032-43e1-baab-f036a71a8872-768x432.jpeg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.card-6b3890a8f34e8 > .columns-4:nth-child(6) > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Terrengsykling på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2021/05/Terrengsykling-i-kveldssol-Kristoffer-Mollevik-Visit-Helgeland_3096642_1920-768x432.jpg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Terrengsykling på Helgeland"] > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Fjellturer og fotturer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2021/09/web-simskardet-borgefjell_01_150921_foto-kristoffermollevikvisithelgeland-768x432.jpg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Fjellturer og fotturer"] > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Kajakk på Helgelandskysten"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/05/Winter-paddling-in-a-kayak-at-Stott-in-Meloy-Emilie-Solbakken-Visit-Helgeland-169-768x432.jpg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[title="Kajakk på Helgelandskysten"] > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.columns-4:nth-child(10) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/05/Sykkeltur-i-midnattssola-pa-Heroy-Kristoffer-Mollevik-Visit-Helgeland_3725195_1920-768x432.jpg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.columns-4:nth-child(10) > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.card-6b3890a8f34e8 > .columns-4[title="Badstuer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- **Target:** `.card-6b38bc151183a > .columns-4[title="Badstuer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
   - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2023/10/traena-badstue-naust-fasade-foto-moa-bjornson_1-768x432.jpg" class="card-img-top card-img" alt="...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.card-6b3890a8f34e8 > .columns-4[title="Badstuer"] > .border-0.card > .card-under.card-body`
-  - **HTML:** `<div class="card-body card-under">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.columns-4:nth-child(12) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/05/Hi-North-Oyfjellet-og-Helgelandstrappa-Mosjoen-Broadstone-Visit-Helgeland-768x512.jpg" class="card-img-top card-img" alt="...">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.columns-4:nth-child(12) > .border-0.card > .card-under.card-body`
+- **Target:** `.card-6b38bc151183a > .columns-4[title="Badstuer"] > .border-0.card > .card-under.card-body`
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -409,11 +353,35 @@
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.columns-4:nth-child(14) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- **Target:** `.card-6b38bc151183a > .columns-4:nth-child(7) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
   - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/02/SETERGROTTA-FOTO-ROGER-BRENDHAGEN2-12968417_1920-768x512.jpg" class="card-img-top card-img" alt="...">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.columns-4:nth-child(14) > .border-0.card > .card-under.card-body`
+- **Target:** `.card-6b38bc151183a > .columns-4:nth-child(7) > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Kajakk på Helgelandskysten"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/05/Winter-paddling-in-a-kayak-at-Stott-in-Meloy-Emilie-Solbakken-Visit-Helgeland-169-768x432.jpg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Kajakk på Helgelandskysten"] > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.card-6b38bc151183a > .columns-4:nth-child(9) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2020/07/b6744ac4-0032-43e1-baab-f036a71a8872-768x432.jpeg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.card-6b38bc151183a > .columns-4:nth-child(9) > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Fjellturer og fotturer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2021/09/web-simskardet-borgefjell_01_150921_foto-kristoffermollevikvisithelgeland-768x432.jpg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Fjellturer og fotturer"] > .border-0.card > .card-under.card-body`
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -422,6 +390,38 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[title="Fugletitting"] > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.columns-4:nth-child(12) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/05/Hi-North-Oyfjellet-og-Helgelandstrappa-Mosjoen-Broadstone-Visit-Helgeland-768x512.jpg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.columns-4:nth-child(12) > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.columns-4:nth-child(13) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2024/10/Brevandring-andres-duran-73-169-768x432.jpg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.columns-4:nth-child(13) > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Terrengsykling på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2021/05/Terrengsykling-i-kveldssol-Kristoffer-Mollevik-Visit-Helgeland_3096642_1920-768x432.jpg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[title="Terrengsykling på Helgeland"] > .border-0.card > .card-under.card-body`
+  - **HTML:** `<div class="card-body card-under">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.columns-4:nth-child(15) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+  - **HTML:** `<img decoding="async" src="https://visithelgeland.com/app/uploads/2022/05/Sykkeltur-i-midnattssola-pa-Heroy-Kristoffer-Mollevik-Visit-Helgeland_3725195_1920-768x432.jpg" class="card-img-top card-img" alt="...">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.columns-4:nth-child(15) > .border-0.card > .card-under.card-body`
   - **HTML:** `<div class="card-body card-under">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

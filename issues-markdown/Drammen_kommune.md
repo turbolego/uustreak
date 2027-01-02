@@ -1,6 +1,6 @@
 # WCAG Violations Report for Drammen kommune
 
-**Timestamp:** 2027-01-02T05:15:21.042Z
+**Timestamp:** 2027-01-02T08:54:07.340Z
 **URL:** [https://www.drammen.kommune.no/](https://www.drammen.kommune.no/)
 **Total Violations:** 7
 

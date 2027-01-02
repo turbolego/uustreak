@@ -1,6 +1,6 @@
 # WCAG Violations Report for Trysil kommune
 
-**Timestamp:** 2027-01-02T05:48:28.124Z
+**Timestamp:** 2027-01-02T08:54:29.619Z
 **URL:** [https://www.trysil.kommune.no/](https://www.trysil.kommune.no/)
 **Total Violations:** 5
 

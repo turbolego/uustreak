@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nasjonalt utviklingssenter for barn og unge AS
 
-**Timestamp:** 2027-01-02T05:31:06.539Z
+**Timestamp:** 2027-01-02T09:03:35.640Z
 **URL:** [https://www.nubu.no/no](https://www.nubu.no/no)
 **Total Violations:** 3
 

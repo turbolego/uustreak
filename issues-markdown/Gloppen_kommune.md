@@ -1,6 +1,6 @@
 # WCAG Violations Report for Gloppen kommune
 
-**Timestamp:** 2027-01-02T05:19:49.965Z
+**Timestamp:** 2027-01-02T08:58:32.726Z
 **URL:** [https://www.gloppen.kommune.no/](https://www.gloppen.kommune.no/)
 **Total Violations:** 3
 

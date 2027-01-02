@@ -1,6 +1,6 @@
 # WCAG Violations Report for ATB AS
 
-**Timestamp:** 2027-01-02T05:10:20.971Z
+**Timestamp:** 2027-01-02T08:48:23.752Z
 **URL:** [https://www.atb.no/](https://www.atb.no/)
 **Total Violations:** 6
 

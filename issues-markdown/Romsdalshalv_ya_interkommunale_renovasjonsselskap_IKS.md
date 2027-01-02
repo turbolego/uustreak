@@ -1,6 +1,6 @@
 # WCAG Violations Report for Romsdalshalvøya interkommunale renovasjonsselskap IKS
 
-**Timestamp:** 2027-01-02T05:39:37.001Z
+**Timestamp:** 2027-01-02T08:47:30.000Z
 **URL:** [https://www.rir.no/](https://www.rir.no/)
 **Total Violations:** 2
 

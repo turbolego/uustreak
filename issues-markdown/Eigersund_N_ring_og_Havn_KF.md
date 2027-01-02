@@ -1,6 +1,6 @@
 # WCAG Violations Report for Eigersund Næring og Havn KF
 
-**Timestamp:** 2027-01-02T05:16:41.805Z
+**Timestamp:** 2027-01-02T08:54:52.346Z
 **URL:** [https://enhkf.no/](https://enhkf.no/)
 **Total Violations:** 1
 

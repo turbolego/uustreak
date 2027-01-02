@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nærings- og fiskeridepartementet
 
-**Timestamp:** 2027-01-02T05:30:42.909Z
+**Timestamp:** 2027-01-02T09:03:10.127Z
 **URL:** [https://www.seafood.no/](https://www.seafood.no/)
 **Total Violations:** 4
 

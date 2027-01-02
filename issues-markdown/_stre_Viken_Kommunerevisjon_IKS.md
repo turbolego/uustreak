@@ -1,8 +1,8 @@
 # WCAG Violations Report for Østre Viken Kommunerevisjon IKS
 
-**Timestamp:** 2027-01-02T05:37:00.587Z
+**Timestamp:** 2027-01-02T09:09:35.663Z
 **URL:** [https://www.ovkr.no/](https://www.ovkr.no/)
-**Total Violations:** 7
+**Total Violations:** 6
 
 ## Violation Details
 
@@ -44,42 +44,6 @@
 - **Target:** `.hasChildren[role="link"]:nth-child(3)`
   - **HTML:** `<li class="hasChildren" role="link">`
   - **Failure summary:** Fix any of the following: ARIA role link is not allowed for given element
-
-
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 6
-
-#### Affected Elements:
-
-- **Target:** `iframe[powrindex="0"], div[data-approved-index="5"] > div > .postBody > .postCaption.fitText`
-  - **HTML:** `<div class="postCaption fitText" style="font-size: 14px;">`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.66 (foreground color: #7f8693, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[powrindex="0"], div[data-approved-index="5"] > div > .postBody > .postCaption.fitText > .postCaptionDate`
-  - **HTML:** `<div class="postCaptionDate" style="font-size: 14px;"> 18.12.2026 </div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.66 (foreground color: #7f8693, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[powrindex="1"], div[data-approved-index="4"] > div > .postBody > .postCaption.fitText`
-  - **HTML:** `<div class="postCaption fitText" style="font-size: 14px;">`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.21 (foreground color: #737c8a, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[powrindex="1"], div[data-approved-index="4"] > div > .postBody > .postCaption.fitText > .postCaptionDate`
-  - **HTML:** `<div class="postCaptionDate" style="font-size: 14px;"> 01.01.2027 </div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.21 (foreground color: #737c8a, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[powrindex="1"], div[data-approved-index="5"] > div > .postBody > .postCaption.fitText`
-  - **HTML:** `<div class="postCaption fitText" style="font-size: 14px;">`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.98 (foreground color: #8f96a1, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `iframe[powrindex="1"], div[data-approved-index="5"] > div > .postBody > .postCaption.fitText > .postCaptionDate`
-  - **HTML:** `<div class="postCaptionDate" style="font-size: 14px;"> 23.12.2026 </div>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.98 (foreground color: #8f96a1, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
 
 ### Headings should not be empty

@@ -1,30 +1,10 @@
 # WCAG Violations Report for Modum Vekst og inkludering AS
 
-**Timestamp:** 2027-01-02T05:31:33.200Z
+**Timestamp:** 2027-01-02T09:02:38.654Z
 **URL:** [https://modumindustrias.no/](https://modumindustrias.no/)
-**Total Violations:** 8
+**Total Violations:** 6
 
 ## Violation Details
-
-### Elements must only use supported ARIA attributes
-
-- **Impact:** critical
-- **Description:** Ensure an element's role supports its ARIA attributes
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright
-- **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
-- **Count:** 2
-
-#### Affected Elements:
-
-- **Target:** `#widget2, .ytmVideoInfoVideoTitle`
-  - **HTML:** `<a class="ytmVideoInfoVideoTitle" aria-level="2" href="https://www.youtube.com/watch?v=WonipgJMoy8"><span class="ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap" style="">modum industri header master</span></a>`
-  - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-level="2"
-
-- **Target:** `#widget4, .ytmVideoInfoVideoTitle`
-  - **HTML:** `<a class="ytmVideoInfoVideoTitle" aria-level="2" href="https://www.youtube.com/watch?v=HoHyf-eMFf4"><span class="ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap" style="">Om Modum Industri AS</span></a>`
-  - **Failure summary:** Fix all of the following: ARIA attribute is not allowed: aria-level="2"
-
 
 ### Elements must only use permitted ARIA attributes
 
@@ -33,7 +13,7 @@
 - **Source:** Embedded code from Innhold i iframe
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright
 - **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
 
@@ -41,21 +21,9 @@
   - **HTML:** `<div class="html5-video-player y..." tabindex="" id="movie_player" data-version="/s/player/e03ac44d/p..." aria-label="YouTube-videospiller">`
   - **Failure summary:** Fix all of the following: aria-label attribute cannot be used on "div" elements with no valid role attribute.
 
-
-### Buttons must have discernible text
-
-- **Impact:** critical
-- **Description:** Ensure buttons have discernible text
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright
-- **Tags:** cat.name-role-value, wcag2a, wcag412, section508, section508.22.a, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, ACT, RGAAv4, RGAA-11.9.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `#widget4, .ytmVideoInfoChannelAvatar`
-  - **HTML:** `<button class="ytmVideoInfoLink ytmVideoInfoChannelAvatar"><img class="ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFill" alt="thumbnail-image" style="backg…`
-  - **Failure summary:** Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elem…
+- **Target:** `#widget4, #movie_player`
+  - **HTML:** `<div class="html5-video-player y..." tabindex="" id="movie_player" data-version="/s/player/e03ac44d/p..." aria-label="YouTube-videospiller">`
+  - **Failure summary:** Fix all of the following: aria-label attribute cannot be used on "div" elements with no valid role attribute.
 
 
 ### Elements must meet minimum color contrast ratio thresholds
@@ -153,24 +121,12 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 16
+- **Count:** 13
 
 #### Affected Elements:
 
 - **Target:** `#widget2, #player`
   - **HTML:** `<div id="player" style="width: 100%; height: 100%;">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#widget2, .ytmVideoInfoVideoTitleContainer`
-  - **HTML:** `<div class="ytmVideoInfoVideoTitleContainer ytmVideoInfoLogoEnabled">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#widget2, .ytmVideoInfoOverlay`
-  - **HTML:** `<div class="ytmVideoInfoOverlay">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#widget2, .quick-actions-wrapper`
-  - **HTML:** `<div class="quick-actions-wrapper">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.elementor-element-744ddc7c`

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Arkiv Øst IKS
 
-**Timestamp:** 2027-01-02T05:09:38.614Z
+**Timestamp:** 2027-01-02T08:47:53.787Z
 **URL:** [https://www.arkivo.no/](https://www.arkivo.no/)
 **Total Violations:** 2
 

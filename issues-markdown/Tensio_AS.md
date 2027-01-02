@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tensio AS
 
-**Timestamp:** 2027-01-02T05:48:33.883Z
+**Timestamp:** 2027-01-02T08:53:25.249Z
 **URL:** [https://www.tensio.no/](https://www.tensio.no/)
 **Total Violations:** 1
 
@@ -22,6 +22,6 @@
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 - **Target:** `mon-cb-main, mon-cb-home, mon-cb-button:nth-child(1), button[aria-label="Godta kun nødvendige"]`
-  - **HTML:** `<button class="mon-cb-button-el primary" aria-label="Godta kun nødvendige"> <!--?lit$591704497$--><span><slot></slot></span> </button>`
+  - **HTML:** `<button class="mon-cb-button-el primary" aria-label="Godta kun nødvendige"> <!--?lit$741752520$--><span><slot></slot></span> </button>`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 

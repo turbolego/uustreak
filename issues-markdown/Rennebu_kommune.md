@@ -1,6 +1,6 @@
 # WCAG Violations Report for Rennebu kommune
 
-**Timestamp:** 2027-01-02T05:38:36.673Z
+**Timestamp:** 2027-01-02T08:46:37.820Z
 **URL:** [https://rennebu.kommune.no/](https://rennebu.kommune.no/)
 **Total Violations:** 2
 

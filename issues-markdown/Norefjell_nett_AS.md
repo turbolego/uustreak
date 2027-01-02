@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norefjell nett AS
 
-**Timestamp:** 2027-01-02T05:34:47.496Z
+**Timestamp:** 2027-01-02T09:06:15.104Z
 **URL:** [https://norefjell-nett.no/](https://norefjell-nett.no/)
 **Total Violations:** 2
 

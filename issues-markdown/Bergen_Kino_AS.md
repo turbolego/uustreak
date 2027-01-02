@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergen Kino AS
 
-**Timestamp:** 2027-01-02T05:11:29.624Z
+**Timestamp:** 2027-01-02T08:49:15.737Z
 **URL:** [https://www.bergenkino.no/](https://www.bergenkino.no/)
 **Total Violations:** 9
 
@@ -25,7 +25,7 @@
   - **HTML:** `<a href="/vilkar" target="_blank" class="text-dark-primary label-link"> Les mer </a>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.26 (foreground color: #6792bd, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj19aff76c2d494558b9ca6954834759ae_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj3f8eec11b02340649ca1204177ccbeeb_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.7 fra 109 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -73,7 +73,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:31</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#objca9529ba9de7491ab2d6a24667e62983_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj9723dacc511148d5ac058e18f5ee17da_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.8 fra 12 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -105,7 +105,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:15</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj8b04538324c3489c8a309d5a2735385d_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj358470bc31fb47d69c5675cb84ba18ac_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.1 fra 45 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -149,7 +149,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>20:30</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obje0fa009dbbb54acba7f95da36a2dbe25_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objaa3c039f0ec645239b068ad73b0e98cd_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.7 fra 3 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -165,7 +165,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>22:30</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obja1286278b8444d8399653c6d6fd6716d_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj7957ffc621d043c4b594b02b601089e6_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.4 fra 7 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -213,7 +213,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>16:59</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj47055b779b314bebbba4361f697ddd8a_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objef0343e945b74fc0adf89d1f9bf0130a_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 71 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -229,7 +229,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:43</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj1632e0292ab246f08086ebb314f4addf_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj0e9ac3d0bc374b63a533772ba53f7c6e_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.3 fra 3 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -245,7 +245,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:23</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj93d09bbf2f274ff288f4689d7e1890af_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj9e339fc77525484bb5eea85e57c950e8_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.7 fra 3 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -261,7 +261,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>19:37</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#objec12418578284a17849c9c75342258d3_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj9ff227c22f3f4589b6367782dd00ac9a_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.1 fra 27 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -273,7 +273,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:10</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#objbc4545f2af144dea9d0347df004cf5cf_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj7e0bd200ee454150ad033d4a7a78beb7_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.8 fra 4 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -285,7 +285,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>22:45</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj0b7e0fd099164344be3f8cc78c811b85_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj1826839f4d7442d78f3d30bfe234056e_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.6 fra 72 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -297,7 +297,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:15</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj5eea57e510be4aa3884d7bb73795fc38_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objbc31d242991b4dc28594be2d6597566b_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.5 fra 17 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -305,7 +305,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:26</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#objddaae98d29064055ba0763e42bdaca33_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj5013c54102d64bbc8b12fdc6e8ab1bb2_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 6 fra 1 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -321,7 +321,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>12:37</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#objb9acdc7b5f5b45b3b3d0257325ba65b7_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj82608b911b1c45b7b4046d8068220f77_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4 fra 2 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -341,7 +341,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:30</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#objf7679c57ed164d6cb1180db296363043_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objfe8da800121c456180f3e935e4589f9b_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 15 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -353,7 +353,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>23:39</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj6dddec5aecb84833ad611053b279295c_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objcb3d24ea13b84f9ba2106b7e20a50f48_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.4 fra 5 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -365,7 +365,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:49</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#objcef2eb76e67441f193f67cb2d0a02c79_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obje107909285fd4122bdc484e4eda51992_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 55 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -373,7 +373,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>17:50</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obja2c6cd52ee9044bfac9742efa1c0cad8_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objd1f7e803ff3341388da38f81b0b664d5_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.5 fra 3 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -385,7 +385,7 @@
   - **HTML:** `<span class="program__showtime-endtime">-<wbr>12:32</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.82 (foreground color: #687785, background color: #eaeaea, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `#obj95a10968e0a945889565312fed9e1158_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objd8a4639223cc45acb623474b24ab36c2_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.7 fra 18 brukere </div>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.03 (foreground color: #8796a4, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -425,15 +425,15 @@
 
 #### Affected Elements:
 
-- **Target:** `#obj1632e0292ab246f08086ebb314f4addf_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
+- **Target:** `#obj0e9ac3d0bc374b63a533772ba53f7c6e_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
   - **HTML:** `<img src="https://images.filmgrail.com/KK2023_Logo_ToLinjer_hvit.svg?width=1200&amp;optimizer=image" class="kinoclubb__logo">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#obj5eea57e510be4aa3884d7bb73795fc38_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
+- **Target:** `#objbc31d242991b4dc28594be2d6597566b_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
   - **HTML:** `<img src="https://images.filmgrail.com/KK2023_Logo_ToLinjer_hvit.svg?width=1200&amp;optimizer=image" class="kinoclubb__logo">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
-- **Target:** `#objcef2eb76e67441f193f67cb2d0a02c79_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
+- **Target:** `#obje107909285fd4122bdc484e4eda51992_showtimes > .my-3 > .kinoclub > .justify-content-between.w-100.d-flex > .kinoclubb__logo`
   - **HTML:** `<img src="https://images.filmgrail.com/KK2023_Logo_ToLinjer_hvit.svg?width=1200&amp;optimizer=image" class="kinoclubb__logo">`
   - **Failure summary:** Fix any of the following: Element does not have an alt attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element …
 
@@ -593,7 +593,7 @@
   - **HTML:** `<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">`
   - **Failure summary:** Fix any of the following: maximum-scale=1.0 on <meta> tag disables zooming on mobile devices
 
-- **Target:** `meta[name="viewport"]:nth-child(34)`
+- **Target:** `meta[name="viewport"]:nth-child(35)`
   - **HTML:** `<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">`
   - **Failure summary:** Fix any of the following: maximum-scale=1.0 on <meta> tag disables zooming on mobile devices
 
@@ -637,11 +637,11 @@
   - **HTML:** `<div class="header-transparent d-flex justify-content-center">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#swiper-wrapper-c0ce10ae8f0af3223`
-  - **HTML:** `<div class="swiper-wrapper" id="swiper-wrapper-c0ce10ae8f0af3223" aria-live="off" style="transition-duration: 0ms; transform: translate3d(-6470px, 0px, 0px);">`
+- **Target:** `#swiper-wrapper-39dda0fccf5817bf`
+  - **HTML:** `<div class="swiper-wrapper" id="swiper-wrapper-39dda0fccf5817bf" aria-live="off" style="transition-duration: 0ms; transform: translate3d(-6470px, 0px, 0px);">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.objcde119af3144487e97bc4a3eb1774774 > section > .flex-row.font-weight-semi-bold.mb-4`
+- **Target:** `.objec5afc693e2145d383e4d95263bb3d2e > section > .flex-row.font-weight-semi-bold.mb-4`
   - **HTML:** `<div class=" font-weight-semi-bold mb-4 d-flex justify-content-between align-items-center flex-row ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -693,439 +693,439 @@
   - **HTML:** `<div class="card_item__subtitle mt-1">Når en skoleklasse drar på studietur til Auschwitz i Polen, er intensjonen at de skal oppleve en av historiens største tragedier på kroppen. For tenåringene derimot er dette først og fremst en mulighe.…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj45766b952f744b5bbbc37905efc54618_adform`
-  - **HTML:** `<div id="obj45766b952f744b5bbbc37905efc54618_adform" class="w-100 mb-2 text-center py-3 adform " style="overflow: hidden; min-height: 332px; background-color: rgb(244, 244, 244); border-radius: 8px;"><span class="adform-text">reklame</span…`
+- **Target:** `#obj1b40b4c4bc854595b91b8d2bb0bbcdcc_adform`
+  - **HTML:** `<div id="obj1b40b4c4bc854595b91b8d2bb0bbcdcc_adform" class="w-100 mb-2 text-center py-3 adform " style="overflow: hidden; min-height: 332px; background-color: rgb(244, 244, 244); border-radius: 8px;"><span class="adform-text">reklame</span…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.py-4.container > section > .flex-row.font-weight-semi-bold.mb-4`
   - **HTML:** `<div class=" font-weight-semi-bold mb-4 d-flex justify-content-between align-items-center flex-row "> <div class="align-items-center block_title_header d-flex w-100 pb-0"> Kinoprogram </div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1f6ded56682b47b0957ca15971e1f44a_dates`
-  - **HTML:** `<select class="btn filter-dropdown rounded undefined" id="obj1f6ded56682b47b0957ca15971e1f44a_dates">`
+- **Target:** `#obj7e76b5193f6e46ed844a97eed9f6a94f_dates`
+  - **HTML:** `<select class="btn filter-dropdown rounded undefined" id="obj7e76b5193f6e46ed844a97eed9f6a94f_dates">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1f6ded56682b47b0957ca15971e1f44a_sortOptions`
-  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj1f6ded56682b47b0957ca15971e1f44a_sortOptions">`
+- **Target:** `#obj7e76b5193f6e46ed844a97eed9f6a94f_sortOptions`
+  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj7e76b5193f6e46ed844a97eed9f6a94f_sortOptions">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1f6ded56682b47b0957ca15971e1f44a_screens`
-  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj1f6ded56682b47b0957ca15971e1f44a_screens">`
+- **Target:** `#obj7e76b5193f6e46ed844a97eed9f6a94f_screens`
+  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj7e76b5193f6e46ed844a97eed9f6a94f_screens">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj38f276225d45415188f34e225accaff9`
-  - **HTML:** `<div id="obj38f276225d45415188f34e225accaff9" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objaad8bd390e944385adbb89e342195643`
+  - **HTML:** `<div id="objaad8bd390e944385adbb89e342195643" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.movie-title.font-weight-semi-bold[href="/f/avengers-doomsday/2933"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/avengers-doomsday/2933" data-target-partial="true">Avengers: Doomsday</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj19aff76c2d494558b9ca6954834759ae_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj3f8eec11b02340649ca1204177ccbeeb_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.7 fra 109 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj19aff76c2d494558b9ca6954834759ae_showtimes > p`
+- **Target:** `#obj3f8eec11b02340649ca1204177ccbeeb_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 2t 30m | USA | action, eventyr, superheltfilm</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objb9f3c4a3c255403599c1f5f5bc2e776f`
-  - **HTML:** `<div id="objb9f3c4a3c255403599c1f5f5bc2e776f" class="col-12 py-0 ">`
+- **Target:** `#objd6ec9501a0c64877af1679e9edb155d2`
+  - **HTML:** `<div id="objd6ec9501a0c64877af1679e9edb155d2" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objd3a1522b7de14cae8d0032e3bd537c3d`
-  - **HTML:** `<div id="objd3a1522b7de14cae8d0032e3bd537c3d" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objfd5e8d88f82849f39c2a556ba7e88629`
+  - **HTML:** `<div id="objfd5e8d88f82849f39c2a556ba7e88629" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.movie-title.font-weight-semi-bold[href="/f/jumanji-open-world/2639"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/jumanji-open-world/2639" data-target-partial="true">Jumanji: Open World</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objca9529ba9de7491ab2d6a24667e62983_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj9723dacc511148d5ac058e18f5ee17da_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.8 fra 12 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objca9529ba9de7491ab2d6a24667e62983_showtimes > p`
+- **Target:** `#obj9723dacc511148d5ac058e18f5ee17da_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">9 år | 2t | USA | komedie, eventyr, action</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj96b994e714e64f1c858f184b8cc3506e`
-  - **HTML:** `<div id="obj96b994e714e64f1c858f184b8cc3506e" class="col-12 py-0 ">`
+- **Target:** `#obj26a266fa7ae64572aaa8b4d434660cce`
+  - **HTML:** `<div id="obj26a266fa7ae64572aaa8b4d434660cce" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj70ba83ac029140d5aa0901505c05ebf1`
-  - **HTML:** `<div id="obj70ba83ac029140d5aa0901505c05ebf1" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj218efd17443b414493d3bb49cdb512b1`
+  - **HTML:** `<div id="obj218efd17443b414493d3bb49cdb512b1" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.movie-title.font-weight-semi-bold[href="/f/dune-part-three/2934"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/dune-part-three/2934" data-target-partial="true">Dune: Part Three</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj8b04538324c3489c8a309d5a2735385d_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj358470bc31fb47d69c5675cb84ba18ac_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.1 fra 45 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj8b04538324c3489c8a309d5a2735385d_showtimes > p`
+- **Target:** `#obj358470bc31fb47d69c5675cb84ba18ac_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 2t 30m | USA | sci-fi, drama, action</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj266bc8e2fb1c4ce38b609bea1a0a91a5`
-  - **HTML:** `<div id="obj266bc8e2fb1c4ce38b609bea1a0a91a5" class="col-12 py-0 ">`
+- **Target:** `#obj3796e52fb4f94a4197f065898ef95f06`
+  - **HTML:** `<div id="obj3796e52fb4f94a4197f065898ef95f06" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objeaadeea37d024d87b102415ed798a23e_adform`
-  - **HTML:** `<div id="objeaadeea37d024d87b102415ed798a23e_adform" class="w-100 mb-2 text-center py-3 adform mt-5 mb-4" style="overflow: hidden; min-height: 332px; background-color: rgb(244, 244, 244); border-radius: 8px;"><span class="adform-text">rekl…`
+- **Target:** `#obj7a86e4a7a2f84945b1b69fd5a9309fcf_adform`
+  - **HTML:** `<div id="obj7a86e4a7a2f84945b1b69fd5a9309fcf_adform" class="w-100 mb-2 text-center py-3 adform mt-5 mb-4" style="overflow: hidden; min-height: 332px; background-color: rgb(244, 244, 244); border-radius: 8px;"><span class="adform-text">rekl…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obje4bab2ee45644197b85635b33102bb7d`
-  - **HTML:** `<div id="obje4bab2ee45644197b85635b33102bb7d" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objeb54fc783c3f4190b10ca04ac910953d`
+  - **HTML:** `<div id="objeb54fc783c3f4190b10ca04ac910953d" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.movie-title.font-weight-semi-bold[href="/f/wicker/3090"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/wicker/3090" data-target-partial="true">Wicker</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obje0fa009dbbb54acba7f95da36a2dbe25_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objaa3c039f0ec645239b068ad73b0e98cd_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.7 fra 3 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obje0fa009dbbb54acba7f95da36a2dbe25_showtimes > p`
+- **Target:** `#objaa3c039f0ec645239b068ad73b0e98cd_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 1t 45m | USA | romantikk, komedie</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objc79432642a4d4485823b87862f958798`
-  - **HTML:** `<div id="objc79432642a4d4485823b87862f958798" class="col-12 py-0 ">`
+- **Target:** `#obj5d5b4a5a3c1241eabeeb9fe2ba8f44b3`
+  - **HTML:** `<div id="obj5d5b4a5a3c1241eabeeb9fe2ba8f44b3" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj9a6cfc1c77414e968ede43cfee50f6ef`
-  - **HTML:** `<div id="obj9a6cfc1c77414e968ede43cfee50f6ef" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj285bd0d4df024b548698efd0ace3e4c2`
+  - **HTML:** `<div id="obj285bd0d4df024b548698efd0ace3e4c2" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obja1286278b8444d8399653c6d6fd6716d_showtimes > .movie-title.font-weight-semi-bold.h5`
+- **Target:** `#obj7957ffc621d043c4b594b02b601089e6_showtimes > .movie-title.font-weight-semi-bold.h5`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/bukkene-bruse-drar-til-syden/2615" data-target-partial="true">Bukkene Bruse drar til Syden</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obja1286278b8444d8399653c6d6fd6716d_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj7957ffc621d043c4b594b02b601089e6_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.4 fra 7 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obja1286278b8444d8399653c6d6fd6716d_showtimes > p`
+- **Target:** `#obj7957ffc621d043c4b594b02b601089e6_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">Tillatt for alle | 1t 14m | Norge </p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj9a66627d7bd84b8497e0b120413f7d80`
-  - **HTML:** `<div id="obj9a66627d7bd84b8497e0b120413f7d80" class="col-12 py-0 ">`
+- **Target:** `#obj0cb7638a8cd04ee0b66b0e4f41912f93`
+  - **HTML:** `<div id="obj0cb7638a8cd04ee0b66b0e4f41912f93" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj421f2d3a6cda461aa5672c8debb86717`
-  - **HTML:** `<div id="obj421f2d3a6cda461aa5672c8debb86717" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj3138a68bbfd346c49e135baad4c47a93`
+  - **HTML:** `<div id="obj3138a68bbfd346c49e135baad4c47a93" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj47055b779b314bebbba4361f697ddd8a_showtimes > .movie-title.font-weight-semi-bold.h5`
+- **Target:** `#objef0343e945b74fc0adf89d1f9bf0130a_showtimes > .movie-title.font-weight-semi-bold.h5`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/the-hunger-games-sunrise-on-the-reaping/2642" data-target-partial="true">The Hunger Games: Sunrise on the Reaping</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj47055b779b314bebbba4361f697ddd8a_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objef0343e945b74fc0adf89d1f9bf0130a_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 71 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj47055b779b314bebbba4361f697ddd8a_showtimes > p`
+- **Target:** `#objef0343e945b74fc0adf89d1f9bf0130a_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 2t 38m | USA | eventyr, action</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj5a3c059ffebf4296a7a954e2d79ed4ec`
-  - **HTML:** `<div id="obj5a3c059ffebf4296a7a954e2d79ed4ec" class="col-12 py-0 ">`
+- **Target:** `#obj9d5d3526308c47d2a40f3b1436d3c985`
+  - **HTML:** `<div id="obj9d5d3526308c47d2a40f3b1436d3c985" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obja7d3aa0bfcff428bbca1c648011a70ab`
-  - **HTML:** `<div id="obja7d3aa0bfcff428bbca1c648011a70ab" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objfc3d5c8ddfb141c78da822ff8792241d`
+  - **HTML:** `<div id="objfc3d5c8ddfb141c78da822ff8792241d" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.movie-title.font-weight-semi-bold[href="/f/i-play-rocky/3112"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/i-play-rocky/3112" data-target-partial="true">I Play Rocky</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1632e0292ab246f08086ebb314f4addf_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj0e9ac3d0bc374b63a533772ba53f7c6e_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.3 fra 3 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1632e0292ab246f08086ebb314f4addf_showtimes > p`
+- **Target:** `#obj0e9ac3d0bc374b63a533772ba53f7c6e_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">9 år | 2t 08m | USA | komedie, drama</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1632e0292ab246f08086ebb314f4addf_showtimes > .my-3 > .kinoclub`
+- **Target:** `#obj0e9ac3d0bc374b63a533772ba53f7c6e_showtimes > .my-3 > .kinoclub`
   - **HTML:** `<div class="kinoclub">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj0908d131a83945fdb4c35235051d045a`
-  - **HTML:** `<div id="obj0908d131a83945fdb4c35235051d045a" class="col-12 py-0 ">`
+- **Target:** `#obj47116adffc564640af088c288759ebac`
+  - **HTML:** `<div id="obj47116adffc564640af088c288759ebac" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objfef13138553a42d6847f22b7d59c1a1c`
-  - **HTML:** `<div id="objfef13138553a42d6847f22b7d59c1a1c" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obja01980b736684c1a9db693dd4b487532`
+  - **HTML:** `<div id="obja01980b736684c1a9db693dd4b487532" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.movie-title.font-weight-semi-bold[href="/f/fatherland/2975"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/fatherland/2975" data-target-partial="true">Fatherland</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj93d09bbf2f274ff288f4689d7e1890af_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj9e339fc77525484bb5eea85e57c950e8_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.7 fra 3 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj93d09bbf2f274ff288f4689d7e1890af_showtimes > p`
+- **Target:** `#obj9e339fc77525484bb5eea85e57c950e8_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">6 år | 1t 22m | Tyskland | drama, biografi</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj831258c58fc745af8cf5b24faf6ecb88`
-  - **HTML:** `<div id="obj831258c58fc745af8cf5b24faf6ecb88" class="col-12 py-0 ">`
+- **Target:** `#objc2cfb35fd6ce45578320fafd9434810e`
+  - **HTML:** `<div id="objc2cfb35fd6ce45578320fafd9434810e" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objab9e532336b044a089828e419c1396c6`
-  - **HTML:** `<div id="objab9e532336b044a089828e419c1396c6" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj2055fb66e8ad4d549ce2c1ed16ead03b`
+  - **HTML:** `<div id="obj2055fb66e8ad4d549ce2c1ed16ead03b" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/ebenezer/2890"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/ebenezer/2890" data-target-partial="true">Ebenezer</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objec12418578284a17849c9c75342258d3_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj9ff227c22f3f4589b6367782dd00ac9a_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.1 fra 27 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objec12418578284a17849c9c75342258d3_showtimes > p`
+- **Target:** `#obj9ff227c22f3f4589b6367782dd00ac9a_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 1t 55m | USA | sort komedie, fantasy, drama</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objcbc748379e084b478259b1b3c8582a06`
-  - **HTML:** `<div id="objcbc748379e084b478259b1b3c8582a06" class="col-12 py-0 ">`
+- **Target:** `#obj057a1dd0707e497c81b62548475a80f9`
+  - **HTML:** `<div id="obj057a1dd0707e497c81b62548475a80f9" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj2b8e2144e0d942b5b6e2e9cdabf7dbdb`
-  - **HTML:** `<div id="obj2b8e2144e0d942b5b6e2e9cdabf7dbdb" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objc8fea1e4924548918ae14cab3528b0a4`
+  - **HTML:** `<div id="objc8fea1e4924548918ae14cab3528b0a4" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/focker-in-law/2641"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/focker-in-law/2641" data-target-partial="true">Focker In-Law</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objbc4545f2af144dea9d0347df004cf5cf_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj7e0bd200ee454150ad033d4a7a78beb7_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.8 fra 4 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objbc4545f2af144dea9d0347df004cf5cf_showtimes > p`
+- **Target:** `#obj7e0bd200ee454150ad033d4a7a78beb7_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">Tillatt for alle | 1t 45m | USA | komedie</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj17af001a1429402aaf8331b222fae8e1`
-  - **HTML:** `<div id="obj17af001a1429402aaf8331b222fae8e1" class="col-12 py-0 ">`
+- **Target:** `#obj59239126b273427497dfffef245f9b56`
+  - **HTML:** `<div id="obj59239126b273427497dfffef245f9b56" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj4525a500f4db445b96cc98cbcd8f258b`
-  - **HTML:** `<div id="obj4525a500f4db445b96cc98cbcd8f258b" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objee3a2d5eff0846a98ea78086001076fa`
+  - **HTML:** `<div id="objee3a2d5eff0846a98ea78086001076fa" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/pensjonskuppet/2645"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/pensjonskuppet/2645" data-target-partial="true">Pensjonskuppet</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj0b7e0fd099164344be3f8cc78c811b85_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj1826839f4d7442d78f3d30bfe234056e_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.6 fra 72 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj0b7e0fd099164344be3f8cc78c811b85_showtimes > p`
+- **Target:** `#obj1826839f4d7442d78f3d30bfe234056e_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">9 år | 1t 50m | Norge | komedie, action</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj4808740b872c42ddb70a9de728cbac58`
-  - **HTML:** `<div id="obj4808740b872c42ddb70a9de728cbac58" class="col-12 py-0 ">`
+- **Target:** `#objaab3e752fab44ddd99fa128ac1933942`
+  - **HTML:** `<div id="objaab3e752fab44ddd99fa128ac1933942" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj8ada4a6dd25a43e392cd27bf334f74fe`
-  - **HTML:** `<div id="obj8ada4a6dd25a43e392cd27bf334f74fe" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj481555792aec4ceea164b06c5d6724ee`
+  - **HTML:** `<div id="obj481555792aec4ceea164b06c5d6724ee" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/wild-horse-nine/2889"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/wild-horse-nine/2889" data-target-partial="true">Wild Horse Nine</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj5eea57e510be4aa3884d7bb73795fc38_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objbc31d242991b4dc28594be2d6597566b_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.5 fra 17 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj5eea57e510be4aa3884d7bb73795fc38_showtimes > p`
+- **Target:** `#objbc31d242991b4dc28594be2d6597566b_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">15 år | 1t 56m | USA | sort komedie, drama</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj5eea57e510be4aa3884d7bb73795fc38_showtimes > .my-3 > .kinoclub`
+- **Target:** `#objbc31d242991b4dc28594be2d6597566b_showtimes > .my-3 > .kinoclub`
   - **HTML:** `<div class="kinoclub">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objd71da2dd7b174f2698c9bc2a3107816c`
-  - **HTML:** `<div id="objd71da2dd7b174f2698c9bc2a3107816c" class="col-12 py-0 ">`
+- **Target:** `#obj3accaa1e34c446d0947f8fc19e74b21c`
+  - **HTML:** `<div id="obj3accaa1e34c446d0947f8fc19e74b21c" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj6995911d2ccb4dc6a1e119fc2bdbbc22`
-  - **HTML:** `<div id="obj6995911d2ccb4dc6a1e119fc2bdbbc22" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objf69dfa37b77f4baa8eb2fc104f60e5f5`
+  - **HTML:** `<div id="objf69dfa37b77f4baa8eb2fc104f60e5f5" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.movie-title.font-weight-semi-bold[href="/f/angry-birds-3/2935"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/angry-birds-3/2935" data-target-partial="true">Angry Birds 3</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objddaae98d29064055ba0763e42bdaca33_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj5013c54102d64bbc8b12fdc6e8ab1bb2_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 6 fra 1 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objddaae98d29064055ba0763e42bdaca33_showtimes > p`
+- **Target:** `#obj5013c54102d64bbc8b12fdc6e8ab1bb2_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">Tillatt for alle | 1t 37m | USA | barnefilm, animasjon</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj3abd3db0ae9d4675b7ac05286d5ec0b1`
-  - **HTML:** `<div id="obj3abd3db0ae9d4675b7ac05286d5ec0b1" class="col-12 py-0 ">`
+- **Target:** `#obj77e6d3ea86804fb08f17962ae080877b`
+  - **HTML:** `<div id="obj77e6d3ea86804fb08f17962ae080877b" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj09968409ffa4411597890a5c7cdb4646`
-  - **HTML:** `<div id="obj09968409ffa4411597890a5c7cdb4646" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj43a5a6de17404a669b89a95131967346`
+  - **HTML:** `<div id="obj43a5a6de17404a669b89a95131967346" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.movie-title.font-weight-semi-bold[href="/f/viqueens/2937"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/viqueens/2937" data-target-partial="true">ViQueens</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objb9acdc7b5f5b45b3b3d0257325ba65b7_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obj82608b911b1c45b7b4046d8068220f77_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4 fra 2 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objb9acdc7b5f5b45b3b3d0257325ba65b7_showtimes > p`
+- **Target:** `#obj82608b911b1c45b7b4046d8068220f77_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">Tillatt for alle | 1t 30m | Norge | familiefilm</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj78f2086f85244cacbab3dff11d147562`
-  - **HTML:** `<div id="obj78f2086f85244cacbab3dff11d147562" class="col-12 py-0 ">`
+- **Target:** `#objfa9a4051eb2640eda91569c313926c6d`
+  - **HTML:** `<div id="objfa9a4051eb2640eda91569c313926c6d" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj5447bf0d6f4f4998894ca10928aca140`
-  - **HTML:** `<div id="obj5447bf0d6f4f4998894ca10928aca140" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj0c51c9688b9d42838f2947a3f7d9a80e`
+  - **HTML:** `<div id="obj0c51c9688b9d42838f2947a3f7d9a80e" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/you-can-see-everything/3108"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/you-can-see-everything/3108" data-target-partial="true">You Can See Everything</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objf7679c57ed164d6cb1180db296363043_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objfe8da800121c456180f3e935e4589f9b_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 15 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objf7679c57ed164d6cb1180db296363043_showtimes > p`
+- **Target:** `#objfe8da800121c456180f3e935e4589f9b_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">Tillatt for alle | 2t 54m | USA | dokumentar, biografi</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objab9a3f03530a4d4689928292b0d390ba`
-  - **HTML:** `<div id="objab9a3f03530a4d4689928292b0d390ba" class="col-12 py-0 ">`
+- **Target:** `#obj06ac114a716a4aadb0b724b88853f87f`
+  - **HTML:** `<div id="obj06ac114a716a4aadb0b724b88853f87f" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objd370e19cb1df4c948475a0c283d4cd88`
-  - **HTML:** `<div id="objd370e19cb1df4c948475a0c283d4cd88" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj18701fe7d55c4b07b4f72405bf70879c`
+  - **HTML:** `<div id="obj18701fe7d55c4b07b4f72405bf70879c" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/hexe-det-magiske-riket/2929"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/hexe-det-magiske-riket/2929" data-target-partial="true">Hexe: det magiske riket</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj6dddec5aecb84833ad611053b279295c_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objcb3d24ea13b84f9ba2106b7e20a50f48_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.4 fra 5 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj6dddec5aecb84833ad611053b279295c_showtimes > p`
+- **Target:** `#objcb3d24ea13b84f9ba2106b7e20a50f48_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">6 år | 1t 49m | USA | familiefilm, eventyr, animasjon</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objcf6ed2f16fc5485f8f3c2668cfddd216`
-  - **HTML:** `<div id="objcf6ed2f16fc5485f8f3c2668cfddd216" class="col-12 py-0 ">`
+- **Target:** `#objb16460158230470899793cddf3d1be48`
+  - **HTML:** `<div id="objb16460158230470899793cddf3d1be48" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj537abbbc4b9e4f7f9d1de27368ec651f`
-  - **HTML:** `<div id="obj537abbbc4b9e4f7f9d1de27368ec651f" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objfa1d20745eaa488f8b58192d43b642ab`
+  - **HTML:** `<div id="objfa1d20745eaa488f8b58192d43b642ab" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/markens-grode/2860"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/markens-grode/2860" data-target-partial="true">Markens grøde</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objcef2eb76e67441f193f67cb2d0a02c79_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#obje107909285fd4122bdc484e4eda51992_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.2 fra 55 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objcef2eb76e67441f193f67cb2d0a02c79_showtimes > p`
+- **Target:** `#obje107909285fd4122bdc484e4eda51992_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">12 år | 2t 35m | Norge | drama</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objcef2eb76e67441f193f67cb2d0a02c79_showtimes > .my-3 > .kinoclub`
+- **Target:** `#obje107909285fd4122bdc484e4eda51992_showtimes > .my-3 > .kinoclub`
   - **HTML:** `<div class="kinoclub">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objba543384390844b7bd42db221269daf5`
-  - **HTML:** `<div id="objba543384390844b7bd42db221269daf5" class="col-12 py-0 ">`
+- **Target:** `#objd4228dfdc48942e791b7ce99eb752fa1`
+  - **HTML:** `<div id="objd4228dfdc48942e791b7ce99eb752fa1" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objb887300b518e48ea880532b8f4a3387e`
-  - **HTML:** `<div id="objb887300b518e48ea880532b8f4a3387e" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objf6cee78d941f4fa0ad519dae2bb8a221`
+  - **HTML:** `<div id="objf6cee78d941f4fa0ad519dae2bb8a221" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/violent-night-2/2891"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/violent-night-2/2891" data-target-partial="true">Violent Night 2</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obja2c6cd52ee9044bfac9742efa1c0cad8_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objd1f7e803ff3341388da38f81b0b664d5_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 4.5 fra 3 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obja2c6cd52ee9044bfac9742efa1c0cad8_showtimes > p`
+- **Target:** `#objd1f7e803ff3341388da38f81b0b664d5_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">15 år | 1t 50m | USA | komedie, action</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objfbcd14d0df4a4d1ea130013944fab87d`
-  - **HTML:** `<div id="objfbcd14d0df4a4d1ea130013944fab87d" class="col-12 py-0 ">`
+- **Target:** `#obj79824a6303b944919d5edc227e9ac3df`
+  - **HTML:** `<div id="obj79824a6303b944919d5edc227e9ac3df" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj45ea7db6ac104ce5b3a83a1cd6b4e28e`
-  - **HTML:** `<div id="obj45ea7db6ac104ce5b3a83a1cd6b4e28e" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#objb0ae4d4184d44b7dbc7497ee35cfb152`
+  - **HTML:** `<div id="objb0ae4d4184d44b7dbc7497ee35cfb152" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/katten-med-hatten/2640"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/katten-med-hatten/2640" data-target-partial="true">Katten med hatten</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obje7e7f6284e7d4c809d8e612ca9e420e8_showtimes > p`
+- **Target:** `#obj7fc1687f5acb4421baf80984fc7c823f_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">6 år | 1t 47m | USA | komedie, familiefilm, barnefilm, animasjon</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1eea6a833b9c4ada944c57dcae6dbe61`
-  - **HTML:** `<div id="obj1eea6a833b9c4ada944c57dcae6dbe61" class="col-12 py-0 ">`
+- **Target:** `#obj3f18c7b0e287437fafbe69c693e0af9d`
+  - **HTML:** `<div id="obj3f18c7b0e287437fafbe69c693e0af9d" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objf56ced9d3d5948fca14187db155ca13a`
-  - **HTML:** `<div id="objf56ced9d3d5948fca14187db155ca13a" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
+- **Target:** `#obj776cb1f06bef44dd8ad3b35877d53e6b`
+  - **HTML:** `<div id="obj776cb1f06bef44dd8ad3b35877d53e6b" class="card2_item d-flex align-items-start flex-column align-content-between flex-wrap ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[href="/f/julenissens-verksted/2616"]`
   - **HTML:** `<a class="movie-title h5 font-weight-semi-bold" href="/f/julenissens-verksted/2616" data-target-partial="true">Julenissens verksted</a>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj95a10968e0a945889565312fed9e1158_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
+- **Target:** `#objd8a4639223cc45acb623474b24ab36c2_showtimes > .rating-container.mt-3.d-flex > .rating-text.text-muted.ml-2`
   - **HTML:** `<div class="rating-text ml-2 text-muted d-flex align-items-center"> 5.7 fra 18 brukere </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj95a10968e0a945889565312fed9e1158_showtimes > p`
+- **Target:** `#objd8a4639223cc45acb623474b24ab36c2_showtimes > p`
   - **HTML:** `<p class="mt-3" style="font-size: 14px;line-height: 1.42!important;">Tillatt for alle | 1t 13m | Norge | familiefilm, barnefilm, animasjon</p>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objfb0c45e6a33d4c418dc8ca081b10848d`
-  - **HTML:** `<div id="objfb0c45e6a33d4c418dc8ca081b10848d" class="col-12 py-0 ">`
+- **Target:** `#obj2d2d0633626c48ae947cff4914b01cce`
+  - **HTML:** `<div id="obj2d2d0633626c48ae947cff4914b01cce" class="col-12 py-0 ">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.objf6db609e946b4201a331afce5b687436 > section > .flex-row.font-weight-semi-bold.mb-4`
+- **Target:** `.objfc1da9a201234bdebb0fca415b95dae5 > section > .flex-row.font-weight-semi-bold.mb-4`
   - **HTML:** `<div class=" font-weight-semi-bold mb-4 d-flex justify-content-between align-items-center flex-row "> <div class="align-items-center block_title_header d-flex w-100 pb-0"> Ukentlig toppfilmliste </div> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -1133,27 +1133,27 @@
   - **HTML:** `<div class="top-list_subtitle pt-0 pb-0">Uke av <span class="text-capitalize">desember 26 - januar 02</span></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj6ac42b8c0c514943a1e395e7afc9960e > .top-card_wrapper.d-flex`
+- **Target:** `#obj2666a29ff00b482c8d935f0c893a9ebe > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj1e882c682f74422f8da21647abfb0755 > .top-card_wrapper.d-flex`
+- **Target:** `#obj003d4d1797ae4d1ebf414ca442befc2c > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj181718977d564c76aa0096d25e679f32 > .top-card_wrapper.d-flex`
+- **Target:** `#obj89cec3c1a12a42758adeace985ae2ebe > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="min-height:initial;">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj5af41f1cd21f48bda66b73e970e0c013 > .top-card_wrapper.d-flex`
+- **Target:** `#objfac3681b4e3b4772a63de54cd4c7629c > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#obj7bbfd0d85cfa4ddab45455f8009cb6a2 > .top-card_wrapper.d-flex`
+- **Target:** `#obj5c956786476b4999a56d0670d6aca5db > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `#objcd44450e55e84793bcc2e67a8767e1c7 > .top-card_wrapper.d-flex`
+- **Target:** `#obj1fff95f0fddb423283e9cae874d32361 > .top-card_wrapper.d-flex`
   - **HTML:** `<div class="top-card_wrapper d-flex" style="min-height:initial;">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -1209,16 +1209,16 @@
 
 #### Affected Elements:
 
-- **Target:** `#obj1f6ded56682b47b0957ca15971e1f44a_dates`
-  - **HTML:** `<select class="btn filter-dropdown rounded undefined" id="obj1f6ded56682b47b0957ca15971e1f44a_dates">`
+- **Target:** `#obj7e76b5193f6e46ed844a97eed9f6a94f_dates`
+  - **HTML:** `<select class="btn filter-dropdown rounded undefined" id="obj7e76b5193f6e46ed844a97eed9f6a94f_dates">`
   - **Failure summary:** Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do n…
 
-- **Target:** `#obj1f6ded56682b47b0957ca15971e1f44a_sortOptions`
-  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj1f6ded56682b47b0957ca15971e1f44a_sortOptions">`
+- **Target:** `#obj7e76b5193f6e46ed844a97eed9f6a94f_sortOptions`
+  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj7e76b5193f6e46ed844a97eed9f6a94f_sortOptions">`
   - **Failure summary:** Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do n…
 
-- **Target:** `#obj1f6ded56682b47b0957ca15971e1f44a_screens`
-  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj1f6ded56682b47b0957ca15971e1f44a_screens">`
+- **Target:** `#obj7e76b5193f6e46ed844a97eed9f6a94f_screens`
+  - **HTML:** `<select class="btn filter-dropdown rounded " id="obj7e76b5193f6e46ed844a97eed9f6a94f_screens">`
   - **Failure summary:** Fix any of the following: Element does not have an implicit (wrapped) <label> Element does not have an explicit <label> aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do n…
 
 - **Target:** `.movie-filter-dropdown`

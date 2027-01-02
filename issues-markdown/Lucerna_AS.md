@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lucerna AS
 
-**Timestamp:** 2027-01-02T05:29:20.216Z
+**Timestamp:** 2027-01-02T09:01:17.211Z
 **URL:** [https://www.lucerna.no/](https://www.lucerna.no/)
 **Total Violations:** 2
 

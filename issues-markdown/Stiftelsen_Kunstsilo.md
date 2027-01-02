@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stiftelsen Kunstsilo
 
-**Timestamp:** 2027-01-02T05:45:26.090Z
+**Timestamp:** 2027-01-02T08:51:36.607Z
 **URL:** [https://www.kunstsilo.no/no](https://www.kunstsilo.no/no)
 **Total Violations:** 7
 
@@ -89,8 +89,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#\35 55571953340`
-  - **HTML:** `<iframe width="1" height="1" src="about:blank" id="555571953340" scrolling="no" marginwidth="0" marginheight="0" noresize="0" border="0" frameborder="0" framespacing="0" background="transparent" allowtransparency="allowTransparency" style=…`
+- **Target:** `#\35 24031792345`
+  - **HTML:** `<iframe width="1" height="1" src="about:blank" id="524031792345" scrolling="no" marginwidth="0" marginheight="0" noresize="0" border="0" frameborder="0" framespacing="0" background="transparent" allowtransparency="allowTransparency" style=…`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
@@ -297,8 +297,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#mydzznihnr2rzy0wmjd-contact\:email`
-  - **HTML:** `<input class="mhForm__input mhForm__input--email" id="mydzznihnr2rzy0wmjd-contact:email" name="contact:email" type="email" aria-describedby="mydzznihnr2rzy0wmjd-error-contact:email" autocomplete="email" placeholder="Din e-postadresse">`
+- **Target:** `#mye6n3obk9zl9irei6j-contact\:email`
+  - **HTML:** `<input class="mhForm__input mhForm__input--email" id="mye6n3obk9zl9irei6j-contact:email" name="contact:email" type="email" aria-describedby="mye6n3obk9zl9irei6j-error-contact:email" autocomplete="email" placeholder="Din e-postadresse">`
   - **Failure summary:** Fix all of the following: Only title used to generate label for form element
 
 

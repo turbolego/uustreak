@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stiftelsen Hudøy
 
-**Timestamp:** 2027-01-02T05:42:42.407Z
+**Timestamp:** 2027-01-02T08:51:35.072Z
 **URL:** [https://hudoy.no/](https://hudoy.no/)
 **Total Violations:** 5
 
@@ -30,7 +30,7 @@
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 1.86 (foreground color: #000000, background color: #00414f, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.av-countdown-time`
-  - **HTML:** `<span class="av-countdown-time " data-upate-width="days" style="">170</span>`
+  - **HTML:** `<span class="av-countdown-time " data-upate-width="days" style="">169</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.41 (foreground color: #c84246, background color: #fff4ce, font size: 16.5pt (22px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `.av-countdown-time-label`
@@ -50,7 +50,7 @@
 #### Affected Elements:
 
 - **Target:** `iframe`
-  - **HTML:** `<iframe src="//player.vimeo.com/video/1035582714?portrait=0&amp;byline=0&amp;title=0&amp;badge=0&amp;loop=1&amp;autopause=0&amp;api=1&amp;rel=0&amp;player_id=player_330_481162374_1512278765&amp;color=00414f"></iframe>`
+  - **HTML:** `<iframe src="//player.vimeo.com/video/1035582714?portrait=0&amp;byline=0&amp;title=0&amp;badge=0&amp;loop=1&amp;autopause=0&amp;api=1&amp;rel=0&amp;player_id=player_330_1630164853_253511751&amp;color=00414f"></iframe>`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 
@@ -149,21 +149,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 21
+- **Count:** 18
 
 #### Affected Elements:
-
-- **Target:** `iframe, .FocusTarget_module_focusTarget__abd564d5`
-  - **HTML:** `<div class="FocusTarget_module_focusTarget__abd564d5 shared_module_focusable__29a0c6d5" role="slider" aria-label="Progress Bar" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0" aria-valuetext="00:00 of 01:00" tabindex="0" data-progre…`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `iframe, .VolumeControl_module_volumeControl__02ffae11`
-  - **HTML:** `<div role="slider" class="VolumeControl_module..." tabindex="0" aria-label="Volume (use up/down ..." aria-valuenow="100" aria-valuetext="100% volume" aria-valuemin="0" aria-valuemax="100" data-volume-control="true" style="overflow: hidden;…`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `iframe, a`
-  - **HTML:** `<a href="https://vimeo.com/1035582714?fl=pl&fe=vl" class="Link_module_link__bdf8051d VimeoLogoLink_module_vimeoLogo__8636d8c9 shared_module_focusable__29a0c6d5" aria-describedby="new-window" target="_blank" rel="noopener" data-vimeo-logo="…`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.active-slide.slide-entry-wrap`
   - **HTML:** `<div class="slide-entry-wrap active-slide" style="visibility: visible; opacity: 1; transition: none; transform: translateZ(0px);">`
@@ -198,7 +186,7 @@
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.avia-builder-el-20 > .av-rotator-container-inner > .av-rotation-active.av-rotator-text.av-rotator-multiline-off > .av-rotator-text-single-2.av-rotator-text-single`
-  - **HTML:** `<span class="av-rotator-text-single av-rotator-text-single-2" style="display: inline;">akka s</span>`
+  - **HTML:** `<span class="av-rotator-text-single av-rotator-text-single-2" style="display: inline;">akka show</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `#av_section_6 > .container > .template-page.content.av-content-full > .post-entry-type-page.post-entry-330.post-entry > .entry-content-wrapper.clearfix > .flex_column_table.av-equal-height-column-flextable.-flextable`

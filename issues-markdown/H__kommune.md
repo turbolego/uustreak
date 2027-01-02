@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hå kommune
 
-**Timestamp:** 2027-01-02T05:21:29.015Z
+**Timestamp:** 2027-01-02T08:58:52.603Z
 **URL:** [https://www.ha.no/](https://www.ha.no/)
 **Total Violations:** 4
 

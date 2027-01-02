@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nasjonalarkivet
 
-**Timestamp:** 2027-01-02T05:30:53.928Z
+**Timestamp:** 2027-01-02T09:03:22.078Z
 **URL:** [https://www.nasjonalarkivet.no/](https://www.nasjonalarkivet.no/)
 **Total Violations:** 4
 

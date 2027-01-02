@@ -1,6 +1,6 @@
 # WCAG Violations Report for Riksadvokaten
 
-**Timestamp:** 2027-01-02T05:38:50.821Z
+**Timestamp:** 2027-01-02T08:46:45.520Z
 **URL:** [https://www.riksadvokaten.no/](https://www.riksadvokaten.no/)
 **Total Violations:** 6
 
@@ -18,7 +18,7 @@
 #### Affected Elements:
 
 - **Target:** `#off-canvas`
-  - **HTML:** `<div class="off-canvas position-right is-transition-push" id="off-canvas" data-off-canvas="bw33ub-off-canvas" aria-hidden="true">`
+  - **HTML:** `<div class="off-canvas position-right is-transition-push" id="off-canvas" data-off-canvas="m4rbec-off-canvas" aria-hidden="true">`
   - **Failure summary:** Fix all of the following: Focusable content should be disabled, be removed from the DOM, or not be hidden with aria-hidden
 
 

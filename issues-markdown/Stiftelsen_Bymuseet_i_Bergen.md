@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stiftelsen Bymuseet i Bergen
 
-**Timestamp:** 2027-01-02T05:43:49.130Z
+**Timestamp:** 2027-01-02T08:51:23.258Z
 **URL:** [https://bymuseet.no/](https://bymuseet.no/)
 **Total Violations:** 10
 
@@ -13,15 +13,11 @@
 - **Source:** Embedded code from Innhold i iframe
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright
 - **Tags:** cat.aria, best-practice
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
 - **Target:** `#vimeo-video-banner, body`
-  - **HTML:** `<body role="presentation" class="vp-center">`
-  - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
-
-- **Target:** `#slick-slide00 > .vimeo-wrapper > iframe, body`
   - **HTML:** `<body role="presentation" class="vp-center">`
   - **Failure summary:** Fix any of the following: ARIA role presentation is not allowed for given element
 
@@ -110,7 +106,7 @@
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 - **Target:** `#slick-slide00 > .vimeo-wrapper > iframe`
-  - **HTML:** `<iframe style="border: 0;" src="https://player.vimeo.com/video/1101177840?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;playsinline=1&amp;quality=720p" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" data-ready…`
+  - **HTML:** `<iframe style="border: 0;" src="https://player.vimeo.com/video/1101177840?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;playsinline=1&amp;quality=720p" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen=""></iframe>`
   - **Failure summary:** Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's defaul…
 
 

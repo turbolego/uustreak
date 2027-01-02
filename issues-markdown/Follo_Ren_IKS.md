@@ -1,6 +1,6 @@
 # WCAG Violations Report for Follo Ren IKS
 
-**Timestamp:** 2027-01-02T05:19:49.312Z
+**Timestamp:** 2027-01-02T08:57:21.293Z
 **URL:** [https://folloren.no/](https://folloren.no/)
 **Total Violations:** 4
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Høgskulen i Volda
 
-**Timestamp:** 2027-01-02T05:23:41.550Z
+**Timestamp:** 2027-01-02T08:47:29.656Z
 **URL:** [https://www.hivolda.no/](https://www.hivolda.no/)
 **Total Violations:** 4
 

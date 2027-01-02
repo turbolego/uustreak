@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fjordhagen AS
 
-**Timestamp:** 2027-01-02T05:19:12.743Z
+**Timestamp:** 2027-01-02T08:56:54.176Z
 **URL:** [https://fjordhagen.com/](https://fjordhagen.com/)
 **Total Violations:** 3
 

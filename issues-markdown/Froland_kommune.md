@@ -1,6 +1,6 @@
 # WCAG Violations Report for Froland kommune
 
-**Timestamp:** 2027-01-02T05:19:41.572Z
+**Timestamp:** 2027-01-02T08:58:07.665Z
 **URL:** [https://www.froland.kommune.no/](https://www.froland.kommune.no/)
 **Total Violations:** 1
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hamar Kino KF
 
-**Timestamp:** 2027-01-02T05:21:40.791Z
+**Timestamp:** 2027-01-02T08:59:00.849Z
 **URL:** [https://www.hamarkino.no/](https://www.hamarkino.no/)
 **Total Violations:** 3
 
@@ -105,8 +105,8 @@
 
 #### Affected Elements:
 
-- **Target:** `#mydz558eft1edlr3rw-contact\:phoneNumber`
-  - **HTML:** `<input class="mhForm__input mhForm..." id="mydz558eft1edlr3rw-c..." name="contact:phoneNumber" type="tel" aria-labelledby="phone-number-label m..." aria-describedby="mydz558eft1edlr3rw-e..." autocomplete="off" data-intl-tel-input-...="0" p…`
+- **Target:** `#mye6wnii6ku2yz17iis-contact\:phoneNumber`
+  - **HTML:** `<input class="mhForm__input mhForm..." id="mye6wnii6ku2yz17iis-..." name="contact:phoneNumber" type="tel" aria-labelledby="phone-number-label m..." aria-describedby="mye6wnii6ku2yz17iis-..." autocomplete="off" data-intl-tel-input-...="0" p…`
   - **Failure summary:** Fix all of the following: Only title used to generate label for form element
 
 

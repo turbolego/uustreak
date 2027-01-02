@@ -1,6 +1,6 @@
 # WCAG Violations Report for The Thief Hotel AS
 
-**Timestamp:** 2027-01-02T05:47:42.766Z
+**Timestamp:** 2027-01-02T08:53:28.798Z
 **URL:** [https://thethief.com/](https://thethief.com/)
 **Total Violations:** 5
 
@@ -65,16 +65,12 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
 
 - **Target:** `.hamburger-btn`
   - **HTML:** `<a title="Åpne navigasjon" aria-label="Åpne navigasjon" data-label-closed="Åpne navigasjon" data-label-open="Lukk navigasjon" aria-controls="tw-navigation" aria-expanded="false" role="button" class="hamburger-btn" href="#">`
-  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
-
-- **Target:** `gh-chat, .chat-fab`
-  - **HTML:** `<button _ngcontent-ng-c3650766772="" tabindex="0" aria-haspopup="dialog" class="chat-fab" aria-expanded="false" aria-label="Open chat">`
   - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 

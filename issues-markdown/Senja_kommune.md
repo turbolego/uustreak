@@ -1,6 +1,6 @@
 # WCAG Violations Report for Senja kommune
 
-**Timestamp:** 2027-01-02T05:41:38.219Z
+**Timestamp:** 2027-01-02T08:48:40.653Z
 **URL:** [https://www.senja.kommune.no/](https://www.senja.kommune.no/)
 **Total Violations:** 3
 

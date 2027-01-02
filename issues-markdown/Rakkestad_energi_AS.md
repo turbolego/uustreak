@@ -1,6 +1,6 @@
 # WCAG Violations Report for Rakkestad energi AS
 
-**Timestamp:** 2027-01-02T05:38:08.814Z
+**Timestamp:** 2027-01-02T08:46:19.510Z
 **URL:** [https://www.elvia.no/](https://www.elvia.no/)
 **Total Violations:** 5
 

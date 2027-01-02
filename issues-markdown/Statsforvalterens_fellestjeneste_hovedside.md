@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statsforvalterens fellestjeneste hovedside
 
-**Timestamp:** 2027-01-02T05:43:41.821Z
+**Timestamp:** 2027-01-02T08:51:01.663Z
 **URL:** [https://www.statsforvalteren.no/nb/portal/](https://www.statsforvalteren.no/nb/portal/)
 **Total Violations:** 1
 

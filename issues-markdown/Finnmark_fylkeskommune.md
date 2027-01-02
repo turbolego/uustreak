@@ -1,6 +1,6 @@
 # WCAG Violations Report for Finnmark fylkeskommune
 
-**Timestamp:** 2027-01-02T05:17:07.383Z
+**Timestamp:** 2027-01-02T08:56:27.702Z
 **URL:** [https://www.ffk.no/](https://www.ffk.no/)
 **Total Violations:** 1
 

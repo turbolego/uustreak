@@ -1,26 +1,10 @@
 # WCAG Violations Report for Nedre Romerike vann- og avløpsselskap IKS
 
-**Timestamp:** 2027-01-02T05:32:54.123Z
+**Timestamp:** 2027-01-02T09:03:43.212Z
 **URL:** [https://www.nrva.no/](https://www.nrva.no/)
-**Total Violations:** 2
+**Total Violations:** 1
 
 ## Violation Details
-
-### ARIA attributes must conform to valid values
-
-- **Impact:** critical
-- **Description:** Ensure all ARIA attributes have valid values
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=playwright
-- **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `.lg\:ml-lg`
-  - **HTML:** `<button title="Åpne søk" aria-label="Åpne søk" class="lg:ml-lg" aria-controls="search-form" aria-pressed="false">`
-  - **Failure summary:** Fix all of the following: Invalid ARIA attribute value: aria-controls="search-form"
-
 
 ### Images must have alternative text
 
@@ -34,15 +18,15 @@
 #### Affected Elements:
 
 - **Target:** `img[width="2713"]`
-  - **HTML:** `<img alt=" " loading="lazy" width="2713" height="1914" decoding="async" data-nimg="1" class="size-full object-cov..." style="color:transparent;ba..." srcset="https://cdn.sanity.i..." src="https://cdn.sanity.i...">`
+  - **HTML:** `<img alt=" " loading="lazy" width="2713" height="1914" decoding="async" data-nimg="1" class="size-full object-cov..." style="color: transparent;" srcset="https://cdn.sanity.i..." src="https://cdn.sanity.i...">`
   - **Failure summary:** Fix all of the following: Element has an alt attribute containing only a space character, which is not ignored by all screen readers
 
 - **Target:** `img[width="1713"]`
-  - **HTML:** `<img alt=" " loading="lazy" width="1713" height="1266" decoding="async" data-nimg="1" class="size-full object-cov..." style="color:transparent;ba..." srcset="https://cdn.sanity.i..." src="https://cdn.sanity.i...">`
+  - **HTML:** `<img alt=" " loading="lazy" width="1713" height="1266" decoding="async" data-nimg="1" class="size-full object-cov..." style="color: transparent;" srcset="https://cdn.sanity.i..." src="https://cdn.sanity.i...">`
   - **Failure summary:** Fix all of the following: Element has an alt attribute containing only a space character, which is not ignored by all screen readers
 
 - **Target:** `.grow-0.basis-\[90\%\].md\:basis-3\/5:nth-child(4) > article > .aspect-w-16.rounded-lg.aspect-h-11 > img[width="2500"][height="1667"][alt=" "]`
-  - **HTML:** `<img alt=" " loading="lazy" width="2500" height="1667" decoding="async" data-nimg="1" class="size-full object-cov..." style="color:transparent;ba..." srcset="https://cdn.sanity.i..." src="https://cdn.sanity.i...">`
+  - **HTML:** `<img alt=" " loading="lazy" width="2500" height="1667" decoding="async" data-nimg="1" class="size-full object-cov..." style="color: transparent;" srcset="https://cdn.sanity.i..." src="https://cdn.sanity.i...">`
   - **Failure summary:** Fix all of the following: Element has an alt attribute containing only a space character, which is not ignored by all screen readers
 
 - **Target:** `.grow-0.basis-\[90\%\].md\:basis-3\/5:nth-child(10) > article > .aspect-w-16.rounded-lg.aspect-h-11 > img[width="3240"][height="2160"][alt=" "]`

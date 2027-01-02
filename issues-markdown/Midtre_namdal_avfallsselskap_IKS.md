@@ -1,8 +1,8 @@
 # WCAG Violations Report for Midtre namdal avfallsselskap IKS
 
-**Timestamp:** 2027-01-02T05:31:32.175Z
+**Timestamp:** 2027-01-02T09:02:25.721Z
 **URL:** [https://mna.no/](https://mna.no/)
-**Total Violations:** 4
+**Total Violations:** 5
 
 ## Violation Details
 
@@ -20,6 +20,22 @@
 - **Target:** `h6`
   - **HTML:** `<h6>Visste du at 670 resirkulerte&nbsp;aluminiumsbokser kan bli til en sykkel? Eller at 100 kildesorterte syltetøyglass blir til 7 meter isolasjon&nbsp;og 33 nye syltetøyglass?</h6>`
   - **Failure summary:** Fix any of the following: Heading order invalid
+
+
+### Elements must have their visible text as part of their accessible name
+
+- **Impact:** serious
+- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Source:** Page content
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
+- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
+- **Count:** 1
+
+#### Affected Elements:
+
+- **Target:** `#chattrick-container, button[aria-label="Open Chat"]`
+  - **HTML:** `<button aria-label="Open Chat" aria-hidden="false" tabindex="0" style="background-color: va...">`
+  - **Failure summary:** Fix any of the following: Text inside the element is not included in the accessible name
 
 
 ### Document should have one main landmark

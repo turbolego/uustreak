@@ -1,6 +1,6 @@
 # WCAG Violations Report for Farsund kommune
 
-**Timestamp:** 2027-01-02T05:18:16.718Z
+**Timestamp:** 2027-01-02T08:56:13.892Z
 **URL:** [https://www.farsund.kommune.no/](https://www.farsund.kommune.no/)
 **Total Violations:** 1
 

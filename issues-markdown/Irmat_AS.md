@@ -1,6 +1,6 @@
 # WCAG Violations Report for Irmat AS
 
-**Timestamp:** 2027-01-02T05:24:38.430Z
+**Timestamp:** 2027-01-02T08:49:45.086Z
 **URL:** [https://irmat.no/](https://irmat.no/)
 **Total Violations:** 4
 
@@ -177,8 +177,8 @@
 
 #### Affected Elements:
 
-- **Target:** `.cookie-statement.cmplz-link[data-relative_url=""]`
-  - **HTML:** `<a class="cmplz-link cookie-statement" href="https://irmat.no/apningstider-jule-og-nyttar-2024-pa-brenna/" data-relative_url=""></a>`
+- **Target:** `.cookie-statement[href$="irmat.no/"][data-relative_url=""]`
+  - **HTML:** `<a class="cmplz-link cookie-statement" href="https://irmat.no/" data-relative_url=""></a>`
   - **Failure summary:** Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attr…
 
 - **Target:** `.elementor-element-25108ff.elementor-section-items-stretch[data-id="25108ff"]:nth-child(1) > .elementor-column-gap-no.elementor-container > .elementor-element-7290ad7.elementor-col-33[data-id="7290ad7"] > .elementor-widget-wrap.elementor-element-populated > .elementor-element-d9897d1.elementor-widget-image[data-id="d9897d1"] > .elementor-widget-container > a[href$="irmat.no"]`

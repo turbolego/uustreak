@@ -1,6 +1,6 @@
 # WCAG Violations Report for Finnmark Ressursselskap AS
 
-**Timestamp:** 2027-01-02T05:18:43.757Z
+**Timestamp:** 2027-01-02T08:56:31.316Z
 **URL:** [https://finnress.no/](https://finnress.no/)
 **Total Violations:** 4
 

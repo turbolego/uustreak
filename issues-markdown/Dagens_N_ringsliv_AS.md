@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dagens Næringsliv AS
 
-**Timestamp:** 2027-01-02T05:14:13.627Z
+**Timestamp:** 2027-01-02T08:51:15.237Z
 **URL:** [https://www.dn.no/](https://www.dn.no/)
 **Total Violations:** 9
 
@@ -13,7 +13,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 44
+- **Count:** 45
 
 #### Affected Elements:
 
@@ -27,10 +27,30 @@
 
 - **Target:** `a[data-id="2-1-2080252"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
   - **HTML:** `<span>D2</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.28 (foreground color: #5b729b, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `a[data-id="2-1-2080252"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
   - **HTML:** `<span>livsstil</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.28 (foreground color: #5b729b, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="8a3ltx6z"] > article > .meta > span`
+  - **HTML:** `<span>finans</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="2-1-2089955"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
+  - **HTML:** `<span>Helg</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="2-1-2089955"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+  - **HTML:** `<span>reportasje</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="2-1-2090484"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+  - **HTML:** `<span>privatøkonomi</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="2-1-2087772"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+  - **HTML:** `<span>handel</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `a[data-id="2-1-2083961"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
@@ -41,16 +61,8 @@
   - **HTML:** `<span>restaurantguiden</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.28 (foreground color: #5b729b, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[data-id="2-1-2090484"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-  - **HTML:** `<span>privatøkonomi</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
 - **Target:** `a[data-id="6-1-OLRJeSud"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
   - **HTML:** `<span>politikk</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[data-id="2-1-2087772"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-  - **HTML:** `<span>handel</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `a[data-id="2-1-2085523"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
@@ -60,6 +72,14 @@
 - **Target:** `a[data-id="2-1-2085523"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
   - **HTML:** `<span>biltest</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.28 (foreground color: #5b729b, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="2-1-2093893"] > article > .meta > span:nth-child(1)`
+  - **HTML:** `<span>Helg</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="2-1-2093893"] > article > .meta > span:nth-child(2)`
+  - **HTML:** `<span>medier</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `a[data-id="2-1-2079487"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
   - **HTML:** `<span>Smak</span>`
@@ -89,9 +109,21 @@
   - **HTML:** `<span>politikk</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `a[data-id="2-1-2091859"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-  - **HTML:** `<span>finans</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+- **Target:** `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(2) > article > .kicker > span`
+  - **HTML:** `<span>Oslo kommune</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #879cc1, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(3) > article > .kicker > span`
+  - **HTML:** `<span>Farvatn AS</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #879cc1, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(4) > article > .kicker > span`
+  - **HTML:** `<span>BR Karlsen AS</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #879cc1, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(5) > article > .kicker > span`
+  - **HTML:** `<span>Compello AS</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #879cc1, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
 - **Target:** `a[data-id="2-1-2084359"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
   - **HTML:** `<span>arbeidsliv</span>`
@@ -105,35 +137,7 @@
   - **HTML:** `<span>helse</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.28 (foreground color: #5b729b, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
-- **Target:** `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(1) > article > .kicker > span`
-  - **HTML:** `<span>Oslo kommune</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #879cc1, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(2) > article > .kicker > span`
-  - **HTML:** `<span>Oslo kommune</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #879cc1, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(3) > article > .kicker > span`
-  - **HTML:** `<span>Farvatn AS</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #879cc1, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(4) > article > .kicker > span`
-  - **HTML:** `<span>BR Karlsen AS</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.45 (foreground color: #879cc1, background color: #edf1f8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
-  - **HTML:** `<span>næringsliv</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[data-id="2-1-2090596"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-  - **HTML:** `<span>teknologi</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[data-id="2-1-2092107"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-  - **HTML:** `<span>finans</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[data-id="2-1-2068113"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- **Target:** `a[data-id="2-1-2091859"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
   - **HTML:** `<span>finans</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
@@ -157,6 +161,22 @@
   - **HTML:** `<span>biltest</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
+- **Target:** `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
+  - **HTML:** `<span>næringsliv</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="2-1-2090596"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+  - **HTML:** `<span>teknologi</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="2-1-2092107"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+  - **HTML:** `<span>finans</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
+- **Target:** `a[data-id="2-1-2068113"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+  - **HTML:** `<span>finans</span>`
+  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
+
 - **Target:** `a[data-id="2-1-2094429"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
   - **HTML:** `<span>børs</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
@@ -175,22 +195,6 @@
 
 - **Target:** `a[data-id="2-1-2091534"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
   - **HTML:** `<span>luftfart</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[data-id="2-1-2093893"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
-  - **HTML:** `<span>Helg</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[data-id="2-1-2093893"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
-  - **HTML:** `<span>medier</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[data-id="2-1-2088537"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-  - **HTML:** `<span>børs</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
-
-- **Target:** `a[data-id="2-1-2073768"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-  - **HTML:** `<span>gasellene</span>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 3.43 (foreground color: #858b94, background color: #ffffff, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1
 
 
@@ -313,7 +317,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 97
+- **Count:** 111
 
 #### Affected Elements:
 
@@ -361,32 +365,40 @@
   - **HTML:** `<span data-v-71337a8f="" class="item-difference item-percentage investor-bar__item-difference-increased">0,01% </span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
+- **Target:** `.inverted`
+  - **HTML:** `<div class="dn-group inverted" disallowadsbelow="false" allowads="false">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
 - **Target:** `a[data-id="2-1-2080252"]`
   - **HTML:** `<a href="/d2/livsstil/trender..." rel="noopener" class="dn-link dn-teaser-ca..." style="" data-id="2-1-2080252" data_layout="" state="published" updated_at="2027-01-01T19:12:46Z" body_length="0" headline_font="" life_span="3" data-v-f09df4…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[data-id="2-1-2090301"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-  - **HTML:** `<div class="dn-card_assets">`
+- **Target:** `a[data-id="8a3ltx6z"] > article > .dn-card_assets`
+  - **HTML:** `<div class="dn-card_assets"><!----><figure class="dn-image" style=""><picture class="ratio-16x9"><video autoplay="" loop="" playsinline="" width="100%"><source src="https://assets-jpcust.jwpsrv.com/thumbnails/f7wjROKN-640.mp4" type="video/…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[data-id="2-1-2090301"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-  - **HTML:** `<span>Øyvind Holen</span>`
+- **Target:** `a[data-id="8a3ltx6z"] > article > .title.dn-headline--subhead[data-v-95b1487b=""]`
+  - **HTML:** `<h3 data-v-95b1487b="" class="dn-headline--subhead title">Sissener: – Det mest syke jeg har vært med på</h3>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[data-id="2-1-2090301"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-  - **HTML:** `<h3 class="dn-headline--subhead title" data-v-95b1487b=""><!--[-->Influenser-diktatorene<!--]--></h3>`
+- **Target:** `a[data-id="8a3ltx6z"] > article > .meta`
+  - **HTML:** `<div class="meta"><!----><span>finans</span><!----><!----></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[data-id="2-1-2090301"] > article[data-teaser_type="cpp-article-dn"] > .meta`
-  - **HTML:** `<div class="meta"><!--[--><span>Helg</span><span>kommentar</span><!----><!----><!--]--></div>`
+- **Target:** `a[data-id="8a3ltx6z"] > article > .badge > span`
+  - **HTML:** `<span>00:56</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[data-id="2-1-2083961"]`
-  - **HTML:** `<a href="/smak/restaurantguid..." rel="noopener" class="dn-link dn-teaser-ca..." style="" data-id="2-1-2083961" data_layout="" state="published" updated_at="2027-01-01T15:09:36Z" body_length="0" headline_font="" life_span="3" data-v-f09df4…`
+- **Target:** `a[data-id="2-1-2089955"]`
+  - **HTML:** `<a href="/magasinet/reportasj..." rel="noopener" class="dn-link dn-teaser-ca..." style="" data-id="2-1-2089955" data_layout="" state="published" updated_at="2027-01-01T15:03:23Z" body_length="0" headline_font="" life_span="3" data-v-f09df4…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(2) > .layout-b.dn-grid.dn-grid-layout`
+- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(4) > .layout-b.dn-grid.dn-grid-layout`
   - **HTML:** `<section class="dn-grid dn-grid-layout layout-b" data-list="">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2087772"]`
+  - **HTML:** `<a href="/handel/tobakk/helse..." class="dn-link dn-teaser-ca..." style="--title-chars-estima..." data-id="2-1-2087772" data_layout="" state="published" updated_at="2027-01-01T17:28:26Z" body_length="0" headline_font="" life_span="3" data-…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-id="2-1-2094189"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
@@ -405,6 +417,10 @@
   - **HTML:** `<div class="meta"><!--[--><!----><span>leder</span><!----><!----><!--]--></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
+- **Target:** `a[data-id="2-1-2083961"]`
+  - **HTML:** `<a href="/smak/restaurantguid..." rel="noopener" class="dn-link dn-teaser-ca..." style="" data-id="2-1-2083961" data_layout="" state="published" updated_at="2027-01-01T15:09:36Z" body_length="0" headline_font="" life_span="3" data-v-f09df4…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
 - **Target:** `a[data-id="6-1-OLRJeSud"] > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
   - **HTML:** `<div class="dn-card_assets">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
@@ -421,12 +437,80 @@
   - **HTML:** `<span>01:23</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[data-id="2-1-2087772"]`
-  - **HTML:** `<a href="/handel/tobakk/helse..." class="dn-link dn-teaser-ca..." style="--title-chars-estima..." data-id="2-1-2087772" data_layout="" state="published" updated_at="2027-01-01T17:28:26Z" body_length="0" headline_font="" life_span="3" data-…`
+- **Target:** `a[data-id="2-1-2090301"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
+  - **HTML:** `<div class="dn-card_assets">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(4) > .layout-a.dn-grid.dn-grid-layout`
-  - **HTML:** `<section class="dn-grid dn-grid-layout layout-a" data-list="">`
+- **Target:** `a[data-id="2-1-2090301"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
+  - **HTML:** `<span>Øyvind Holen</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2090301"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+  - **HTML:** `<h3 class="dn-headline--subhead title" data-v-95b1487b=""><!--[-->Influenser-diktatorene<!--]--></h3>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2090301"] > article[data-teaser_type="cpp-article-dn"] > .meta`
+  - **HTML:** `<div class="meta"><!--[--><span>Helg</span><span>kommentar</span><!----><!----><!--]--></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2085523"]`
+  - **HTML:** `<a href="/magasinet/biltest/m..." rel="noopener" class="dn-link dn-teaser-ca..." style="" data-id="2-1-2085523" data_layout="" state="published" updated_at="2027-01-01T15:02:10Z" body_length="0" headline_font="" life_span="3" data-v-f09df4…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2091968"] > article > .dn-card_assets`
+  - **HTML:** `<div class="dn-card_assets">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2091968"] > article > .kicker > span:nth-child(2)`
+  - **HTML:** `<span>Sverre Strandhagen</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2091968"] > article > .title.dn-headline--subhead[data-v-95b1487b=""]`
+  - **HTML:** `<h3 data-v-95b1487b="" class="dn-headline--subhead title">Risikerer brutalt fall</h3>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2091968"] > article > .meta`
+  - **HTML:** `<div class="meta"><!----><span>kommentar</span><!----><!----></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2094138"] > article > .dn-card_assets`
+  - **HTML:** `<div class="dn-card_assets">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2094138"] > article > .kicker > span:nth-child(2)`
+  - **HTML:** `<span>Thor Chr. Jensen</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2094138"] > article > .title.dn-headline--subhead[data-v-95b1487b=""]`
+  - **HTML:** `<h3 data-v-95b1487b="" class="dn-headline--subhead title">Det vil ta meget lang tid før vi får en reprise av boomen</h3>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2094138"] > article > .meta`
+  - **HTML:** `<div class="meta"><!----><span>børskommentar</span><!----><!----></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2093893"]`
+  - **HTML:** `<a data-v-f09df42b="" href="/magasinet/medier/dns-sterkeste-bilder-fra-2026/2-1-2093893" rel="noopener" class="dn-link dn-teaser-card dn-teaser-card-feature standard dn-image-auto dn-image-format-auto dn-image-mobile-top" data-id="2-1-2093…`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2092038"] > article > .dn-card_assets`
+  - **HTML:** `<div class="dn-card_assets">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2092038"] > article > .kicker > span:nth-child(2)`
+  - **HTML:** `<span>Simen Ekern</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2092038"] > article > .title.dn-headline--subhead[data-v-95b1487b=""]`
+  - **HTML:** `<h3 data-v-95b1487b="" class="dn-headline--subhead title">Overlever Ukraina neste års valgkamper?</h3>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2092038"] > article > .meta`
+  - **HTML:** `<div class="meta"><!----><span>kommentar</span><!----><!----></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2089024"]`
+  - **HTML:** `<a data-v-f09df42b="" href="/politikk/jens-stoltenberg/krigen-i-ukraina/nato/stoltenberg-om-faren-for-storkrig-det-er-noen-skremmende-trekk-na/2-1-2089024" class="dn-link dn-teaser-card brand dn-image-auto dn-image-format-auto dn-image-mob…`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-id="2-1-2094193"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
@@ -453,7 +537,7 @@
   - **HTML:** `<a href="/jus/far-90-saksoker..." class="dn-link dn-teaser-ca..." style="" data-id="2-1-2094188" data_layout="" state="published" updated_at="2027-01-01T15:52:37Z" body_length="0" headline_font="" life_span="3" data-v-f09df42b="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(6) > .layout-b.dn-grid.dn-grid-layout`
+- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(11) > .layout-b.dn-grid.dn-grid-layout`
   - **HTML:** `<section class="dn-grid dn-grid-layout layout-b" data-list="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -481,32 +565,20 @@
   - **HTML:** `<span>01:33</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(8) > .layout-b.dn-grid.dn-grid-layout`
+- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(13) > .layout-b.dn-grid.dn-grid-layout`
   - **HTML:** `<section class="dn-grid dn-grid-layout layout-b" data-list="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[data-id="2-1-2091859"]`
-  - **HTML:** `<a href="/marked/dn-investor/..." class="dn-link dn-teaser-ca..." style="" data-id="2-1-2091859" data_layout="" state="published" updated_at="2027-01-01T13:22:19Z" body_length="0" headline_font="" life_span="3" data-v-f09df42b="">`
+- **Target:** `a[href$="dnjobb.no/"] > span`
+  - **HTML:** `<span>DN Jobb</span>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-  - **HTML:** `<div class="dn-card_assets">`
+- **Target:** `.dn-job-button`
+  - **HTML:** `<div class="dn-job-button">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-  - **HTML:** `<span>Arne Holte</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-  - **HTML:** `<h3 class="dn-headline--subhead title" data-v-95b1487b=""><!--[-->Vi kunne spart 5,5 milliarder kroner i året<!--]--></h3>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .meta`
-  - **HTML:** `<div class="meta"><!--[--><!----><span>innlegg</span><!----><!----><!--]--></div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[data-id="2-1-2094458"]`
-  - **HTML:** `<a href="/utenriks/amerikansk..." class="dn-link dn-teaser-ca..." style="" data-id="2-1-2094458" data_layout="" state="published" updated_at="2027-01-01T08:14:02Z" body_length="0" headline_font="" life_span="1" data-v-f09df42b="">`
+- **Target:** `.dn-job-carousel`
+  - **HTML:** `<div class="dn-job-carousel">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-id="2-1-2085203"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
@@ -553,16 +625,36 @@
   - **HTML:** `<div class="meta"><!--[--><!----><span>kommentar</span><!----><!----><!--]--></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `a[href$="dnjobb.no/"] > span`
-  - **HTML:** `<span>DN Jobb</span>`
+- **Target:** `a[data-id="2-1-2091859"]`
+  - **HTML:** `<a href="/marked/dn-investor/..." class="dn-link dn-teaser-ca..." style="" data-id="2-1-2091859" data_layout="" state="published" updated_at="2027-01-01T13:22:19Z" body_length="0" headline_font="" life_span="3" data-v-f09df42b="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.dn-job-button`
-  - **HTML:** `<div class="dn-job-button">`
+- **Target:** `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
+  - **HTML:** `<div class="dn-card_assets">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.dn-job-carousel`
-  - **HTML:** `<div class="dn-job-carousel">`
+- **Target:** `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
+  - **HTML:** `<span>Arne Holte</span>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+  - **HTML:** `<h3 class="dn-headline--subhead title" data-v-95b1487b=""><!--[-->Vi kunne spart 5,5 milliarder kroner i året<!--]--></h3>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .meta`
+  - **HTML:** `<div class="meta"><!--[--><!----><span>innlegg</span><!----><!----><!--]--></div>`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `a[data-id="2-1-2094458"]`
+  - **HTML:** `<a href="/utenriks/amerikansk..." class="dn-link dn-teaser-ca..." style="" data-id="2-1-2094458" data_layout="" state="published" updated_at="2027-01-01T08:14:02Z" body_length="0" headline_font="" life_span="1" data-v-f09df42b="">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(17) > .layout-b.dn-grid.dn-grid-layout`
+  - **HTML:** `<section class="dn-grid dn-grid-layout layout-b" data-list="">`
+  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
+
+- **Target:** `div[grouptype="Audience Engagement 2"]`
+  - **HTML:** `<div class="dn-group" grouptype="Audience Engagement 2" disallowadsbelow="false">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
@@ -609,10 +701,6 @@
   - **HTML:** `<a href="/marked/thorleif-eng..." class="dn-link dn-teaser-ca..." style="" data-id="2-1-2068113" data_layout="" state="published" updated_at="2026-12-31T15:56:06Z" body_length="0" headline_font="" life_span="3" data-v-f09df42b="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `div[grouptype="Audience Engagement 2"]`
-  - **HTML:** `<div class="dn-group" grouptype="Audience Engagement 2" disallowadsbelow="false">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
 - **Target:** `.dn-edition-collection-top > .layout-bb.dn-grid.dn-grid-layout`
   - **HTML:** `<section class="dn-grid dn-grid-layout layout-bb" data-list="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
@@ -641,7 +729,7 @@
   - **HTML:** `<div class="meta"><!--[--><!----><span>økonomi</span><!----><!----><!--]--></div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(21) > .layout-b.dn-grid.dn-grid-layout`
+- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(24) > .layout-b.dn-grid.dn-grid-layout`
   - **HTML:** `<section class="dn-grid dn-grid-layout layout-b" data-list="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
@@ -649,36 +737,8 @@
   - **HTML:** `<div class="carousel__header"> <h2>Korte videoer</h2> </div>`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
-- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(24)`
+- **Target:** `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(27)`
   - **HTML:** `<div class="dn-group" disallowadsbelow="false" allowads="false">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[data-id="2-1-2092038"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
-  - **HTML:** `<div class="dn-card_assets">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[data-id="2-1-2092038"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
-  - **HTML:** `<span>Simen Ekern</span>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[data-id="2-1-2092038"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-  - **HTML:** `<h3 class="dn-headline--subhead title" data-v-95b1487b=""><!--[-->Overlever Ukraina neste års valgkamper?<!--]--></h3>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[data-id="2-1-2092038"] > article[data-teaser_type="cpp-article-dn"] > .meta`
-  - **HTML:** `<div class="meta"><!--[--><!----><span>kommentar</span><!----><!----><!--]--></div>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[data-id="2-1-2093893"]`
-  - **HTML:** `<a href="/magasinet/medier/dn..." rel="noopener" class="dn-link dn-teaser-ca..." style="" data-id="2-1-2093893" data_layout="" state="published" updated_at="2026-12-30T13:20:59Z" body_length="0" headline_font="" life_span="3" data-v-f09df4…`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `a[data-id="2-1-2088537"]`
-  - **HTML:** `<a href="/bors/aksjemarkedet/..." class="dn-link dn-teaser-ca..." style="" data-id="2-1-2088537" data_layout="" state="published" updated_at="2026-12-30T17:47:50Z" body_length="0" headline_font="" life_span="1" data-v-f09df42b="">`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.dn-edition-collection-top > .layout-a.dn-grid.dn-grid-layout`
-  - **HTML:** `<section class="dn-grid dn-grid-layout layout-a" data-list="">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `.readmore > span`

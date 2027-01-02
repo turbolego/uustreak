@@ -1,6 +1,6 @@
 # WCAG Violations Report for Arctic Autophagy
 
-**Timestamp:** 2027-01-02T05:08:49.739Z
+**Timestamp:** 2027-01-02T08:47:39.986Z
 **URL:** [https://arctic-autophagy.no/](https://arctic-autophagy.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Arendal havn KF
 
-**Timestamp:** 2027-01-02T05:08:26.752Z
+**Timestamp:** 2027-01-02T08:47:47.842Z
 **URL:** [https://www.arendalhavn.no/](https://www.arendalhavn.no/)
 **Total Violations:** 1
 

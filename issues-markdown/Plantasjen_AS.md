@@ -1,6 +1,6 @@
 # WCAG Violations Report for Plantasjen AS
 
-**Timestamp:** 2027-01-02T05:37:30.766Z
+**Timestamp:** 2027-01-02T08:46:06.901Z
 **URL:** [https://plantasjen.no/](https://plantasjen.no/)
 **Total Violations:** 1
 

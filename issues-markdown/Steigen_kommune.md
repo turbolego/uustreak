@@ -1,6 +1,6 @@
 # WCAG Violations Report for Steigen kommune
 
-**Timestamp:** 2027-01-02T05:42:13.053Z
+**Timestamp:** 2027-01-02T08:51:15.960Z
 **URL:** [https://www.steigen.kommune.no/](https://www.steigen.kommune.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Brønnøy kommune
 
-**Timestamp:** 2027-01-02T05:13:38.315Z
+**Timestamp:** 2027-01-02T08:50:16.189Z
 **URL:** [https://www.bronnoy.kommune.no/](https://www.bronnoy.kommune.no/)
 **Total Violations:** 4
 

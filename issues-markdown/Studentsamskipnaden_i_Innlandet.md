@@ -1,6 +1,6 @@
 # WCAG Violations Report for Studentsamskipnaden i Innlandet
 
-**Timestamp:** 2027-01-02T05:45:38.684Z
+**Timestamp:** 2027-01-02T08:52:14.851Z
 **URL:** [https://www.sinn.no/](https://www.sinn.no/)
 **Total Violations:** 4
 
@@ -161,13 +161,9 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 2
+- **Count:** 1
 
 #### Affected Elements:
-
-- **Target:** `.skip-link`
-  - **HTML:** `<a class="skip-link visually-hidden-focusable" href="#theme-main"> Skip to content</a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 
 - **Target:** `body > .pt-5.mt-5.px-3`
   - **HTML:** `<div class="text-white wrapper bg-dark mt-5 pt-5 px-3" id="wrapper-footer-widgets">`

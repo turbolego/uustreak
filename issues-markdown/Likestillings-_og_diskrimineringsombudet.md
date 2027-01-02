@@ -1,6 +1,6 @@
 # WCAG Violations Report for Likestillings- og diskrimineringsombudet
 
-**Timestamp:** 2027-01-02T05:30:10.536Z
+**Timestamp:** 2027-01-02T08:59:57.761Z
 **URL:** [https://ldo.no/](https://ldo.no/)
 **Total Violations:** 2
 

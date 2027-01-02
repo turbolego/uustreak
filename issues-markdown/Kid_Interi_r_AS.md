@@ -1,26 +1,10 @@
 # WCAG Violations Report for Kid Interiør AS
 
-**Timestamp:** 2027-01-02T05:27:29.105Z
+**Timestamp:** 2027-01-02T08:51:55.532Z
 **URL:** [https://www.kid.no/](https://www.kid.no/)
-**Total Violations:** 9
+**Total Violations:** 8
 
 ## Violation Details
-
-### Elements must meet minimum color contrast ratio thresholds
-
-- **Impact:** serious
-- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
-- **Source:** Page content
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
-- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- **Target:** `.bo > div > .be.br.bm > .c0.c3.bk`
-  - **HTML:** `<span class="b bj bk b5 c0 c1 c2 c3">Klikk &amp; Hent på 2 timer i alle våre butikker | Bytt i alle våre butikker</span>`
-  - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 2.56 (foreground color: #b0646b, background color: #7e030d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
-
 
 ### Headings should not be empty
 

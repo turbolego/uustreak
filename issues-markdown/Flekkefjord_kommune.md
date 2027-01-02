@@ -1,6 +1,6 @@
 # WCAG Violations Report for Flekkefjord kommune
 
-**Timestamp:** 2027-01-02T05:18:30.252Z
+**Timestamp:** 2027-01-02T08:57:02.772Z
 **URL:** [https://www.flekkefjord.kommune.no/](https://www.flekkefjord.kommune.no/)
 **Total Violations:** 1
 

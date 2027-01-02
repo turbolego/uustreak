@@ -1,6 +1,6 @@
 # WCAG Violations Report for 22. Juli-Senteret
 
-**Timestamp:** 2027-01-02T05:06:59.794Z
+**Timestamp:** 2027-01-02T08:46:16.773Z
 **URL:** [https://www.22julisenteret.no/no](https://www.22julisenteret.no/no)
 **Total Violations:** 1
 

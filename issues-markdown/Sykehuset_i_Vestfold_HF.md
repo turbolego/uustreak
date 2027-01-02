@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sykehuset i Vestfold HF
 
-**Timestamp:** 2027-01-02T05:46:05.145Z
+**Timestamp:** 2027-01-02T08:52:45.676Z
 **URL:** [https://www.siv.no/](https://www.siv.no/)
 **Total Violations:** 1
 
@@ -13,7 +13,7 @@
 - **Source:** Page content
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 5
+- **Count:** 4
 
 #### Affected Elements:
 
@@ -31,9 +31,5 @@
 
 - **Target:** `.skiplink`
   - **HTML:** `<a href="#main" class="skiplink"> Hopp til innhold </a>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `.browser-warning`
-  - **HTML:** `<section class="browser-warning">`
   - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

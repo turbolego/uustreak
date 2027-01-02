@@ -1,8 +1,8 @@
 # WCAG Violations Report for Vinje kommune
 
-**Timestamp:** 2027-01-02T05:50:33.054Z
+**Timestamp:** 2027-01-02T08:57:55.371Z
 **URL:** [https://www.vinje.kommune.no/](https://www.vinje.kommune.no/)
-**Total Violations:** 2
+**Total Violations:** 1
 
 ## Violation Details
 
@@ -40,24 +40,4 @@
 - **Target:** `.eventItem:nth-child(6) > .datetimeWrap > .env-ui-text-overline`
   - **HTML:** `<p class="env-ui-text-overline">07. JANUAR 2027 kl. 11:00</p>`
   - **Failure summary:** Fix any of the following: Element has insufficient color contrast of 4.06 (foreground color: #ffffff, background color: #0084cb, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1
-
-
-### All page content should be contained by landmarks
-
-- **Impact:** moderate
-- **Description:** Ensure all page content is contained by landmarks
-- **Source:** Embedded code from Innhold i iframe
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
-- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 2
-
-#### Affected Elements:
-
-- **Target:** `#vFact_audioFrame, #vfact_testaudio`
-  - **HTML:** `<audio id="vfact_testaudio" controls=""> not supported</audio>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
-
-- **Target:** `#vFact_audioFrame, h1`
-  - **HTML:** `<h1>Her er framen</h1>`
-  - **Failure summary:** Fix any of the following: Some page content is not contained by landmarks
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nettselskapet AS
 
-**Timestamp:** 2027-01-02T05:33:20.599Z
+**Timestamp:** 2027-01-02T09:03:55.578Z
 **URL:** [https://nettselskapet.as/](https://nettselskapet.as/)
 **Total Violations:** 2
 

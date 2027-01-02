@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vestfold fylkeskommune
 
-**Timestamp:** 2027-01-02T05:52:05.944Z
+**Timestamp:** 2027-01-02T08:57:02.617Z
 **URL:** [https://vestfoldfylke.no/](https://vestfoldfylke.no/)
 **Total Violations:** 6
 

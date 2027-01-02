@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sør-Odal kommune
 
-**Timestamp:** 2027-01-02T05:42:23.490Z
+**Timestamp:** 2027-01-02T08:50:18.439Z
 **URL:** [https://www.sor-odal.kommune.no/](https://www.sor-odal.kommune.no/)
 **Total Violations:** 6
 

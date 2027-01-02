@@ -1,6 +1,6 @@
 # WCAG Violations Report for Elverum kommune
 
-**Timestamp:** 2027-01-02T05:16:57.120Z
+**Timestamp:** 2027-01-02T08:55:24.931Z
 **URL:** [https://www.elverum.kommune.no/](https://www.elverum.kommune.no/)
 **Total Violations:** 5
 

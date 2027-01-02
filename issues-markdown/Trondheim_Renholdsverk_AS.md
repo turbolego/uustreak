@@ -1,6 +1,6 @@
 # WCAG Violations Report for Trondheim Renholdsverk AS
 
-**Timestamp:** 2027-01-02T05:46:43.869Z
+**Timestamp:** 2027-01-02T08:54:18.155Z
 **URL:** [https://trv.no/](https://trv.no/)
 **Total Violations:** 1
 
