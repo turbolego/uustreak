@@ -1,0 +1,60 @@
+{
+  "project": "Sykkylven kommune",
+  "timestamp": "2027-01-02T08:52:55.895Z",
+  "url": "https://www.sykkylven.com/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<h4 class=\"site-footer__col-title\">Oppdag</h4>",
+          "target": [
+            ".site-footer__col:nth-child(1) > h4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "link-in-text-block",
+      "impact": "serious",
+      "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+      "help": "Links must be distinguishable without relying on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2a",
+        "wcag141",
+        "TTv5",
+        "TT13.a",
+        "EN-301-549",
+        "EN-9.1.4.1",
+        "RGAAv4",
+        "RGAA-10.6.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a id=\"cookiescript_readmore\" data-cs-i18n-text=\"{\"no\":\"Personvernerkl\\u00e6ring\"}\" data-cs-i18n-url=\"{\"no\":\"https:\\/\\/www.sykkylven.com\\/personvern\"}\" target=\"_blank\" aria-label=\"Personvernerklæring, opens a new window\" href=\"https://www.sykkylven.com/personvern\">",
+          "target": [
+            "#cookiescript_readmore"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 1.64:1 with the surrounding text. (Minimum contrast is 3:1, link text: #455230, surrounding text: #2d2d2d)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        }
+      ]
+    }
+  ]
+}
