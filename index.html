@@ -1311,10 +1311,39 @@
                 .length;
         }
         
-        function showReportDetails(report) {
+        const ISSUE_MAP_URL = 'issues-markdown/issue-map.json';
+        const REPO_SLUG = 'turbolego/uustreak';
+        let issueMapPromise = null;
+
+        async function loadIssueMap() {
+            if (!issueMapPromise) {
+                issueMapPromise = fetch(ISSUE_MAP_URL, { cache: 'no-cache' })
+                    .then(response => (response.ok ? response.json() : null))
+                    .then(data => data?.issues || null)
+                    .catch(() => null);
+            }
+            return issueMapPromise;
+        }
+
+        async function getIssueLink(project) {
+            const issueMap = await loadIssueMap();
+            const title = `[${project}] WCAG Violations Report`;
+            const issue = issueMap?.[title];
+            if (issue?.url) {
+                return { url: issue.url, label: `Issue #${issue.number}` };
+            }
+            const query = encodeURIComponent(`is:issue in:title "${title}"`);
+            return {
+                url: `https://github.com/${REPO_SLUG}/issues?q=${query}`,
+                label: 'Søk i GitHub-issues'
+            };
+        }
+
+        async function showReportDetails(report) {
             const dialog = document.getElementById('details-dialog');
             const dialogTitle = document.getElementById('dialog-title');
             const dialogContent = document.getElementById('dialog-content');
+            const issueInfo = await getIssueLink(report.project);
 
             // Sett tittelen
             dialogTitle.textContent = `${report.project} - Rapportdetaljer`; dialogContent.innerHTML = `
@@ -1324,6 +1353,7 @@
         <div class="dialog-content">
             <p><strong>Dato for rapporten:</strong> ${new Date(report.timestamp).toLocaleString()}</p>
             <p><strong>URL:</strong> <a href="${report.url}" target="_blank">${report.url}</a></p>
+            <p><strong>GitHub:</strong> <a href="${issueInfo.url}" target="_blank" rel="noopener noreferrer">${issueInfo.label}</a></p>
             <p><strong>Totalt antall brudd:</strong> ${report.total_violations}</p>
             <div>
                 ${report.violations.map(v => `

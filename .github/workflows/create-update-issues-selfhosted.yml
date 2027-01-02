@@ -351,6 +351,26 @@ jobs:
               }
             }
 
+            // Publish a project -> issue map so the site can link each report to its
+            // issue (the hosted workflow writes the same file).
+            const siteIssueMap = {};
+            for (const [title, matches] of issuesByTitle) {
+              const open = matches.filter((issue) => issue.state === 'open');
+              const pool = open.length > 0 ? open : matches;
+              const chosen = pool.slice().sort((a, b) => b.number - a.number)[0];
+              siteIssueMap[title] = {
+                number: chosen.number,
+                url: `https://github.com/${owner}/${repo}/issues/${chosen.number}`,
+                state: chosen.state,
+              };
+            }
+            fs.mkdirSync(MARKDOWN_DIR, { recursive: true });
+            fs.writeFileSync(
+              path.join(MARKDOWN_DIR, 'issue-map.json'),
+              `${JSON.stringify({ generated: new Date().toISOString(), repo: `${owner}/${repo}`, issues: siteIssueMap }, null, 2)}\n`
+            );
+            core.info(`Issue map written: ${Object.keys(siteIssueMap).length} projects.`);
+
             // ---------- Daily summary issue ----------
             try {
               const summaryFile = path.join(SUMMARIES_DIR, reportDate, 'daily_summary.json');

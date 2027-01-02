@@ -593,6 +593,22 @@ jobs:
               console.log(`Projects processed in this run: ${latestByProject.size}`);
             }
 
+            if (!dryRun) {
+                // Publish a project -> issue map so the site can link each report to
+                // its issue instead of falling back to a search URL. Written after
+                // processing so new and updated issues are included.
+                fs.mkdirSync('issues-markdown', { recursive: true });
+                const issueMap = {};
+                for (const [title, issue] of issuesByTitle) {
+                    issueMap[title] = { number: issue.number, url: issue.html_url, state: issue.state };
+                }
+                fs.writeFileSync(
+                    path.join('issues-markdown', 'issue-map.json'),
+                    `${JSON.stringify({ generated: new Date().toISOString(), repo: `${context.repo.owner}/${context.repo.repo}`, issues: issueMap }, null, 2)}\n`
+                );
+                core.info(`Issue map written: ${Object.keys(issueMap).length} projects.`);
+            }
+
             console.log("WCAG violation issue upsert completed.");
             core.summary.addHeading(`WCAG issue upsert for ${requestedDate || 'latest report'}${dryRun ? ' (dry run)' : ''}`);
             await core.summary.addTable([
