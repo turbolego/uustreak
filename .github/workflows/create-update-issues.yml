@@ -275,11 +275,12 @@ jobs:
                 const newest = pool.slice().sort((a, b) => b.number - a.number)[0];
                 byTitle.set(title, newest);
 
-                if (matches.length > 1) duplicateTitles.push({ title, matches, newest });
+                // Only open duplicates need cleanup; closed duplicates are history.
+                if (open.length > 1) duplicateTitles.push({ title, matches: open, newest });
               }
 
               if (duplicateTitles.length > 0) {
-                core.warning(`${duplicateTitles.length} titles still have multiple issues (e.g. "${duplicateTitles[0].title}" #${duplicateTitles[0].matches.map(i => i.number).join(', ')}). Cleanup should close all but the newest; this run keeps writing to the newest one.`);
+                core.warning(`${duplicateTitles.length} titles still have multiple open issues (e.g. "${duplicateTitles[0].title}" #${duplicateTitles[0].matches.map(i => i.number).join(', ')}). Cleanup should close all but the newest open one; this run keeps writing to the newest.`);
               }
 
               return byTitle;
