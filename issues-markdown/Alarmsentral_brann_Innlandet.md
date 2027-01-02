@@ -1,6 +1,6 @@
 # WCAG Violations Report for Alarmsentral brann Innlandet
 
-**Timestamp:** 2027-01-01T19:45:45.508Z
+**Timestamp:** 2027-01-02T05:07:03.694Z
 **URL:** [https://110-innlandet.no/](https://110-innlandet.no/)
 **Total Violations:** 2
 

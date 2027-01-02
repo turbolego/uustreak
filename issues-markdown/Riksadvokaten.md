@@ -1,6 +1,6 @@
 # WCAG Violations Report for Riksadvokaten
 
-**Timestamp:** 2027-01-01T20:15:54.417Z
+**Timestamp:** 2027-01-02T05:38:50.821Z
 **URL:** [https://www.riksadvokaten.no/](https://www.riksadvokaten.no/)
 **Total Violations:** 6
 

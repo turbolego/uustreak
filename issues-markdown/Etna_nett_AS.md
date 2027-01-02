@@ -1,6 +1,6 @@
 # WCAG Violations Report for Etna nett AS
 
-**Timestamp:** 2027-01-01T19:54:17.963Z
+**Timestamp:** 2027-01-02T05:17:26.515Z
 **URL:** [https://etna.no/](https://etna.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ivar IKS
 
-**Timestamp:** 2027-01-01T20:03:45.738Z
+**Timestamp:** 2027-01-02T05:24:23.941Z
 **URL:** [https://www.ivar.no/](https://www.ivar.no/)
 **Total Violations:** 6
 
@@ -44,7 +44,7 @@
 
 #### Affected Elements:
 
-- `#element_89080a49_2`
+- `#element_ecfe12fa_2`
 
 ### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
 
@@ -76,12 +76,9 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 5
+- **Count:** 2
 
 #### Affected Elements:
 
-- `.info-message-header`
-- `.info-message-content`
-- `.article-content > .text-content`
-- `.article-image`
+- `#placeholder-stretched-top`
 - `#coretrek-footer`

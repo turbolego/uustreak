@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kongsvinger kommune
 
-**Timestamp:** 2027-01-01T20:04:33.200Z
+**Timestamp:** 2027-01-02T05:27:59.593Z
 **URL:** [https://www.kongsvinger.kommune.no/](https://www.kongsvinger.kommune.no/)
 **Total Violations:** 6
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for De samiske videregående skoler, Karasjok og Kautokeino
 
-**Timestamp:** 2027-01-01T19:51:28.526Z
+**Timestamp:** 2027-01-02T05:14:04.123Z
 **URL:** [https://samiskvgskarasjok.arena.axiell.com/#/](https://samiskvgskarasjok.arena.axiell.com/#/)
 **Total Violations:** 6
 

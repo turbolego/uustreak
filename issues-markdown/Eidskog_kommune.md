@@ -1,6 +1,6 @@
 # WCAG Violations Report for Eidskog kommune
 
-**Timestamp:** 2027-01-01T19:53:31.429Z
+**Timestamp:** 2027-01-02T05:16:26.128Z
 **URL:** [https://www.eidskog.kommune.no/](https://www.eidskog.kommune.no/)
 **Total Violations:** 8
 

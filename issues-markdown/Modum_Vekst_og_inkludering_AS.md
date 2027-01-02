@@ -1,6 +1,6 @@
 # WCAG Violations Report for Modum Vekst og inkludering AS
 
-**Timestamp:** 2027-01-01T20:09:19.633Z
+**Timestamp:** 2027-01-02T05:31:33.200Z
 **URL:** [https://modumindustrias.no/](https://modumindustrias.no/)
 **Total Violations:** 8
 

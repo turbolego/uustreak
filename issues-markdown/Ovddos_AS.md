@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ovddos AS
 
-**Timestamp:** 2027-01-01T20:15:45.662Z
+**Timestamp:** 2027-01-02T05:35:46.569Z
 **URL:** [https://www.ovddos.com/](https://www.ovddos.com/)
 **Total Violations:** 2
 

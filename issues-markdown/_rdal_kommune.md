@@ -1,6 +1,6 @@
 # WCAG Violations Report for Årdal kommune
 
-**Timestamp:** 2027-01-01T19:46:23.617Z
+**Timestamp:** 2027-01-02T05:09:48.568Z
 **URL:** [https://www.ardal.kommune.no/](https://www.ardal.kommune.no/)
 **Total Violations:** 3
 

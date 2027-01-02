@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sivil klareringsmyndighet
 
-**Timestamp:** 2027-01-01T20:18:14.842Z
+**Timestamp:** 2027-01-02T05:41:09.604Z
 **URL:** [https://kdir.no/](https://kdir.no/)
 **Total Violations:** 1
 

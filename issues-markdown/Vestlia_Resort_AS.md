@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vestlia Resort AS
 
-**Timestamp:** 2027-01-01T20:29:34.973Z
+**Timestamp:** 2027-01-02T05:52:09.097Z
 **URL:** [https://vestlia.no/](https://vestlia.no/)
 **Total Violations:** 3
 

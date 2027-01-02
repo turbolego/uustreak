@@ -1,6 +1,6 @@
 # WCAG Violations Report for Midt-Telemark og Nome utvikling AS
 
-**Timestamp:** 2027-01-01T20:11:14.973Z
+**Timestamp:** 2027-01-02T05:32:19.767Z
 **URL:** [https://mtnu.no/](https://mtnu.no/)
 **Total Violations:** 4
 
@@ -16,7 +16,7 @@
 
 #### Affected Elements:
 
-- `#sm-1798834269888986-5`
+- `#sm-1798867932069204-5`
 
 ### Certain ARIA roles must contain particular children
 

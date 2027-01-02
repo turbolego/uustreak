@@ -1,6 +1,6 @@
 # WCAG Violations Report for Visit helgeland AS
 
-**Timestamp:** 2027-01-01T20:30:23.742Z
+**Timestamp:** 2027-01-02T05:52:48.340Z
 **URL:** [https://visithelgeland.com/no/](https://visithelgeland.com/no/)
 **Total Violations:** 8
 
@@ -110,21 +110,21 @@
 - `.card-row.card-deck.alignwide:nth-child(4) > .columns-3:nth-child(2) > .border-0.card > .card-under.card-body`
 - `a[title="Snille toppturer"]`
 - `.big-teaser.alignfull:nth-child(5)`
-- `a[title="Nordlys på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `a[title="Nordlys på Helgeland"] > .border-0.card > .card-under.card-body`
+- `.card-6b3890a8d42c4 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `.card-6b3890a8d42c4 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-under.card-body`
 - `a[title="Alpinsenter"]`
-- `a[title="Skitur, lysløyper og langrenn"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `a[title="Skitur, lysløyper og langrenn"] > .border-0.card > .card-under.card-body`
-- `a[title="Hundekjøring"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `a[title="Hundekjøring"] > .border-0.card > .card-under.card-body`
-- `.card-6b380cd6d8e85 > .columns-4[title="Badstuer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `.card-6b380cd6d8e85 > .columns-4[title="Badstuer"] > .border-0.card > .card-under.card-body`
-- `.card-6b380cd6d8e85 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `.card-6b380cd6d8e85 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-under.card-body`
-- `a[title="Topptur på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `a[title="Topptur på Helgeland"] > .border-0.card > .card-under.card-body`
 - `a[title="Vinteraktiviteter"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
 - `a[title="Vinteraktiviteter"] > .border-0.card > .card-under.card-body`
+- `a[title="Topptur på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `a[title="Topptur på Helgeland"] > .border-0.card > .card-under.card-body`
+- `a[title="Skitur, lysløyper og langrenn"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `a[title="Skitur, lysløyper og langrenn"] > .border-0.card > .card-under.card-body`
+- `.card-6b3890a8d42c4 > .columns-4[title="Badstuer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `.card-6b3890a8d42c4 > .columns-4[title="Badstuer"] > .border-0.card > .card-under.card-body`
+- `a[title="Nordlys på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `a[title="Nordlys på Helgeland"] > .border-0.card > .card-under.card-body`
+- `a[title="Hundekjøring"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `a[title="Hundekjøring"] > .border-0.card > .card-under.card-body`
 - `a[title="Snøscooter"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
 - `a[title="Snøscooter"] > .border-0.card > .card-under.card-body`
 - `.big-teaser.alignfull:nth-child(8)`
@@ -144,36 +144,36 @@
 - `a[title="Finn reiseruter"] > .border-0.card > .card-under.card-body`
 - `a[title="Oppdag reisemålene"] > .border-0.card > .card-under.card-body`
 - `.big-teaser.alignfull:nth-child(16)`
-- `.card-6b380cd705dfc > .columns-4:nth-child(1) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `.card-6b380cd705dfc > .columns-4:nth-child(1) > .border-0.card > .card-under.card-body`
-- `.card-6b380cd705dfc > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `.card-6b380cd705dfc > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-under.card-body`
-- `.card-6b380cd705dfc > .columns-4:nth-child(3) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `.card-6b380cd705dfc > .columns-4:nth-child(3) > .border-0.card > .card-under.card-body`
-- `.card-6b380cd705dfc > .columns-4:nth-child(4) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `.card-6b380cd705dfc > .columns-4:nth-child(4) > .border-0.card > .card-under.card-body`
-- `a[title="Fjellturer og fotturer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `a[title="Fjellturer og fotturer"] > .border-0.card > .card-under.card-body`
-- `a[title="Nasjonalparker på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `a[title="Nasjonalparker på Helgeland"] > .border-0.card > .card-under.card-body`
 - `a[title="Rafting og elvepadling"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
 - `a[title="Rafting og elvepadling"] > .border-0.card > .card-under.card-body`
-- `.card-6b380cd705dfc > .columns-4:nth-child(8) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `.card-6b380cd705dfc > .columns-4:nth-child(8) > .border-0.card > .card-under.card-body`
-- `a[title="Kajakk på Helgelandskysten"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `a[title="Kajakk på Helgelandskysten"] > .border-0.card > .card-under.card-body`
-- `a[title="Fugletitting"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `a[title="Fugletitting"] > .border-0.card > .card-under.card-body`
-- `.columns-4:nth-child(11) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `.columns-4:nth-child(11) > .border-0.card > .card-under.card-body`
+- `.card-6b3890a8f34e8 > .columns-4:nth-child(2) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `.card-6b3890a8f34e8 > .columns-4:nth-child(2) > .border-0.card > .card-under.card-body`
 - `a[title="Øyhopping på Helgelandskysten"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
 - `a[title="Øyhopping på Helgelandskysten"] > .border-0.card > .card-under.card-body`
+- `.card-6b3890a8f34e8 > .columns-4:nth-child(4) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `.card-6b3890a8f34e8 > .columns-4:nth-child(4) > .border-0.card > .card-under.card-body`
+- `.card-6b3890a8f34e8 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `.card-6b3890a8f34e8 > .columns-4[title="Båttur med seilbåt eller RIB"] > .border-0.card > .card-under.card-body`
+- `.card-6b3890a8f34e8 > .columns-4:nth-child(6) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `.card-6b3890a8f34e8 > .columns-4:nth-child(6) > .border-0.card > .card-under.card-body`
 - `a[title="Terrengsykling på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
 - `a[title="Terrengsykling på Helgeland"] > .border-0.card > .card-under.card-body`
-- `.card-6b380cd705dfc > .columns-4[title="Badstuer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `.card-6b380cd705dfc > .columns-4[title="Badstuer"] > .border-0.card > .card-under.card-body`
-- `.columns-4:nth-child(15) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
-- `.columns-4:nth-child(15) > .border-0.card > .card-under.card-body`
+- `a[title="Fjellturer og fotturer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `a[title="Fjellturer og fotturer"] > .border-0.card > .card-under.card-body`
+- `a[title="Kajakk på Helgelandskysten"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `a[title="Kajakk på Helgelandskysten"] > .border-0.card > .card-under.card-body`
+- `.columns-4:nth-child(10) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `.columns-4:nth-child(10) > .border-0.card > .card-under.card-body`
+- `.card-6b3890a8f34e8 > .columns-4[title="Badstuer"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `.card-6b3890a8f34e8 > .columns-4[title="Badstuer"] > .border-0.card > .card-under.card-body`
+- `.columns-4:nth-child(12) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `.columns-4:nth-child(12) > .border-0.card > .card-under.card-body`
+- `a[title="Nasjonalparker på Helgeland"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `a[title="Nasjonalparker på Helgeland"] > .border-0.card > .card-under.card-body`
+- `.columns-4:nth-child(14) > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `.columns-4:nth-child(14) > .border-0.card > .card-under.card-body`
+- `a[title="Fugletitting"] > .border-0.card > .card-background.text-under > .card-img-top.card-img[alt="..."]`
+- `a[title="Fugletitting"] > .border-0.card > .card-under.card-body`
 - `.text_content:nth-child(18)`
 - `a[title="Sommerferie på Helgeland"] > .border-0.card > .card-under.card-body`
 - `a[title="Høstferie på Helgeland"] > .border-0.card > .card-under.card-body`

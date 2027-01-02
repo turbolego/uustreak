@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergens Tidende AS
 
-**Timestamp:** 2027-01-01T19:48:41.551Z
+**Timestamp:** 2027-01-02T05:11:42.748Z
 **URL:** [https://www.bt.no/](https://www.bt.no/)
 **Total Violations:** 1
 

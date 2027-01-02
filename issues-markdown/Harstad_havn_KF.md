@@ -1,6 +1,6 @@
 # WCAG Violations Report for Harstad havn KF
 
-**Timestamp:** 2027-01-01T19:59:37.674Z
+**Timestamp:** 2027-01-02T05:21:16.429Z
 **URL:** [https://harstadhavn.no/](https://harstadhavn.no/)
 **Total Violations:** 3
 

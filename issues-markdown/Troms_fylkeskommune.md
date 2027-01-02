@@ -1,6 +1,6 @@
 # WCAG Violations Report for Troms fylkeskommune
 
-**Timestamp:** 2027-01-01T20:26:20.695Z
+**Timestamp:** 2027-01-02T05:47:37.538Z
 **URL:** [https://www.tromsfylke.no/](https://www.tromsfylke.no/)
 **Total Violations:** 1
 

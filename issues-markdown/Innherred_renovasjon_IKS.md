@@ -1,6 +1,6 @@
 # WCAG Violations Report for Innherred renovasjon IKS
 
-**Timestamp:** 2027-01-01T20:02:32.082Z
+**Timestamp:** 2027-01-02T05:24:59.046Z
 **URL:** [https://innherredrenovasjon.no/](https://innherredrenovasjon.no/)
 **Total Violations:** 7
 

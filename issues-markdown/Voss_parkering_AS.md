@@ -1,6 +1,6 @@
 # WCAG Violations Report for Voss parkering AS
 
-**Timestamp:** 2027-01-01T20:32:48.769Z
+**Timestamp:** 2027-01-02T05:52:57.651Z
 **URL:** [https://www.vossparkering.no/](https://www.vossparkering.no/)
 **Total Violations:** 4
 

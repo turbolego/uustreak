@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vygruppen AS
 
-**Timestamp:** 2027-01-01T20:31:10.496Z
+**Timestamp:** 2027-01-02T05:52:17.183Z
 **URL:** [https://www.vy.no/](https://www.vy.no/)
 **Total Violations:** 4
 
@@ -17,9 +17,10 @@
 #### Affected Elements:
 
 - `.css-1096yyu`
-- `.css-1dc70b0[aria-label="Göteborg, Tog"][role="listitem"]`
-- `.css-1dc70b0[aria-label="Kristiansand, Buss"][role="listitem"]`
-- `.css-1dc70b0[aria-label="Geilo, Tog"][role="listitem"]`
+- `.css-43gtu1 > .css-1dc70b0[role="listitem"][data-discover="true"]`
+- `.css-1o36ap5 > .css-1dc70b0[role="listitem"][data-discover="true"]`
+- `.css-nans3h > .css-1dc70b0[role="listitem"][data-discover="true"]`
+- `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(1)`
 - `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(2)`
 - `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(3)`
 - `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(4)`
@@ -27,7 +28,6 @@
 - `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(6)`
 - `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(7)`
 - `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(8)`
-- `.css-1gaoxdw[target="_blank"][role="listitem"]:nth-child(9)`
 
 ### Elements must have their visible text as part of their accessible name
 
@@ -52,8 +52,8 @@
 
 #### Affected Elements:
 
-- `body > .css-34w79r[data-scope="toast"][data-part="group"]`
 - `.css-d7200m > .css-79elbk > .css-jdcmw5[role="region"]`
+- `.css-34w79r[data-scope="toast"][data-part="group"]:nth-child(22)`
 
 ### <ul> and <ol> must only directly contain <li>, <script> or <template> elements
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nissedal kommune
 
-**Timestamp:** 2027-01-01T20:10:17.785Z
+**Timestamp:** 2027-01-02T05:33:33.340Z
 **URL:** [https://www.nissedal.kommune.no/](https://www.nissedal.kommune.no/)
 **Total Violations:** 1
 

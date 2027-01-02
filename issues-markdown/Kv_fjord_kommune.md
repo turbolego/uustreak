@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kvæfjord kommune
 
-**Timestamp:** 2027-01-01T20:06:42.435Z
+**Timestamp:** 2027-01-02T05:27:25.388Z
 **URL:** [https://www.kvafjord.kommune.no/](https://www.kvafjord.kommune.no/)
 **Total Violations:** 2
 

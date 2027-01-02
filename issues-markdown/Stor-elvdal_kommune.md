@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stor-elvdal kommune
 
-**Timestamp:** 2027-01-01T20:23:45.682Z
+**Timestamp:** 2027-01-02T05:43:18.385Z
 **URL:** [https://www.stor-elvdal.kommune.no/](https://www.stor-elvdal.kommune.no/)
 **Total Violations:** 8
 
@@ -144,10 +144,10 @@
 - `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(3) > .sc-92d550d1-1.kIMNTn`
 - `div[data-id="widget-59"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-92d550d1-0.cvszcc:nth-child(3) > .sc-92d550d1-2.dSiEdz > img[loading="lazy"][width="400"][height="250"]`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .sc-7a6549a8-0`
-- `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eSaJHT.sc-7008ad0c-2[scale="1"]:nth-child(1) > .cm-visually-hidden`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .esmnbR > .cm-visually-hidden`
-- `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eSaJHT.sc-7008ad0c-2[scale="1"]:nth-child(3) > .cm-visually-hidden`
+- `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eSaJHT > .cm-visually-hidden`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .eEhJKC > .cm-visually-hidden`
+- `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB.sc-7008ad0c-2[scale="0.5"]:nth-child(4) > .cm-visually-hidden`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB.sc-7008ad0c-2[scale="0.5"]:nth-child(5) > .cm-visually-hidden`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB.sc-7008ad0c-2[scale="0.5"]:nth-child(6) > .cm-visually-hidden`
 - `div[data-id="widget-60"] > .client-content-widget--simple-codeblock.client-content-widget > iframe, .fHSBaB.sc-7008ad0c-2[scale="0.5"]:nth-child(7) > .cm-visually-hidden`

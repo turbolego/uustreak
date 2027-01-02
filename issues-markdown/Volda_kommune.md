@@ -1,6 +1,6 @@
 # WCAG Violations Report for Volda kommune
 
-**Timestamp:** 2027-01-01T20:31:33.713Z
+**Timestamp:** 2027-01-02T05:50:45.680Z
 **URL:** [https://www.volda.kommune.no/](https://www.volda.kommune.no/)
 **Total Violations:** 4
 

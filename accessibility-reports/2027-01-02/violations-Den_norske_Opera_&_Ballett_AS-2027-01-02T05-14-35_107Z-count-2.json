@@ -1,0 +1,95 @@
+{
+  "project": "Den norske Opera & Ballett AS",
+  "timestamp": "2027-01-02T05:14:35.107Z",
+  "url": "https://www.operaen.no/",
+  "total_violations": 2,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "link-in-text-block",
+      "impact": "serious",
+      "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+      "help": "Links must be distinguishable without relying on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2a",
+        "wcag141",
+        "TTv5",
+        "TT13.a",
+        "EN-301-549",
+        "EN-9.1.4.1",
+        "RGAAv4",
+        "RGAA-10.6.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<a id=\"cookiescript_readmore\" data-cs-i18n-text=\"{\"no\":\"Les mer\",\"en\":\"Read more\"}\" data-cs-i18n-url=\"{\"no\":\"\\/personvern\",\"en\":\"\\/en\\/artikler\\/personvern\"}\" target=\"_blank\" aria-label=\"Les mer, opens a new window\" href=\"/personvern\">",
+          "target": [
+            "#cookiescript_readmore"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 1.09:1 with the surrounding text. (Minimum contrast is 3:1, link text: #333333, surrounding text: #2d2d2d)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+        }
+      ]
+    },
+    {
+      "id": "tabindex",
+      "impact": "serious",
+      "description": "Ensure tabindex attribute values are not greater than 0",
+      "help": "Elements should not have tabindex greater than zero",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice"
+      ],
+      "violation_count": 6,
+      "nodes": [
+        {
+          "html": "<a href=\"#content\" id=\"skipToMainContent\" tabindex=\"1\">Hopp til hovedinnhold</a>",
+          "target": [
+            "#skipToMainContent"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+        },
+        {
+          "html": "<a class=\"logo animateDown\" href=\"/\" tabindex=\"1\" aria-label=\"Gå til forsiden\">",
+          "target": [
+            ".logo"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+        },
+        {
+          "html": "<a class=\"myPageLink\" href=\"https://billett.operaen.no/nb/login/\" tabindex=\"1\" aria-label=\"Gå til Min side\">\n            <span id=\"profileName\"></span>\n            <img src=\"/Images/Icons/MyPage.svg\" alt=\"Min side\">\n        </a>",
+          "target": [
+            ".myPageLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+        },
+        {
+          "html": "<a class=\"basketLink\" href=\"https://billett.operaen.no/nb/buyingflow/order/\" id=\"basketLink\" tabindex=\"1\" aria-label=\"Gå til Handlekurv\">\n            <img src=\"/Images/Icons/ShoppingBasket.svg\" alt=\"Handlekurv\">\n            <span id=\"basketSizeIndicator\"></span>\n        </a>",
+          "target": [
+            "#basketLink"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+        },
+        {
+          "html": "<button class=\"openSearchIcon button--noDefaultStyles\" type=\"button\" aria-label=\"Åpne søk\" tabindex=\"1\">",
+          "target": [
+            ".openSearchIcon"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+        },
+        {
+          "html": "<button aria-label=\"Veksle visning av hovedmeny\" class=\"button-icon hamburgerIcon hamburger hamburger--spring\" aria-expanded=\"false\" type=\"button\" tabindex=\"1\">\n            <span class=\"hamburger-box\">\n                <span class=\"hamburger-inner\"></span>\n            </span>\n        </button>",
+          "target": [
+            ".button-icon"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+        }
+      ]
+    }
+  ]
+}

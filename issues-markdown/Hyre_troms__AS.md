@@ -1,6 +1,6 @@
 # WCAG Violations Report for Hyre tromsø AS
 
-**Timestamp:** 2027-01-01T20:02:06.944Z
+**Timestamp:** 2027-01-02T05:25:21.863Z
 **URL:** [https://www.hyretromso.no/](https://www.hyretromso.no/)
 **Total Violations:** 1
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sykkylven kommune
 
-**Timestamp:** 2027-01-01T20:25:48.198Z
+**Timestamp:** 2027-01-02T05:45:04.167Z
 **URL:** [https://www.sykkylven.com/](https://www.sykkylven.com/)
 **Total Violations:** 2
 

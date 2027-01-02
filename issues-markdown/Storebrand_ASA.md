@@ -1,6 +1,6 @@
 # WCAG Violations Report for Storebrand ASA
 
-**Timestamp:** 2027-01-01T20:26:05.535Z
+**Timestamp:** 2027-01-02T05:46:04.117Z
 **URL:** [https://www.storebrand.no/](https://www.storebrand.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dagsavisen AS
 
-**Timestamp:** 2027-01-01T19:50:53.493Z
+**Timestamp:** 2027-01-02T05:13:33.689Z
 **URL:** [https://www.dagsavisen.no/](https://www.dagsavisen.no/)
 **Total Violations:** 7
 
@@ -87,6 +87,8 @@
 
 - `h1`
 - `.placement-top > .google-ad.display-label.large-abs-12 > .ad-label`
+- `#notice-10706268 > .content > h2`
+- `#notice-10706268 > .content > .meta`
 - `div[title="2026 ble tidenes bilår"] > h2`
 - `div[title="2026 ble tidenes bilår"] > .meta`
 - `#notice-10706226 > .content > h2`
@@ -125,8 +127,6 @@
 - `time[datetime="2026-12-31T11:33:01.000Z"]`
 - `div[title="Trump vurderer nye Iran-angrep"] > h2`
 - `time[datetime="2026-12-31T11:27:04.000Z"]`
-- `div[title="Minst 65 omkom i snøskred"] > h2`
-- `time[datetime="2026-12-31T11:21:54.000Z"]`
 - `.row.large-12.small-12:nth-child(2)`
 - `.row.large-12.small-12:nth-child(3)`
 - `.row.large-12.small-12:nth-child(4)`

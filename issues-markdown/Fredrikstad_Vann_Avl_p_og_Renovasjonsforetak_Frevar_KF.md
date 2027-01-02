@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fredrikstad Vann Avløp og Renovasjonsforetak Frevar KF
 
-**Timestamp:** 2027-01-01T19:57:57.887Z
+**Timestamp:** 2027-01-02T05:18:44.009Z
 **URL:** [https://frevar.no/](https://frevar.no/)
 **Total Violations:** 7
 
@@ -17,7 +17,7 @@
 #### Affected Elements:
 
 - `.closed-day:nth-child(4) > .day-time`
-- `.day-time > strong`
+- `.closed-day:nth-child(5) > .day-time`
 - `.closed-day:nth-child(7) > .day-time`
 
 ### Heading levels should only increase by one
@@ -30,7 +30,7 @@
 
 #### Affected Elements:
 
-- `#text-3055367460 > h4`
+- `#text-393910020 > h4`
 - `li > h3`
 - `.post-item.col:nth-child(1) > .col-inner > .plain > .box.box-normal.box-text-bottom > .box-text.text-left > .box-text-inner.blog-post-inner > h5`
 
@@ -80,8 +80,8 @@
 
 #### Affected Elements:
 
-- `#image_1813590631 > a[rel="noopener noreferrer"][target="_blank"]`
-- `#image_587800121 > a[rel="noopener noreferrer"][target="_blank"]`
+- `#image_760614075 > a[rel="noopener noreferrer"][target="_blank"]`
+- `#image_223673016 > a[rel="noopener noreferrer"][target="_blank"]`
 
 ### All page content should be contained by landmarks
 

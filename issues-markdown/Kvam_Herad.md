@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kvam Herad
 
-**Timestamp:** 2027-01-01T20:05:58.095Z
+**Timestamp:** 2027-01-02T05:29:26.529Z
 **URL:** [https://transponder.no/](https://transponder.no/)
 **Total Violations:** 1
 

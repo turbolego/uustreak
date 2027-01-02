@@ -1,6 +1,6 @@
 # WCAG Violations Report for Kulturfabrikken sortland KF
 
-**Timestamp:** 2027-01-01T20:05:45.861Z
+**Timestamp:** 2027-01-02T05:28:22.282Z
 **URL:** [https://kulturfabrikkensortland.no/](https://kulturfabrikkensortland.no/)
 **Total Violations:** 5
 

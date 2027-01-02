@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nedre Romerike brann- og redningsvesen IKS
 
-**Timestamp:** 2027-01-01T20:09:51.211Z
+**Timestamp:** 2027-01-02T05:33:06.161Z
 **URL:** [https://nrbr.no/](https://nrbr.no/)
 **Total Violations:** 2
 

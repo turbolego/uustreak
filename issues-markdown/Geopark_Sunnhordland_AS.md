@@ -1,10 +1,24 @@
 # WCAG Violations Report for Geopark Sunnhordland AS
 
-**Timestamp:** 2027-01-01T19:58:49.467Z
+**Timestamp:** 2027-01-02T05:19:37.154Z
 **URL:** [https://www.geoparksunnhordland.no/](https://www.geoparksunnhordland.no/)
-**Total Violations:** 3
+**Total Violations:** 4
 
 ## Violation Details
+
+### Elements must meet minimum color contrast ratio thresholds
+
+- **Impact:** serious
+- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
+- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
+- **Count:** 3
+
+#### Affected Elements:
+
+- `.cky-btn-customize`
+- `button[data-cky-tag="reject-button"]`
+- `button[data-cky-tag="accept-button"]`
 
 ### Heading levels should only increase by one
 
@@ -12,10 +26,11 @@
 - **Description:** Ensure the order of headings is semantically correct
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright
 - **Tags:** cat.semantics, best-practice
-- **Count:** 2
+- **Count:** 3
 
 #### Affected Elements:
 
+- `.et_pb_toggle_title`
 - `.et_pb_text_0_tb_footer > .et_pb_text_inner > h6`
 - `.et_pb_text_1_tb_footer > .et_pb_text_inner > h6:nth-child(2)`
 
@@ -51,7 +66,7 @@
 
 - `.et_pb_toggle_title`
 - `.et_pb_text_1`
+- `.et_pb_video_slider_item_0`
 - `.swiper-wrapper`
 - `.et_pb_section_4`
 - `.et_pb_row_5`
-- `.gm-style > div:nth-child(1) > div:nth-child(1)`

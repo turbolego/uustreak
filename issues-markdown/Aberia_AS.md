@@ -1,6 +1,6 @@
 # WCAG Violations Report for Aberia AS
 
-**Timestamp:** 2027-01-01T19:43:32.829Z
+**Timestamp:** 2027-01-02T05:06:39.440Z
 **URL:** [https://www.aberia.no/](https://www.aberia.no/)
 **Total Violations:** 6
 
@@ -16,8 +16,8 @@
 
 #### Affected Elements:
 
-- `#col-1299959127 > .dark.col-inner > p`
-- `#col-1156523525 > .dark.col-inner > p`
+- `#col-1329514408 > .dark.col-inner > p`
+- `#col-807364186 > .dark.col-inner > p`
 
 ### Main landmark should not be contained in another landmark
 

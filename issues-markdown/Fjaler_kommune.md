@@ -1,6 +1,6 @@
 # WCAG Violations Report for Fjaler kommune
 
-**Timestamp:** 2027-01-01T19:55:51.221Z
+**Timestamp:** 2027-01-02T05:19:00.215Z
 **URL:** [https://www.fjaler.kommune.no/](https://www.fjaler.kommune.no/)
 **Total Violations:** 1
 

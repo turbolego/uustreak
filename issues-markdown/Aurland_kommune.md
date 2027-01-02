@@ -1,6 +1,6 @@
 # WCAG Violations Report for Aurland kommune
 
-**Timestamp:** 2027-01-01T19:47:40.127Z
+**Timestamp:** 2027-01-02T05:11:03.639Z
 **URL:** [https://aurland.kommune.no/](https://aurland.kommune.no/)
 **Total Violations:** 1
 

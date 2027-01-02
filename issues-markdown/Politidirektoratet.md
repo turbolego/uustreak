@@ -1,6 +1,6 @@
 # WCAG Violations Report for Politidirektoratet
 
-**Timestamp:** 2027-01-01T20:16:14.548Z
+**Timestamp:** 2027-01-02T05:36:14.082Z
 **URL:** [https://www.statensbarnehus.no/](https://www.statensbarnehus.no/)
 **Total Violations:** 2
 

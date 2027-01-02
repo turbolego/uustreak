@@ -1,6 +1,6 @@
 # WCAG Violations Report for Siva - selskapet for industrivekst SF
 
-**Timestamp:** 2027-01-01T20:21:41.723Z
+**Timestamp:** 2027-01-02T05:42:04.394Z
 **URL:** [https://siva.no/](https://siva.no/)
 **Total Violations:** 5
 

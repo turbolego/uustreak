@@ -1,6 +1,6 @@
 # WCAG Violations Report for Indre Fosen kommune
 
-**Timestamp:** 2027-01-01T20:02:18.751Z
+**Timestamp:** 2027-01-02T05:24:45.062Z
 **URL:** [https://www.indrefosen.kommune.no/](https://www.indrefosen.kommune.no/)
 **Total Violations:** 2
 

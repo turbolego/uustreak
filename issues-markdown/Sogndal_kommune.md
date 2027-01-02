@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sogndal kommune
 
-**Timestamp:** 2027-01-01T20:19:02.102Z
+**Timestamp:** 2027-01-02T05:41:53.579Z
 **URL:** [https://www.sogndal.kommune.no/](https://www.sogndal.kommune.no/)
 **Total Violations:** 1
 

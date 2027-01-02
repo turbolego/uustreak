@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergensavisen AS
 
-**Timestamp:** 2027-01-01T19:49:48.835Z
+**Timestamp:** 2027-01-02T05:10:48.354Z
 **URL:** [https://www.ba.no/](https://www.ba.no/)
 **Total Violations:** 5
 
@@ -45,11 +45,11 @@
 - `#eaframe, #brokerimage-container-11446304 > .brokerimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11446304 > .brokerinfo-container > .brokerlogo`
 - `#eaframe, .ad-container.swiper-slide:nth-child(2) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11446305 > .brokerimage[loading="lazy"]`
-- `#eaframe, #brokerimage-container-11446305 > .brokerinfo-container > .brokerlogo`
-- `#eaframe, .ad-container.swiper-slide:nth-child(3) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11446306 > .brokerimage[loading="lazy"]`
 - `#eaframe, #brokerimage-container-11446306 > .brokerinfo-container > .brokerlogo`
+- `#eaframe, .ad-container.swiper-slide:nth-child(3) > .shoutimage-container > .property-image-container > .shoutimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11446305 > .brokerimage[loading="lazy"]`
+- `#eaframe, #brokerimage-container-11446305 > .brokerinfo-container > .brokerlogo`
 
 ### Elements marked as presentational should be consistently ignored
 

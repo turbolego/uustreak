@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ukm norge trøndelag FKF
 
-**Timestamp:** 2027-01-01T20:29:57.923Z
+**Timestamp:** 2027-01-02T05:50:03.051Z
 **URL:** [https://www.ukm.no/](https://www.ukm.no/)
 **Total Violations:** 2
 
@@ -35,16 +35,16 @@
 - `a[aria-label="UKM Oppdal 2027"]`
 - `a[aria-label="DX LAB - January Game Jam"]`
 - `a[aria-label="BOKN - KICK OFF 2027"]`
-- `a[aria-label="UKM Asker 2027"]`
+- `a[href$="2027-asker-asker"]`
 - `a:nth-child(21)`
 - `a[aria-label="UKM Nordhordland lokalfestival"]`
 - `a[aria-label="CREW - Tokke og Vinje"]`
 - `a[aria-label="Kvitsøy og Randaberg"]`
-- `a[aria-label="Juleverksted på klubben"]`
+- `.grayscale.block[aria-label="Juleverksted på klubben"]`
 - `.grayscale.block:nth-child(2)`
-- `a[aria-label="Lag din egen merch!"]`
-- `a[aria-label="Pepperkakeverksted"]`
-- `a[aria-label="Juleverksted på Ungdomshuset"]`
+- `.grayscale.block[aria-label="Lag din egen merch!"]`
+- `.grayscale.block[aria-label="Pepperkakeverksted"]`
+- `.grayscale.block[aria-label="Juleverksted på Ungdomshuset"]`
 - `.grayscale.block:nth-child(6)`
 
 ### Page should contain a level-one heading

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ålgård sokn
 
-**Timestamp:** 2027-01-01T19:45:44.351Z
+**Timestamp:** 2027-01-02T05:09:07.001Z
 **URL:** [https://algard.kirken.no/](https://algard.kirken.no/)
 **Total Violations:** 3
 

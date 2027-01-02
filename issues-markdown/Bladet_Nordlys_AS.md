@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bladet Nordlys AS
 
-**Timestamp:** 2027-01-01T19:49:12.200Z
+**Timestamp:** 2027-01-02T05:12:12.884Z
 **URL:** [https://www.nordlys.no/](https://www.nordlys.no/)
 **Total Violations:** 5
 

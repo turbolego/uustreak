@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ulstein kommune
 
-**Timestamp:** 2027-01-01T20:26:56.528Z
+**Timestamp:** 2027-01-02T05:49:35.561Z
 **URL:** [https://www.ulstein.kommune.no/](https://www.ulstein.kommune.no/)
 **Total Violations:** 5
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Gausdal kommune
 
-**Timestamp:** 2027-01-01T19:58:10.796Z
+**Timestamp:** 2027-01-02T05:20:48.984Z
 **URL:** [https://gausdal.kommune.no/](https://gausdal.kommune.no/)
 **Total Violations:** 1
 

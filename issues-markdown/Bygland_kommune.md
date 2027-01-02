@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bygland kommune
 
-**Timestamp:** 2027-01-01T19:50:31.591Z
+**Timestamp:** 2027-01-02T05:13:54.096Z
 **URL:** [https://www.bygland.kommune.no/](https://www.bygland.kommune.no/)
 **Total Violations:** 2
 

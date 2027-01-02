@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lierne nasjonalparksenter IKS
 
-**Timestamp:** 2027-01-01T20:07:27.406Z
+**Timestamp:** 2027-01-02T05:28:10.689Z
 **URL:** [https://nasjonalparken.no/](https://nasjonalparken.no/)
 **Total Violations:** 13
 
@@ -52,12 +52,12 @@
 
 #### Affected Elements:
 
-- `ul[data-accordion="mxzlr0-accordion"]`
-- `ul[data-accordion="vhipdc-accordion"]`
-- `ul[data-accordion="evl93h-accordion"]`
-- `ul[data-accordion="2s41aj-accordion"]`
-- `ul[data-accordion="03zxiy-accordion"]`
-- `ul[data-accordion="gcq2zk-accordion"]`
+- `ul[data-accordion="22aezb-accordion"]`
+- `ul[data-accordion="i3vtpa-accordion"]`
+- `ul[data-accordion="ddashh-accordion"]`
+- `ul[data-accordion="wgswst-accordion"]`
+- `ul[data-accordion="6ojpf5-accordion"]`
+- `ul[data-accordion="qg4qkt-accordion"]`
 
 ### Certain ARIA roles must be contained by particular parents
 
@@ -69,12 +69,12 @@
 
 #### Affected Elements:
 
-- `#tfkbl7-accordion-label`
-- `#nq9x4p-accordion-label`
-- `#wodwjd-accordion-label`
-- `#eft9iw-accordion-label`
-- `#\36 dncmf-accordion-label`
-- `#\34 r635a-accordion-label`
+- `#yd5ga1-accordion-label`
+- `#m8wvp1-accordion-label`
+- `#zwuwlg-accordion-label`
+- `#fdnxnp-accordion-label`
+- `#py5f5y-accordion-label`
+- `#vyxgh1-accordion-label`
 
 ### Buttons must have discernible text
 
@@ -160,12 +160,12 @@
 
 #### Affected Elements:
 
-- `ul[data-accordion="mxzlr0-accordion"] > .accordion-item[data-accordion-item=""]`
-- `ul[data-accordion="vhipdc-accordion"] > .accordion-item[data-accordion-item=""]`
-- `ul[data-accordion="evl93h-accordion"] > .accordion-item[data-accordion-item=""]`
-- `ul[data-accordion="2s41aj-accordion"] > .accordion-item[data-accordion-item=""]`
-- `ul[data-accordion="03zxiy-accordion"] > .accordion-item[data-accordion-item=""]`
-- `ul[data-accordion="gcq2zk-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="22aezb-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="i3vtpa-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="ddashh-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="wgswst-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="6ojpf5-accordion"] > .accordion-item[data-accordion-item=""]`
+- `ul[data-accordion="qg4qkt-accordion"] > .accordion-item[data-accordion-item=""]`
 
 ### All page content should be contained by landmarks
 
@@ -182,8 +182,8 @@
 - `.intro-text`
 - `#post-6604 > .entry-content`
 - `.more-posts`
-- `div[data-equalizer="ijp7b6-equalizer"]`
-- `div[data-equalizer="mkbur1-equalizer"]`
+- `div[data-equalizer="uxh7xj-equalizer"]`
+- `div[data-equalizer="uh18jn-equalizer"]`
 - `a[title="Les mer 'Naturopplevelser'"] > .page_row_image.large-6[data-equalizer-watch=""]`
 - `a[title="Les mer 'Naturopplevelser'"] > .page_row_content.large-6[data-equalizer-watch=""] > .entry-title`
 - `a[title="Les mer 'Naturopplevelser'"] > .page_row_content.large-6[data-equalizer-watch=""] > .entry-content > p:nth-child(1)`
@@ -191,12 +191,12 @@
 - `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoVideoTitleContainer`
 - `iframe[title="Vinteropplevelser i Lierne"], .ytmVideoInfoOverlay`
 - `iframe[title="Vinteropplevelser i Lierne"], .quick-actions-wrapper`
-- `div[data-equalizer="ov3lx9-equalizer"]`
+- `div[data-equalizer="bvq6l2-equalizer"]`
 - `.facts > h3`
-- `#tfkbl7-accordion-label`
-- `#nq9x4p-accordion-label`
-- `#wodwjd-accordion-label`
-- `#eft9iw-accordion-label`
-- `#\36 dncmf-accordion-label`
-- `#\34 r635a-accordion-label`
+- `#yd5ga1-accordion-label`
+- `#m8wvp1-accordion-label`
+- `#zwuwlg-accordion-label`
+- `#fdnxnp-accordion-label`
+- `#py5f5y-accordion-label`
+- `#vyxgh1-accordion-label`
 - `.information`

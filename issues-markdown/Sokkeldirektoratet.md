@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sokkeldirektoratet
 
-**Timestamp:** 2027-01-01T20:20:02.912Z
+**Timestamp:** 2027-01-02T05:41:41.223Z
 **URL:** [https://www.sodir.no/](https://www.sodir.no/)
 **Total Violations:** 4
 
@@ -47,9 +47,9 @@
 #### Affected Elements:
 
 - `h1`
-- `#chart-container-zing-oil-b68e0497-3f74-482a-b0e3-896fb0fe011b-text-ruler`
-- `#chart-container-zing-liquid-eef934dd-251a-404e-bde8-649c14917058-text-ruler`
-- `#chart-container-zing-gas-bc3e46c9-64a2-4a62-9c07-77750ee27343-text-ruler`
+- `#chart-container-zing-oil-795bed0a-7acc-48ae-893f-a7feea0778db-text-ruler`
+- `#chart-container-zing-liquid-e3baa638-d878-4a08-be72-9675983f0f70-text-ruler`
+- `#chart-container-zing-gas-8a534400-2b15-4807-ae39-b77fbd8a6245-text-ruler`
 - `.cookie-consent-modal-header > h2`
 - `.cookie-consent-language-switcher`
 - `.cookie-consent-modal-description`

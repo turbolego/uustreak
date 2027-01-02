@@ -1,6 +1,6 @@
 # WCAG Violations Report for KappAhl AS
 
-**Timestamp:** 2027-01-01T20:03:45.074Z
+**Timestamp:** 2027-01-02T05:27:08.386Z
 **URL:** [https://www.kappahl.com/nb-no](https://www.kappahl.com/nb-no)
 **Total Violations:** 2
 

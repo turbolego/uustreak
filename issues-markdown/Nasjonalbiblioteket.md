@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nasjonalbiblioteket
 
-**Timestamp:** 2027-01-01T20:12:38.313Z
+**Timestamp:** 2027-01-02T05:33:35.366Z
 **URL:** [https://www.nb.no/](https://www.nb.no/)
 **Total Violations:** 3
 
@@ -12,11 +12,12 @@
 - **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
 
 - `a[rel="home"]`
+- `.nb-hero-carousel__next`
 
 ### Links must have discernible text
 
@@ -28,7 +29,7 @@
 
 #### Affected Elements:
 
-- `.swiper-slide:nth-child(2) > a`
+- `.swiper-slide-next.swiper-slide[aria-label="2 / 4"] > a`
 
 ### All page content should be contained by landmarks
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Folkehelseinstituttet
 
-**Timestamp:** 2027-01-01T19:57:14.796Z
+**Timestamp:** 2027-01-02T05:18:03.529Z
 **URL:** [https://www.fhi.no/](https://www.fhi.no/)
 **Total Violations:** 3
 

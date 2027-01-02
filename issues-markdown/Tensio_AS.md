@@ -1,6 +1,6 @@
 # WCAG Violations Report for Tensio AS
 
-**Timestamp:** 2027-01-01T20:28:32.975Z
+**Timestamp:** 2027-01-02T05:48:33.883Z
 **URL:** [https://www.tensio.no/](https://www.tensio.no/)
 **Total Violations:** 1
 
@@ -12,8 +12,9 @@
 - **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
 
 - `.IconActionButton-module-scss-module___HdtCq__ghost`
+- `mon-cb-main,mon-cb-home,mon-cb-button:nth-child(1),button[aria-label="Godta kun nødvendige"]`

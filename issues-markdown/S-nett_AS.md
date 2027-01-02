@@ -1,6 +1,6 @@
 # WCAG Violations Report for S-nett AS
 
-**Timestamp:** 2027-01-01T20:20:30.019Z
+**Timestamp:** 2027-01-02T05:40:58.124Z
 **URL:** [https://snett.no/](https://snett.no/)
 **Total Violations:** 2
 

@@ -1,0 +1,51 @@
+{
+  "project": "Kvam Herad",
+  "timestamp": "2027-01-02T05:29:26.529Z",
+  "url": "https://transponder.no/",
+  "total_violations": 1,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<a class=\"sqs-block-image-link js-content-mode-element content-fit\" data-sqsp-image-block-link=\"\" href=\"https://apps.apple.com/no/app/transponder-ansatt/id6449430626\">",
+          "target": [
+            "#block-yui_3_17_2_1_1798826246502_1140 > .sqs-block-content > .image-component-container-fit.fluid-image-component-root[data-is-image-stretched=\"false\"] > .fluid-image-animation-wrapper.sqs-image.sqs-block-alignment-wrapper > .fluid-image-container.sqs-image-content.js-image-container > .js-content-mode-element-wrapper.js-content-mode-element-system_desktop > .sqs-block-image-link.content-fit[data-sqsp-image-block-link=\"\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a class=\"sqs-block-image-link js-content-mode-element content-fit\" data-sqsp-image-block-link=\"\" href=\"https://play.google.com/store/apps/details?id=no.transponder.employeeapp&hl=en\">",
+          "target": [
+            "div[data-component-id=\"251749cc184a1dcf57c6\"] > .fluid-image-animation-wrapper.sqs-image.sqs-block-alignment-wrapper > .fluid-image-container.sqs-image-content.js-image-container > .js-content-mode-element-wrapper.js-content-mode-element-system_desktop > .sqs-block-image-link.content-fit[data-sqsp-image-block-link=\"\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    }
+  ]
+}

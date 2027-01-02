@@ -1,6 +1,6 @@
 # WCAG Violations Report for Sjukehusapoteka Vest HF
 
-**Timestamp:** 2027-01-01T20:19:57.701Z
+**Timestamp:** 2027-01-02T05:39:43.435Z
 **URL:** [https://www.sjukehusapoteka-vest.no/](https://www.sjukehusapoteka-vest.no/)
 **Total Violations:** 1
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Rælingen kommune
 
-**Timestamp:** 2027-01-01T20:18:25.754Z
+**Timestamp:** 2027-01-02T05:39:05.101Z
 **URL:** [https://www.ralingen.kommune.no/](https://www.ralingen.kommune.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Buskerud fylkeskommune
 
-**Timestamp:** 2027-01-01T19:50:00.375Z
+**Timestamp:** 2027-01-02T05:13:07.766Z
 **URL:** [https://bfk.no/](https://bfk.no/)
 **Total Violations:** 1
 

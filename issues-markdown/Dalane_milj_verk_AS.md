@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dalane miljøverk AS
 
-**Timestamp:** 2027-01-01T19:51:39.000Z
+**Timestamp:** 2027-01-02T05:14:52.069Z
 **URL:** [https://www.dim.no/](https://www.dim.no/)
 **Total Violations:** 8
 

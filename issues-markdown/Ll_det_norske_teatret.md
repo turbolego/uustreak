@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ll det norske teatret
 
-**Timestamp:** 2027-01-01T20:07:24.714Z
+**Timestamp:** 2027-01-02T05:30:01.092Z
 **URL:** [https://www.detnorsketeatret.no/](https://www.detnorsketeatret.no/)
 **Total Violations:** 7
 

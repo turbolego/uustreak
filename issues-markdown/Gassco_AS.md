@@ -1,6 +1,6 @@
 # WCAG Violations Report for Gassco AS
 
-**Timestamp:** 2027-01-01T19:58:16.536Z
+**Timestamp:** 2027-01-02T05:19:53.346Z
 **URL:** [https://gassco.eu/](https://gassco.eu/)
 **Total Violations:** 2
 

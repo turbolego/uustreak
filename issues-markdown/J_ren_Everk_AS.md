@@ -1,10 +1,23 @@
 # WCAG Violations Report for Jæren Everk AS
 
-**Timestamp:** 2027-01-01T20:03:29.470Z
+**Timestamp:** 2027-01-02T05:24:52.889Z
 **URL:** [https://jev.no/](https://jev.no/)
-**Total Violations:** 2
+**Total Violations:** 3
 
 ## Violation Details
+
+### Elements must meet minimum color contrast ratio thresholds
+
+- **Impact:** serious
+- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
+- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
+- **Count:** 2
+
+#### Affected Elements:
+
+- `#cb-popup,.cb-tw-text-\[20px\]`
+- `#cb-popup,.cb-tw-mt-\[3px\]`
 
 ### Elements must have their visible text as part of their accessible name
 
@@ -12,7 +25,7 @@
 - **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
 - **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
-- **Count:** 9
+- **Count:** 10
 
 #### Affected Elements:
 
@@ -25,6 +38,7 @@
 - `.article-card._s6._l4:nth-child(2) > .article-card-in`
 - `.article-card._s6._l4:nth-child(3) > .article-card-in`
 - `._xl4.ql:nth-child(3) > a[target="_blank"]`
+- `#cb-popup,.cb-tw-h-\[75px\]`
 
 ### All page content should be contained by landmarks
 

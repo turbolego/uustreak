@@ -1,10 +1,22 @@
 # WCAG Violations Report for Nedre Romerike vann- og avløpsselskap IKS
 
-**Timestamp:** 2027-01-01T20:10:43.618Z
+**Timestamp:** 2027-01-02T05:32:54.123Z
 **URL:** [https://www.nrva.no/](https://www.nrva.no/)
-**Total Violations:** 1
+**Total Violations:** 2
 
 ## Violation Details
+
+### ARIA attributes must conform to valid values
+
+- **Impact:** critical
+- **Description:** Ensure all ARIA attributes have valid values
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=playwright
+- **Tags:** cat.aria, wcag2a, wcag412, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `.lg\:ml-lg`
 
 ### Images must have alternative text
 

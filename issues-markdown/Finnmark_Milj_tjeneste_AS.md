@@ -1,6 +1,6 @@
 # WCAG Violations Report for Finnmark Miljøtjeneste AS
 
-**Timestamp:** 2027-01-01T19:55:12.263Z
+**Timestamp:** 2027-01-02T05:17:45.066Z
 **URL:** [https://www.fimil.no/](https://www.fimil.no/)
 **Total Violations:** 6
 

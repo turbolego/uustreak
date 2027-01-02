@@ -1,6 +1,6 @@
 # WCAG Violations Report for Enida AS
 
-**Timestamp:** 2027-01-01T19:54:00.506Z
+**Timestamp:** 2027-01-02T05:17:12.195Z
 **URL:** [https://enida.no/](https://enida.no/)
 **Total Violations:** 4
 

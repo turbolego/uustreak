@@ -1,6 +1,6 @@
 # WCAG Violations Report for Deanu Gielda / Tana kommune
 
-**Timestamp:** 2027-01-01T19:52:09.931Z
+**Timestamp:** 2027-01-02T05:15:21.894Z
 **URL:** [https://www.tana.kommune.no/](https://www.tana.kommune.no/)
 **Total Violations:** 1
 

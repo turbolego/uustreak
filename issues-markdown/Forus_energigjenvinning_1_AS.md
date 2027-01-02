@@ -1,6 +1,6 @@
 # WCAG Violations Report for Forus energigjenvinning 1 AS
 
-**Timestamp:** 2027-01-01T19:57:45.475Z
+**Timestamp:** 2027-01-02T05:18:29.752Z
 **URL:** [https://www.forusenergi.no/](https://www.forusenergi.no/)
 **Total Violations:** 5
 

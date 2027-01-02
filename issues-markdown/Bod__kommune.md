@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bodø kommune
 
-**Timestamp:** 2027-01-01T19:49:40.187Z
+**Timestamp:** 2027-01-02T05:13:09.356Z
 **URL:** [https://bodo.kommune.no/](https://bodo.kommune.no/)
 **Total Violations:** 1
 

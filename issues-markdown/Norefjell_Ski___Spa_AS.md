@@ -1,6 +1,6 @@
 # WCAG Violations Report for Norefjell Ski & Spa AS
 
-**Timestamp:** 2027-01-01T20:12:39.230Z
+**Timestamp:** 2027-01-02T05:34:39.360Z
 **URL:** [https://www.norefjell.com/](https://www.norefjell.com/)
 **Total Violations:** 3
 
@@ -28,7 +28,7 @@
 
 #### Affected Elements:
 
-- `#mydfj33c9z5h01g9dr-contact\:email`
+- `#mydzluerew8kvpdkaff-contact\:email`
 
 ### Form elements must have labels
 
@@ -40,4 +40,4 @@
 
 #### Affected Elements:
 
-- `#mydfj33c9z5h01g9dr-contact\:email`
+- `#mydzluerew8kvpdkaff-contact\:email`

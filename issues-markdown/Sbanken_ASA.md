@@ -1,8 +1,8 @@
 # WCAG Violations Report for Sbanken ASA
 
-**Timestamp:** 2027-01-01T20:21:01.571Z
+**Timestamp:** 2027-01-02T05:41:24.814Z
 **URL:** [https://sbanken.no/](https://sbanken.no/)
-**Total Violations:** 1
+**Total Violations:** 2
 
 ## Violation Details
 
@@ -18,3 +18,15 @@
 
 - `.mt-large`
 - `a[aria-label="Gå til personvern"]`
+
+### All page content should be contained by landmarks
+
+- **Impact:** moderate
+- **Description:** Ensure all page content is contained by landmarks
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
+- **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `#skip-link`

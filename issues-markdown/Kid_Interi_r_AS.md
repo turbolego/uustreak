@@ -1,10 +1,22 @@
 # WCAG Violations Report for Kid Interiør AS
 
-**Timestamp:** 2027-01-01T20:04:03.271Z
+**Timestamp:** 2027-01-02T05:27:29.105Z
 **URL:** [https://www.kid.no/](https://www.kid.no/)
-**Total Violations:** 8
+**Total Violations:** 9
 
 ## Violation Details
+
+### Elements must meet minimum color contrast ratio thresholds
+
+- **Impact:** serious
+- **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
+- **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `.bo > div > .be.br.bm > .c0.c3.bk`
 
 ### Headings should not be empty
 
@@ -41,7 +53,7 @@
 
 #### Affected Elements:
 
-- `div:nth-child(3) > .ez.f0.f2 > .f6.b6.al > .f6.gu.gr > div > div > .ci.ch.eu > .gu.gs.gt > .gx.gy.gz`
+- `div:nth-child(3) > .ez.f0.f2 > .f6.b6.al > .f6.gu.gr > div > div > .ci.ch.eu > .gu.gs.gt > .gv.gx.gy`
 - `.lo`
 
 ### Elements must have their visible text as part of their accessible name

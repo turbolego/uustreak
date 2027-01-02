@@ -1,6 +1,6 @@
 # WCAG Violations Report for Lødingen kommune
 
-**Timestamp:** 2027-01-01T20:10:08.915Z
+**Timestamp:** 2027-01-02T05:29:03.648Z
 **URL:** [https://www.lodingen.kommune.no/](https://www.lodingen.kommune.no/)
 **Total Violations:** 2
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Travel Retail Norway AS
 
-**Timestamp:** 2027-01-01T20:25:27.256Z
+**Timestamp:** 2027-01-02T05:48:18.649Z
 **URL:** [https://www.tax-free.no/no/](https://www.tax-free.no/no/)
 **Total Violations:** 8
 
@@ -128,11 +128,12 @@
 - **Description:** Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=playwright
 - **Tags:** cat.keyboard, wcag2a, wcag412, TTv5, TT6.a, EN-301-549, EN-9.4.1.2, RGAAv4, RGAA-7.1.1
-- **Count:** 1
+- **Count:** 2
 
 #### Affected Elements:
 
-- `bam-playlist,bam-player[video-id="puv_wcjPeir9SacUpcig1WckEf"],.has-preview`
+- `bam-playlist,bam-player[video-id="puv_eHD8q3pySbLhMDaxyVDhyC"],.has-preview.wrapper[role="button"]`
+- `bam-playlist,bam-player[video-id="puv_wcjPeir9SacUpcig1WckEf"],.has-preview.wrapper[role="button"]`
 
 ### All page content should be contained by landmarks
 

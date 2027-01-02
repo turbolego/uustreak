@@ -1,6 +1,6 @@
 # WCAG Violations Report for Åsnes kommune
 
-**Timestamp:** 2027-01-01T19:46:44.632Z
+**Timestamp:** 2027-01-02T05:09:44.037Z
 **URL:** [https://www.asnes.kommune.no/](https://www.asnes.kommune.no/)
 **Total Violations:** 4
 

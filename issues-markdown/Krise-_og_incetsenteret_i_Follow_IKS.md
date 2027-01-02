@@ -1,6 +1,6 @@
 # WCAG Violations Report for Krise- og incetsenteret i Follow IKS
 
-**Timestamp:** 2027-01-01T20:05:06.980Z
+**Timestamp:** 2027-01-02T05:28:32.748Z
 **URL:** [https://www.kisif.no/](https://www.kisif.no/)
 **Total Violations:** 1
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Horisont miljøpark IKS
 
-**Timestamp:** 2027-01-01T20:01:20.511Z
+**Timestamp:** 2027-01-02T05:23:55.316Z
 **URL:** [https://www.hiks.no/](https://www.hiks.no/)
 **Total Violations:** 11
 
@@ -92,7 +92,7 @@
 
 #### Affected Elements:
 
-- `#searchBar_element_0fa383dc_2`
+- `#searchBar_element_f18ca969_2`
 - `#searchBar`
 
 ### Document should not have more than one banner landmark

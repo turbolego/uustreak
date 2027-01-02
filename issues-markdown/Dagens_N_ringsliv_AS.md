@@ -1,6 +1,6 @@
 # WCAG Violations Report for Dagens Næringsliv AS
 
-**Timestamp:** 2027-01-01T19:51:12.647Z
+**Timestamp:** 2027-01-02T05:14:13.627Z
 **URL:** [https://www.dn.no/](https://www.dn.no/)
 **Total Violations:** 9
 
@@ -12,11 +12,12 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 45
+- **Count:** 44
 
 #### Affected Elements:
 
-- `.investor-bar__item-difference-increased`
+- `.item-increased.item[data-v-71337a8f=""]:nth-child(2) > .item-difference-holder-increased.item-difference-holder[data-v-71337a8f=""] > .investor-bar__item-difference-increased.item-difference.item-percentage`
+- `.item-increased.item[data-v-71337a8f=""]:nth-child(5) > .item-difference-holder-increased.item-difference-holder[data-v-71337a8f=""] > .investor-bar__item-difference-increased.item-difference.item-percentage`
 - `a[data-id="2-1-2080252"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
 - `a[data-id="2-1-2080252"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
 - `a[data-id="2-1-2083961"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
@@ -34,11 +35,6 @@
 - `a[data-id="6-1-FLmFlxif"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
 - `a[data-id="2-1-2091801"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2091859"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="6-1-p7MIMxGa"] > article > .meta > span`
-- `a[data-id="2-1-2085563"] > article > .meta > span`
-- `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
-- `a[data-id="2-1-2090596"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `a[data-id="2-1-2092107"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2084359"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2076561"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
 - `a[data-id="2-1-2076561"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
@@ -46,14 +42,17 @@
 - `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(2) > article > .kicker > span`
 - `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(3) > article > .kicker > span`
 - `.dn-job-item[target="_blank"][rel="noopener"]:nth-child(4) > article > .kicker > span`
-- `a[data-id="2-1-2094429"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
-- `.dn-image-format-2x1 > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .meta > span`
+- `a[data-id="2-1-2090596"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `a[data-id="2-1-2092107"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2068113"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2080418"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
 - `a[data-id="2-1-2080418"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
 - `a[data-id="2-1-2092463"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2080244"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(1)`
 - `a[data-id="2-1-2080244"] > article[data-teaser_type="cpp-article-dn"] > .meta > span:nth-child(2)`
+- `a[data-id="2-1-2094429"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
+- `.dn-image-format-2x1 > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2092489"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2072283"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
 - `a[data-id="2-1-2091534"] > article[data-teaser_type="cpp-article-dn"] > .meta > span`
@@ -152,19 +151,21 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 109
+- **Count:** 97
 
 #### Affected Elements:
 
 - `a[href$="investor"][data-v-71337a8f=""] > span[data-v-71337a8f=""]`
-- `.item-increased.item[data-v-71337a8f=""]:nth-child(1)`
-- `.item-increased.item[data-v-71337a8f=""]:nth-child(2)`
+- `.item-decreased.item[data-v-71337a8f=""]:nth-child(1) > .item-holder[data-v-71337a8f=""]`
+- `.item-decreased.item[data-v-71337a8f=""]:nth-child(1) > .item-difference-holder-decreased.item-difference-holder[data-v-71337a8f=""] > .item-difference-decreased.item-difference.item-percentage`
+- `.item-increased.item[data-v-71337a8f=""]:nth-child(2) > .item-holder[data-v-71337a8f=""]`
+- `.item-increased.item[data-v-71337a8f=""]:nth-child(2) > .item-difference-holder-increased.item-difference-holder[data-v-71337a8f=""] > .investor-bar__item-difference-increased.item-difference.item-percentage`
 - `.item-decreased.item[data-v-71337a8f=""]:nth-child(3) > .item-holder[data-v-71337a8f=""]`
 - `.item-decreased.item[data-v-71337a8f=""]:nth-child(3) > .item-difference-holder-decreased.item-difference-holder[data-v-71337a8f=""] > .item-difference-decreased.item-difference.item-percentage`
 - `.item-decreased.item[data-v-71337a8f=""]:nth-child(4) > .item-holder[data-v-71337a8f=""]`
 - `.item-decreased.item[data-v-71337a8f=""]:nth-child(4) > .item-difference-holder-decreased.item-difference-holder[data-v-71337a8f=""] > .item-difference-decreased.item-difference.item-percentage`
 - `.item-increased.item[data-v-71337a8f=""]:nth-child(5) > .item-holder[data-v-71337a8f=""]`
-- `.investor-bar__item-difference-increased`
+- `.item-increased.item[data-v-71337a8f=""]:nth-child(5) > .item-difference-holder-increased.item-difference-holder[data-v-71337a8f=""] > .investor-bar__item-difference-increased.item-difference.item-percentage`
 - `a[data-id="2-1-2080252"]`
 - `a[data-id="2-1-2090301"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
 - `a[data-id="2-1-2090301"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
@@ -196,32 +197,12 @@
 - `a[data-id="6-1-FLmFlxif"] > article[data-teaser_type="cpp-video-common"] > .meta`
 - `a[data-id="6-1-FLmFlxif"] > article[data-teaser_type="cpp-video-common"] > .badge > span`
 - `.dn-group[allowads="false"][disallowadsbelow="false"]:nth-child(8) > .layout-b.dn-grid.dn-grid-layout`
+- `a[data-id="2-1-2091859"]`
 - `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
 - `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
 - `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
 - `a[data-id="2-1-2089728"] > article[data-teaser_type="cpp-article-dn"] > .meta`
 - `a[data-id="2-1-2094458"]`
-- `a[data-id="2-1-2091859"]`
-- `:root`
-- `a[data-id="6-1-p7MIMxGa"] > article > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="6-1-p7MIMxGa"] > article > .meta`
-- `a[data-id="6-1-p7MIMxGa"] > article > .badge > span`
-- `a[data-id="2-1-2091968"] > article > .dn-card_assets`
-- `a[data-id="2-1-2091968"] > article > .kicker > span:nth-child(2)`
-- `a[data-id="2-1-2091968"] > article > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="2-1-2091968"] > article > .meta`
-- `a[data-id="2-1-2089024"]`
-- `a[data-id="2-1-2094138"] > article > .dn-card_assets`
-- `a[data-id="2-1-2094138"] > article > .kicker > span:nth-child(2)`
-- `a[data-id="2-1-2094138"] > article > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="2-1-2094138"] > article > .meta`
-- `a[data-id="2-1-2085563"]`
-- `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
-- `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
-- `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .meta`
-- `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .badge > span`
-- `a[data-id="2-1-2090596"]`
-- `a[data-id="2-1-2092107"]`
 - `a[data-id="2-1-2085203"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
 - `a[data-id="2-1-2085203"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
 - `a[data-id="2-1-2085203"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
@@ -236,13 +217,19 @@
 - `a[href$="dnjobb.no/"] > span`
 - `.dn-job-button`
 - `.dn-job-carousel`
-- `.dn-edition-collection-top > .layout-bb.dn-grid.dn-grid-layout`
+- `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .dn-card_assets`
+- `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
+- `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .meta`
+- `a[data-id="6-1-SvYxhS0y"] > article[data-teaser_type="cpp-video-common"] > .badge > span`
+- `a[data-id="2-1-2090596"]`
+- `a[data-id="2-1-2092107"]`
 - `a[data-id="2-1-2094186"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`
 - `a[data-id="2-1-2094186"] > article[data-teaser_type="cpp-article-dn"] > .kicker > span:nth-child(2)`
 - `a[data-id="2-1-2094186"] > article[data-teaser_type="cpp-article-dn"] > .title.dn-headline--subhead[data-v-95b1487b=""]`
 - `a[data-id="2-1-2094186"] > article[data-teaser_type="cpp-article-dn"] > .meta`
 - `a[data-id="2-1-2068113"]`
 - `div[grouptype="Audience Engagement 2"]`
+- `.dn-edition-collection-top > .layout-bb.dn-grid.dn-grid-layout`
 - `a[data-id="2-1-2092489"]`
 - `a[data-id="2-1-2072283"]`
 - `a[data-id="2-1-2092055"] > article[data-teaser_type="cpp-article-dn"] > .dn-card_assets`

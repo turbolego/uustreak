@@ -1,6 +1,6 @@
 # WCAG Violations Report for Energidepartementet
 
-**Timestamp:** 2027-01-01T19:53:39.046Z
+**Timestamp:** 2027-01-02T05:16:18.774Z
 **URL:** [https://energidepartementet.no/](https://energidepartementet.no/)
 **Total Violations:** 2
 

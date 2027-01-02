@@ -1,6 +1,6 @@
 # WCAG Violations Report for Stormberg AS
 
-**Timestamp:** 2027-01-01T20:23:13.350Z
+**Timestamp:** 2027-01-02T05:44:48.014Z
 **URL:** [https://www.stormberg.com/no](https://www.stormberg.com/no)
 **Total Violations:** 7
 
@@ -25,52 +25,54 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 42
+- **Count:** 44
 
 #### Affected Elements:
 
 - `#menu-no\/salg`
 - `.h2.e0.e1 > div > div`
 - `.h4.am[href$="januarsalg"]`
-- `li:nth-child(1) > .ic.id[aria-label="Bris lettvekts turbukse"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `li:nth-child(1) > .ic.id[aria-label="Bris lettvekts turbukse"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `a[aria-label="Ute vinterdress"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `a[aria-label="Ute vinterdress"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `li:nth-child(3) > .ic.id[aria-label="Bris lettvekts turbukse"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `li:nth-child(3) > .ic.id[aria-label="Bris lettvekts turbukse"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `a[aria-label="Ute vinterdress m/korte ben"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `a[aria-label="Ute vinterdress m/korte ben"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `li:nth-child(5) > .ic.id[aria-label="Frogn vanntett boot"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `li:nth-child(5) > .ic.id[aria-label="Frogn vanntett boot"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `a[aria-label="Stride kort treningsjakke"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `a[aria-label="Stride kort treningsjakke"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `a[aria-label="Flexible Motion singlet"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `a[aria-label="Flexible Motion singlet"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `a[aria-label="Studio sports-topp"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `a[aria-label="Studio sports-topp"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `a[aria-label="Studio wide bukse"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `a[aria-label="Studio wide bukse"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `li:nth-child(3) > .ic.id[aria-label="Frogn vanntett boot"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `li:nth-child(3) > .ic.id[aria-label="Frogn vanntett boot"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `a[aria-label="Istind piggsko"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `a[aria-label="Istind piggsko"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `a[aria-label="Kaldnes vinterjakke"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `a[aria-label="Kaldnes vinterjakke"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `a[aria-label="Kaldnes kort vinterjakke"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `a[aria-label="Kaldnes kort vinterjakke"] > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .c0.c1.hz > div > .h3 > .jc.i0.bd`
-- `li:nth-child(1) > .ic.id[aria-label="Myken flanell pysjbukse"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `li:nth-child(2) > .ic.id[aria-label="Myken flanell pysjbukse"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `div:nth-child(10) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `a[aria-label="Lysglimt ullue m/ refleks"] > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
-- `div:nth-child(10) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie > .ih.bc.bd > .iv.im.y > .gz.iw.ix`
+- `a[aria-label="Ute vinterdress m/korte ben"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Ute vinterdress m/korte ben"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `a[aria-label="Ute vinterdress"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Ute vinterdress"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `li:nth-child(3) > .ic.id[aria-label="Bris lettvekts turbukse"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `li:nth-child(3) > .ic.id[aria-label="Bris lettvekts turbukse"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `li:nth-child(4) > .ic.id[aria-label="Bris lettvekts turbukse"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `li:nth-child(4) > .ic.id[aria-label="Bris lettvekts turbukse"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `a[aria-label="Hafjell vattert jakke"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Hafjell vattert jakke"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `a[aria-label="Stride kort treningsjakke"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Stride kort treningsjakke"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `a[aria-label="Flexible Motion singlet"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Flexible Motion singlet"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `a[aria-label="Studio sports-topp"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Studio sports-topp"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `a[aria-label="Studio wide bukse"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Studio wide bukse"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `li:nth-child(1) > .ic.id[aria-label="Frogn vanntett boot"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `li:nth-child(1) > .ic.id[aria-label="Frogn vanntett boot"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `a[aria-label="Istind piggsko"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Istind piggsko"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `li:nth-child(5) > .ic.id[aria-label="Frogn vanntett boot"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `li:nth-child(5) > .ic.id[aria-label="Frogn vanntett boot"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `a[aria-label="Kaldnes kort vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Kaldnes kort vinterjakke"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `a[aria-label="Kaldnes vinterjakke"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Kaldnes vinterjakke"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `a[aria-label="Skarvheim  sherpa fleecejakke"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `a[aria-label="Skarvheim  sherpa fleecejakke"] > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `li:nth-child(1) > .ic.id[aria-label="Myken flanell pysjbukse"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `div:nth-child(10) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `div:nth-child(10) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie > .ih.bc.bd > .io.im.y > .gz.iu.it`
+- `div:nth-child(10) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie > .c0.c1.hz > div > .h3 > .j9.i0.bd`
+- `li:nth-child(5) > .ic.id[aria-label="Myken flanell pysjbukse"] > .ih.bc.bd > .io.im.y > .gz.iu.it`
 
 ### Headings should not be empty
 
@@ -94,18 +96,18 @@
 
 #### Affected Elements:
 
-- `div:nth-child(1) > .aq.am.ap > .au.as[width="11"]`
-- `div:nth-child(2) > .aq.am.ap > .au.as[width="11"]`
-- `div:nth-child(3) > .aq.am.ap > .au.as[width="11"]`
+- `div:nth-child(1) > .aq.am.an > .au.as[width="11"]`
+- `div:nth-child(2) > .aq.am.an > .au.as[width="11"]`
+- `div:nth-child(3) > .aq.am.an > .au.as[width="11"]`
 - `.a6[href$="januarsalg"][data-scope-link="true"] > .hs.ht.hu > .hx.hw.au`
 - `.hs.ht.hu > .hx.a2.hw`
-- `a[href$="romjulskupp"] > .jm.ht.hu > .hx.a2.hw`
-- `.jl.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
-- `.jl.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
-- `.jl.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
-- `a[href$="prisras-sko"] > .jm.ht.hu > .hx.a2.hw`
-- `.jn.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
-- `.jn.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jm.ht.hu > .hx.a2.hw`
+- `a[href$="romjulskupp"] > .jv.ht.hu > .hx.a2.hw`
+- `.ju.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
+- `.ju.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
+- `.ju.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
+- `a[href$="prisras-sko"] > .jv.ht.hu > .hx.a2.hw`
+- `.jw.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
+- `.jw.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"] > .jv.ht.hu > .hx.a2.hw`
 
 ### Elements must have their visible text as part of their accessible name
 
@@ -118,31 +120,31 @@
 #### Affected Elements:
 
 - `button[title="Tom handlekurv"]`
-- `li:nth-child(1) > .ic.id[aria-label="Bris lettvekts turbukse"]`
+- `a[aria-label="Ute vinterdress m/korte ben"]`
 - `a[aria-label="Ute vinterdress"]`
 - `li:nth-child(3) > .ic.id[aria-label="Bris lettvekts turbukse"]`
-- `a[aria-label="Ute vinterdress m/korte ben"]`
-- `li:nth-child(5) > .ic.id[aria-label="Frogn vanntett boot"]`
+- `li:nth-child(4) > .ic.id[aria-label="Bris lettvekts turbukse"]`
+- `a[aria-label="Hafjell vattert jakke"]`
 - `div:nth-child(5) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie`
 - `a[aria-label="Stride kort treningsjakke"]`
 - `a[aria-label="Flexible Motion singlet"]`
 - `a[aria-label="Studio sports-topp"]`
 - `a[aria-label="Studio wide bukse"]`
+- `li:nth-child(1) > .ic.id[aria-label="Frogn vanntett boot"]`
 - `a[aria-label="Nordvik ull tøffel"]`
-- `div:nth-child(7) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie`
-- `li:nth-child(3) > .ic.id[aria-label="Frogn vanntett boot"]`
 - `a[aria-label="Istind piggsko"]`
-- `div:nth-child(7) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie`
+- `div:nth-child(7) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie`
+- `li:nth-child(5) > .ic.id[aria-label="Frogn vanntett boot"]`
 - `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(1) > .ic.id.ie`
 - `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie`
-- `a[aria-label="Kaldnes vinterjakke"]`
 - `a[aria-label="Kaldnes kort vinterjakke"]`
-- `div:nth-child(9) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie`
+- `a[aria-label="Kaldnes vinterjakke"]`
+- `a[aria-label="Skarvheim  sherpa fleecejakke"]`
 - `li:nth-child(1) > .ic.id[aria-label="Myken flanell pysjbukse"]`
-- `li:nth-child(2) > .ic.id[aria-label="Myken flanell pysjbukse"]`
-- `div:nth-child(10) > .i9.bl.bj > .ia.ib > li:nth-child(3) > .ic.id.ie`
-- `a[aria-label="Lysglimt ullue m/ refleks"]`
-- `div:nth-child(10) > .i9.bl.bj > .ia.ib > li:nth-child(5) > .ic.id.ie`
+- `div:nth-child(10) > .i9.bl.bj > .ia.ib > li:nth-child(2) > .ic.id.ie`
+- `a[aria-label="Kaldnes vattert parkas"]`
+- `div:nth-child(10) > .i9.bl.bj > .ia.ib > li:nth-child(4) > .ic.id.ie`
+- `li:nth-child(5) > .ic.id[aria-label="Myken flanell pysjbukse"]`
 
 ### Links must have discernible text
 
@@ -157,12 +159,12 @@
 - `.a6[href$="januarsalg"][data-scope-link="true"]`
 - `.hq.bv.ay > .a6[href$="zerra-trening"][data-scope-link="true"]`
 - `a[href$="romjulskupp"]`
-- `.jl.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-- `.jl.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-- `.jl.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.ju.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.ju.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.ju.be.fm:nth-child(4) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
 - `a[href$="prisras-sko"]`
-- `.jn.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
-- `.jn.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.jw.be.fm:nth-child(2) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
+- `.jw.be.fm:nth-child(3) > div > .bj.bk.ar > .hq.bv.ay > .a6[data-scope-link="true"]`
 
 ### All page content should be contained by landmarks
 

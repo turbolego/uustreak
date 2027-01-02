@@ -1,10 +1,22 @@
 # WCAG Violations Report for Bergen havn farvannsforvaltning IKS
 
-**Timestamp:** 2027-01-01T19:48:32.889Z
+**Timestamp:** 2027-01-02T05:11:51.041Z
 **URL:** [https://www.bergenhavn.no/](https://www.bergenhavn.no/)
-**Total Violations:** 1
+**Total Violations:** 3
 
 ## Violation Details
+
+### Landmarks should have a unique role or role/label/title (i.e. accessible name) combination
+
+- **Impact:** moderate
+- **Description:** Ensure landmarks are unique
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=playwright
+- **Tags:** cat.semantics, best-practice
+- **Count:** 1
+
+#### Affected Elements:
+
+- `#main`
 
 ### All page content should be contained by landmarks
 
@@ -17,3 +29,15 @@
 #### Affected Elements:
 
 - `.focus\:not-sr-only`
+
+### [role="img"] and [role="image"] elements must have alternative text
+
+- **Impact:** serious
+- **Description:** Ensure [role="img"] and [role="image"] elements have alternative text
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=playwright
+- **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
+- **Count:** 1
+
+#### Affected Elements:
+
+- `iframe[width="100%"], #plug-widget`

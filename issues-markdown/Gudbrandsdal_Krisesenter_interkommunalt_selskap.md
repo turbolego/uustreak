@@ -1,6 +1,6 @@
 # WCAG Violations Report for Gudbrandsdal Krisesenter interkommunalt selskap
 
-**Timestamp:** 2027-01-01T19:59:14.294Z
+**Timestamp:** 2027-01-02T05:20:04.068Z
 **URL:** [https://gudbrandsdal-krisesenter.no/](https://gudbrandsdal-krisesenter.no/)
 **Total Violations:** 6
 

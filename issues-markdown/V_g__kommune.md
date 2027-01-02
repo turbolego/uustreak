@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vågå kommune
 
-**Timestamp:** 2027-01-01T20:27:55.700Z
+**Timestamp:** 2027-01-02T05:50:32.275Z
 **URL:** [https://www.vagabib.no/nn](https://www.vagabib.no/nn)
 **Total Violations:** 1
 

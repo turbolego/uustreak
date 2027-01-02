@@ -1,6 +1,6 @@
 # WCAG Violations Report for Telemark fylkeskommune
 
-**Timestamp:** 2027-01-01T20:24:24.634Z
+**Timestamp:** 2027-01-02T05:47:20.849Z
 **URL:** [https://telemarkfylke.no/](https://telemarkfylke.no/)
 **Total Violations:** 4
 

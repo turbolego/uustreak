@@ -1,6 +1,6 @@
 # WCAG Violations Report for Folkehallene IKS
 
-**Timestamp:** 2027-01-01T19:56:32.406Z
+**Timestamp:** 2027-01-02T05:19:18.586Z
 **URL:** [https://folkehallene.no/](https://folkehallene.no/)
 **Total Violations:** 3
 

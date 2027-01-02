@@ -1,8 +1,8 @@
 # WCAG Violations Report for Finnmark Ressursselskap AS
 
-**Timestamp:** 2027-01-01T19:55:38.921Z
+**Timestamp:** 2027-01-02T05:18:43.757Z
 **URL:** [https://finnress.no/](https://finnress.no/)
-**Total Violations:** 3
+**Total Violations:** 4
 
 ## Violation Details
 
@@ -29,6 +29,18 @@
 #### Affected Elements:
 
 - `.e-loop-item-3041 > .elementor-element-912d1fa.news-card[data-id="912d1fa"] > .e-con-inner > .elementor-element-349d2c7.card-lower[data-id="349d2c7"] > .elementor-element-01401ad.elementor-widget-theme-post-title.elementor-page-title > .elementor-widget-container > h3`
+
+### Elements must have their visible text as part of their accessible name
+
+- **Impact:** serious
+- **Description:** Ensure that elements labelled through their content must have their visible text as part of their accessible name
+- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright
+- **Tags:** cat.semantics, wcag21a, wcag253, EN-301-549, EN-9.2.5.3, RGAAv4, RGAA-6.1.5
+- **Count:** 1
+
+#### Affected Elements:
+
+- `#chattrick-container,button`
 
 ### Links must have discernible text
 

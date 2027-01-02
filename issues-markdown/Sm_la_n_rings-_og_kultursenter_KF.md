@@ -1,6 +1,6 @@
 # WCAG Violations Report for Smøla nærings- og kultursenter KF
 
-**Timestamp:** 2027-01-01T20:22:25.434Z
+**Timestamp:** 2027-01-02T05:42:48.557Z
 **URL:** [https://www.smola.kommune.no/organisasjon/smola-narings-og-kultursenter-kf/](https://www.smola.kommune.no/organisasjon/smola-narings-og-kultursenter-kf/)
 **Total Violations:** 2
 

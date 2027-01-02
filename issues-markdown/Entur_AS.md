@@ -1,6 +1,6 @@
 # WCAG Violations Report for Entur AS
 
-**Timestamp:** 2027-01-01T19:55:06.410Z
+**Timestamp:** 2027-01-02T05:15:53.502Z
 **URL:** [https://entur.no/](https://entur.no/)
 **Total Violations:** 4
 

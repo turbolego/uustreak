@@ -1,6 +1,6 @@
 # WCAG Violations Report for Ung.no
 
-**Timestamp:** 2027-01-01T20:28:25.872Z
+**Timestamp:** 2027-01-02T05:47:31.986Z
 **URL:** [https://www.ung.no/](https://www.ung.no/)
 **Total Violations:** 1
 

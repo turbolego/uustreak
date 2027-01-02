@@ -1,6 +1,6 @@
 # WCAG Violations Report for Universitetssykehuset Nord-Norge HF
 
-**Timestamp:** 2027-01-01T20:30:48.088Z
+**Timestamp:** 2027-01-02T05:50:51.933Z
 **URL:** [https://www.unn.no/](https://www.unn.no/)
 **Total Violations:** 1
 

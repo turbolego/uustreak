@@ -1,6 +1,6 @@
 # WCAG Violations Report for Husbanken hjemmeside
 
-**Timestamp:** 2027-01-01T20:01:50.539Z
+**Timestamp:** 2027-01-02T05:24:21.778Z
 **URL:** [https://husbanken.no/person/](https://husbanken.no/person/)
 **Total Violations:** 1
 

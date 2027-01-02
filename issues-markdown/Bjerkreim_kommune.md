@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bjerkreim kommune
 
-**Timestamp:** 2027-01-01T19:48:32.508Z
+**Timestamp:** 2027-01-02T05:11:20.893Z
 **URL:** [https://www.bjerkreim.kommune.no/](https://www.bjerkreim.kommune.no/)
 **Total Violations:** 2
 

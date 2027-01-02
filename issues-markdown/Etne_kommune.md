@@ -1,6 +1,6 @@
 # WCAG Violations Report for Etne kommune
 
-**Timestamp:** 2027-01-01T19:54:39.103Z
+**Timestamp:** 2027-01-02T05:17:24.874Z
 **URL:** [https://www.etne.kommune.no/](https://www.etne.kommune.no/)
 **Total Violations:** 3
 

@@ -1,0 +1,259 @@
+{
+  "project": "Gudbrandsdal Krisesenter interkommunalt selskap",
+  "timestamp": "2027-01-02T05:20:04.068Z",
+  "url": "https://gudbrandsdal-krisesenter.no/",
+  "total_violations": 6,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "aria-allowed-role",
+      "impact": "minor",
+      "description": "Ensure role attribute has an appropriate value for the element",
+      "help": "ARIA role should be appropriate for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "violation_count": 4,
+      "nodes": [
+        {
+          "html": "<li class=\"hasChildren\" role=\"link\">",
+          "target": [
+            ".hasChildren[role=\"link\"]:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  ARIA role link is not allowed for given element"
+        },
+        {
+          "html": "<li class=\"hasChildren\" role=\"link\">",
+          "target": [
+            ".hasChildren[role=\"link\"]:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  ARIA role link is not allowed for given element"
+        },
+        {
+          "html": "<li class=\"hasChildren\" role=\"link\">",
+          "target": [
+            ".hasChildren[role=\"link\"]:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  ARIA role link is not allowed for given element"
+        },
+        {
+          "html": "<li class=\"hasChildren\" role=\"link\">",
+          "target": [
+            ".hasChildren[role=\"link\"]:nth-child(6)"
+          ],
+          "failureSummary": "Fix any of the following:\n  ARIA role link is not allowed for given element"
+        }
+      ]
+    },
+    {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "violation_count": 3,
+      "nodes": [
+        {
+          "html": "<div class=\"slide\" data-firstslide=\"true\" aria-hidden=\"true\" tabindex=\"-1\">",
+          "target": [
+            ".slide[data-firstslide=\"true\"][aria-hidden=\"true\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+        },
+        {
+          "html": "<div class=\"slide\" aria-hidden=\"true\" tabindex=\"-1\">",
+          "target": [
+            ".slide[aria-hidden=\"true\"]:nth-child(4)"
+          ],
+          "failureSummary": "Fix all of the following:\n  Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+        },
+        {
+          "html": "<div class=\"slide\" aria-hidden=\"true\" tabindex=\"-1\">",
+          "target": [
+            ".slide[aria-hidden=\"true\"]:nth-child(5)"
+          ],
+          "failureSummary": "Fix all of the following:\n  Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 8,
+      "nodes": [
+        {
+          "html": "<a href=\"tel:+4741481220\" data-track-event=\"click\" data-track-action=\"phone_link\">41 48 12 20</a>",
+          "target": [
+            "a[href=\"tel:+4741481220\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #7aa300, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://lovdata.no/dokument/NL/lov/2009-06-19-44\" target=\"_blank\" rel=\"noopener\" data-track-event=\"click\" data-track-action=\"link_clicked\">https://lovdata.no/dokument/NL/lov/2009-06-19-44</a>",
+          "target": [
+            ".bodytext:nth-child(5) > a[rel=\"noopener\"][data-track-action=\"link_clicked\"][target=\"_blank\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #7aa300, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://dinutvei.no/\" target=\"_blank\" rel=\"noopener\" data-track-event=\"click\" data-track-action=\"link_clicked\">https://dinutvei.no/</a>",
+          "target": [
+            "a[href$=\"dinutvei.no/\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #7aa300, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"/uploads/OmQv5rLW/rsmelding2024.pdf\" data-track-event=\"click\" data-track-action=\"file_download\">Årsmelding 2024</a>",
+          "target": [
+            ".bodytext:nth-child(7) > a[data-track-action=\"file_download\"][data-track-event=\"click\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #7aa300, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"/uploads/Xf3wE2uf/GDPR-hjemmesideon.docx\" data-track-event=\"click\" data-track-action=\"file_download\">Personvernerklæring&nbsp;</a>",
+          "target": [
+            "span:nth-child(2) > a[data-track-action=\"file_download\"][data-track-event=\"click\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #7aa300, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"/uploads/U8QgLZ9Y/Ukraina.pdf\" data-track-event=\"click\" data-track-action=\"file_download\">Україна&nbsp;&nbsp;</a>",
+          "target": [
+            "a[href$=\"Ukraina.pdf\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #7aa300, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<span style=\"font-size: 12px;\">Tilgjengelighetserklæring for nettsiden</span>",
+          "target": [
+            "h1 > a[data-track-action=\"link_clicked\"][data-track-event=\"click\"] > span"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #7aa300, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://hjemmesidehuset.no/\" target=\"_blank\" rel=\"noopener\" data-track-event=\"click\" data-track-action=\"link_clicked\">Hjemmesidehuset</a>",
+          "target": [
+            "a[href$=\"hjemmesidehuset.no/\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.74 (foreground color: #443adf, background color: #0a0a0a, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "description": "Ensure the order of headings is semantically correct",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<h5 class=\"bodytext\"><span style=\"font-weight: bold; font-family: 'Times New Roman';\"><a href=\"/uploads/U8QgLZ9Y/Ukraina.pdf\" data-track-event=\"click\" data-track-action=\"file_download\">Україна&nbsp;&nbsp;</a></span></h5>",
+          "target": [
+            "h5"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        },
+        {
+          "html": "<h3 class=\"companyname\"><span style=\"font-size: 14px;\">Gudbrandsdal Krisesenter IKS</span></h3>",
+          "target": [
+            "#m7514 > h3"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<img id=\"m2211\" class=\"module image\" src=\"/uploads/NoMZSOsy/320x0_320x0/1474968615760.png\" alt=\" \" data-author=\"[company_name]\" width=\"1200\" height=\"1200\" data-req=\"\" data-settings=\"enablehover=false,showelement=none,hovertransition=slowFadeIn\">",
+          "target": [
+            "#m2211"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element has an alt attribute containing only a space character, which is not ignored by all screen readers"
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "impact": "serious",
+      "description": "Ensure that lists are structured correctly",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=playwright",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<ul class=\"navContainer\">",
+          "target": [
+            ".navContainer"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: [role=link]"
+        }
+      ]
+    }
+  ]
+}

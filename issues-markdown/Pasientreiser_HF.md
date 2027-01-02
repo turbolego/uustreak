@@ -1,6 +1,6 @@
 # WCAG Violations Report for Pasientreiser HF
 
-**Timestamp:** 2027-01-01T20:14:41.962Z
+**Timestamp:** 2027-01-02T05:37:39.647Z
 **URL:** [https://www.pasientreiser.no/](https://www.pasientreiser.no/)
 **Total Violations:** 1
 

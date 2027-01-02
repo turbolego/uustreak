@@ -1,6 +1,6 @@
 # WCAG Violations Report for Holmestrand kommune
 
-**Timestamp:** 2027-01-01T20:01:19.256Z
+**Timestamp:** 2027-01-02T05:24:35.051Z
 **URL:** [https://holmestrand.kommune.no/](https://holmestrand.kommune.no/)
 **Total Violations:** 3
 

@@ -1,6 +1,6 @@
 # WCAG Violations Report for Færder nasjonalparksenter IKS
 
-**Timestamp:** 2027-01-01T19:54:53.924Z
+**Timestamp:** 2027-01-02T05:17:40.277Z
 **URL:** [https://ferdernasjonalpark.no/](https://ferdernasjonalpark.no/)
 **Total Violations:** 4
 
@@ -30,8 +30,8 @@
 
 #### Affected Elements:
 
-- `#gt-wrapper-43127015 > a[title="English"][data-gt-lang="en"][aria-label="English"]`
-- `#gt-wrapper-43127015 > .gt-current-lang[title="Norwegian"][data-gt-lang="no"]`
+- `#gt-wrapper-63178438 > a[title="English"][data-gt-lang="en"][aria-label="English"]`
+- `#gt-wrapper-63178438 > .gt-current-lang[title="Norwegian"][data-gt-lang="no"]`
 
 ### Links must have discernible text
 

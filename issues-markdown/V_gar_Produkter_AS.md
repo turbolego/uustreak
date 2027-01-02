@@ -1,6 +1,6 @@
 # WCAG Violations Report for Vågar Produkter AS
 
-**Timestamp:** 2027-01-01T20:29:28.797Z
+**Timestamp:** 2027-01-02T05:48:34.547Z
 **URL:** [https://www.vagar-produkter.no/](https://www.vagar-produkter.no/)
 **Total Violations:** 5
 
@@ -16,11 +16,11 @@
 
 #### Affected Elements:
 
-- `#sm-17988353633419663-1`
-- `#sm-17988353633419663-3`
-- `#sm-17988353633419663-5`
-- `#sm-17988353633419663-7`
-- `#sm-17988353633419663-9`
+- `#sm-17988689095050706-1`
+- `#sm-17988689095050706-3`
+- `#sm-17988689095050706-5`
+- `#sm-17988689095050706-7`
+- `#sm-17988689095050706-9`
 - `a[href$="auroraborealis.no/"]`
 
 ### Links must be distinguishable without relying on color

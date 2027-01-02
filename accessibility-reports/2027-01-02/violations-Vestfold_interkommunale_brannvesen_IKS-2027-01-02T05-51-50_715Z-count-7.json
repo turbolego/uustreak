@@ -1,0 +1,712 @@
+{
+  "project": "Vestfold interkommunale brannvesen IKS",
+  "timestamp": "2027-01-02T05:51:50.715Z",
+  "url": "https://www.vibr.no/",
+  "total_violations": 7,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "http_status": 200,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "violation_count": 10,
+      "nodes": [
+        {
+          "html": "<a href=\"index.php?action=showtopic&amp;topic=RP8V8STs\" class=\"foxtrot_top_links\">Hvem svarer på hva</a>",
+          "target": [
+            ".foxtrot_top_links:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #fbd2d3, background color: #ed1d24, font size: 10.0pt (13.3333px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"index.php?action=showtopic&amp;topic=gFraSZiP\" class=\"foxtrot_top_links\">Kontakt oss</a>",
+          "target": [
+            ".foxtrot_top_links:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #fbd2d3, background color: #ed1d24, font size: 10.0pt (13.3333px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"index.php?action=showtopic&amp;topic=bGwFs7AL\" class=\"foxtrot_top_links\">For ansatte</a>",
+          "target": [
+            ".foxtrot_top_links:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #fbd2d3, background color: #ed1d24, font size: 10.0pt (13.3333px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"index.php?action=showtopic&amp;topic=YuLX5ZB4\" class=\"foxtrot_top_links\">Ledige stillinger</a>",
+          "target": [
+            ".foxtrot_top_links:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #fbd2d3, background color: #ed1d24, font size: 10.0pt (13.3333px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"http://iuavestfold.no/\" class=\"foxtrot_top_links\">IUA Vestfold</a>",
+          "target": [
+            "a[href$=\"iuavestfold.no/\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #fbd2d3, background color: #ed1d24, font size: 10.0pt (13.3333px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"index.php?action=showtopic&amp;topic=RRuwchNG\" class=\"foxtrot_top_links\">Personvernerklæring</a>",
+          "target": [
+            ".foxtrot_top_links:nth-child(6)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #fbd2d3, background color: #ed1d24, font size: 10.0pt (13.3333px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://branntips.no/\" class=\"foxtrot_top_links\">Branntips</a>",
+          "target": [
+            "a[href$=\"branntips.no/\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #fbd2d3, background color: #ed1d24, font size: 10.0pt (13.3333px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<div class=\"component_news_headline_date\">21.08.2026 13:23</div>",
+          "target": [
+            ".component_news_headline_date"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.45 (foreground color: #999999, background color: #eeeeee, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<div class=\"vibrbottom\">",
+          "target": [
+            ".vibrbottom"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.37 (foreground color: #ffffff, background color: #ed1d24, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"https://uustatus.no/nb/erklaringer/publisert/163825bd-5d05-4687-adbf-4eabd2d4c36a\" style=\"color:white;display:block;margin-top:8px\">Tilgjengelighetserklæring</a>",
+          "target": [
+            ".vibrbottom > a:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.37 (foreground color: #ffffff, background color: #ed1d24, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "html-has-lang",
+      "impact": "serious",
+      "description": "Ensure every HTML document has a lang attribute",
+      "help": "<html> element must have a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "violation_count": 1,
+      "nodes": [
+        {
+          "html": "<html style=\"height:100%\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "violation_count": 11,
+      "nodes": [
+        {
+          "html": "<img src=\"image.php?type=booklogo\" class=\"foxtrot_book_image_smaller\">",
+          "target": [
+            ".foxtrot_book_image_smaller"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"image\" src=\"showfile.php?type=chapterimage&amp;image=fiZgTFge\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(1) > .foxtrot_fp > .image_div > .image"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"image\" src=\"showfile.php?type=chapterimage&amp;image=8Nqu5Jcn\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(2) > .foxtrot_fp > .image_div > .image"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"image\" src=\"showfile.php?type=chapterimage&amp;image=qGw7TvMd\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(3) > .foxtrot_fp > .image_div > .image"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"image\" src=\"showfile.php?type=chapterimage&amp;image=QfGGVByb\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(4) > .foxtrot_fp > .image_div > .image"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"image\" src=\"showfile.php?type=chapterimage&amp;image=jtCnx3NN\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(5) > .foxtrot_fp > .image_div > .image"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"image\" src=\"showfile.php?type=chapterimage&amp;image=pNhVcWAW\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(6) > .foxtrot_fp > .image_div > .image"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"image\" src=\"showfile.php?type=chapterimage&amp;image=xbAW6uK5\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(7) > .foxtrot_fp > .image_div > .image"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img class=\"image\" src=\"showfile.php?type=chapterimage&amp;image=iz38vAdC\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(8) > .foxtrot_fp > .image_div > .image"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img src=\"showfile.php?image=rmNULTui&amp;type=newsimage_16_9\" style=\"width:300px;position:relative;top:-35px;\" border=\"0\">",
+          "target": [
+            "img[border=\"0\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "html": "<img src=\"showfile.php?type=image&amp;book=publikumvibr&amp;value=FegvWbDt.png\" style=\"border:0;width:150px;margin-left:250px;margin-top:10px;margin-bottom:10px;\">",
+          "target": [
+            "a[href$=\"right\"] > img"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": "moderate",
+      "description": "Ensure the document has a main landmark",
+      "help": "Document should have one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<html style=\"height:100%\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+        },
+        {
+          "html": "<html lang=\"nb\" id=\"facebook\" class=\"no_svg \">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            "#facebook"
+          ],
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<a href=\"https://www.facebook.com/brannvesenet?ref=embed_page\" target=\"_blank\" id=\"u_0_1_J+\"></a>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            "#u_0_1_J\\+"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        },
+        {
+          "html": "<a href=\"right\"><img src=\"showfile.php?type=image&amp;book=publikumvibr&amp;value=FegvWbDt.png\" style=\"border:0;width:150px;margin-left:250px;margin-top:10px;margin-bottom:10px;\"></a>",
+          "target": [
+            "a[href$=\"right\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "description": "Ensure that the page, or at least one of its frames contains a level-one heading",
+      "help": "Page should contain a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "violation_count": 2,
+      "nodes": [
+        {
+          "html": "<html style=\"height:100%\">",
+          "target": [
+            "html"
+          ],
+          "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
+        },
+        {
+          "html": "<html lang=\"nb\" id=\"facebook\" class=\"no_svg \">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            "#facebook"
+          ],
+          "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "description": "Ensure all page content is contained by landmarks",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "violation_count": 47,
+      "nodes": [
+        {
+          "html": "<div class=\"fullwidth_container foxtrot_background\">",
+          "target": [
+            ".foxtrot_background"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<a href=\"index.php\">",
+          "target": [
+            "a[href=\"index.php\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"foxtrot_fp_container\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"foxtrot_fp_container\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"foxtrot_fp_container\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"foxtrot_fp_container\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"foxtrot_fp_container\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"foxtrot_fp_container\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(6)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"foxtrot_fp_container\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(7)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"foxtrot_fp_container\">",
+          "target": [
+            ".foxtrot_fp_container:nth-child(8)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"component_news_headline\">",
+          "target": [
+            ".component_news_headline"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"component_news_headline_header\">VIB på Facebook</div>",
+          "target": [
+            "div:nth-child(4) > .component_news_headline_header"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x78zum5 xdt5ytf x3pnbk8 x98rzlu xeuugli x1diwwjn x1rhet7l\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x3pnbk8"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"xz9dl7a x1g0dm76 xpdmqnj xjkvuk6\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".xjkvuk6"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa x1s688f xzsf02u\" dir=\"auto\">Brannstasjon</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1s688f.xzsf02u.x1nxh6w3:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa x1s688f xzsf02u\" dir=\"auto\"> · </span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1s688f.xzsf02u.x1nxh6w3:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa x1s688f xzsf02u\" dir=\"auto\">+47 33 00 36 00</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1s688f.xzsf02u.x1nxh6w3:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x1g0dm76 xpdmqnj xyinxu5 x1hhzuzn x78zum5 xmtq7g5\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".xyinxu5"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x78zum5 xdt5ytf xl56j7k x1r0jzty\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(1) > .xfex06f.xz9dl7a.xwib8y2 > .x1r0jzty.xdt5ytf.xl56j7k"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x1g0dm76 xpdmqnj xwib8y2\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(1) > .xwib8y2.x1g0dm76.xpdmqnj:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">120</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(1) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(1) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">1</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(1) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(2) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">1</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(1) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(3) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x78zum5 xdt5ytf xl56j7k x1r0jzty\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(2) > .xfex06f.xz9dl7a.xwib8y2 > .x1r0jzty.xdt5ytf.xl56j7k"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x1g0dm76 xpdmqnj xwib8y2\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(2) > .xwib8y2.x1g0dm76.xpdmqnj:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"xh8yej3 x1y5e3q9 x6ikm8r x10wlt62 x178xt8z x13fuv20 x1hohm31 xso031l x1q0q8m5 x139c44z\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(2) > .x1y5e3q9.x1hohm31.x139c44z"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">594</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(2) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(1) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">47</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(2) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(2) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">18</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(2) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(3) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x78zum5 xdt5ytf xl56j7k x1r0jzty\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(3) > .xfex06f.xz9dl7a.xwib8y2 > .x1r0jzty.xdt5ytf.xl56j7k"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x1g0dm76 xpdmqnj xwib8y2\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(3) > .xwib8y2.x1g0dm76.xpdmqnj:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">86</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(3) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(1) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">3</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(3) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(2) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">2</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(3) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(3) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x78zum5 xdt5ytf xl56j7k x1r0jzty\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(4) > .xfex06f.xz9dl7a.xwib8y2 > .x1r0jzty.xdt5ytf.xl56j7k"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x1g0dm76 xpdmqnj xwib8y2\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(4) > .xwib8y2.x1g0dm76.xpdmqnj:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">97</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(4) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(1) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">2</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(4) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(2) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">5</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(4) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(3) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x78zum5 xdt5ytf xl56j7k x1r0jzty\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(5) > .xfex06f.xz9dl7a.xwib8y2 > .x1r0jzty.xdt5ytf.xl56j7k"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x1g0dm76 xpdmqnj xwib8y2\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(5) > .xwib8y2.x1g0dm76.xpdmqnj:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x10l6tqk xqo3gd x11dcrhx x1frzhxr xjwep3j x1t39747 x1wcsgtt x1pczhz8 x1nn3v0j x1120s5i x25sj25 x1icxu4v\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".xqo3gd"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">99</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(5) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(1) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">2</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(5) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(2) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa xo1l8bm xi81zsa\" dir=\"auto\">16</span>",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".x1heor9g.xqvba61[rel=\"noopener noreferrer\"]:nth-child(5) > .xtqikln.x1y1aw1k.xsag5q8 > .x17zd0t2.x6s0dn4.x78zum5:nth-child(3) > .xi81zsa.x1nxh6w3.x1sibtaa"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"x78zum5 xl56j7k xyamay9 xv54qhq x1l90r2v xf7dkkf x1n2onr6 xhtitgo x178xt8z x13fuv20 xqvba61\">",
+          "target": [
+            "iframe[name=\"f18a0b3f0673a929b\"]",
+            ".xyamay9"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<div class=\"foxtrot_bottom_fullwidth_container\">",
+          "target": [
+            ".foxtrot_bottom_fullwidth_container"
+          ],
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ]
+}

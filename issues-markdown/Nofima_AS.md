@@ -1,6 +1,6 @@
 # WCAG Violations Report for Nofima AS
 
-**Timestamp:** 2027-01-01T20:11:47.081Z
+**Timestamp:** 2027-01-02T05:31:51.516Z
 **URL:** [https://nofima.no/](https://nofima.no/)
 **Total Violations:** 1
 

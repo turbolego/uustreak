@@ -1,6 +1,6 @@
 # WCAG Violations Report for Narvik kommune
 
-**Timestamp:** 2027-01-01T20:10:10.957Z
+**Timestamp:** 2027-01-02T05:32:17.895Z
 **URL:** [https://www.narvik.kommune.no/](https://www.narvik.kommune.no/)
 **Total Violations:** 2
 

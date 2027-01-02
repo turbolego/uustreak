@@ -1,6 +1,6 @@
 # WCAG Violations Report for Østfold fylkeskommune
 
-**Timestamp:** 2027-01-01T20:17:31.120Z
+**Timestamp:** 2027-01-02T05:38:09.369Z
 **URL:** [https://ofk.no/](https://ofk.no/)
 **Total Violations:** 1
 

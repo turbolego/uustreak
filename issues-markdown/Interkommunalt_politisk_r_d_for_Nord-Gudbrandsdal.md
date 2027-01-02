@@ -1,6 +1,6 @@
 # WCAG Violations Report for Interkommunalt politisk råd for Nord-Gudbrandsdal
 
-**Timestamp:** 2027-01-01T20:03:30.944Z
+**Timestamp:** 2027-01-02T05:24:09.878Z
 **URL:** [https://www.nord-gudbrandsdal.no/](https://www.nord-gudbrandsdal.no/)
 **Total Violations:** 4
 

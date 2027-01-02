@@ -1,6 +1,6 @@
 # WCAG Violations Report for Frogn kommune
 
-**Timestamp:** 2027-01-01T19:58:11.112Z
+**Timestamp:** 2027-01-02T05:18:59.991Z
 **URL:** [https://www.frogn.kommune.no/](https://www.frogn.kommune.no/)
 **Total Violations:** 2
 

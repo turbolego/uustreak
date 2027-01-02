@@ -1,6 +1,6 @@
 # WCAG Violations Report for Andøy kommune
 
-**Timestamp:** 2027-01-01T19:45:32.752Z
+**Timestamp:** 2027-01-02T05:08:34.510Z
 **URL:** [https://www.andoy.kommune.no/](https://www.andoy.kommune.no/)
 **Total Violations:** 3
 

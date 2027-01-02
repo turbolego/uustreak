@@ -1,6 +1,6 @@
 # WCAG Violations Report for Statped
 
-**Timestamp:** 2027-01-01T20:20:24.499Z
+**Timestamp:** 2027-01-02T05:43:26.091Z
 **URL:** [https://www.statped.no/](https://www.statped.no/)
 **Total Violations:** 1
 

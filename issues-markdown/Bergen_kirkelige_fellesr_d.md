@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bergen kirkelige fellesråd
 
-**Timestamp:** 2027-01-01T19:49:30.595Z
+**Timestamp:** 2027-01-02T05:10:31.308Z
 **URL:** [https://www.kirken.no/nb-NO/fellesrad/Bergen](https://www.kirken.no/nb-NO/fellesrad/Bergen)
 **Total Violations:** 4
 

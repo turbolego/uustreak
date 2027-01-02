@@ -1,6 +1,6 @@
 # WCAG Violations Report for Bladet Vesterålen AS
 
-**Timestamp:** 2027-01-01T19:50:22.641Z
+**Timestamp:** 2027-01-02T05:11:19.752Z
 **URL:** [https://www.blv.no/](https://www.blv.no/)
 **Total Violations:** 5
 

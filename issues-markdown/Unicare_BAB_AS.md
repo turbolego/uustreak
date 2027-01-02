@@ -1,6 +1,6 @@
 # WCAG Violations Report for Unicare BAB AS
 
-**Timestamp:** 2027-01-01T20:27:14.232Z
+**Timestamp:** 2027-01-02T05:49:51.667Z
 **URL:** [https://unicare.no/](https://unicare.no/)
 **Total Violations:** 8
 
@@ -12,11 +12,12 @@
 - **Description:** Ensure role attribute has an appropriate value for the element
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright
 - **Tags:** cat.aria, best-practice
-- **Count:** 2
+- **Count:** 3
 
 #### Affected Elements:
 
 - `#declineButton`
+- `iframe[width="100%"], body`
 - `#splide01-slide01`
 
 ### Frames must have an accessible name

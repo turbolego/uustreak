@@ -1,6 +1,6 @@
 # WCAG Violations Report for Frem Bodø AS
 
-**Timestamp:** 2027-01-01T19:57:50.020Z
+**Timestamp:** 2027-01-02T05:19:28.901Z
 **URL:** [https://frembodo.no/](https://frembodo.no/)
 **Total Violations:** 1
 

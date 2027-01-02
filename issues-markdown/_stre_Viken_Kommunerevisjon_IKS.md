@@ -1,6 +1,6 @@
 # WCAG Violations Report for Østre Viken Kommunerevisjon IKS
 
-**Timestamp:** 2027-01-01T20:15:11.720Z
+**Timestamp:** 2027-01-02T05:37:00.587Z
 **URL:** [https://www.ovkr.no/](https://www.ovkr.no/)
 **Total Violations:** 7
 
@@ -38,10 +38,14 @@
 - **Description:** Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright
 - **Tags:** cat.color, wcag2aa, wcag143, TTv5, TT13.c, EN-301-549, EN-9.1.4.3, ACT, RGAAv4, RGAA-3.2.1
-- **Count:** 2
+- **Count:** 6
 
 #### Affected Elements:
 
+- `iframe[powrindex="0"], div[data-approved-index="5"] > div > .postBody > .postCaption.fitText`
+- `iframe[powrindex="0"], div[data-approved-index="5"] > div > .postBody > .postCaption.fitText > .postCaptionDate`
+- `iframe[powrindex="1"], div[data-approved-index="4"] > div > .postBody > .postCaption.fitText`
+- `iframe[powrindex="1"], div[data-approved-index="4"] > div > .postBody > .postCaption.fitText > .postCaptionDate`
 - `iframe[powrindex="1"], div[data-approved-index="5"] > div > .postBody > .postCaption.fitText`
 - `iframe[powrindex="1"], div[data-approved-index="5"] > div > .postBody > .postCaption.fitText > .postCaptionDate`
 

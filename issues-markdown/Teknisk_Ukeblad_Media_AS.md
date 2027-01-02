@@ -1,6 +1,6 @@
 # WCAG Violations Report for Teknisk Ukeblad Media AS
 
-**Timestamp:** 2027-01-01T20:28:17.914Z
+**Timestamp:** 2027-01-02T05:48:17.659Z
 **URL:** [https://www.tu.no/](https://www.tu.no/)
 **Total Violations:** 4
 
@@ -55,22 +55,26 @@
 - **Description:** Ensure all page content is contained by landmarks
 - **Help URL:** https://dequeuniversity.com/rules/axe/4.14/region?application=playwright
 - **Tags:** cat.keyboard, best-practice, RGAAv4, RGAA-9.2.1
-- **Count:** 322
+- **Count:** 326
 
 #### Affected Elements:
 
 - `h1`
 - `.placement-top > .google-ad.display-label.disable-initial-load > .ad-label`
-- `.page-content > .row.large-12.small-12:nth-child(1)`
+- `a[data-k5a-url="https://www.tu.no/a/7195484"] > .t24.below.kicker`
+- `.t80`
+- `.row.large-12.small-12:nth-child(2)`
+- `a[data-k5a-url="https://www.digi.no/a/7194779"] > .desktop-floatLeft.media`
+- `a[data-k5a-url="https://www.digi.no/a/7194779"] > .tm22.headline[itemprop="headline"]`
 - `.t67.tm26.headline`
 - `article[data-tag="fyrverkeri,historie,ubåter"]`
 - `.tm35.t35.headline`
+- `.row.large-12.small-12:nth-child(7) > .google-ad.display-label.disable-initial-load > .ad-label`
 - `a[data-k5a-url="https://www.tu.no/a/7196927"] > .below.kicker`
 - `a[data-k5a-url="https://www.tu.no/a/7196927"] > .t50.headline[itemprop="headline"]`
 - `a[data-k5a-url="https://www.tu.no/a/7197227"] > .below.kicker`
 - `.t35.tm22.headline`
 - `article[data-instance="7196683"]`
-- `.row.large-12.small-12:nth-child(7) > .google-ad.display-label.disable-initial-load > .ad-label`
 - `article[data-instance="7196872"]`
 - `a[data-k5a-url="https://www.tu.no/a/7198437"] > .media`
 - `a[data-k5a-url="https://www.tu.no/a/7198437"] > .below.kicker`
@@ -81,18 +85,19 @@
 - `article[data-tag="co2,fra forskning,energi"]`
 - `a[data-k5a-url="https://www.tu.no/a/7195464"] > .below.kicker`
 - `.t59.tm27.headline`
+- `.row.large-12.small-12:nth-child(14) > .google-ad.display-label.disable-initial-load > .ad-label`
 - `a[data-k5a-url="https://www.tu.no/a/7198241"] > .mobile-floatLeft.desktop-floatLeft.media`
 - `a[data-k5a-url="https://www.tu.no/a/7198241"] > .t48.tm23.headline`
-- `.row.large-12.small-12:nth-child(14) > .google-ad.display-label.disable-initial-load > .ad-label`
-- `.row.large-12.small-12:nth-child(15)`
-- `.row.large-12.small-12:nth-child(16)`
 - `.adZone-parallax > .ad-label`
+- `.row.large-12.small-12:nth-child(19)`
+- `.row.large-12.small-12:nth-child(20)`
 - `a[data-k5a-url="https://www.tu.no/a/7198268"] > .media`
 - `a[data-k5a-url="https://www.tu.no/a/7198268"] > .t45.tm24.headline`
 - `.t33.tm23.headline`
-- `.row.large-12.small-12:nth-child(20)`
-- `.t46.tm23.headline`
 - `.row.large-12.small-12:nth-child(22) > .google-ad.display-label.disable-initial-load > .ad-label`
+- `.row.large-12.small-12:nth-child(23)`
+- `.t46.tm23.headline`
+- `.row.large-12.small-12:nth-child(25) > .google-ad.display-label.disable-initial-load > .ad-label`
 - `article[data-tag="bygg,debatt"]`
 - `a[data-k5a-url="https://www.tu.no/a/7195242"] > .below.kicker`
 - `.t54.tm27.headline`
@@ -101,15 +106,14 @@
 - `a[data-k5a-url="https://www.tu.no/a/7198421"] > .t27.tm20.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7198383"] > .media`
 - `a[data-k5a-url="https://www.tu.no/a/7198383"] > .t43.headline[itemprop="headline"]`
-- `.row.large-12.small-12:nth-child(25) > .google-ad.display-label.disable-initial-load > .ad-label`
 - `a[data-k5a-url="https://www.tu.no/a/7197314"] > .media`
 - `a[data-k5a-url="https://www.tu.no/a/7197314"] > .t29.tm23.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7198399"] > .t37.tm26.headline`
-- `.row.large-12.small-12:nth-child(27)`
+- `.row.large-12.small-12:nth-child(29) > .google-ad.display-label.disable-initial-load > .ad-label`
+- `.row.large-12.small-12:nth-child(30)`
 - `article[data-tag="forsvar,finland,ntb,utenriks"]`
 - `a[data-k5a-url="https://www.tu.no/a/7195830"] > .t24.below.kicker`
 - `.t40.tm22.headline`
-- `.row.large-12.small-12:nth-child(29) > .google-ad.display-label.disable-initial-load > .ad-label`
 - `.t44.tm25.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7183434"] > .media`
 - `.tm20.t22.below`
@@ -117,13 +121,13 @@
 - `a[data-k5a-url="https://www.tu.no/a/7192287"] > .media`
 - `a[data-k5a-url="https://www.tu.no/a/7192287"] > .t22.below.kicker`
 - `.tm37.t51.headline`
-- `.row.large-12.small-12:nth-child(32)`
-- `.row.large-12.small-12:nth-child(33)`
+- `.row.large-12.small-12:nth-child(34)`
+- `.row.large-12.small-12:nth-child(35)`
 - `a[data-k5a-url="https://www.tu.no/a/7193380"] > .t46.headline[itemprop="headline"]`
 - `article[data-tag="energi,drivstoff,økonomi"]`
 - `a[data-k5a-url="https://www.tu.no/a/5703105"] > .media`
-- `.row.large-12.small-12:nth-child(36)`
-- `.row.large-12.small-12:nth-child(37)`
+- `.row.large-12.small-12:nth-child(38)`
+- `.row.large-12.small-12:nth-child(39)`
 - `.t59.tm23.headline`
 - `article[data-instance="7197947"]`
 - `a[data-k5a-url="https://www.tu.no/a/7197771"] > .media`
@@ -134,7 +138,7 @@
 - `article[data-instance="7197634"]`
 - `a[data-k5a-url="https://www.digi.no/a/7197506"] > .t22.below.kicker`
 - `.t49.tm31.headline`
-- `.row.large-12.small-12:nth-child(42)`
+- `.row.large-12.small-12:nth-child(44)`
 - `a[data-k5a-url="https://www.tu.no/a/7195226"] > .mobile-floatLeft.media`
 - `.tm32.t67.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7197591"] > .desktop-floatLeft.media`
@@ -147,10 +151,10 @@
 - `.t18.tm19.below`
 - `.tm35.t31.headline`
 - `article[data-tag="debatt,co2,ccs,bygg,klima"]`
-- `.row.large-12.small-12:nth-child(46)`
+- `.row.large-12.small-12:nth-child(48)`
 - `a[data-k5a-url="https://www.tu.no/a/7192400"] > .t21.below.kicker`
 - `.t48.tm26.headline`
-- `.row.large-12.small-12:nth-child(48)`
+- `.row.large-12.small-12:nth-child(50)`
 - `a[data-k5a-url="https://www.tu.no/a/7196961"] > .media`
 - `a[data-k5a-url="https://www.tu.no/a/7196961"] > .below.kicker`
 - `a[data-k5a-url="https://www.tu.no/a/7196961"] > .t37.tm25.headline`
@@ -159,31 +163,31 @@
 - `.t21.tm20.below`
 - `.t50.tm26.headline`
 - `a[data-k5a-url="https://www.digi.no/a/7197007"] > .media`
-- `.row.large-12.small-12:nth-child(52)`
-- `.row.large-12.small-12:nth-child(53)`
+- `.row.large-12.small-12:nth-child(54)`
+- `.row.large-12.small-12:nth-child(55)`
 - `.t39.tm20.headline`
 - `article[data-instance="7197332"]`
-- `.row.large-12.small-12:nth-child(55)`
+- `.row.large-12.small-12:nth-child(57)`
 - `.tm19.t29.headline`
 - `a[data-k5a-url="https://www.digi.no/a/7190339"] > .t50.headline[itemprop="headline"]`
-- `.row.large-12.small-12:nth-child(57)`
+- `.row.large-12.small-12:nth-child(59)`
 - `a[data-k5a-url="https://www.digi.no/a/7196854"] > .mobile-floatLeft.media`
 - `a[data-k5a-url="https://www.digi.no/a/7196854"] > .t25.tm23.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7195153"] > .below.kicker`
 - `a[data-k5a-url="https://www.tu.no/a/7195153"] > .t38.headline[itemprop="headline"]`
-- `.row.large-12.small-12:nth-child(59)`
+- `.row.large-12.small-12:nth-child(61)`
 - `a[data-k5a-url="https://www.tu.no/a/7195553"] > .media`
 - `.t31.tm23.headline`
 - `.tm19.t27.headline`
-- `.row.large-12.small-12:nth-child(61)`
+- `.row.large-12.small-12:nth-child(63)`
 - `.tm16`
 - `.tm37.t36.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7196259"] > .media`
 - `.tm31.t29.headline`
-- `.row.large-12.small-12:nth-child(63)`
-- `.row.large-12.small-12:nth-child(64)`
 - `.row.large-12.small-12:nth-child(65)`
 - `.row.large-12.small-12:nth-child(66)`
+- `.row.large-12.small-12:nth-child(67)`
+- `.row.large-12.small-12:nth-child(68)`
 - `a[data-k5a-url="https://www.tu.no/a/7187260"] > .media`
 - `article[data-tag="elbil"]`
 - `article[data-tag="luftfart,industri,brann"]`
@@ -194,7 +198,7 @@
 - `article[data-tag="samferdsel,infrastruktur"]`
 - `a[data-k5a-url="https://www.tu.no/a/7196325"] > .t41.headline[itemprop="headline"]`
 - `article[data-section="it"]`
-- `.row.large-12.small-12:nth-child(71)`
+- `.row.large-12.small-12:nth-child(73)`
 - `.t45.tm22.headline`
 - `.t27.tm25.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7195948"] > .mobile-floatLeft.media`
@@ -220,7 +224,7 @@
 - `.t31.tm24.headline`
 - `article[data-tag="samferdsel,debatt"]`
 - `.t56`
-- `.row.large-12.small-12:nth-child(82)`
+- `.row.large-12.small-12:nth-child(84)`
 - `.t42.tm25.headline`
 - `.t26.tm29.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7195255"] > .media`
@@ -260,7 +264,7 @@
 - `.tm31.t32.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7179968"] > .t27.below.kicker`
 - `a[data-k5a-url="https://www.tu.no/a/7179968"] > .t48.tm23.headline`
-- `.row.large-12.small-12:nth-child(96)`
+- `.row.large-12.small-12:nth-child(98)`
 - `a[data-k5a-url="https://www.tu.no/a/7193447"] > .media`
 - `a[data-k5a-url="https://www.tu.no/a/7193634"] > .t38.headline[itemprop="headline"]`
 - `a[data-k5a-url="https://www.tu.no/a/7192198"] > .t24.below.kicker`
@@ -275,7 +279,7 @@
 - `article[data-instance="7193285"]`
 - `a[data-k5a-url="https://www.tu.no/a/7192708"] > .t24.below.kicker`
 - `.t28.tm20.headline`
-- `.row.large-12.small-12:nth-child(102)`
+- `.row.large-12.small-12:nth-child(104)`
 - `article[data-instance="7192353"]`
 - `a[data-k5a-url="https://www.digi.no/a/7193036"] > .t27.tm20.headline`
 - `span[data-lab-text_size_mobile="20"]`
@@ -304,7 +308,7 @@
 - `a[data-k5a-url="https://www.digi.no/a/7192332"] > .media`
 - `a[data-k5a-url="https://www.digi.no/a/7192332"] > .t21.below.kicker`
 - `a[data-k5a-url="https://www.digi.no/a/7192332"] > .t27.headline[itemprop="headline"]`
-- `.row.large-12.small-12:nth-child(113)`
+- `.row.large-12.small-12:nth-child(115)`
 - `a[data-k5a-url="https://www.tu.no/a/7192705"] > .media`
 - `.tm18.t29.headline`
 - `article[data-instance="7192741"]`
@@ -333,17 +337,17 @@
 - `a[data-k5a-url="https://www.tu.no/a/7192084"] > .t29.headline[itemprop="headline"]`
 - `article[data-instance="7192072"]`
 - `a[data-k5a-url="https://www.tu.no/a/7192118"] > .tm19.headline[itemprop="headline"]`
-- `.row.large-12.small-12:nth-child(126)`
-- `.row.large-12.small-12:nth-child(127)`
+- `.row.large-12.small-12:nth-child(128)`
+- `.row.large-12.small-12:nth-child(129)`
 - `a[data-k5a-url="https://www.tu.no/a/7190828"] > .tm17.t22.below`
 - `.tm45`
 - `article[data-tag="elbil,industri,mercedes benz"]`
-- `.row.large-12.small-12:nth-child(129)`
+- `.row.large-12.small-12:nth-child(131)`
 - `a[href="/historie/atomkanonen/7185814"] > .media`
 - `article[data-instance="7191948"]`
 - `a[data-k5a-url="https://www.digi.no/a/7191519"] > .below.kicker`
 - `.tm33.t38.headline`
-- `.row.large-12.small-12:nth-child(132)`
+- `.row.large-12.small-12:nth-child(134)`
 - `a[data-k5a-url="https://www.tu.no/a/7191632"] > .mobile-floatLeft.media`
 - `a[data-k5a-url="https://www.tu.no/a/7191632"] > .tm33.t45.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7188994"] > .t31.tm28.headline`
@@ -353,7 +357,7 @@
 - `.t50.tm27.headline`
 - `article[data-instance="7191024"]`
 - `.t24.tm28.headline`
-- `.row.large-12.small-12:nth-child(137)`
+- `.row.large-12.small-12:nth-child(139)`
 - `.tm34.t42.headline`
 - `a[data-k5a-url="https://www.digi.no/a/7189418"] > .tm20.below.kicker`
 - `a[data-k5a-url="https://www.digi.no/a/7189418"] > .t23.tm26.headline`
@@ -367,7 +371,7 @@
 - `.t36.tm21.headline`
 - `a[data-k5a-url="https://www.tu.no/a/7190773"] > .mobile-floatLeft.media`
 - `a[data-k5a-url="https://www.tu.no/a/7190773"] > .t30.tm21.headline`
-- `.row.large-12.small-12:nth-child(143)`
+- `.row.large-12.small-12:nth-child(145)`
 - `a[data-k5a-url="https://www.tu.no/a/7190780"] > .t25.tm23.headline`
 - `.t21.tm23.headline`
 - `article[data-instance="7190125"]`

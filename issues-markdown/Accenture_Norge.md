@@ -1,22 +1,10 @@
 # WCAG Violations Report for Accenture Norge
 
-**Timestamp:** 2027-01-01T19:44:19.092Z
+**Timestamp:** 2027-01-02T05:07:55.155Z
 **URL:** [https://www.accenture.com/en](https://www.accenture.com/en)
-**Total Violations:** 3
+**Total Violations:** 2
 
 ## Violation Details
-
-### Images must have alternative text
-
-- **Impact:** critical
-- **Description:** Ensure <img> elements have alternative text or a role of none or presentation
-- **Help URL:** https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright
-- **Tags:** cat.text-alternatives, wcag2a, wcag111, section508, section508.22.a, TTv5, TT7.a, TT7.b, EN-301-549, EN-9.1.1.1, ACT, RGAAv4, RGAA-1.1.1
-- **Count:** 1
-
-#### Affected Elements:
-
-- `.vidyard-player-embed`
 
 ### Elements must have their visible text as part of their accessible name
 
